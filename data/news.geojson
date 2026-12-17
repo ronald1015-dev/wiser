@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-17T16:09:43.823450+00:00",
-    "total_records": 156,
-    "mapped_records": 79,
-    "unmapped_records": 77,
-    "new_events": 53,
-    "merged_reports": 36,
+    "generated_at": "2026-12-17T16:34:35.674047+00:00",
+    "total_records": 159,
+    "mapped_records": 80,
+    "unmapped_records": 79,
+    "new_events": 3,
+    "merged_reports": 25,
     "ai_enabled": true
   },
   "features": [
@@ -233,7 +233,7 @@
         "has_social": true,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1881922-20261217.htm",
         "published_at": "2026-12-17T11:33:15+00:00",
-        "report_count": 3,
+        "report_count": 4,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -255,12 +255,20 @@
             "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UWmVGNmMxZ1BZdEZhc0N6dGNyMlNlaUxNWUcya1JrRFpJZG9DWkpRLVFYcmN6Q3pTdURNWHF2RE9wZ2VjVDFkODhsdVo2bjVU?oc=5",
             "published_at": "2026-12-17T01:30:21+00:00",
             "tier": "social"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "經民聯BPA: 【🚆 啟德智慧綠色集體運輸系統批出👏👏——「三大創新」推動基建提速提效】 16.12.2026 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85WW9VcWZRbWZPNTZwZHp0X0lKbG9oZkF1ZE9BNnVWVVhLTnM1LW9GZXlEX004RTNJcVBDOTVzNFBkenk3TlhuOEFCZkxveFFwYUE4LVlQb25UTEU4MVg3Z0E2dU9WUkNBbmc?oc=5",
+            "published_at": "2026-12-17T06:18:51+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "RTHK 本地新聞",
           "香港基建工程新聞",
-          "LIHKG 連登"
+          "LIHKG 連登",
+          "Facebook 公開貼文"
         ]
       }
     },
@@ -365,10 +373,10 @@
         "nearest_lamppost": "",
         "source": "TVB 無綫新聞",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQX3ZDVExRUlkzLXVYSUh3bThRTUx2Z3pzeTNYc0hFOC1TQWxSMWUzTHRvT3RyWnk0eDAwbUdPUXN2MUh0eEVRcWpnRXQ2Zlp2d1hZRGg0NjdSVjFvQm03R2tPUmc5cDBFeF8wQUdZaE9KM3dwZHhmNWV0WFl5ZmhQYUNiMktEdjJ1YjV0a2txYXdiYXcwMjJWdHplbm1jQXZFb016T2RRdFBUcmtfb3NjUmhUM3pXbUJoUTVuX1dqdW5pTVJ1QnJpMkdHTFVCRkZrVnVqRXZpMFpGZFVCRVNDUEF5Qkx2UG5Pbk10UEF6dWFGd2FDZ2tRQi1zR3hXT3NsUXZSbmd0bWpMZXdYeVpqaFg2RXF0c19qRnpOLW5qd2ZoSUJ0ZEN4cEZQQ1JOMVF3U3NUNWQ2c01xZ3dKUXE4NW5ZNTQtWTRJU3R5OGVFR1ZZMXlsczFBT1VVa2s3Zkhjb1JIRHNLUzg?oc=5",
         "published_at": "2026-12-17T11:02:00+00:00",
-        "report_count": 3,
+        "report_count": 4,
         "reports": [
           {
             "source": "TVB 無綫新聞",
@@ -390,12 +398,20 @@
             "url": "https://www.hk01.com/突發/60422897/有片-筲箕灣又爆水管-鹹水勁射3條行車線-小巴遭側擊掉頭走",
             "published_at": "2026-12-17T05:38:10+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "震撼 【緊貼 @01新聞 】全文： https://www.hk01.com/sns/article/60422897?utm_medium=Social&utm_source=fbpost&utm_campaign=mama #筲箕灣 #爆水管 #01突發 #01新聞 #香港01 -------------------------------------------------- 下載《香港01》App，瀏覽更多中外政經時事、廣集評論、深入偵查！ 立即下載 →https://hk01.app.link/App_FBHK01 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi-AVBVV95cUxNcmN2MHk5TUpKekFPMUZIYTIwdDhSUDVqcUZvdEZ0VGdOQmhSd01rTXE4YWVTUWxVaUxnOUxmcjFZTE56eW5FY2hRaUJNcXl5QWhJZUJaX1Q3SmR6TDhQemNwWkN3ZkhSMEVrVkFnRTdrWUdFNHlubjZ3UUJoeFFmbzF0VTRVTEtnQmZfamFPNktYY1RwSDhpUmhMb2U2NTZHbHViSVJKbERHbkFYcS1mY0Nsc3JsUkFBSTZYSnIxVG5nWldGSnI5cnpMZmlCSkpVZFA5TDhJS0R2eW1VUVV6MHhXZzVKWGdmR2dMQ1BXV0w5NGF0ZkNGcENBRF84RGtmNUY5aHI0alVkS1hYREJnN0xsSUpLR1ZudGQ4SzM5R0NzWHZidFRrcjZHbUtPdzVtU1FUenFEZjlDcmlMeXBocHpMUUl3Q09pSkZydGtvSVdQM0xuYko0MjgzSEQxcGtKOHZWanZQZTY2V19PR0VxUm1uNV93SFUxOE5DZUNRZTZqYlRYRWg5Q3B6U2YzbldtM2E4S21sUDRqUnAzQUZGWGtOOUh3WXF6bi1JUWVlcmtyWXJQeXpIMlR2eGJ2NldFaDdqOXBKc0xjeFNHN1JBSmtJaWt5TkZvUUw4N00zVlZ2UlRKWXNhUXA0dVpvZ1BnSzRlUk16OGVNQmxNa2xsa1JQUExCWm85U2RBQXRvT01UWWRnSm42T1hUS1JlQUZOa3lzNm5ib3RUS2pqQnlEWU1ySlhnTzFMTU1fRkphVFFDbmQwbGJJazcyOVM5SnQwbzRPWWRSX0JfUmdOTV9PMDNYUnZHbGxNczBiMjZYaUZqQjB3UEgxZzBpSUhlVU9HbjhXaU5wSlg5eDZLbVMwbUtMamEtYlpJTC1pRVR5X3pvMndmZ0NVaU1GamhFY1RKWkxMZVNrQllIN2s4N25MOEt0RDRZUEVzNG9fdHY3RnVyU19QYVNLYU8tREpGNHdUQnJhaFI0U25kbk9NN29pRHJJZUNra3ZJ?oc=5",
+            "published_at": "2026-12-17T13:00:06+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "TVB 無綫新聞",
           "on.cc 東網",
-          "HK01 香港01"
+          "HK01 香港01",
+          "Facebook 公開貼文"
         ]
       }
     },
@@ -670,6 +686,37 @@
             "url": "https://www.hk01.com/突發/60422910/車cam直擊-佐敦道城巴與單車相撞-單車漢倒地險捲入車底",
             "published_at": "2026-12-17T05:59:03+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "a57bed0da32d0c30",
+        "title": "【劉國勳｜陪同內地汽車及機械工業協會代表考察北都 探索產業發展機遇】 新能源汽車日漸普及，香港除了積極推動綠色運輸，亦應把握產業轉型帶來的新機遇，在科研創新、技術應用、人才培訓等方面開拓更大發展空間。國勳陪同中國汽車工業協會常務副會長兼秘書長 - Instagram",
+        "summary": "【劉國勳｜陪同內地汽車及機械工業協會代表考察北都 探索產業發展機遇】 新能源汽車日漸普及，香港除了積極推動綠色運輸，亦應把握產業轉型帶來的新機遇，在科研創新、技術應用、人才培訓等方面開拓更大發展空間。",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MR2RlR0l3OFdRa2VibEFnaHUwU3dpSnBuSGNXVjkzSzI5N1Y3RDhVcFB5Z2NnazFOLWRtcTJYNnBvUjJHZU4yNmkyRkhMR256eEE?oc=5",
+        "published_at": "2026-12-17T05:55:46+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【劉國勳｜陪同內地汽車及機械工業協會代表考察北都 探索產業發展機遇】 新能源汽車日漸普及，香港除了積極推動綠色運輸，亦應把握產業轉型帶來的新機遇，在科研創新、技術應用、人才培訓等方面開拓更大發展空間。國勳陪同中國汽車工業協會常務副會長兼秘書長 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MR2RlR0l3OFdRa2VibEFnaHUwU3dpSnBuSGNXVjkzSzI5N1Y3RDhVcFB5Z2NnazFOLWRtcTJYNnBvUjJHZU4yNmkyRkhMR256eEE?oc=5",
+            "published_at": "2026-12-17T05:55:46+00:00",
+            "tier": "social"
           }
         ]
       }
@@ -1020,6 +1067,37 @@
       }
     },
     {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "dfabe85b65366473",
+        "title": "鄧家彪（Bill Tang）. . 鄧家彪正在回應香港首個智慧綠色集體運輸系統 項目批出 - Facebook",
+        "summary": "鄧家彪（Bill Tang）. . 鄧家彪正在回應香港首個智慧綠色集體運輸系統 項目批出 &nbsp;&nbsp; Facebook",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNSjMwSHpmaUxKVXo0aEY0S0pSWjdnODlHVFVSQWZmNFl5NC12NHgxN2pNbXBFWThoU09rcE83VGNWUFVfd3l2QktwWG9pVDlBcnk2QWlWTkY0cDVmczlRTGRrT3ZBdldKVGYtdVZVZ2JfVVJZdlIzNndEdElzdkhqV1kybDBMaGxEbmlvb2F3dTROZVRNZEp4U1VPTmxOMjBIaHBNcVdDekxQSDdkYldsdFhfZ1o1WUkyaWJkM044eDQ0V1R5NV9rNWhBYU5Ob3pOc1F2SUNJSlVJNXpLZVVoN2V6eWl4cFBESl9BTVFPS3JjRjByTGhnano4NG05NmRrRXNZYW80cS1ZOHN1bVhjdVRId3NpdnBFRkREVFdYZ20tVmhGVDZiR2d3RjJ0cldYb2pMQXdNdnVjcGp3aUcwTXpYbzhVRzVIMTRGRGhaTzFEaWxhcld3V3MxNThqUGdscUFNSFVVeU5hcV9fb2pTMnhLSE9GdzNBYjJYamdwd0F2S1h6ajItR1ZqLWhKcFRkWmNtbUhRamg?oc=5",
+        "published_at": "2026-12-16T09:50:13+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "鄧家彪（Bill Tang）. . 鄧家彪正在回應香港首個智慧綠色集體運輸系統 項目批出 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNSjMwSHpmaUxKVXo0aEY0S0pSWjdnODlHVFVSQWZmNFl5NC12NHgxN2pNbXBFWThoU09rcE83VGNWUFVfd3l2QktwWG9pVDlBcnk2QWlWTkY0cDVmczlRTGRrT3ZBdldKVGYtdVZVZ2JfVVJZdlIzNndEdElzdkhqV1kybDBMaGxEbmlvb2F3dTROZVRNZEp4U1VPTmxOMjBIaHBNcVdDekxQSDdkYldsdFhfZ1o1WUkyaWJkM044eDQ0V1R5NV9rNWhBYU5Ob3pOc1F2SUNJSlVJNXpLZVVoN2V6eWl4cFBESl9BTVFPS3JjRjByTGhnano4NG05NmRrRXNZYW80cS1ZOHN1bVhjdVRId3NpdnBFRkREVFdYZ20tVmhGVDZiR2d3RjJ0cldYb2pMQXdNdnVjcGp3aUcwTXpYbzhVRzVIMTRGRGhaTzFEaWxhcld3V3MxNThqUGdscUFNSFVVeU5hcV9fb2pTMnhLSE9GdzNBYjJYamdwd0F2S1h6ajItR1ZqLWhKcFRkWmNtbUhRamg?oc=5",
+            "published_at": "2026-12-16T09:50:13+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
       "properties": {
         "source_tier": "media",
         "location_name": "",
@@ -1234,6 +1312,43 @@
       },
       "type": "Feature",
       "geometry": null
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18612,
+          22.30735
+        ]
+      },
+      "properties": {
+        "id": "6f8eccffbaa03313",
+        "title": "【物聯網火警偵測系統專題講座｜九龍城碼頭】 為加深市民對大廈物聯網火警偵測系統的認識，民建聯九龍城團隊將於12月舉辦《物聯網火警偵測系統專題講座》。屆時由消防處代表講解相關申請程序、安裝費用及其他注意事項，設問答環節解答疑難，詳情如下： 日期：2026年12月20日（星期日） 時間：下午3時至4時30分 地點：紅磡社區會堂 #龍城之友 #紅磡區大廈聯會 #土瓜灣居民服務協會 #香港樓宇問題關注組 #紅磡居民服務協會 #偉恆昌之友 #潘國華 #林荣鎮 #楊浩城 #馬坑涌 - Facebook",
+        "summary": "【物聯網火警偵測系統專題講座｜九龍城碼頭】 為加深市民對大廈物聯網火警偵測系統的認識，民建聯九龍城團隊將於12月舉辦《物聯網火警偵測系統專題講座》。屆時由消防處代表講解相關申請程序、安裝費用及其他注意",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "紅磡區大廈",
+        "has_location": true,
+        "hk80_northing": 818710,
+        "hk80_easting": 837221,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiiAhBVV95cUxNb1FXV0d6SEZKSFJ4OVlDNDRLdldrMDJ1V1JUa2Zaemk5WThMdWRZZ2dFeERxazUzNWtzdHlwQkJ5OTJaWHl4SGJsOC12RWg3di1lNjlQVEVzNVA0Ym9JRzFpOVVHVlF4YXNwcWZyRE5TV2pPalUwaVdWRmJOX3hMSG5xekpKOGp5Z1pQTkJBNWFQSEVWZjBCMkVnTTR3YmhSYVU5bkhGYUVZVlJyVHkzV3Jkdm9tbGd1Q1BOemp2RTlZY2dvX3RnbmV1c1BJenkzMF9NQUNfdzdTZzEzZ3hHTV9jRWk2aXdNbFVKeVhsRnZsbzVuQ0tSa2JkaUM2SjR4X3JkQy1pR1l4UjF0RUZiajdZVlAwb3dibF9YbXNwVzJGTmdoZ2JTSjdaNkJCd05HT3M3SnhmTXFkeW1wWFh0SHIxX1UybnNxbHY4Y0FaUFA4N1FENDViOExJX0Z6WTRHTGNaVFZQeDFtSXQwTDZIbWdSMVRUdDFqdTVCQy1lRk9aNlZhakl1UHlUemZLdmFROTN2V0lZSWlCZzQxV3VEQ3hucGMzb2E4MVhpWWlYQzlUUEdBOXZuSllmaTlxQXl6MENfMWFULTl3OV9PMURaWEpQVTR0dGNXaFhSLW1kLW85VmV4bVozSjU3Q3R3b2xwNmtVcC10ZWJMRGJ4SkVMZlNxQk5QNHZobU5ZZVBKb0NtTWVpZEw0UWR4NzJxbDJFU0Zxa2tvSlFwRDl1MmdqZ1dQeDhtcnVTcXF0TngwQy1TT3otb1pKMFZSQm43dnhxN3hMTzkzY2wtaWZFYzJBZmpFQ2NmZVhGaXhkbmRVcGJiaUpCd1VHeDVRMnlBSXhVYXlGSE0tVjZfRTJVZ3Y2WFpXZDZhWlFiNWF1Y3pyeGZ4eDZYWnFjUU9jeEZOMWhFcUN1VGRwdWl4ckNrNFBlSmhPcmx6WE8tRDl0WlAtVVNnelRfV1ZhSFo1czhtZzZhWlJ4Vlp6ZXFhdWtNOW5WeG05SkZfSFJVN2kxSTZvb2tuLTJOVk1WbXpTalFObGFMV1k1VTBvRnJYams5Qk1BRDR5WFFvclJNcHMwRTJSYWdqRkVUbS1FSmtPRXEtd1VCbEpaMzl4d1V3SlYxaTRGdloyY1lWMzN2QndzZ0NKUlE1TVJrc0oyZ2pzaHp4Njl6czV5SVdQVFhOWTRyT2hPTXl1SFZGd2F4dnB0dnd1TmVhdl83TXo2QzVDa2htTzRic0tQQ191dk1SMFNJOFprbHp1d3YyclRlaE1XS3VsajdKNERwQm1OcnUyVVVoZmpXdklxVkc3ZWZsbkNkZVBqS2F6dHJfNktUWFJGT0N2c1dLeGdjakM0MV92ejd2U0VtOWRhQ3RHbFU?oc=5",
+        "published_at": "2026-12-16T05:37:46+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【物聯網火警偵測系統專題講座｜九龍城碼頭】 為加深市民對大廈物聯網火警偵測系統的認識，民建聯九龍城團隊將於12月舉辦《物聯網火警偵測系統專題講座》。屆時由消防處代表講解相關申請程序、安裝費用及其他注意事項，設問答環節解答疑難，詳情如下： 日期：2026年12月20日（星期日） 時間：下午3時至4時30分 地點：紅磡社區會堂 #龍城之友 #紅磡區大廈聯會 #土瓜灣居民服務協會 #香港樓宇問題關注組 #紅磡居民服務協會 #偉恆昌之友 #潘國華 #林荣鎮 #楊浩城 #馬坑涌 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiiAhBVV95cUxNb1FXV0d6SEZKSFJ4OVlDNDRLdldrMDJ1V1JUa2Zaemk5WThMdWRZZ2dFeERxazUzNWtzdHlwQkJ5OTJaWHl4SGJsOC12RWg3di1lNjlQVEVzNVA0Ym9JRzFpOVVHVlF4YXNwcWZyRE5TV2pPalUwaVdWRmJOX3hMSG5xekpKOGp5Z1pQTkJBNWFQSEVWZjBCMkVnTTR3YmhSYVU5bkhGYUVZVlJyVHkzV3Jkdm9tbGd1Q1BOemp2RTlZY2dvX3RnbmV1c1BJenkzMF9NQUNfdzdTZzEzZ3hHTV9jRWk2aXdNbFVKeVhsRnZsbzVuQ0tSa2JkaUM2SjR4X3JkQy1pR1l4UjF0RUZiajdZVlAwb3dibF9YbXNwVzJGTmdoZ2JTSjdaNkJCd05HT3M3SnhmTXFkeW1wWFh0SHIxX1UybnNxbHY4Y0FaUFA4N1FENDViOExJX0Z6WTRHTGNaVFZQeDFtSXQwTDZIbWdSMVRUdDFqdTVCQy1lRk9aNlZhakl1UHlUemZLdmFROTN2V0lZSWlCZzQxV3VEQ3hucGMzb2E4MVhpWWlYQzlUUEdBOXZuSllmaTlxQXl6MENfMWFULTl3OV9PMURaWEpQVTR0dGNXaFhSLW1kLW85VmV4bVozSjU3Q3R3b2xwNmtVcC10ZWJMRGJ4SkVMZlNxQk5QNHZobU5ZZVBKb0NtTWVpZEw0UWR4NzJxbDJFU0Zxa2tvSlFwRDl1MmdqZ1dQeDhtcnVTcXF0TngwQy1TT3otb1pKMFZSQm43dnhxN3hMTzkzY2wtaWZFYzJBZmpFQ2NmZVhGaXhkbmRVcGJiaUpCd1VHeDVRMnlBSXhVYXlGSE0tVjZfRTJVZ3Y2WFpXZDZhWlFiNWF1Y3pyeGZ4eDZYWnFjUU9jeEZOMWhFcUN1VGRwdWl4ckNrNFBlSmhPcmx6WE8tRDl0WlAtVVNnelRfV1ZhSFo1czhtZzZhWlJ4Vlp6ZXFhdWtNOW5WeG05SkZfSFJVN2kxSTZvb2tuLTJOVk1WbXpTalFObGFMV1k1VTBvRnJYams5Qk1BRDR5WFFvclJNcHMwRTJSYWdqRkVUbS1FSmtPRXEtd1VCbEpaMzl4d1V3SlYxaTRGdloyY1lWMzN2QndzZ0NKUlE1TVJrc0oyZ2pzaHp4Njl6czV5SVdQVFhOWTRyT2hPTXl1SFZGd2F4dnB0dnd1TmVhdl83TXo2QzVDa2htTzRic0tQQ191dk1SMFNJOFprbHp1d3YyclRlaE1XS3VsajdKNERwQm1OcnUyVVVoZmpXdklxVkc3ZWZsbkNkZVBqS2F6dHJfNktUWFJGT0N2c1dLeGdjakM0MV92ejd2U0VtOWRhQ3RHbFU?oc=5",
+            "published_at": "2026-12-16T05:37:46+00:00",
+            "tier": "social"
+          }
+        ]
+      }
     },
     {
       "type": "Feature",
