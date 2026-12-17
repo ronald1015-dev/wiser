@@ -1,0 +1,8 @@
+# Local AI agent skills & OS temp files
+.agents/
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+.env

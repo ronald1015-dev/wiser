@@ -1,0 +1,38 @@
+name: Update Wiser HK News (Every 2 Hours)
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-plot-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Fetch, AI-extract, ALS-geocode & Lamppost-match HK news
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ENABLE_SOCIAL_SOURCES: "1"
+        run: python scripts/fetch_news.py
+
+      - name: Commit updated news.geojson
+        run: |
+          git config user.name "Wiser HK Bot"
+          git config user.email "bot@wiser-hk.local"
+          git add data/news.geojson data/news-data.js
+          git diff --staged --quiet || git commit -m "chore(news): auto-update HK incident map data"
+          git push

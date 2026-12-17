@@ -1,0 +1,35 @@
+name: Monthly CSDI Map Layers Sync
+
+on:
+  schedule:
+    - cron: "0 3 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-csdi-layers:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Sync monthly CSDI facility caches & timestamps
+        run: python scripts/sync_layers.py
+
+      - name: Commit updated layer caches & metadata
+        run: |
+          git config user.name "Wiser HK Bot"
+          git config user.email "bot@wiser-hk.local"
+          git add data/layers/ data/layers_meta.json data/layers-meta.js
+          git diff --staged --quiet || git commit -m "chore(layers): monthly CSDI layer sync"
+          git push
