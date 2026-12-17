@@ -1,15 +1,94 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-17T18:33:38.753196+00:00",
-    "total_records": 162,
-    "mapped_records": 82,
-    "unmapped_records": 80,
-    "new_events": 3,
-    "merged_reports": 25,
+    "generated_at": "2026-12-17T20:31:23.759990+00:00",
+    "total_records": 164,
+    "mapped_records": 83,
+    "unmapped_records": 81,
+    "new_events": 2,
+    "merged_reports": 27,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.23862,
+          22.29879
+        ]
+      },
+      "properties": {
+        "id": "da0912cafdfe6b1d",
+        "title": "油美苑梯間紙皮起火 暫列縱火跟進",
+        "summary": "油美苑梯間紙皮起火 暫列縱火跟進",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "油塘油美苑",
+        "has_location": true,
+        "hk80_northing": 817763,
+        "hk80_easting": 842631,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218025405435-1218_00822_001.html",
+        "published_at": "2026-12-17T20:29:56.816576+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "油美苑梯間紙皮起火 暫列縱火跟進",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218025405435-1218_00822_001.html",
+            "published_at": "2026-12-17T20:29:56.816576+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "油塘油美苑梯間紙皮起火　消防認為有可疑　案件暫列縱火",
+            "url": "https://www.hk01.com/突發/60423195/油塘油美苑梯間紙皮起火-消防認為有可疑-案件暫列縱火",
+            "published_at": "2026-12-17T19:00:13+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "f1f93b0acbad804f",
+        "title": "香港交通消息實時更新 | 隧道實時路面情況+主要幹道估計行車時間 - ezone.hk",
+        "summary": "香港交通消息實時更新 | 隧道實時路面情況+主要幹道估計行車時間 &nbsp;&nbsp; ezone.hk",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPdkI1X1JrcVREcTJ1b0w3bWloeXFiV0FnUk4tY3Q2cGtKdzV3Z1hpZlpodXF3ZkhDYnpzMXgxQmhsZEJLVXB2MWV6dEJRTEdLUWJzSXg3MDNOZHBCaXZCYWZmeGlBNkYtSDBhbkRCNWQ3eVNrZ2E5bmVDTWI0Mk00OVFDUVk3cXZ6UHJhb0tHMk81OWpMdlZFd1dfampkb2I0MDViMVBEcE9BTDVCYXd2MmRoa21kTFA0YndfeFhacmZGdVE4SWFiRDVkeElqcF9LdnYyandEcWFyMXRqbWkxQ1A1bXRhX2ZlbW1XX2hIWUVIb1RuWG91VVNjUnU2Y3o2ZFh1dUh4SmR3blVXSlZ2UkNvOEJYcDdWMjJ3NE9LQmRNUXVmcVF5UGtVTWs5Z09VUUhicF9fQS12RTJCQTV3M1picm54OVJVcXRHdkFhb1A0VV9rSWhFVnZIM05FWU94Y0xqZWpoTkJ0UTlwNGFqTVlZd2pYRW42R3BfQVZvRUJJNmJa?oc=5",
+        "published_at": "2026-12-17T17:55:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "香港交通消息實時更新 | 隧道實時路面情況+主要幹道估計行車時間 - ezone.hk",
+            "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPdkI1X1JrcVREcTJ1b0w3bWloeXFiV0FnUk4tY3Q2cGtKdzV3Z1hpZlpodXF3ZkhDYnpzMXgxQmhsZEJLVXB2MWV6dEJRTEdLUWJzSXg3MDNOZHBCaXZCYWZmeGlBNkYtSDBhbkRCNWQ3eVNrZ2E5bmVDTWI0Mk00OVFDUVk3cXZ6UHJhb0tHMk81OWpMdlZFd1dfampkb2I0MDViMVBEcE9BTDVCYXd2MmRoa21kTFA0YndfeFhacmZGdVE4SWFiRDVkeElqcF9LdnYyandEcWFyMXRqbWkxQ1A1bXRhX2ZlbW1XX2hIWUVIb1RuWG91VVNjUnU2Y3o2ZFh1dUh4SmR3blVXSlZ2UkNvOEJYcDdWMjJ3NE9LQmRNUXVmcVF5UGtVTWs5Z09VUUhicF9fQS12RTJCQTV3M1picm54OVJVcXRHdkFhb1A0VV9rSWhFVnZIM05FWU94Y0xqZWpoTkJ0UTlwNGFqTVlZd2pYRW42R3BfQVZvRUJJNmJa?oc=5",
+            "published_at": "2026-12-17T17:55:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -2007,7 +2086,10 @@ window.WISER_NEWS_DATA = {
         "source": "TVB 無綫新聞",
         "department": "水務署 (WSD)",
         "title": "水務署擬未來5年完成更換或修復共約350公里水管 聚焦筲箕灣等地 - TVB",
-        "id": "4dc70af3c4d9"
+        "id": "4dc70af3c4d9",
+        "sources_list": [
+          "TVB 無綫新聞"
+        ]
       },
       "type": "Feature",
       "geometry": {
