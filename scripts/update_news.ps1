@@ -48,11 +48,18 @@ $Hdr = @{
   "User-Agent" = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
 }
 
-function Get-Utf8Text([string]$Url, [int]$Timeout = 10) {
-  $wc = New-Object System.Net.WebClient
-  $wc.Encoding = [System.Text.Encoding]::UTF8
-  $wc.Headers.Add("User-Agent", $Hdr["User-Agent"])
-  return $wc.DownloadString($Url)
+function Get-Utf8Text([string]$Url, [int]$Timeout = 6) {
+  $req = [System.Net.HttpWebRequest]::Create($Url)
+  $req.UserAgent = $Hdr["User-Agent"]
+  $req.Timeout = $Timeout * 1000
+  $req.ReadWriteTimeout = $Timeout * 1000
+  $resp = $req.GetResponse()
+  try {
+    $sr = New-Object System.IO.StreamReader($resp.GetResponseStream(), [System.Text.Encoding]::UTF8)
+    return $sr.ReadToEnd()
+  } finally {
+    $resp.Close()
+  }
 }
 
 function Clean-Html([string]$t) {
@@ -214,7 +221,7 @@ function Classify-Text([string]$t) {
   if ($t -match "火警|三級火|二級火|起火|冒煙|棚架火|棚網|爆炸") { return @("fire", "消防處 (FSD)") }
   if ($t -match "停電|電力故障|電壓驟降|電纜|變電站") { return @("power", "機電工程署 / 電力公司") }
   if ($t -match "工業意外|工程意外|地盤意外|奪命工傷|致命工傷|工傷|高處墮下|墮棚|塌棚|工人墮|工人被壓|工人觸電|吊臂|吊運意外|天秤倒塌|密閉空間|勞工處") { return @("industrial", "勞工處 / 屋宇署 / 發展局") }
-  if ($t -match "地盤|工程|工程車|天秤|棚架|基建|隧道工程|挖掘|集體運輸|綠色集運|綠色運輸|智軌|招標|投得|通車|動工|興建|幹線|幹道|鐵路|北環綫|東九龍綫|填海|北部都會區|發展局|路政署") { return @("construction", "發展局 / 路政署 / 運流局") }
+  if ($t -match "地盤|大型工程|基建工程|渠務工程|水務工程|道路工程|隧道工程|工程車|天秤|棚架|基建|挖掘|集體運輸|綠色集運|綠色運輸|智軌|北環綫|東九龍綫|填海|北部都會區|幹線|幹道|新鐵路|路政署") { return @("construction", "發展局 / 路政署 / 運流局") }
   return $null
 }
 
@@ -298,10 +305,15 @@ foreach ($it in $RawItems) {
     if ($loc -eq "") { $loc = $bestCorrKey }
   }
   elseif ($loc -ne "") {
-    # Layer 2: Detect expected district centroid for District Fence
+    # Layer 2: Detect expected district centroid (check $loc FIRST, then $fullText!)
     $expCenter = $null
     foreach ($dk in $DistrictCentroids.Keys) {
-      if ($loc.Contains($dk) -or $fullText.Contains($dk)) { $expCenter = $DistrictCentroids[$dk]; break }
+      if ($loc.Contains($dk)) { $expCenter = $DistrictCentroids[$dk]; break }
+    }
+    if (-not $expCenter) {
+      foreach ($dk in $DistrictCentroids.Keys) {
+        if ($fullText.Contains($dk)) { $expCenter = $DistrictCentroids[$dk]; break }
+      }
     }
 
     # Layer 3: ALS Top-5 candidates checked against District Fence (<= 4.8 km)

@@ -13,8 +13,8 @@ window.WISER_CONFIG = {
   // Leave empty ("") to use GitHub Pages static news.geojson + live HKO weather directly
   workerProxyUrl: "",
 
-  // Optional: Your GitHub repo ("username/wiser") for quick link to manual GitHub Actions trigger
-  githubRepo: "",
+  // Your GitHub repo ("username/wiser") for quick link to manual GitHub Actions trigger
+  githubRepo: "ronald1015-dev/wiser",
 
   // Lands Department Official Basemaps (New domain: mapapi.hkmapservice.gov.hk)
   basemaps: {

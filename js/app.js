@@ -1035,6 +1035,10 @@
       newsMeta = newsData.metadata || {};
 
       $("newsLastUpdated").textContent = `新聞上次更新：${formatHKTime(newsMeta.generated_at || new Date().toISOString())}`;
+      if (CFG.githubRepo && !emergencyMode) {
+        $("newsCadenceTag").innerHTML =
+          `每 2 小時自動 · <a href="https://github.com/${CFG.githubRepo}/actions/workflows/update-news.yml" target="_blank" rel="noopener" style="color:#38bdf8;text-decoration:none;">⚡ 立即雲端抓取 ↗</a>`;
+      }
       applyNewsFilters();
 
       const strip = $("warningStrip");
@@ -1057,7 +1061,8 @@
       }
 
       if (showFeedback) {
-        showToast("✅ 已更新最新新聞、天文台雨量與天氣警告");
+        const tsStr = formatHKTime(newsMeta.generated_at || new Date().toISOString());
+        showToast(`✅ 已刷新最新資料（更新時間：${tsStr}，共 ${allNewsFeatures.length} 宗）`, 3800);
       }
     } catch (err) {
       console.error("Refresh failed:", err);
@@ -1410,7 +1415,14 @@
 
     // Topbar buttons
     $("btnEmergency").onclick = toggleEmergencyMode;
-    $("btnRefreshNow").onclick = () => refreshAllLiveData(true);
+    $("btnRefreshNow").onclick = async () => {
+      const btn = $("btnRefreshNow");
+      btn.disabled = true;
+      btn.textContent = "⏳ 刷新中...";
+      await refreshAllLiveData(true);
+      btn.textContent = "🔄 立即刷新";
+      btn.disabled = false;
+    };
 
     $("btnLocateMe").onclick = () => {
       if (!navigator.geolocation) {

@@ -62,14 +62,14 @@ HEADERS = {
 
 CATEGORY_RULES = [
     ("water", "水務署 (WSD)", ["爆水管", "爆喉", "食水管", "鹹水管", "水管爆裂", "暫停食水", "水務署", "爆鹹水", "爆食水"]),
-    ("flooding", "渠務署 (DSD)", ["水浸", "嚴重水浸", "渠務署", "淤塞", "雨水渠", "渠道", "排洪", "水深"]),
+    ("flooding", "渠務署 (DSD)", ["水浸", "嚴重水浸", "渠務署", "淤塞", "雨水渠", "排水渠", "明渠", "排洪", "水深"]),
     ("slope", "土木工程拓展署 (CEDD)", ["山泥傾瀉", "斜坡", "泥石", "塌山泥", "擋土牆", "土力工程處", "落石"]),
     ("tree", "康文署 / 路政署", ["塌樹", "大樹倒塌", "樹枝塌下", "塌棚"]),
     ("traffic", "運輸署 (TD)", ["封路", "交通意外", "全線封閉", "部份行車線封閉", "路陷", "地陷", "相撞", "翻側", "交通受阻", "直撼", "撞車"]),
     ("fire", "消防處 (FSD)", ["火警", "三級火", "二級火", "起火", "冒煙", "棚架起火", "棚網起火", "爆炸"]),
     ("power", "機電工程署 / 中電 / 港燈", ["停電", "電力故障", "電壓驟降", "電纜", "變電站"]),
     ("industrial", "勞工處 / 屋宇署 / 發展局", ["工業意外", "工程意外", "地盤意外", "奪命工傷", "致命工傷", "工傷", "高處墮下", "墮棚", "塌棚", "工人墮", "工人被壓", "工人觸電", "吊臂", "吊運意外", "天秤倒塌", "密閉空間", "勞工處"]),
-    ("construction", "發展局 / 路政署 / 運流局", ["地盤", "工程", "工程車", "天秤", "棚架", "基建", "隧道工程", "改道", "挖掘", "集體運輸", "綠色集運", "綠色運輸", "智軌", "招標", "投得", "通車", "動工", "興建", "幹線", "幹道", "鐵路", "北環綫", "東九龍綫", "填海", "北部都會區", "發展局", "路政署"]),
+    ("construction", "發展局 / 路政署 / 運流局", ["地盤", "大型工程", "基建工程", "渠務工程", "水務工程", "道路工程", "隧道工程", "工程車", "天秤", "棚架", "基建", "挖掘", "集體運輸", "綠色集運", "綠色運輸", "智軌", "北環綫", "東九龍綫", "填海", "北部都會區", "幹線", "幹道", "新鐵路", "路政署"]),
 ]
 
 HK_PLACE_REGEX = re.compile(
@@ -141,12 +141,17 @@ def geocode_hk_als(location_name: str, full_text: str = "", corrections: Optiona
     if not location_name:
         return None
 
-    # Layer 2: Detect expected district centroid for District Fence
+    # Layer 2: Detect expected district centroid (check location_name FIRST, then full_text!)
     expected_center = None
     for dk, dcoord in HK_DISTRICT_CENTROIDS.items():
-        if dk in location_name or dk in full_text:
+        if dk in location_name:
             expected_center = dcoord
             break
+    if not expected_center:
+        for dk, dcoord in HK_DISTRICT_CENTROIDS.items():
+            if dk in full_text:
+                expected_center = dcoord
+                break
 
     # Layer 3: Query ALS Top-5 candidates & validate against District Fence (<= 4.8 km)
     url = f"https://www.als.gov.hk/lookup?q={urllib.parse.quote(location_name)}&n=5"
@@ -338,14 +343,27 @@ def main():
     raw_items = collect_all_sources(enable_social=enable_social)
 
     # Stage 1: Filter relevant engineering/incident items not yet processed
-    candidates: List[dict] = []
+    URGENT_CATS = {"water", "flooding", "slope", "industrial", "fire", "power", "tree", "traffic"}
+    matched_raw: List[Tuple[int, RawNewsItem]] = []
     for it in raw_items:
         if it.url in seen_urls:
             continue
-        if classify_by_rules(f"{it.title} {it.description}") is None:
+        rule = classify_by_rules(f"{it.title} {it.description}")
+        if rule is None:
             continue
-        # Stage 2: Fetch first ~450 chars of article body for precise street/estate location!
-        body_intro = fetch_article_intro(it.url) if len(candidates) < 35 else ""
+        prio = 0 if rule[0] in URGENT_CATS else 1
+        matched_raw.append((prio, it))
+        seen_urls.add(it.url)
+
+    # Sort: urgent incidents (burst pipe, flooding, landslide, accidents) FIRST, then newest first!
+    matched_raw.sort(key=lambda pair: (pair[0], pair[1].published_at or ""), reverse=False)
+    # Within same priority, put newest published_at first
+    matched_raw.sort(key=lambda pair: (pair[0], -(datetime.fromisoformat(pair[1].published_at.replace("Z", "+00:00")).timestamp() if pair[1].published_at else 0)))
+
+    # Stage 2: Fetch article intro for top 60 candidates (up to 120 total processed per run!)
+    candidates: List[dict] = []
+    for idx, (_, it) in enumerate(matched_raw[:120]):
+        body_intro = fetch_article_intro(it.url) if idx < 50 else ""
         candidates.append(
             {
                 "id": it.id,
@@ -356,13 +374,12 @@ def main():
                 "published_at": it.published_at,
             }
         )
-        seen_urls.add(it.url)
 
-    print(f"[INFO] Relevant new articles (after Stage-2 intro fetch): {len(candidates)}")
-    ai_map = extract_with_gemini(candidates, gemini_key) if gemini_key else {}
+    print(f"[INFO] Relevant new articles (priority-sorted): {len(candidates)}")
+    ai_map = extract_with_gemini(candidates[:40], gemini_key) if gemini_key else {}
 
     added_new, merged_count = 0, 0
-    for c in candidates[:35]:
+    for c in candidates:
         ai = ai_map.get(c["id"])
         full_text = f"{c['title']} {c['desc']}"
         if ai:
@@ -381,7 +398,7 @@ def main():
             summary = (c["desc"][:100] if c["desc"] else c["title"])
 
         geo = geocode_hk_als(loc_name, full_text, corrections) if (loc_name or full_text) else None
-        lamppost = lookup_nearest_lamppost(geo["lat"], geo["lon"]) if geo else None
+        lamppost = lookup_nearest_lamppost(geo["lat"], geo["lon"]) if (geo and added_new < 20) else None
 
         tier = detect_source_tier(c["source"])
         feat = {

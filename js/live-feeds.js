@@ -11,7 +11,7 @@ window.LiveFeeds = (function () {
 
   async function fetchNewsGeoJSON() {
     try {
-      const resp = await fetch(`data/news.geojson?t=${Date.now()}`);
+      const resp = await fetch(`data/news.geojson?t=${Date.now()}`, { cache: "no-store" });
       if (resp.ok) {
         return await resp.json();
       }
