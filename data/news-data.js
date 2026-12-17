@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-17T20:31:23.759990+00:00",
-    "total_records": 164,
-    "mapped_records": 83,
-    "unmapped_records": 81,
-    "new_events": 2,
-    "merged_reports": 27,
+    "generated_at": "2026-12-17T22:28:27.506404+00:00",
+    "total_records": 167,
+    "mapped_records": 84,
+    "unmapped_records": 83,
+    "new_events": 3,
+    "merged_reports": 23,
     "ai_enabled": true
   },
   "features": [
@@ -2030,6 +2030,43 @@ window.WISER_NEWS_DATA = {
       }
     },
     {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.14163,
+          22.33614
+        ]
+      },
+      "properties": {
+        "id": "18986b3499cc99ef",
+        "title": "美孚新邨單位漏石油氣爆炸 女戶主仍情況危殆 - on.cc東網",
+        "summary": "美孚新邨單位漏石油氣爆炸 女戶主仍情況危殆 &nbsp;&nbsp; on.cc東網",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "美孚新邨",
+        "has_location": true,
+        "hk80_northing": 821898,
+        "hk80_easting": 832637,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXk5WUgzMGRHd2NWNnFPc2xyQlMwOWYzcHYwTU5uNTlzLTRwREhzUkN1RGNBR1ZPQkozUEgwMGdqejRTR2JqdjdtRURXX1FwTEswcnJhTFdsTHNYbVY1YlRpeFAzd09JOE1HWnVZcmlGZzB6c3R0SE9rWXVRZ3hwbHhHNE0xRVNocURJ?oc=5",
+        "published_at": "2026-12-15T13:31:23+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "美孚新邨單位漏石油氣爆炸 女戶主仍情況危殆 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXk5WUgzMGRHd2NWNnFPc2xyQlMwOWYzcHYwTU5uNTlzLTRwREhzUkN1RGNBR1ZPQkozUEgwMGdqejRTR2JqdjdtRURXX1FwTEswcnJhTFdsTHNYbVY1YlRpeFAzd09JOE1HWnVZcmlGZzB6c3R0SE9rWXVRZ3hwbHhHNE0xRVNocURJ?oc=5",
+            "published_at": "2026-12-15T13:31:23+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
       "properties": {
         "source_tier": "media",
         "location_name": "",
@@ -3865,6 +3902,37 @@ window.WISER_NEWS_DATA = {
       "type": "Feature",
       "geometry": null,
       "properties": {
+        "id": "203cfbc3f20e3642",
+        "title": "報章要聞｜星島：水務署10年內淘汰舊水管／東方：港鐵捐退役列車部件 - TVB",
+        "summary": "報章要聞｜星島：水務署10年內淘汰舊水管／東方：港鐵捐退役列車部件 &nbsp;&nbsp; TVB",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNX19FbjM3SXFxUWlPUVBiZGRQT0lrWkFqMW5xV1BQTXZHdEdaZmJKbGhpWHpfTWZXRnRlV3VmcHZKRjNzRXZBaWVEczUweVhyMmUxTUdudG8wVXpUZDRsQWpPVlJRRmRUekU5Rm1QU1FjTGVDdzFQVG05UE9HTXpOVG9Zbi14SGQ0NjNYQW1CZkFyUUs2QUFQVllIVm1RVEY3S0FQUHVQRzUtZVA2UnFlejBnZ1Brcm9ycExXVVZOV1I2OVlUTGFhUHBZOHRfdTd5UTdTSGhPbjkyUDQ4d3lWZ2s5eUVZT05kRFNUMTlGeGtfUnV5bFhSU1JRbzZpbkNlbkl3NHRMakpNQUZOVy1uODgtbUp6ZE1xN0E3U1JQdDVJOFpOb1JvZGJ2M2hUdVpfWU4zVDNmOWloZURSaG5zRTItQy1wMkZRV1FJRERVcEtyV2hUdzBFNUlxYVd6MWcxYlh1ZW9MRkdNNjdBV0RSSC14VUZXWi1SdUh4ZVVZUFRYY0RhNEppOXBzdWVZUQ?oc=5",
+        "published_at": "2026-12-12T00:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "報章要聞｜星島：水務署10年內淘汰舊水管／東方：港鐵捐退役列車部件 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNX19FbjM3SXFxUWlPUVBiZGRQT0lrWkFqMW5xV1BQTXZHdEdaZmJKbGhpWHpfTWZXRnRlV3VmcHZKRjNzRXZBaWVEczUweVhyMmUxTUdudG8wVXpUZDRsQWpPVlJRRmRUekU5Rm1QU1FjTGVDdzFQVG05UE9HTXpOVG9Zbi14SGQ0NjNYQW1CZkFyUUs2QUFQVllIVm1RVEY3S0FQUHVQRzUtZVA2UnFlejBnZ1Brcm9ycExXVVZOV1I2OVlUTGFhUHBZOHRfdTd5UTdTSGhPbjkyUDQ4d3lWZ2s5eUVZT05kRFNUMTlGeGtfUnV5bFhSU1JRbzZpbkNlbkl3NHRMakpNQUZOVy1uODgtbUp6ZE1xN0E3U1JQdDVJOFpOb1JvZGJ2M2hUdVpfWU4zVDNmOWloZURSaG5zRTItQy1wMkZRV1FJRERVcEtyV2hUdzBFNUlxYVd6MWcxYlh1ZW9MRkdNNjdBV0RSSC14VUZXWi1SdUh4ZVVZUFRYY0RhNEppOXBzdWVZUQ?oc=5",
+            "published_at": "2026-12-12T00:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
         "id": "51e2ac4d525f5268",
         "title": "水務署10年內淘汰高風險水管涉547億 - 香港文匯報",
         "summary": "水務署10年內淘汰高風險水管涉547億 &nbsp;&nbsp; 香港文匯報",
@@ -5455,6 +5523,37 @@ window.WISER_NEWS_DATA = {
             "title": "香港筲箕灣東大街一帶停水 水務署派水車供應 - hkcna.hk",
             "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvOGRuc092dkFoYmN0MmppZmpnQWl0UzVBZVdPcVpBbFdXV2xWYmpETDc2VWFFNVJkTHQyc3A3X2s4RU5CY0F6WnVST1pMd01QMGpTT1UxZ1dqTDQ0OGYzU0JrTkJBY0dWRFlyVGpOWQ?oc=5",
             "published_at": "2026-07-19T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "a82c457b5e51bf52",
+        "title": "一滴水，一座城，六十年：專訪香港水務署署長黃恩諾——從東江生命線到國際窗口區- 香港 - 香港文匯報",
+        "summary": "一滴水，一座城，六十年：專訪香港水務署署長黃恩諾——從東江生命線到國際窗口區- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zbEw2TmJybFdDT3E4cmhnQ1BWQ3didjVtWkVPSHpaUXRJM1JzZVZQOTZzd01PZld5OEhCN2YxQi1ONUM3Tlg1Z0ZqVFU4aXU4bFhObFdKZXJCWXQ4aThfamhSSW9aRHk1d2VxdTFYdlZWWldlaGJz?oc=5",
+        "published_at": "2026-07-02T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "一滴水，一座城，六十年：專訪香港水務署署長黃恩諾——從東江生命線到國際窗口區- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zbEw2TmJybFdDT3E4cmhnQ1BWQ3didjVtWkVPSHpaUXRJM1JzZVZQOTZzd01PZld5OEhCN2YxQi1ONUM3Tlg1Z0ZqVFU4aXU4bFhObFdKZXJCWXQ4aThfamhSSW9aRHk1d2VxdTFYdlZWWldlaGJz?oc=5",
+            "published_at": "2026-07-02T07:00:00+00:00",
             "tier": "media"
           }
         ]
