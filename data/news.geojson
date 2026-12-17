@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-17T16:34:35.674047+00:00",
-    "total_records": 159,
-    "mapped_records": 80,
-    "unmapped_records": 79,
+    "generated_at": "2026-12-17T18:33:38.753196+00:00",
+    "total_records": 162,
+    "mapped_records": 82,
+    "unmapped_records": 80,
     "new_events": 3,
     "merged_reports": 25,
     "ai_enabled": true
@@ -203,6 +203,43 @@
             "title": "銀行公會：提醒市民妥善保管個人資料 業界以AI對抗AI",
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1881935-20261217.htm",
             "published_at": "2026-12-17T12:34:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22059,
+          22.28413
+        ]
+      },
+      "properties": {
+        "id": "53ef657291564de8",
+        "title": "筲箕灣爆鹹水管一度影響愛東邨三座大廈供水 下午5時半起陸續恢復正常 - TVB",
+        "summary": "筲箕灣爆鹹水管一度影響愛東邨三座大廈供水 下午5時半起陸續恢復正常 &nbsp;&nbsp; TVB",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "筲箕灣爆鹹水管一度影響愛東邨",
+        "has_location": true,
+        "hk80_northing": 816139,
+        "hk80_easting": 840773,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPS1JTMWFqTlQ5T3pGOWFMQ0U2LUk4UlVCQUFiTlVtMXNaRDdFSkhoMFozNDVlR3B6OUlZdi1LYWpqYmFuOWdpZG5CWkg4cnctay1HTWVGUzNTdHRIOUx6eGZqSzlVbThubF83QktlN1ZXcUxKTkZjbWNvZEdfdUZZemlwS1l3elFWRFREWEFPcDhXNWU2bUJZa3drWWJMNGV5bE95Y2VDWldGZFNrSDFlQ2hJT2NUWXJja3BfQTB3ZEVacDZ6TlI2Z2V1Rjd2bWVRb1ZnZWEtSU1PMENlZlJ4T1pqclh0TWk0ZVhqMHRLSTlkWkNGc2lCT1JPQkZEYWJaeHVyQmk3dHZsbmNOWUFNdjJlSGF4c1JYWVZDbUFIZVNEeUNxTjZ6ODBmSUJsdkV6U3hkVVBZWVdITGppTnRGQzlMV1RENTZDazRkeTlCN1ZjMlpwV0NDZFVZMk1BWHBaWjZNUDNUaGphUmd2UXpSTWVWS1Bfa19xcFpXVXJhRUxLSzZkZG4xWTZ3NDR3YTJhRkpfREw3SlRYcmZRMmxSRGdXRGxGZ0dsWnVkaTlDdTNvbk1zVEhKakVrNUk?oc=5",
+        "published_at": "2026-12-17T11:45:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "筲箕灣爆鹹水管一度影響愛東邨三座大廈供水 下午5時半起陸續恢復正常 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPS1JTMWFqTlQ5T3pGOWFMQ0U2LUk4UlVCQUFiTlVtMXNaRDdFSkhoMFozNDVlR3B6OUlZdi1LYWpqYmFuOWdpZG5CWkg4cnctay1HTWVGUzNTdHRIOUx6eGZqSzlVbThubF83QktlN1ZXcUxKTkZjbWNvZEdfdUZZemlwS1l3elFWRFREWEFPcDhXNWU2bUJZa3drWWJMNGV5bE95Y2VDWldGZFNrSDFlQ2hJT2NUWXJja3BfQTB3ZEVacDZ6TlI2Z2V1Rjd2bWVRb1ZnZWEtSU1PMENlZlJ4T1pqclh0TWk0ZVhqMHRLSTlkWkNGc2lCT1JPQkZEYWJaeHVyQmk3dHZsbmNOWUFNdjJlSGF4c1JYWVZDbUFIZVNEeUNxTjZ6ODBmSUJsdkV6U3hkVVBZWVdITGppTnRGQzlMV1RENTZDazRkeTlCN1ZjMlpwV0NDZFVZMk1BWHBaWjZNUDNUaGphUmd2UXpSTWVWS1Bfa19xcFpXVXJhRUxLSzZkZG4xWTZ3NDR3YTJhRkpfREw3SlRYcmZRMmxSRGdXRGxGZ0dsWnVkaTlDdTNvbk1zVEhKakVrNUk?oc=5",
+            "published_at": "2026-12-17T11:45:00+00:00",
             "tier": "media"
           }
         ]
@@ -2362,10 +2399,10 @@
         "nearest_lamppost": "",
         "source": "on.cc 東網",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWU9vSUt1WTFPUjNjSUJuVzhiX0VsSllMallPUWxERHBWQVFVR0kxQmtvVmxvNG9QOWpubU9jNFp2ams0ZnJKcDRuOHpITkVWajNCdGZHLURpUGF4M3V6bjRfZmV5d0ROTTQ4NXlXM2lKVUg2ME1FY3BVeHhPRHpxTGE0c0lYbUZGUlNr?oc=5",
         "published_at": "2026-12-14T14:58:40+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -2373,7 +2410,18 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWU9vSUt1WTFPUjNjSUJuVzhiX0VsSllMallPUWxERHBWQVFVR0kxQmtvVmxvNG9QOWpubU9jNFp2ams0ZnJKcDRuOHpITkVWajNCdGZHLURpUGF4M3V6bjRfZmV5d0ROTTQ4NXlXM2lKVUg2ME1FY3BVeHhPRHpxTGE0c0lYbUZGUlNr?oc=5",
             "published_at": "2026-12-14T14:58:40+00:00",
             "tier": "media"
+          },
+          {
+            "source": "LIHKG 連登",
+            "title": "大埔公路保時捷逆線撞工程車起火 兩人獲救一乘客當場死亡 | 香港 - LIHKG 討論區",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xbURnOVFZQzdkR2V3bG80NThITHo5QU9RWXhRVnJNUnEyYWg1ekFUeXNMTHZCeko5VUVhY0VWZ1ZqcGRydTRSdXBqR2R3UU9l?oc=5",
+            "published_at": "2026-12-15T02:15:53+00:00",
+            "tier": "social"
           }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "LIHKG 連登"
         ]
       }
     },
@@ -4566,6 +4614,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.13697,
+          22.25043
+        ]
+      },
+      "properties": {
+        "id": "d9d9bec9db3f3a29",
+        "title": "香港仔華富邨重建地盤 吊船傾側撞跌工人 復遭鐵枝插傷腳送院 - 香港01",
+        "summary": "香港仔華富邨重建地盤 吊船傾側撞跌工人 復遭鐵枝插傷腳送院 &nbsp;&nbsp; 香港01",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "香港仔華富邨",
+        "has_location": true,
+        "hk80_northing": 812407,
+        "hk80_easting": 832155,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNTFU4cWNneFdHUjgzLVVFazctdWZsbjRrUlF1a1lyZ1hFM3JWRHBQUUhiYjJmaW9FRGowcXJfR1dGNjJxb0NpeEZRQWxFblRhQWpRVGVHYjUySFJDNTl6WG1lQ1lvU1Utdm9uVkZESUhGZnRreUNXVjJjYzlGdDNtcHNneHhCTE9USUpSWHVVYmRGWk90SFBscVVDR2pHUFJLSDJSZXJ0cEMySUczbFNDejJ2UFBINlpBak4yXzFaa1JtUGlsMVpTRjlhNU8zR19OQU05emhLRkRmaEZxOTc0M2UzdWZYWks5VlpkSDBJbXllWWNwR2N5elJVekpBeXluNVV0TTlFOXpvNE5ZN0dudnlLTEpXQWNkYVdwWm9OZXR5QUM4cDY5SC1jMEY5bS11YkUwZmd3RUZJM0VlSUQ5b0lqdFhuT043OUJmbDA3RkJodlZaSUNKeFgyRlNuVDlveFR2Mm13TzhRb2JWUjJROXF6emRVdDNZUUQwTmE2a2lYX1lVTXh3ODIwbVFLZllJM2dwNExobnJTTlg5UnJZWTdNUkE?oc=5",
+        "published_at": "2026-12-02T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "香港仔華富邨重建地盤 吊船傾側撞跌工人 復遭鐵枝插傷腳送院 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNTFU4cWNneFdHUjgzLVVFazctdWZsbjRrUlF1a1lyZ1hFM3JWRHBQUUhiYjJmaW9FRGowcXJfR1dGNjJxb0NpeEZRQWxFblRhQWpRVGVHYjUySFJDNTl6WG1lQ1lvU1Utdm9uVkZESUhGZnRreUNXVjJjYzlGdDNtcHNneHhCTE9USUpSWHVVYmRGWk90SFBscVVDR2pHUFJLSDJSZXJ0cEMySUczbFNDejJ2UFBINlpBak4yXzFaa1JtUGlsMVpTRjlhNU8zR19OQU05emhLRkRmaEZxOTc0M2UzdWZYWks5VlpkSDBJbXllWWNwR2N5elJVekpBeXluNVV0TTlFOXpvNE5ZN0dudnlLTEpXQWNkYVdwWm9OZXR5QUM4cDY5SC1jMEY5bS11YkUwZmd3RUZJM0VlSUQ5b0lqdFhuT043OUJmbDA3RkJodlZaSUNKeFgyRlNuVDlveFR2Mm13TzhRb2JWUjJROXF6emRVdDNZUUQwTmE2a2lYX1lVTXh3ODIwbVFLZllJM2dwNExobnJTTlg5UnJZWTdNUkE?oc=5",
+            "published_at": "2026-12-02T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.10589,
           22.34243
         ]
@@ -5288,6 +5373,37 @@
             "title": "香港筲箕灣東大街一帶停水 水務署派水車供應 - hkcna.hk",
             "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvOGRuc092dkFoYmN0MmppZmpnQWl0UzVBZVdPcVpBbFdXV2xWYmpETDc2VWFFNVJkTHQyc3A3X2s4RU5CY0F6WnVST1pMd01QMGpTT1UxZ1dqTDQ0OGYzU0JrTkJBY0dWRFlyVGpOWQ?oc=5",
             "published_at": "2026-07-19T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "6f3621d47e9603ce",
+        "title": "水務署與華南理工大學簽署合作備忘錄（附圖） - 香港政府資訊中心",
+        "summary": "水務署與華南理工大學簽署合作備忘錄（附圖） &nbsp;&nbsp; 香港政府資訊中心",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56MjA5cWYyM0RyUUxKUzhCemF1aGpWYmJLNWxlY3R0a1J0WUZxZi1laFBIUkpzemhIYzhWclAyZ1dKenl6aU1EXzEyRkl1OHVZRk9sRVdtcjhKaXVfT1VfN2RzSXc5UjUwMTJHdU1SYUZiZw?oc=5",
+        "published_at": "2026-06-29T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "水務署與華南理工大學簽署合作備忘錄（附圖） - 香港政府資訊中心",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56MjA5cWYyM0RyUUxKUzhCemF1aGpWYmJLNWxlY3R0a1J0WUZxZi1laFBIUkpzemhIYzhWclAyZ1dKenl6aU1EXzEyRkl1OHVZRk9sRVdtcjhKaXVfT1VfN2RzSXc5UjUwMTJHdU1SYUZiZw?oc=5",
+            "published_at": "2026-06-29T07:00:00+00:00",
             "tier": "media"
           }
         ]
