@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-18T16:29:54.567426+00:00",
-    "total_records": 205,
-    "mapped_records": 105,
+    "generated_at": "2026-12-18T18:37:31.490020+00:00",
+    "total_records": 206,
+    "mapped_records": 106,
     "unmapped_records": 100,
-    "new_events": 0,
-    "merged_reports": 29,
+    "new_events": 1,
+    "merged_reports": 32,
     "ai_enabled": true
   },
   "features": [
@@ -6571,6 +6571,43 @@
             "title": "【本報專訪】「智管探」為水管「照胃鏡」AI鎖定滲漏源頭 水務署署長接受香港文匯報專訪 揭「秘密武器」全鏈條治理全港水管 - 香港文匯報",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZ3RXcW1UT1AtckFYM05aSml6dG1aYnVnTkVpUlBnWjZPanpDNFlOWUF3Q1ZVZ1BjdzF1eUctUFAtVnZHa1VyVElDMFdkVXpFMkRNaWVlX2ptSzhvVzgyNzR3bFh3S2g3MXN1MElHaWlKWDRuaDBv?oc=5",
             "published_at": "2026-11-02T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22932,
+          22.27698
+        ]
+      },
+      "properties": {
+        "id": "b8d91451439d843b",
+        "title": "筲箕灣爆水管｜逾1萬戶受影響 鑄鐵喉管裂逾米 料凌晨前復供水 - 香港01",
+        "summary": "筲箕灣爆水管｜逾1萬戶受影響 鑄鐵喉管裂逾米 料凌晨前復供水 &nbsp;&nbsp; 香港01",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "筲箕灣",
+        "has_location": true,
+        "hk80_northing": 815348,
+        "hk80_easting": 841673,
+        "nearest_lamppost": "23531 (92m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOVmE5cl8tN19qMGVmMHBGY0ZvMkVuOGhhUDVGX0pzcC1yeW5Oam5MbHRwVzNwT21qRmoxdlc5c1ZLdDZUQ18zdFRBLUlYZUQwNFNMUDREc3NEZXFpcGliNU5XZTd3Q2FwRXZRbThxaEVJU1hxb1RVXzZCTXR0UUMyNUd3VFdaN2hrSnhJM1RBeUJtZXFLS0RfcFFTc1UxVVVRV2FTa3N4bi1fUW1mSDcyd1FDYVVCTWtWYk0yRHFGNlA0bWswSHNVUWhpZnJoc0ZvalhtT1pIQ2NnQWhac1lYWkhzT050R3pXdmhmY2RFUWlfOFR1enFGYURLS3lJOHRLNEJKNlJzRlgzWDM3YU1GR05SMFNyTHRjR1FxUmFhbWlLQlc5em8zc1dRWnhzbnFQaENoZjhiYXZXV1F0ODFfWnBqdXBnakRJcWFmcU9HNmV5YXJyWVFJRkFzbGVlTXcwcm9lS0FETUhiZW83M0p2VHhwaG91OHZ1Zm5kZXp5VGhBLUttZmJzUi1oaEhHV1ZPUnRBdFNvOFhOTFU?oc=5",
+        "published_at": "2026-10-28T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "筲箕灣爆水管｜逾1萬戶受影響 鑄鐵喉管裂逾米 料凌晨前復供水 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOVmE5cl8tN19qMGVmMHBGY0ZvMkVuOGhhUDVGX0pzcC1yeW5Oam5MbHRwVzNwT21qRmoxdlc5c1ZLdDZUQ18zdFRBLUlYZUQwNFNMUDREc3NEZXFpcGliNU5XZTd3Q2FwRXZRbThxaEVJU1hxb1RVXzZCTXR0UUMyNUd3VFdaN2hrSnhJM1RBeUJtZXFLS0RfcFFTc1UxVVVRV2FTa3N4bi1fUW1mSDcyd1FDYVVCTWtWYk0yRHFGNlA0bWswSHNVUWhpZnJoc0ZvalhtT1pIQ2NnQWhac1lYWkhzT050R3pXdmhmY2RFUWlfOFR1enFGYURLS3lJOHRLNEJKNlJzRlgzWDM3YU1GR05SMFNyTHRjR1FxUmFhbWlLQlc5em8zc1dRWnhzbnFQaENoZjhiYXZXV1F0ODFfWnBqdXBnakRJcWFmcU9HNmV5YXJyWVFJRkFzbGVlTXcwcm9lS0FETUhiZW83M0p2VHhwaG91OHZ1Zm5kZXp5VGhBLUttZmJzUi1oaEhHV1ZPUnRBdFNvOFhOTFU?oc=5",
+            "published_at": "2026-10-28T07:00:00+00:00",
             "tier": "media"
           }
         ]
