@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-18T20:28:41.729472+00:00",
+    "generated_at": "2026-12-18T22:27:08.016426+00:00",
     "total_records": 207,
     "mapped_records": 106,
     "unmapped_records": 101,
-    "new_events": 1,
-    "merged_reports": 31,
+    "new_events": 0,
+    "merged_reports": 30,
     "ai_enabled": true
   },
   "features": [
@@ -301,7 +301,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1Z2a19hUlJOUy01VVpwNThsajI0bDFaX3dNdFNKb2ljMDF1RlpEQzdkTmFsWWFCcDVwTjk1S293WEJKNDVBMkpWdTBneWJVT0VybXVzYXctU2tna2JEUnVVdGxtSzVYWVRRRG9QN3NaVDFobUVrRHFEZ1h2aURuMWRtcllLSGZrX0Zr?oc=5",
         "published_at": "2026-12-18T07:17:34+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -309,7 +309,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1Z2a19hUlJOUy01VVpwNThsajI0bDFaX3dNdFNKb2ljMDF1RlpEQzdkTmFsWWFCcDVwTjk1S293WEJKNDVBMkpWdTBneWJVT0VybXVzYXctU2tna2JEUnVVdGxtSzVYWVRRRG9QN3NaVDFobUVrRHFEZ1h2aURuMWRtcllLSGZrX0Zr?oc=5",
             "published_at": "2026-12-18T07:17:34+00:00",
             "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "愉景灣有水管爆裂 全區住戶食水供應受影響 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPQzRqaDhmMkFyUkRGZFMzVmJKQ09rUTZmbGNJREg3MXR5QjROclBtMzYycUNuOERHNGtZX0dRRVp4TWU4NzJTWHBJNXM0VkloWTcwb2YzSUdDSG9UTnU3cUJOdE5nU3FGcUhWSmx5dWFlZ0oybTJ6d0FrLS00Qi1ocUktcXJRc3E5NHlYa0VNMHcyQnFZSWQ2SjJRTUFuUGdLZWE3Y2ZnTGk2N2E3UnJ3WmdzbUFGTHNETzdQdXpJOWx2Z3pNWGJMVHp6U3BRVUl4WHEzZnJvZUlsLUtwLUg2X05kemdEbmxSRFREUE1MX1YzdTdvLXVUMGMxNUxzLTFRdjZFWUNIYjNCb3Bfd3B1LWpzS21SQVBqN3VwREJsc2dtdHVheGhHdVJiOA?oc=5",
+            "published_at": "2026-12-18T17:39:00+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "TVB 無綫新聞"
         ]
       }
     },
