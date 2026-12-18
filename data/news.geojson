@@ -1,15 +1,185 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-18T00:42:19.748239+00:00",
-    "total_records": 170,
-    "mapped_records": 84,
-    "unmapped_records": 86,
-    "new_events": 3,
-    "merged_reports": 29,
+    "generated_at": "2026-12-18T02:39:46.898310+00:00",
+    "total_records": 176,
+    "mapped_records": 87,
+    "unmapped_records": 89,
+    "new_events": 6,
+    "merged_reports": 27,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "0d4f88c6ee0f1585",
+        "title": "尖沙咀單位煙灰焫着雜物起火 11居民疏散有人帶同寵物犬",
+        "summary": "尖沙咀單位煙灰焫着雜物起火 11居民疏散有人帶同寵物犬",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "尖沙咀",
+        "has_location": true,
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218090257109-1218_00822_001.html",
+        "published_at": "2026-12-18T02:38:35.296076+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "尖沙咀單位煙灰焫着雜物起火 11居民疏散有人帶同寵物犬",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218090257109-1218_00822_001.html",
+            "published_at": "2026-12-18T02:38:35.296076+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "d14845f4fa7f8553",
+        "title": "鄧炳強：修訂消防條例涵蓋六大範疇 強化消防裝置規管及責任人制",
+        "summary": "立法會審議消防修訂條例草案及定額罰款消防條例草案，保安局局長鄧炳強表示，政府非常重視消防安全，而自宏福苑大火後，成立由他領導的「強化消防安全治理工作組」，從制度層面改革，避免同類事件再發生，又說今次是",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882001-20261218.htm",
+        "published_at": "2026-12-18T02:07:32+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "鄧炳強：修訂消防條例涵蓋六大範疇 強化消防裝置規管及責任人制",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882001-20261218.htm",
+            "published_at": "2026-12-18T02:07:32+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "00f8a3d435c779e7",
+        "title": "發放破產欠薪保障基金特惠款項個案刊憲",
+        "summary": "​勞工處處長今日（十二月十八日）根據《破產欠薪保障條例》（第380章）第16（1A）條及／或第18（2）條的規定，就僱員獲發破產欠薪保障基金特惠款項的個案於憲報刊登公告。 有關公告的詳情，請參閱 政府",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800247.htm",
+        "published_at": "2026-12-18T01:30:45+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "發放破產欠薪保障基金特惠款項個案刊憲",
+            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800247.htm",
+            "published_at": "2026-12-18T01:30:45+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "24ab27cc18cc3297",
+        "title": "政府委任勞工顧問委員會委員",
+        "summary": "政府今日（十二月十八日）宣布委任新一屆勞工顧問委員會（勞顧會）十二位委員，任期由二○二七年一月一日起，為期兩年。 獲委任的委員包括以下五位由已登記的僱員工會選出的僱員代表： ＊ 譚金蓮 ＊ 勵娜 ＊ ",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121700377.htm",
+        "published_at": "2026-12-18T01:30:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "政府委任勞工顧問委員會委員",
+            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121700377.htm",
+            "published_at": "2026-12-18T01:30:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.21482,
+          22.32628
+        ]
+      },
+      "properties": {
+        "id": "e37048bcd1fbe032",
+        "title": "珍惜生命︱牛頭角嘉和園女子墮樓　當場身亡",
+        "summary": "今日（18日）上午8時許，警方接報牛頭角嘉和園嘉禮大廈一名女子疑從高處墮下，昏迷倒臥平台。救援人員到場經檢驗證實女事主已告身亡，稍後召仵工將 在Google 追蹤《香港01》 港聞 突發 珍惜生命︱牛",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "牛頭角嘉和園嘉禮大廈",
+        "has_location": true,
+        "hk80_northing": 820806,
+        "hk80_easting": 840177,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60423215/珍惜生命-牛頭角嘉和園女子墮樓-當場身亡",
+        "published_at": "2026-12-18T00:57:15+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "珍惜生命︱牛頭角嘉和園女子墮樓　當場身亡",
+            "url": "https://www.hk01.com/突發/60423215/珍惜生命-牛頭角嘉和園女子墮樓-當場身亡",
+            "published_at": "2026-12-18T00:57:15+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -357,7 +527,7 @@
         "has_social": true,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1881922-20261217.htm",
         "published_at": "2026-12-17T11:33:15+00:00",
-        "report_count": 4,
+        "report_count": 5,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -386,13 +556,21 @@
             "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85WW9VcWZRbWZPNTZwZHp0X0lKbG9oZkF1ZE9BNnVWVVhLTnM1LW9GZXlEX004RTNJcVBDOTVzNFBkenk3TlhuOEFCZkxveFFwYUE4LVlQb25UTEU4MVg3Z0E2dU9WUkNBbmc?oc=5",
             "published_at": "2026-12-17T06:18:51+00:00",
             "tier": "social"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【33 億港元落定！香港首條「智軌」來了，全程約 6 元直通啟德體育園與郵輪碼頭】 困擾啟德居民、遊客及大型賽事觀眾已久的「最後一公里」交通難題，終於迎來歷史性突破。12 月 16 日，香港特區政府運輸及物流局正式公布啟德智慧綠色集體運輸系統項目的評標結果， - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZTjVXTzVleHZsc2JTMmZmNGdnTnBHMlFJRDBzSi1vQVpEVWg3WThBM0g1TVdWVVlpY1NNWU5XTGd5Ni1VeDkxUExNYjA3QlE0ZVE?oc=5",
+            "published_at": "2026-12-17T11:00:07+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "RTHK 本地新聞",
           "香港基建工程新聞",
           "LIHKG 連登",
-          "Facebook 公開貼文"
+          "Facebook 公開貼文",
+          "Instagram 公開貼文"
         ]
       }
     },
@@ -986,6 +1164,43 @@
             "url": "https://www.hk01.com/突發/60422759/元朗泰祥街茶餐廳廚房起火-煙霧籠罩店內-疏散15人",
             "published_at": "2026-12-17T01:14:09+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19086,
+          22.34248
+        ]
+      },
+      "properties": {
+        "id": "8aa12ad7d5636dfd",
+        "title": "（突發）黃大仙港鐵站月台冒煙 現場傳臭膠味 大批乘客疏散 - LIHKG 討論區",
+        "summary": "（突發）黃大仙港鐵站月台冒煙 現場傳臭膠味 大批乘客疏散 &nbsp;&nbsp; LIHKG 討論區",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "黃大仙港鐵站",
+        "has_location": true,
+        "hk80_northing": 822600,
+        "hk80_easting": 837709,
+        "nearest_lamppost": "",
+        "source": "LIHKG 連登",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xZ1dzNHlQTmJEb3BvY3RveHZmcDU0bFpINkpIV0NfYnkwbmhibGl5Z1FwTnBsLTF2VTBJeGxoc0xWMU1LLTRsN0g3Z0hUZzlS?oc=5",
+        "published_at": "2026-12-17T00:40:45+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "LIHKG 連登",
+            "title": "（突發）黃大仙港鐵站月台冒煙 現場傳臭膠味 大批乘客疏散 - LIHKG 討論區",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xZ1dzNHlQTmJEb3BvY3RveHZmcDU0bFpINkpIV0NfYnkwbmhibGl5Z1FwTnBsLTF2VTBJeGxoc0xWMU1LLTRsN0g3Z0hUZzlS?oc=5",
+            "published_at": "2026-12-17T00:40:45+00:00",
+            "tier": "social"
           }
         ]
       }
