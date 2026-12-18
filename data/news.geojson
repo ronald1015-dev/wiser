@@ -1,15 +1,89 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-18T08:44:30.169822+00:00",
-    "total_records": 193,
-    "mapped_records": 99,
+    "generated_at": "2026-12-18T10:38:07.025482+00:00",
+    "total_records": 195,
+    "mapped_records": 101,
     "unmapped_records": 94,
-    "new_events": 3,
+    "new_events": 2,
     "merged_reports": 33,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17046,
+          22.45892
+        ]
+      },
+      "properties": {
+        "id": "0786f357c1c0800e",
+        "title": "珍惜生命｜大埔頌雅苑38歲男墮樓　送院不治",
+        "summary": "大埔有人墮樓。今午（18日）約1時半，一名男子被發現倒臥在頌雅路8號頌雅苑頌真閣簷篷，其家人懷疑他從高處墮下，報警求助。救援人員趕至，發現事 在Google 追蹤《香港01》 港聞 突發 珍惜生命｜大",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "大埔頌雅苑",
+        "has_location": true,
+        "hk80_northing": 835494,
+        "hk80_easting": 835608,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60423487/珍惜生命-大埔頌雅苑38歲男墮樓-送院不治",
+        "published_at": "2026-12-18T10:25:13+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "珍惜生命｜大埔頌雅苑38歲男墮樓　送院不治",
+            "url": "https://www.hk01.com/突發/60423487/珍惜生命-大埔頌雅苑38歲男墮樓-送院不治",
+            "published_at": "2026-12-18T10:25:13+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.20724,
+          22.38138
+        ]
+      },
+      "properties": {
+        "id": "7d1ac3072b57fa10",
+        "title": "政府將公開招標出售沙田用地",
+        "summary": "​地政總署今日（十二月十八日）公布，將公開招標出售位於新界沙田小瀝源源順圍與源康街交界的沙田市地段第624號用地，作學生宿舍發展。招標於十二月二十四日開始，二○二七年一月二十二日截標。 沙田市地段第6",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "沙田小瀝源源順圍與源康街",
+        "has_location": true,
+        "hk80_northing": 826908,
+        "hk80_easting": 839395,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800556.htm",
+        "published_at": "2026-12-18T09:15:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "政府將公開招標出售沙田用地",
+            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800556.htm",
+            "published_at": "2026-12-18T09:15:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -467,6 +541,9 @@
             "published_at": "2026-12-18T02:59:34+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞"
         ]
       }
     },
