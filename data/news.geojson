@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-18T18:37:31.490020+00:00",
-    "total_records": 206,
+    "generated_at": "2026-12-18T20:28:41.729472+00:00",
+    "total_records": 207,
     "mapped_records": 106,
-    "unmapped_records": 100,
+    "unmapped_records": 101,
     "new_events": 1,
-    "merged_reports": 32,
+    "merged_reports": 31,
     "ai_enabled": true
   },
   "features": [
@@ -6985,6 +6985,37 @@
             "title": "香港筲箕灣東大街一帶停水 水務署派水車供應 - hkcna.hk",
             "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvOGRuc092dkFoYmN0MmppZmpnQWl0UzVBZVdPcVpBbFdXV2xWYmpETDc2VWFFNVJkTHQyc3A3X2s4RU5CY0F6WnVST1pMd01QMGpTT1UxZ1dqTDQ0OGYzU0JrTkJBY0dWRFlyVGpOWQ?oc=5",
             "published_at": "2026-07-19T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "bb9273fca4ef6c40",
+        "title": "黃雨警告 | 新界北多區水浸 渠務署出動「龍吸水」處理 - 東周刊",
+        "summary": "黃雨警告 | 新界北多區水浸 渠務署出動「龍吸水」處理 &nbsp;&nbsp; 東周刊",
+        "category": "flooding",
+        "department": "渠務署 (DSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOYl9qc3JIem93c2lZUlV5MlJkcnlqdjR1RnNEMFF2MElKaUNJY29HNXNab1RzWDFZaWhUZU1RT3NYQXVwNWlNc2I2a2ZvdjUzM25QSVpFU3M4YWdQNHlEXzUxUzJsWUJROEtpXzVKSmZSNVRKWlVfRkVXVDAzWjVnOWNEeWdUMkRHWVpzUURYV1FhczR3d1Z6cEpYdnlFUjZSX29EWjhOMi1Sb002RUx5YmVyNmhkRUU3T2o0SlRBbVlldlpDSEFUVkR0a3JfbUxXSTJUd3czTTJ3LTB0NGY2TXFJUXM4YjV1aXUwSmZnYjJSX1BfejQ1NGtHQmhwdWpybFpDQkVfcXEyM1EtSUxDN1pXVDY5QWRmbmNRNEZyOWUxZ2FZSWw4WkVrQTZ0bnRVS21FYXlIQXBQcm1oTFpfOEZxVkdVdkllcGtBNzVjVnZTX2dwbGtOeTBwOWxmSkRJbXZWUjJIOFlQcmpMRm5aUw?oc=5",
+        "published_at": "2026-07-07T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "黃雨警告 | 新界北多區水浸 渠務署出動「龍吸水」處理 - 東周刊",
+            "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOYl9qc3JIem93c2lZUlV5MlJkcnlqdjR1RnNEMFF2MElKaUNJY29HNXNab1RzWDFZaWhUZU1RT3NYQXVwNWlNc2I2a2ZvdjUzM25QSVpFU3M4YWdQNHlEXzUxUzJsWUJROEtpXzVKSmZSNVRKWlVfRkVXVDAzWjVnOWNEeWdUMkRHWVpzUURYV1FhczR3d1Z6cEpYdnlFUjZSX29EWjhOMi1Sb002RUx5YmVyNmhkRUU3T2o0SlRBbVlldlpDSEFUVkR0a3JfbUxXSTJUd3czTTJ3LTB0NGY2TXFJUXM4YjV1aXUwSmZnYjJSX1BfejQ1NGtHQmhwdWpybFpDQkVfcXEyM1EtSUxDN1pXVDY5QWRmbmNRNEZyOWUxZ2FZSWw4WkVrQTZ0bnRVS21FYXlIQXBQcm1oTFpfOEZxVkdVdkllcGtBNzVjVnZTX2dwbGtOeTBwOWxmSkRJbXZWUjJIOFlQcmpMRm5aUw?oc=5",
+            "published_at": "2026-07-07T07:00:00+00:00",
             "tier": "media"
           }
         ]
