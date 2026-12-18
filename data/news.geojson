@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-17T22:28:27.506404+00:00",
-    "total_records": 167,
+    "generated_at": "2026-12-18T00:42:19.748239+00:00",
+    "total_records": 170,
     "mapped_records": 84,
-    "unmapped_records": 83,
+    "unmapped_records": 86,
     "new_events": 3,
-    "merged_reports": 23,
+    "merged_reports": 29,
     "ai_enabled": true
   },
   "features": [
@@ -35,7 +35,7 @@
         "has_social": false,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218025405435-1218_00822_001.html",
         "published_at": "2026-12-17T20:29:56.816576+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -50,11 +50,19 @@
             "url": "https://www.hk01.com/突發/60423195/油塘油美苑梯間紙皮起火-消防認為有可疑-案件暫列縱火",
             "published_at": "2026-12-17T19:00:13+00:00",
             "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "油塘油美苑梯間紙皮起火 警列縱火調查 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPLVF5LW1CdzllMmVVcjlxc0s4eVhNckF2S1JYVExtNnhJOFpXSnNGdGs3WlVJcG50S3o4Q0kxajZxVGtmRjFIODR3Q3FjeEUzcFlTa3dNdEpOdHhjeXNYOF9Rdlk0VXBhRFJCWXJoY0V6RVE4OHlqNENmM2YxLUl5TEZqQkxtSjFyU2wwa3FxQkx2dFgyTGpZVTZObm9MTW8xc0s4VjBVZ1RQajdBdnpTUGZReWhDbnRjamtUMVJ1UHpSdnQzS1pIMkdQWHdrdHE4M0JRbTNiQVVyNC1LYy1iemEtMVNoa2VoV1VWY3VEZ2xTRm4wYmdzRktpaHM4YzJvVkdjeXctRVY2WnRFb1pJM2xoeFBZZTRuc1dYYi1yLU1INkZSR0tWYktmOA?oc=5",
+            "published_at": "2026-12-18T00:17:30+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "on.cc 東網",
-          "HK01 香港01"
+          "HK01 香港01",
+          "星島頭條"
         ]
       }
     },
@@ -2092,7 +2100,10 @@
         "source": "星島頭條",
         "department": "水務署 (WSD)",
         "title": "供水網升級計劃︱政府申547億10年換水管 議員關注造價 水務署：非開挖技術令價錢上升 - 星島頭條",
-        "id": "da421de2a792"
+        "id": "da421de2a792",
+        "sources_list": [
+          "星島頭條"
+        ]
       },
       "type": "Feature",
       "geometry": null
@@ -2647,6 +2658,37 @@
       }
     },
     {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "4c8ec654d6c9c58d",
+        "title": "12月14日，香港特區政府舉辦中共二十屆五中全會精神宣講會。香港立法會議員邱達根在接受《中國日報》採訪時表示，以北部都會區為例，香港可依託這一重大政策打造一個科技先進的城市，但當務之急是打破部門壁壘、提升政府與社會整體效率，並將這一思路延伸至香港其他治理領域，契合全會「提升治理效能」的精神。他提到，明年將迎來香港回歸祖國30週年，正是推進相關建設、破除治理障礙的良好契機。#香港 #五中全會 - Facebook",
+        "summary": "12月14日，香港特區政府舉辦中共二十屆五中全會精神宣講會。香港立法會議員邱達根在接受《中國日報》採訪時表示，以北部都會區為例，香港可依託這一重大政策打造一個科技先進的城市，但當務之急是打破部門壁壘、",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiighBVV95cUxOMTVCS3cxWVJ1ZnlqV3ZGNG1VV0Zfd2MzR2RxUkhxdGhlVDY4UjdDZlhTNW9jd2NrbUV4ZmFmQWZDclFsMzVqY1ZabGhiamM4ME83N2hfQ196by1JekZGV0J5SmVWRmpSYXYxLWwwTFVaWjY1dzdhRmhXc09FVko5UHR1ZEd2QTBwR2RmTnI0aTU1ek5KUHFCRGktQkFaWTVWMFp3b2J5MHB5MUVIMFZZMGlDZXlwNHV4ZEpPSXBELUNmLUtYOTRXQ2Z3VllydkpaR2F0SDdZRERxT2JGMWpIU2xFckRMTmctYXZURlZrWHRid095ajFpaW0waXl4angzVWh2WWpkY2ozMkZtXzQ1OGRrRmY5N2JvSndUb3pPUnZGZVJWSDk3WmlKbmp0MF9VeWtZMGEtZXFieUotcm5CLVJJTDJLazFDMTFObWVRTVhlTnJXZFJhb01nOWxOazM2Z0hCR0FBSTItVU5OMWp1dk1YcFVnZ2VsRFdzTEtUaWd0QmpHa3hTQURJNUU3czJ2WjJNLW5ZUGF6R3g1czdvcjJ4Mm9Lbkc4b05DWE1SaC0temVReWM3enMtRHNSeWpfSDdDSXpPRkMyN1o4dDZiTkR2Xy1uNjFKNEs5ZUszQ29pX1FlQ2IwMnZhbi03N0JCVFZQZ2hEeEtYWXdxcS03djJUYmFkSjZOVFRmZVdKaGVOV19KRE5nNU05aEJHT2JBdm00VENyeFBMVUFtTmhzOTJiMEJTM042VU9JTjRicHMyeFpoeEtHenlpZVlzUlF6cTZfNWRTTERjSnhiQ25EOXNNU0NFaGlKMXJGUzduaTY2dHhybi1teXU4dVpXOXo0aVVmOHFXUXFteWU1M0RWakk5WHhmeHVmNmt3MFgwU3pIT1V2Z1hfc3FLYkZFT216a3MtckdtOHVXd09tSWRiNnBsb0xXa1d6YWtqUm9DdEtlZERwV1d4cHU2RDB0NHgxcURJYkpwU1Nha0lPVkRiUWR4dmEwby1lVHNNQ1NrcU5waHlNbGtmTGZBYjY5UkNuX0JxeVBUejRZbXhDaVJVaDVlbFhlMERuWk9hRG9qd0JsQjhzN1NzUWl4a2JGZkdWYXdrOTZWdlpkUGl1RWNBY21OWGRCcGU2RXBHTFVsRFRreEJINzhwdVBHY3NrLUFnSkwzcGdvZDVXZW94bkN2NWt3UFFTaG5CT3BZQjlyV1kzY1I4TGFyLWxiSmc3aTBwRzdTU0gtdGlJT1U1ZktSWXJCYXRqZV9PNkpkVkpjS1hrQ0FGeEgxYXhCeXFCZF9NTlVXOE8xT0Q5UTJPSVpFM3B3d2xvQy1vR3QyMndKNExiSkVuQi1CWDlpUjBaX3hfOEhrVXAxdGxXZw?oc=5",
+        "published_at": "2026-12-14T11:22:42+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "12月14日，香港特區政府舉辦中共二十屆五中全會精神宣講會。香港立法會議員邱達根在接受《中國日報》採訪時表示，以北部都會區為例，香港可依託這一重大政策打造一個科技先進的城市，但當務之急是打破部門壁壘、提升政府與社會整體效率，並將這一思路延伸至香港其他治理領域，契合全會「提升治理效能」的精神。他提到，明年將迎來香港回歸祖國30週年，正是推進相關建設、破除治理障礙的良好契機。#香港 #五中全會 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiighBVV95cUxOMTVCS3cxWVJ1ZnlqV3ZGNG1VV0Zfd2MzR2RxUkhxdGhlVDY4UjdDZlhTNW9jd2NrbUV4ZmFmQWZDclFsMzVqY1ZabGhiamM4ME83N2hfQ196by1JekZGV0J5SmVWRmpSYXYxLWwwTFVaWjY1dzdhRmhXc09FVko5UHR1ZEd2QTBwR2RmTnI0aTU1ek5KUHFCRGktQkFaWTVWMFp3b2J5MHB5MUVIMFZZMGlDZXlwNHV4ZEpPSXBELUNmLUtYOTRXQ2Z3VllydkpaR2F0SDdZRERxT2JGMWpIU2xFckRMTmctYXZURlZrWHRid095ajFpaW0waXl4angzVWh2WWpkY2ozMkZtXzQ1OGRrRmY5N2JvSndUb3pPUnZGZVJWSDk3WmlKbmp0MF9VeWtZMGEtZXFieUotcm5CLVJJTDJLazFDMTFObWVRTVhlTnJXZFJhb01nOWxOazM2Z0hCR0FBSTItVU5OMWp1dk1YcFVnZ2VsRFdzTEtUaWd0QmpHa3hTQURJNUU3czJ2WjJNLW5ZUGF6R3g1czdvcjJ4Mm9Lbkc4b05DWE1SaC0temVReWM3enMtRHNSeWpfSDdDSXpPRkMyN1o4dDZiTkR2Xy1uNjFKNEs5ZUszQ29pX1FlQ2IwMnZhbi03N0JCVFZQZ2hEeEtYWXdxcS03djJUYmFkSjZOVFRmZVdKaGVOV19KRE5nNU05aEJHT2JBdm00VENyeFBMVUFtTmhzOTJiMEJTM042VU9JTjRicHMyeFpoeEtHenlpZVlzUlF6cTZfNWRTTERjSnhiQ25EOXNNU0NFaGlKMXJGUzduaTY2dHhybi1teXU4dVpXOXo0aVVmOHFXUXFteWU1M0RWakk5WHhmeHVmNmt3MFgwU3pIT1V2Z1hfc3FLYkZFT216a3MtckdtOHVXd09tSWRiNnBsb0xXa1d6YWtqUm9DdEtlZERwV1d4cHU2RDB0NHgxcURJYkpwU1Nha0lPVkRiUWR4dmEwby1lVHNNQ1NrcU5waHlNbGtmTGZBYjY5UkNuX0JxeVBUejRZbXhDaVJVaDVlbFhlMERuWk9hRG9qd0JsQjhzN1NzUWl4a2JGZkdWYXdrOTZWdlpkUGl1RWNBY21OWGRCcGU2RXBHTFVsRFRreEJINzhwdVBHY3NrLUFnSkwzcGdvZDVXZW94bkN2NWt3UFFTaG5CT3BZQjlyV1kzY1I4TGFyLWxiSmc3aTBwRzdTU0gtdGlJT1U1ZktSWXJCYXRqZV9PNkpkVkpjS1hrQ0FGeEgxYXhCeXFCZF9NTlVXOE8xT0Q5UTJPSVpFM3B3d2xvQy1vR3QyMndKNExiSkVuQi1CWDlpUjBaX3hfOEhrVXAxdGxXZw?oc=5",
+            "published_at": "2026-12-14T11:22:42+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
       "properties": {
         "source_tier": "social",
         "location_name": "葵涌國瑞路88號新豐中心",
@@ -3185,7 +3227,10 @@
         "source": "TVB 無綫新聞",
         "department": "水務署 (WSD)",
         "title": "錦綉花園有業主團體促水務署先更換水管 再由業主支付相關費用 - TVB",
-        "id": "4dd0065d1217"
+        "id": "4dd0065d1217",
+        "sources_list": [
+          "TVB 無綫新聞"
+        ]
       },
       "type": "Feature",
       "geometry": null
@@ -4069,6 +4114,37 @@
           22.45236
         ],
         "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "d060e77d1d7732bf",
+        "title": "水務署未來10年內全面淘汰舊式水管 料須涉款逾547億元 - 星島頭條",
+        "summary": "水務署未來10年內全面淘汰舊式水管 料須涉款逾547億元 &nbsp;&nbsp; 星島頭條",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOYkE3OGNZWnh3Nmh2aTExd1NBR255U0xGVWxSYjdRdWlLVVRtcFlRYmxrWjc4bGlobG5laXNORkFTelg3WHhZS1loNU1seXVMR2dlQnlBWDJDSk5wTXQ0YUMySlUzczhFUnJyZzg5RWhkWXJSNDl6ODNpZ1RZVTNkSUZJbWh1T3NiRVFueGUwbGF4RGNfdlpjakZEaDA3djltV0xnbF9HNEVSTGJuUVZYNmQ0WG1RT0NwUEVra3dWb2xuSmVjcHFqMFpFS1FpM0lxY1BRZDZFSXBreGZJQk1EeDRBNE5KZklYbzlWaEZQY2JxYVZDUzM5eThUemRiVkVfRmpZdmxJVDdVZTZxSHBWMU1xeUUxWEl0M3dTVjZVMHNYSTNMTG5ITGU0SGJTc24xWXlQQkdYTlkta3pvaU9GZU5SdDZiZVV1WEhzeVh3eVdkUzN2SjBYLWxDS3lETlVvbG91RC1lNA?oc=5",
+        "published_at": "2026-12-11T12:12:33+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "水務署未來10年內全面淘汰舊式水管 料須涉款逾547億元 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOYkE3OGNZWnh3Nmh2aTExd1NBR255U0xGVWxSYjdRdWlLVVRtcFlRYmxrWjc4bGlobG5laXNORkFTelg3WHhZS1loNU1seXVMR2dlQnlBWDJDSk5wTXQ0YUMySlUzczhFUnJyZzg5RWhkWXJSNDl6ODNpZ1RZVTNkSUZJbWh1T3NiRVFueGUwbGF4RGNfdlpjakZEaDA3djltV0xnbF9HNEVSTGJuUVZYNmQ0WG1RT0NwUEVra3dWb2xuSmVjcHFqMFpFS1FpM0lxY1BRZDZFSXBreGZJQk1EeDRBNE5KZklYbzlWaEZQY2JxYVZDUzM5eThUemRiVkVfRmpZdmxJVDdVZTZxSHBWMU1xeUUxWEl0M3dTVjZVMHNYSTNMTG5ITGU0SGJTc24xWXlQQkdYTlkta3pvaU9GZU5SdDZiZVV1WEhzeVh3eVdkUzN2SjBYLWxDS3lETlVvbG91RC1lNA?oc=5",
+            "published_at": "2026-12-11T12:12:33+00:00",
+            "tier": "media"
+          }
+        ]
       }
     },
     {
@@ -5146,6 +5222,37 @@
             "title": "坪輋波鞋倉火警死灰復燃消防射水降溫清理雜物- 香港 - 香港文匯報",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDQjBvWFRlM2Zsb09FRHdKSWd5VUZzOWpQTHFlZXJqN291UTRFMmxxbU0tZmdPaU5nMm5SekJySXk0Ry1INE9SdV85X0NjYUZYdWVla2Ryb0thZ1J5OVZ5dmZWLWNWd1dCTVBxY1dQNmlDaW1NYUtZ?oc=5",
             "published_at": "2026-11-14T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b67fdc47b645105e",
+        "title": "【本報專訪】「智管探」為水管「照胃鏡」AI鎖定滲漏源頭 水務署署長接受香港文匯報專訪 揭「秘密武器」全鏈條治理全港水管 - 香港文匯報",
+        "summary": "【本報專訪】「智管探」為水管「照胃鏡」AI鎖定滲漏源頭 水務署署長接受香港文匯報專訪 揭「秘密武器」全鏈條治理全港水管 &nbsp;&nbsp; 香港文匯報",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZ3RXcW1UT1AtckFYM05aSml6dG1aYnVnTkVpUlBnWjZPanpDNFlOWUF3Q1ZVZ1BjdzF1eUctUFAtVnZHa1VyVElDMFdkVXpFMkRNaWVlX2ptSzhvVzgyNzR3bFh3S2g3MXN1MElHaWlKWDRuaDBv?oc=5",
+        "published_at": "2026-11-02T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "【本報專訪】「智管探」為水管「照胃鏡」AI鎖定滲漏源頭 水務署署長接受香港文匯報專訪 揭「秘密武器」全鏈條治理全港水管 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZ3RXcW1UT1AtckFYM05aSml6dG1aYnVnTkVpUlBnWjZPanpDNFlOWUF3Q1ZVZ1BjdzF1eUctUFAtVnZHa1VyVElDMFdkVXpFMkRNaWVlX2ptSzhvVzgyNzR3bFh3S2g3MXN1MElHaWlKWDRuaDBv?oc=5",
+            "published_at": "2026-11-02T08:00:00+00:00",
             "tier": "media"
           }
         ]
