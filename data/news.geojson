@@ -1,15 +1,145 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-18T10:38:07.025482+00:00",
-    "total_records": 195,
-    "mapped_records": 101,
-    "unmapped_records": 94,
-    "new_events": 2,
-    "merged_reports": 33,
+    "generated_at": "2026-12-18T12:41:16.817040+00:00",
+    "total_records": 203,
+    "mapped_records": 103,
+    "unmapped_records": 100,
+    "new_events": 8,
+    "merged_reports": 34,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.00164,
+          22.4502
+        ]
+      },
+      "properties": {
+        "id": "7beb073d6f373206",
+        "title": "​立法會鐵路事宜小組委員會參觀港鐵屯馬線洪水橋站（附圖）",
+        "summary": "下稿代立法會秘書處發出： 立法會鐵路事宜小組委員會今日（十二月十八日）參觀香港鐵路有限公&zwj;司（港鐵）屯馬線洪水橋站，了解該站工程的最新進展和施工挑戰。 &nbsp; 議員先聽取港鐵代表簡介洪水",
+        "category": "power",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "洪水橋站位於屯馬線天水圍站",
+        "has_location": true,
+        "hk80_northing": 834539,
+        "hk80_easting": 818231,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800697.htm",
+        "published_at": "2026-12-18T11:22:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "​立法會鐵路事宜小組委員會參觀港鐵屯馬線洪水橋站（附圖）",
+            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800697.htm",
+            "published_at": "2026-12-18T11:22:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "c160762934fddfc1",
+        "title": "「惜水學堂」頒獎典禮圓滿結束（附圖）",
+        "summary": "水務署今日（十二月十八日）舉行二○二五／二六學年「惜水學堂」頒獎典禮，頒發超過240個獎項以嘉許各辦學團體、校長、老師及學生在校園積極培育節約用水風氣。頒獎嘉賓包括水務署署長黃恩諾、教育局首席教育主任",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121600261.htm",
+        "published_at": "2026-12-18T11:15:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "「惜水學堂」頒獎典禮圓滿結束（附圖）",
+            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121600261.htm",
+            "published_at": "2026-12-18T11:15:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "85b4bfb6f7f1afa1",
+        "title": "好人好事合集｜跳海救女、火海破窗、黑雨搬塌樹 9個生死救援瞬間",
+        "summary": "有人在巨浪中伸手托起男童，有人在火海邊奮力破開車門，有人在高速公路上冒險接過方向盤——面對突如其來的危險，這些平凡人沒有退縮，而是在 0.1 秒 在Google 追蹤《香港01》 港聞 突發 好人好事",
+        "category": "tree",
+        "department": "康文署 / 路政署",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60411742/好人好事合集-跳海救女-火海破窗-黑雨搬塌樹-9個生死救援瞬間",
+        "published_at": "2026-12-18T11:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "好人好事合集｜跳海救女、火海破窗、黑雨搬塌樹 9個生死救援瞬間",
+            "url": "https://www.hk01.com/突發/60411742/好人好事合集-跳海救女-火海破窗-黑雨搬塌樹-9個生死救援瞬間",
+            "published_at": "2026-12-18T11:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "da59929cd22bb638",
+        "title": "​立法會政府帳目委員會下星期一舉行公開聆訊",
+        "summary": "下稿代立法會秘書處發出： &nbsp; 立法會政府帳目委員會（帳委會）下星期一（十二月二十一日）就審計署署長第八十七號報告書有關「渠務署活化和改善河道及明渠的工作」（第七章），於上午九時在立法會綜合大",
+        "category": "flooding",
+        "department": "渠務署 (DSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800660.htm",
+        "published_at": "2026-12-18T10:35:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "​立法會政府帳目委員會下星期一舉行公開聆訊",
+            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800660.htm",
+            "published_at": "2026-12-18T10:35:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -110,6 +240,37 @@
             "title": "香港引入央企「智軌」行走首個智慧集運系統 地產商奪標 料中港企業聯手成趨勢 - RFI",
             "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPRnkxY05kSWpNOHFPaUNJejA2WFdaQXNBeXZWUk9MLThhckVBdThzTjVRZ0FzVVVSNFQ0cFlvR2Q0U25OZmYtRU1OVUJGN2didEhFMDBQN1hXLUx6bnVCYnlmOGUyWGdLWVZOQWZkN0ZWbGNhZVhkcjFCOHlIWGVpN01OdUZpSkFfRXVtVVFJMU94NjYwMVhyRUpfOTVMSl82eVRraHhmMzk2MjVNLTltZXA0ejc5NXdJOUw5REw5MjhlMGNaY2thTFVOTzVYNHpSWGJuUENlRXZxWkpGMTFQRGlDOVVXa3hpMjBxa2hrU0Y0RzI4bFRZWG92RGtDa0oyLWk3QnMwLXdxcUtCUWZnd21pTkNNWXVRRUVmS096Wm4zUGtuSVc3SWNyWklLQm5fTHJzSE9RRk5xZ3ZmcnM3YUowMDRIWW54eGZYXzlwaXlQSTF6UnEtNlZnRHRmd2FuYzc2aXJIYW10LUNhdDVnWUJqWnFqQ2V1U29NTDlDSTE0NlNIejBDRC1EMXl3X1ZyRXJGT003dXY5MDBKN2lxS1lXMS1TTG5FTHg5N2VZcHNNMVpsUFFWMzZ0anQ3X2F5bEVjMEg4T3JnMFBDX2hnZ2diZmVJWjVNeXY0S2FuRnFXQkM1blU4UWpfRGNKZjlOell4Ymg4aS04N3BZ?oc=5",
             "published_at": "2026-12-18T08:21:33+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "7a86646057e68efc",
+        "title": "愉景灣有食水管爆裂 全區食水供應受影響 - on.cc東網",
+        "summary": "愉景灣有食水管爆裂 全區食水供應受影響 &nbsp;&nbsp; on.cc東網",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1Z2a19hUlJOUy01VVpwNThsajI0bDFaX3dNdFNKb2ljMDF1RlpEQzdkTmFsWWFCcDVwTjk1S293WEJKNDVBMkpWdTBneWJVT0VybXVzYXctU2tna2JEUnVVdGxtSzVYWVRRRG9QN3NaVDFobUVrRHFEZ1h2aURuMWRtcllLSGZrX0Zr?oc=5",
+        "published_at": "2026-12-18T07:17:34+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "愉景灣有食水管爆裂 全區食水供應受影響 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1Z2a19hUlJOUy01VVpwNThsajI0bDFaX3dNdFNKb2ljMDF1RlpEQzdkTmFsWWFCcDVwTjk1S293WEJKNDVBMkpWdTBneWJVT0VybXVzYXctU2tna2JEUnVVdGxtSzVYWVRRRG9QN3NaVDFobUVrRHFEZ1h2aURuMWRtcllLSGZrX0Zr?oc=5",
+            "published_at": "2026-12-18T07:17:34+00:00",
             "tier": "media"
           }
         ]
@@ -293,7 +454,7 @@
         "has_social": false,
         "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800391.htm",
         "published_at": "2026-12-18T04:32:00+00:00",
-        "report_count": 6,
+        "report_count": 7,
         "reports": [
           {
             "source": "政府新聞公報",
@@ -336,6 +497,13 @@
             "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KZFduOW9JaXVfdnQxZnhLX3JHU3g1OTBMc1dJSmNwOWVpdWF0UXRxQS1fSVhoU3lDU1drTXpWSURYZHlJeVB0RUpjbHpZYklOZFQ3Q21ZX3BEeHRzekpfZUkxeTVuSjJ0OXJ0em1xRnkwZHEyc2hiTQ?oc=5",
             "published_at": "2026-12-18T07:52:03+00:00",
             "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "洪水橋／厦村智慧綠色集運系統招標",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882078-20261218.htm",
+            "published_at": "2026-12-18T11:49:16+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
@@ -344,7 +512,8 @@
           "on.cc 東網",
           "TVB 無綫新聞",
           "HK01 香港01",
-          "香港基建工程新聞"
+          "香港基建工程新聞",
+          "RTHK 本地新聞"
         ]
       }
     },
@@ -6100,6 +6269,37 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
+        "id": "a5ed1c9675fdd198",
+        "title": "香港天文台天氣｜特別提示：未來一兩日早晚清涼 低窪明晚或水浸 - 香港01",
+        "summary": "香港天文台天氣｜特別提示：未來一兩日早晚清涼 低窪明晚或水浸 &nbsp;&nbsp; 香港01",
+        "category": "flooding",
+        "department": "渠務署 (DSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPYmZhNDdVYmtfNlZqVXJDTHd5bHlpdVdNMEJCWGxVTWFscHhHTzVBV0FMdlZ2MzZ4bVVOV0hMVTZYZk5VVlJiMlpmUmU5NGdPeFZrQjEwUHJHbjlfaWUwRktjeDNzSmtMMmZsVmFHOHRDQ2NDZmNfSTZqSlVCY0xsU01PdVBvTVpHMS1sRnpCYldBejdYQ25yZ2xXbWE0cVhOWDZYN2xiWU1pUVRCQ2hNdGgxdVJYVm9oY0NCeXdPY0VTdnR4aXdpUm9LU04ySWg5S2NHekduLVpFV2p6dnRscnZLTV9aWDlmV2xabFU3ekFjamdQNl9oa0VsazFYVzNQVEFJLUFSRElsM3hROTBzOXRtMUxNQzBoalhrR2tvdjZ3Z1ZWQUVZYzBRa2IwR3N2cUFrN1Z6RkgwemRlcmhmd2lYcG5Yd0drd3NzczFuN2xNN2xWNnE5WXNMajAtU2E0anBfYlBlLWJ1N0Fza0huN3c1UHpaeHVVNnRzMmVnSHAyNWhTNUd4ajhjZUwyY2JidDFIYWo2ZS01alZuYW1wbFhJVm4yUQ?oc=5",
+        "published_at": "2026-11-24T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "香港天文台天氣｜特別提示：未來一兩日早晚清涼 低窪明晚或水浸 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPYmZhNDdVYmtfNlZqVXJDTHd5bHlpdVdNMEJCWGxVTWFscHhHTzVBV0FMdlZ2MzZ4bVVOV0hMVTZYZk5VVlJiMlpmUmU5NGdPeFZrQjEwUHJHbjlfaWUwRktjeDNzSmtMMmZsVmFHOHRDQ2NDZmNfSTZqSlVCY0xsU01PdVBvTVpHMS1sRnpCYldBejdYQ25yZ2xXbWE0cVhOWDZYN2xiWU1pUVRCQ2hNdGgxdVJYVm9oY0NCeXdPY0VTdnR4aXdpUm9LU04ySWg5S2NHekduLVpFV2p6dnRscnZLTV9aWDlmV2xabFU3ekFjamdQNl9oa0VsazFYVzNQVEFJLUFSRElsM3hROTBzOXRtMUxNQzBoalhrR2tvdjZ3Z1ZWQUVZYzBRa2IwR3N2cUFrN1Z6RkgwemRlcmhmd2lYcG5Yd0drd3NzczFuN2xNN2xWNnE5WXNMajAtU2E0anBfYlBlLWJ1N0Fza0huN3c1UHpaeHVVNnRzMmVnSHAyNWhTNUd4ajhjZUwyY2JidDFIYWo2ZS01alZuYW1wbFhJVm4yUQ?oc=5",
+            "published_at": "2026-11-24T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
         "id": "8dced61b542c4c99",
         "title": "致命工業意外頻現不止 被斥香港之恥 - on.cc東網",
         "summary": "致命工業意外頻現不止 被斥香港之恥 &nbsp;&nbsp; on.cc東網",
@@ -6122,6 +6322,74 @@
             "title": "致命工業意外頻現不止 被斥香港之恥 - on.cc東網",
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNFFLNnhzVWl1ODlJNHNpTmFXX2ZoTUxsLTNQMzNQT0FJcDE3U0wzbFNfMzluMXB1R3RMRFlBTWVmUWpIWThhYkhBYlI1WHJSSUh3ZlRnck1NeURMQWszMGZfRmhfT0EySEN2dDRLN0JuNVk3X3YwV2lORWh5RlBqU29JOXphcG81dVlr?oc=5",
             "published_at": "2026-11-21T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.11867,
+          22.37128
+        ]
+      },
+      "properties": {
+        "id": "cbeb93147f6f4a0f",
+        "title": "荃灣韻濤居暖風機火警男住客不適送院- 香港 - 香港文匯報",
+        "summary": "荃灣韻濤居暖風機火警男住客不適送院- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "荃灣",
+        "has_location": true,
+        "hk80_northing": 825790,
+        "hk80_easting": 830273,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZaGd3cW5lSEpYNHVQSFJhZy1nNFl4eTd0QTJIMDhCZ3dDamtkZktGOU9VT1VkekRtWThRbjAyRmFWbTBOU3NWaGFod250U2M3cG9xeFFVODF6V3BVSEs5R2l4TWxWVEo1SGFUR1FyY2N3OEJBVktB?oc=5",
+        "published_at": "2026-11-21T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "荃灣韻濤居暖風機火警男住客不適送院- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZaGd3cW5lSEpYNHVQSFJhZy1nNFl4eTd0QTJIMDhCZ3dDamtkZktGOU9VT1VkekRtWThRbjAyRmFWbTBOU3NWaGFod250U2M3cG9xeFFVODF6V3BVSEs5R2l4TWxWVEo1SGFUR1FyY2N3OEJBVktB?oc=5",
+            "published_at": "2026-11-21T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "d3ebb971f85d8df0",
+        "title": "建造業致命工業意外居高不下 議員形容是香港恥辱 - on.cc東網",
+        "summary": "建造業致命工業意外居高不下 議員形容是香港恥辱 &nbsp;&nbsp; on.cc東網",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ2JySy0yQ2pCbzkzZW9CMXZZQW5JT2RQVUFyOTlUTjhrUVVrQW1NbDlpRGtmbnEzWnFYbkxReXAwaEJnRmlPd1NWb0VwU2hlZ0NkM1BycGtNUG8xbFpKelo4QWpzc0ViV2ZEM2VhSmVYVHhoVDlCNjJoZVI4RDBMWmZTYU5KQk04V1JZ?oc=5",
+        "published_at": "2026-11-20T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "建造業致命工業意外居高不下 議員形容是香港恥辱 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ2JySy0yQ2pCbzkzZW9CMXZZQW5JT2RQVUFyOTlUTjhrUVVrQW1NbDlpRGtmbnEzWnFYbkxReXAwaEJnRmlPd1NWb0VwU2hlZ0NkM1BycGtNUG8xbFpKelo4QWpzc0ViV2ZEM2VhSmVYVHhoVDlCNjJoZVI4RDBMWmZTYU5KQk04V1JZ?oc=5",
+            "published_at": "2026-11-20T08:00:00+00:00",
             "tier": "media"
           }
         ]
