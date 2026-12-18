@@ -1,15 +1,157 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-18T04:42:08.403122+00:00",
-    "total_records": 184,
-    "mapped_records": 94,
-    "unmapped_records": 90,
-    "new_events": 8,
-    "merged_reports": 31,
+    "generated_at": "2026-12-18T06:45:11.387497+00:00",
+    "total_records": 190,
+    "mapped_records": 99,
+    "unmapped_records": 91,
+    "new_events": 6,
+    "merged_reports": 35,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19539,
+          22.43082
+        ]
+      },
+      "properties": {
+        "id": "2674fa15b0b6ef3c",
+        "title": "大埔私家車行駛期間起火 女司機及時逃生",
+        "summary": "大埔私家車行駛期間起火 女司機及時逃生",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "大埔",
+        "has_location": true,
+        "hk80_northing": 832382,
+        "hk80_easting": 838174,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218125837322-1218_00822_001.html",
+        "published_at": "2026-12-18T06:43:33.889114+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "大埔私家車行駛期間起火 女司機及時逃生",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218125837322-1218_00822_001.html",
+            "published_at": "2026-12-18T06:43:33.889114+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "17bd1846b9d0b989",
+        "title": "愉景灣有食水管爆裂　多戶受影響　水務署派水車供水",
+        "summary": "愉景灣道有食水管爆裂，導致愉景灣北一帶暫停食水供應。水務署正進行維修，並安排水車及水缸供應食水。《香港01》讀者梁先生是愉景灣居民，他表示 在Google 追蹤《香港01》 港聞 突發 愉景灣有食水管",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60423371/愉景灣有食水管爆裂-多戶受影響-水務署派水車供水",
+        "published_at": "2026-12-18T06:33:14+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "愉景灣有食水管爆裂　多戶受影響　水務署派水車供水",
+            "url": "https://www.hk01.com/突發/60423371/愉景灣有食水管爆裂-多戶受影響-水務署派水車供水",
+            "published_at": "2026-12-18T06:33:14+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18736,
+          22.38219
+        ]
+      },
+      "properties": {
+        "id": "9fc010f391658bfc",
+        "title": "洪水橋綠色集體運輸系統招標 洪水橋近田心路用地獲批作財務資助",
+        "summary": "政府公布，行政長官會同行政會議已批准洪水橋/厦村新發展區智慧綠色集體運輸系統、洪水橋西線項目的財務安排，今日就項目公開招標。營運商會負責融資、設計、建造、營運和維修系統。由於項目在扣除預計總開支後的預",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "洪水橋西線的專屬車道走廊及車站",
+        "has_location": true,
+        "hk80_northing": 826997,
+        "hk80_easting": 837348,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882027-20261218.htm",
+        "published_at": "2026-12-18T05:05:58+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "洪水橋綠色集體運輸系統招標 洪水橋近田心路用地獲批作財務資助",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882027-20261218.htm",
+            "published_at": "2026-12-18T05:05:58+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1999,
+          22.3313
+        ]
+      },
+      "properties": {
+        "id": "60032455181546ec",
+        "title": "政府展開洪水橋西線（第一階段）採購及營運合約公開招標",
+        "summary": "運輸及物流局局長陳美寶宣布，政府今日展開洪水橋/厦村新發展區內的智慧綠色集體運輸系統，即洪水橋西線（第一階段）的採購和營運合約公開招標，涉及融資、設計、建造和營運，招標期至明年6月18日。 局方提交立",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "洪水橋",
+        "has_location": true,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882021-20261218.htm",
+        "published_at": "2026-12-18T04:34:18+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "政府展開洪水橋西線（第一階段）採購及營運合約公開招標",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882021-20261218.htm",
+            "published_at": "2026-12-18T04:34:18+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -35,7 +177,7 @@
         "has_social": false,
         "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800391.htm",
         "published_at": "2026-12-18T04:32:00+00:00",
-        "report_count": 2,
+        "report_count": 5,
         "reports": [
           {
             "source": "政府新聞公報",
@@ -50,11 +192,35 @@
             "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxPdEVHM0wyZmE5VE1BRE1kUUkxS0xiLVBFbUVLcFhiMjA1OFV6MGgtZmRaWU1oRllQbjNYVkU0d3lVUTIzbWNva29aQUFPNHJZWHVYZUJfVVQtVkgyLXdkOVFyblBsNnhEaHo4UUtsS3d5cnRpUl8wYmRkQ29VTmZxck5jZEUxb05WRGF4UnJiMngzMEFyRW9QSm92dGhmSW5zVnZnSnR4ckpKdTFLR2VsZVE2Nm04bl8zUVVEdHptMWpEVXJpQUExeXNkcGxMWGh6M2NIdF9wSTVmdVhwUFhreTJPQWZBWVlhSUtIN3JIQ05CVG9HMnN0RFBaeHJ2T0cxZjdIcTlDcl9TOXIxUkJ6ZWVzclMwMThMbjdvS29LNjM0THhMT3RCUng2by15LVVPXzJFV3N4NnAyZjUycUZOcGFLU3pDOS13SHcxY1dsZkdFMGR3SnlWdUhrZkNDOHFadnlxQ0NEc3dObXJaNVlnUWY3d3JScU5KeWQ3OEtlaVphRDNFRFR5YWt4emVRQTg2R3ctU1JaM3VwYXFURURqNHgtUFJJSVZxaGdnODR0RTh5RDh2ZW5TN2RKaVlDMlJ2ZVVOT1g1clVhNmpM?oc=5",
             "published_at": "2026-12-18T04:31:53+00:00",
             "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "洪水橋綠色運輸系統招標 近田心路用地獲批作財務資助",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218132000336-1218_00822_001.html",
+            "published_at": "2026-12-18T06:43:33.889019+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "洪水橋/厦村新發展區智慧綠色集體運輸系統 洪水橋西線項目即日起公開招標 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNMTRtSDMwbTBiVTFhMXNwSm4ySUtPV1U3RkZ5ZHVnZGtPbHJTVmJSanZZNWl1T2o0R1p4NGotcjZBY3lhSU40d3FHc2hGeW03TkVmdTJQUEEzMElyenMxdFFjOVY0UlAteW1jaGswcEtRdDBHSUc3RXVjLXJNQnJDVFIwdkMtWWJya3hPZnZOVjNLSV9sa1NjWTE1SkYzeDZzdnBpLWEyMU9aYnR4a280MnFQTmVOd3AwU08xVXpLeWtIOXZWT0wxcnpqSl9NQXBobV9aM0JXMkctaHdVVS1uaDFnMDNxdGRTdld0M0RXcmlXVUZfRG8yNGhXT1F5SlF3aTFUaklId0lzOG16WlNkd3kyNjVQZU1telJxTmc0Uk0tUDFGVWZHRzBfUURQX1V3YkczdHB3Q290RDE1SUoydHVZUU1BanJFaS1zZzRRS3pIeWFFQnNQeDNvdE1IMXI1NWlFMElHd3hTLVlsQ1lKX0RWdHJpb25QazNlRTRDenBqdEU0Mk1iSjlxbnNWX2JkOFlEQjdHX1JNOFZPRDJxaE05UWN6YmJuMDVjcWphZE1kMVoyVHluWmR1QWZqN3BxaU9KM1dEVWt2UHhKUkhpN0Zucw?oc=5",
+            "published_at": "2026-12-18T06:31:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "洪水橋綠色智運系統西線展開招標　撥一住宅地補貼　料2031年通車",
+            "url": "https://www.hk01.com/社會新聞/60423351/洪水橋綠色智運系統西線展開招標-撥一住宅地補貼-料2031年通車",
+            "published_at": "2026-12-18T06:19:55+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "政府新聞公報",
-          "星島頭條"
+          "星島頭條",
+          "on.cc 東網",
+          "TVB 無綫新聞",
+          "HK01 香港01"
         ]
       }
     },
@@ -2433,6 +2599,43 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15192,
+          22.46177
+        ]
+      },
+      "properties": {
+        "id": "f2e4e7c245e12df5",
+        "title": "大埔公路保時捷越雙白線撼工程車男乘客燒死 20歲司機涉危駕被捕 - on.cc東網",
+        "summary": "大埔公路保時捷越雙白線撼工程車男乘客燒死 20歲司機涉危駕被捕 &nbsp;&nbsp; on.cc東網",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "大埔公路",
+        "has_location": true,
+        "hk80_northing": 835810,
+        "hk80_easting": 833700,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTNBa2V5cnpOYXNVc3Z3THoyejR1LW5lckVPOXB6RDJKNHBGZDJIMndYSkhtVnZsVzF6WFQwT0pMMnhPNGpsdUVJcnBBa2owZTBiaVo0cGVocE1fbGlFRUN2RVJYaGdMaVVZTmxOOWpmSnliUVFWeTNBVDhjQlVRMEt1NWRSZndwbTFN?oc=5",
+        "published_at": "2026-12-15T16:23:35+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "大埔公路保時捷越雙白線撼工程車男乘客燒死 20歲司機涉危駕被捕 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTNBa2V5cnpOYXNVc3Z3THoyejR1LW5lckVPOXB6RDJKNHBGZDJIMndYSkhtVnZsVzF6WFQwT0pMMnhPNGpsdUVJcnBBa2owZTBiaVo0cGVocE1fbGlFRUN2RVJYaGdMaVVZTmxOOWpmSnliUVFWeTNBVDhjQlVRMEt1NWRSZndwbTFN?oc=5",
+            "published_at": "2026-12-15T16:23:35+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "21f41c080af4f587",
@@ -3674,6 +3877,43 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.03204,
+          22.44517
+        ]
+      },
+      "properties": {
+        "id": "540c7982ae8d7742",
+        "title": "元朗錦綉花園失水｜業主聯會指曾多次自費維修食水管成效不大 望水務署進場處理 - 星島頭條",
+        "summary": "元朗錦綉花園失水｜業主聯會指曾多次自費維修食水管成效不大 望水務署進場處理 &nbsp;&nbsp; 星島頭條",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "元朗",
+        "has_location": true,
+        "hk80_northing": 833978,
+        "hk80_easting": 821359,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNZGVSOGZqamxFODE0bDc0YVMtT01YVzQ4enJCbXc4eFNsQlRlQWRQdG5nLUlzTWhQNVB3Rkg2UWp0cUxiS290b0pCNmoxYmdELTBqLVNncHVSTzRfMXlDWHBwMWc3bTVZNTlxSGQyNFJtNTFsTmx5cnk0VzlkOG1Zc1kwRzVOVDlUcGdxeXRwS3NTaW5kTGRkQ0dpOUloT1YtNDhUQi1HSXBReEZQblNUUWNGUnFkaFNHZVhkRm5XODNqMXJzLWhXNEI4UGdPdmdxWU84eTA2eDBDNk5nc1BkcGx6WmI2TktDdFhnamNpTWFCNlFWWGNpSlduNXhGdlZxUk9XZ0Fhem9UZEhzSUJrUTh5SnBuRHBMd3ZVM24xMEVOUHRvc3o2SlEyT09EdEs5bmt2MzRXYlVEd3ZKdUxPQmFFWjhRbGV0NTJ5Qms0a0t2X1I4VEJpVVgzZjRfWkQtUmZZMmZXU3A2bW9zNjhxWGFNUDJ2S0FiUGJNUHRoQk5HbFRrTFc4SmhXelI0Q1E1QzU2NVV3X3VDUUdsYXF4ak5CbTFtU3pUaFZjdlFONUNHc2IyYTFVZlNmS1ZOWFVCQ3BmemNvT0ZfNWxlamVTZ21LSnc0QVJtNjRJa1FtNFdGa1ZISm9uZWdyX01kZEgtM1JzTlFTdHl5RTQ?oc=5",
+        "published_at": "2026-12-14T05:40:32+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "元朗錦綉花園失水｜業主聯會指曾多次自費維修食水管成效不大 望水務署進場處理 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNZGVSOGZqamxFODE0bDc0YVMtT01YVzQ4enJCbXc4eFNsQlRlQWRQdG5nLUlzTWhQNVB3Rkg2UWp0cUxiS290b0pCNmoxYmdELTBqLVNncHVSTzRfMXlDWHBwMWc3bTVZNTlxSGQyNFJtNTFsTmx5cnk0VzlkOG1Zc1kwRzVOVDlUcGdxeXRwS3NTaW5kTGRkQ0dpOUloT1YtNDhUQi1HSXBReEZQblNUUWNGUnFkaFNHZVhkRm5XODNqMXJzLWhXNEI4UGdPdmdxWU84eTA2eDBDNk5nc1BkcGx6WmI2TktDdFhnamNpTWFCNlFWWGNpSlduNXhGdlZxUk9XZ0Fhem9UZEhzSUJrUTh5SnBuRHBMd3ZVM24xMEVOUHRvc3o2SlEyT09EdEs5bmt2MzRXYlVEd3ZKdUxPQmFFWjhRbGV0NTJ5Qms0a0t2X1I4VEJpVVgzZjRfWkQtUmZZMmZXU3A2bW9zNjhxWGFNUDJ2S0FiUGJNUHRoQk5HbFRrTFc4SmhXelI0Q1E1QzU2NVV3X3VDUUdsYXF4ak5CbTFtU3pUaFZjdlFONUNHc2IyYTFVZlNmS1ZOWFVCQ3BmemNvT0ZfNWxlamVTZ21LSnc0QVJtNjRJa1FtNFdGa1ZISm9uZWdyX01kZEgtM1JzTlFTdHl5RTQ?oc=5",
+            "published_at": "2026-12-14T05:40:32+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "329b02a80b91260a",
@@ -3825,7 +4065,10 @@
         "source": "TVB 無綫新聞",
         "department": "水務署 (WSD)",
         "title": "現場｜錦綉花園業主團體︰一直有出資維修水管 地契列明水務署負責保養維修 - TVB",
-        "id": "488661c49a6c"
+        "id": "488661c49a6c",
+        "sources_list": [
+          "TVB 無綫新聞"
+        ]
       },
       "type": "Feature",
       "geometry": null
