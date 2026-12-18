@@ -1,15 +1,46 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-18T06:45:11.387497+00:00",
-    "total_records": 190,
+    "generated_at": "2026-12-18T08:44:30.169822+00:00",
+    "total_records": 193,
     "mapped_records": 99,
-    "unmapped_records": 91,
-    "new_events": 6,
-    "merged_reports": 35,
+    "unmapped_records": 94,
+    "new_events": 3,
+    "merged_reports": 33,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b9e81be0f80e06a2",
+        "title": "香港引入央企「智軌」行走首個智慧集運系統 地產商奪標 料中港企業聯手成趨勢 - RFI",
+        "summary": "香港引入央企「智軌」行走首個智慧集運系統 地產商奪標 料中港企業聯手成趨勢 &nbsp;&nbsp; RFI",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPRnkxY05kSWpNOHFPaUNJejA2WFdaQXNBeXZWUk9MLThhckVBdThzTjVRZ0FzVVVSNFQ0cFlvR2Q0U25OZmYtRU1OVUJGN2didEhFMDBQN1hXLUx6bnVCYnlmOGUyWGdLWVZOQWZkN0ZWbGNhZVhkcjFCOHlIWGVpN01OdUZpSkFfRXVtVVFJMU94NjYwMVhyRUpfOTVMSl82eVRraHhmMzk2MjVNLTltZXA0ejc5NXdJOUw5REw5MjhlMGNaY2thTFVOTzVYNHpSWGJuUENlRXZxWkpGMTFQRGlDOVVXa3hpMjBxa2hrU0Y0RzI4bFRZWG92RGtDa0oyLWk3QnMwLXdxcUtCUWZnd21pTkNNWXVRRUVmS096Wm4zUGtuSVc3SWNyWklLQm5fTHJzSE9RRk5xZ3ZmcnM3YUowMDRIWW54eGZYXzlwaXlQSTF6UnEtNlZnRHRmd2FuYzc2aXJIYW10LUNhdDVnWUJqWnFqQ2V1U29NTDlDSTE0NlNIejBDRC1EMXl3X1ZyRXJGT003dXY5MDBKN2lxS1lXMS1TTG5FTHg5N2VZcHNNMVpsUFFWMzZ0anQ3X2F5bEVjMEg4T3JnMFBDX2hnZ2diZmVJWjVNeXY0S2FuRnFXQkM1blU4UWpfRGNKZjlOell4Ymg4aS04N3BZ?oc=5",
+        "published_at": "2026-12-18T08:21:33+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "香港引入央企「智軌」行走首個智慧集運系統 地產商奪標 料中港企業聯手成趨勢 - RFI",
+            "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPRnkxY05kSWpNOHFPaUNJejA2WFdaQXNBeXZWUk9MLThhckVBdThzTjVRZ0FzVVVSNFQ0cFlvR2Q0U25OZmYtRU1OVUJGN2didEhFMDBQN1hXLUx6bnVCYnlmOGUyWGdLWVZOQWZkN0ZWbGNhZVhkcjFCOHlIWGVpN01OdUZpSkFfRXVtVVFJMU94NjYwMVhyRUpfOTVMSl82eVRraHhmMzk2MjVNLTltZXA0ejc5NXdJOUw5REw5MjhlMGNaY2thTFVOTzVYNHpSWGJuUENlRXZxWkpGMTFQRGlDOVVXa3hpMjBxa2hrU0Y0RzI4bFRZWG92RGtDa0oyLWk3QnMwLXdxcUtCUWZnd21pTkNNWXVRRUVmS096Wm4zUGtuSVc3SWNyWklLQm5fTHJzSE9RRk5xZ3ZmcnM3YUowMDRIWW54eGZYXzlwaXlQSTF6UnEtNlZnRHRmd2FuYzc2aXJIYW10LUNhdDVnWUJqWnFqQ2V1U29NTDlDSTE0NlNIejBDRC1EMXl3X1ZyRXJGT003dXY5MDBKN2lxS1lXMS1TTG5FTHg5N2VZcHNNMVpsUFFWMzZ0anQ3X2F5bEVjMEg4T3JnMFBDX2hnZ2diZmVJWjVNeXY0S2FuRnFXQkM1blU4UWpfRGNKZjlOell4Ymg4aS04N3BZ?oc=5",
+            "published_at": "2026-12-18T08:21:33+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -103,7 +134,7 @@
         "has_social": false,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1882027-20261218.htm",
         "published_at": "2026-12-18T05:05:58+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -111,7 +142,18 @@
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1882027-20261218.htm",
             "published_at": "2026-12-18T05:05:58+00:00",
             "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "洪水橋綠色運輸系統招標 近田心路用地獲批作財務資助 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSks4bjdWeTR5TWpVTEZISTRvNThuMFpIMFg0YW1XYUdtTm9kNHQ3ajhPamdiMEQ4cnY1dDg2WEJ2eS0zaEQtRFc4dkhGeWJwSWd5ZVZmdnZYRDlTajVhUkdRYUpZdVRBV0ZLaVZpMkhOamV0NTZvQTAtTk1WMVVKeHZRR3VPc0ZfRURr?oc=5",
+            "published_at": "2026-12-18T05:35:03+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "on.cc 東網"
         ]
       }
     },
@@ -177,7 +219,7 @@
         "has_social": false,
         "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800391.htm",
         "published_at": "2026-12-18T04:32:00+00:00",
-        "report_count": 5,
+        "report_count": 6,
         "reports": [
           {
             "source": "政府新聞公報",
@@ -213,6 +255,13 @@
             "url": "https://www.hk01.com/社會新聞/60423351/洪水橋綠色智運系統西線展開招標-撥一住宅地補貼-料2031年通車",
             "published_at": "2026-12-18T06:19:55+00:00",
             "tier": "media"
+          },
+          {
+            "source": "香港基建工程新聞",
+            "title": "香港政府新聞網- 洪水橋西線綠色運輸系統招標 - 香港政府新聞網",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KZFduOW9JaXVfdnQxZnhLX3JHU3g1OTBMc1dJSmNwOWVpdWF0UXRxQS1fSVhoU3lDU1drTXpWSURYZHlJeVB0RUpjbHpZYklOZFQ3Q21ZX3BEeHRzekpfZUkxeTVuSjJ0OXJ0em1xRnkwZHEyc2hiTQ?oc=5",
+            "published_at": "2026-12-18T07:52:03+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
@@ -220,7 +269,8 @@
           "星島頭條",
           "on.cc 東網",
           "TVB 無綫新聞",
-          "HK01 香港01"
+          "HK01 香港01",
+          "香港基建工程新聞"
         ]
       }
     },
@@ -1574,6 +1624,37 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "9522ca4d93a50daf",
+        "title": "雙方都唔服 【緊貼 @01新聞 】全文：https://www.hk01.com/sns/article/60414507?utm_medium=Social&utm_source=fbpost&utm_campaign=mama #四川 #綠燈 #交通意外 #01中國 #01新聞 #香港01 ---------------------------------------------------- 下載《香港01》App，瀏覽更多中外政經時事、廣集評論、深入偵查！ 立即下載 →https://hk01.app.link/App_FBHK01 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
+        "summary": "雙方都唔服 【緊貼 @01新聞 】全文：https://www.hk01.com/sns/article/60414507?utm_medium=Social&utm_source=fbpost&ut",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiowZBVV95cUxNZnNPSWdYZXU0S0dlQUVUcjJod3RuZnVKSDZ3SU53dWIzNDdIMHZNSUR5cGJNQlI4UTRJMnkzUkJHMG9idjJFUk9VYm5HNklkOFBXSGlraGxYc2Q2Mmxod0daUndZZ0cxQ09UVGpFNEt0NUYyNm9PYjk2enI5bG55NGhXcU1KdTN2SGcxeUViVV9vLTZEWENUZF9qVENtWlZkbFZraXNJc2xVTGJncE8wclFZTW4wNmQ1MlFMYWEyNllzM19zeDZ1QTZvakM4VjMzLXFBWnF5V1RpUkJlOGdfMmhzSm1vVXFzb0hJbEVBeUZ3QkFCRVZXTVFDd1V2M2dNVk03ZmZkd1BiMHk4eVdyQ0pGODJsV3RNbVhoaW5jekxRRDJWcUp1UnFXMzZtTjRneGx5TDZ0RUlDbUtmLUJ5Zmc5U21oRzRtM1l3b1FLanVNMlotWmktUHVwOXVXUEJ6UlFyTDBrVG9MM2p1XzdzWjJjWnVpTTBkNlI1ZlJKUF9PcVZrcDJZaGFHYWdHT1B4c0FKb1Q4MmxSZ2ZoOV9PbElZdEpFUXY2TUdzMmJlVExvMHg2QklPUU9PZjVjdFJhWkZSSFZUSkI5VTdCUVRHdkdoTDdsSlA2Y2J2ZXlmd0d0SVBmb2hPOHMwb0dLWW5JQnJvajBkcEpOcU1yLS05VUp4azczOHZEdlVyOV9veDZBbUs4UEJQZy1XTXNRZFRuZzl4OURVZk5oV3VDOEx1Um1sYk42bTVETWlsQXg4eEk2eE0wYkRJWUNiT0FsYV9QSGRyb2I0Y0gxbXBldnY1azhpd3M2RGdYSnBTTnhra1pyTDdjaWN2VTBGR051QWhWZHZKQjRHYXc1T1dYbzl4ZklzOGIzSU9zb1RiRmc4T2NZTG1FUXNHUEx1bE1YWVZqU3Z0VWtvNTBuZzZWQmZDQnlTMTZIUy1fQWZCVGdmNzU5aTZLQlBWNC1BU3NMcW9sbWFUZV81NUdNOC05b25kT0hfemVFeXhyR0VCMnRJU0t0LTdETFgxY0NDb0xYcmJQNFdzOFBocFZZWkpGU041SjM3TQ?oc=5",
+        "published_at": "2026-12-17T01:31:02+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "雙方都唔服 【緊貼 @01新聞 】全文：https://www.hk01.com/sns/article/60414507?utm_medium=Social&utm_source=fbpost&utm_campaign=mama #四川 #綠燈 #交通意外 #01中國 #01新聞 #香港01 ---------------------------------------------------- 下載《香港01》App，瀏覽更多中外政經時事、廣集評論、深入偵查！ 立即下載 →https://hk01.app.link/App_FBHK01 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiowZBVV95cUxNZnNPSWdYZXU0S0dlQUVUcjJod3RuZnVKSDZ3SU53dWIzNDdIMHZNSUR5cGJNQlI4UTRJMnkzUkJHMG9idjJFUk9VYm5HNklkOFBXSGlraGxYc2Q2Mmxod0daUndZZ0cxQ09UVGpFNEt0NUYyNm9PYjk2enI5bG55NGhXcU1KdTN2SGcxeUViVV9vLTZEWENUZF9qVENtWlZkbFZraXNJc2xVTGJncE8wclFZTW4wNmQ1MlFMYWEyNllzM19zeDZ1QTZvakM4VjMzLXFBWnF5V1RpUkJlOGdfMmhzSm1vVXFzb0hJbEVBeUZ3QkFCRVZXTVFDd1V2M2dNVk03ZmZkd1BiMHk4eVdyQ0pGODJsV3RNbVhoaW5jekxRRDJWcUp1UnFXMzZtTjRneGx5TDZ0RUlDbUtmLUJ5Zmc5U21oRzRtM1l3b1FLanVNMlotWmktUHVwOXVXUEJ6UlFyTDBrVG9MM2p1XzdzWjJjWnVpTTBkNlI1ZlJKUF9PcVZrcDJZaGFHYWdHT1B4c0FKb1Q4MmxSZ2ZoOV9PbElZdEpFUXY2TUdzMmJlVExvMHg2QklPUU9PZjVjdFJhWkZSSFZUSkI5VTdCUVRHdkdoTDdsSlA2Y2J2ZXlmd0d0SVBmb2hPOHMwb0dLWW5JQnJvajBkcEpOcU1yLS05VUp4azczOHZEdlVyOV9veDZBbUs4UEJQZy1XTXNRZFRuZzl4OURVZk5oV3VDOEx1Um1sYk42bTVETWlsQXg4eEk2eE0wYkRJWUNiT0FsYV9QSGRyb2I0Y0gxbXBldnY1azhpd3M2RGdYSnBTTnhra1pyTDdjaWN2VTBGR051QWhWZHZKQjRHYXc1T1dYbzl4ZklzOGIzSU9zb1RiRmc4T2NZTG1FUXNHUEx1bE1YWVZqU3Z0VWtvNTBuZzZWQmZDQnlTMTZIUy1fQWZCVGdmNzU5aTZLQlBWNC1BU3NMcW9sbWFUZV81NUdNOC05b25kT0hfemVFeXhyR0VCMnRJU0t0LTdETFgxY0NDb0xYcmJQNFdzOFBocFZZWkpGU041SjM3TQ?oc=5",
+            "published_at": "2026-12-17T01:31:02+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1853,6 +1934,37 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
+        "id": "4626d7eef15375e6",
+        "title": "點解可以唔記得咗薯圈㗎？😝 BB 22/12 前嚟香港站，可以同「基建遊一萱」海報打卡啊！ 記住重溫埋《基建遊一萱》全集數🈶：https://bit.ly/3T3BulT （薯圈我喺EP2~） #基建遊一萱 #基建世一 - Instagram",
+        "summary": "點解可以唔記得咗薯圈㗎？😝 BB 22/12 前嚟香港站，可以同「基建遊一萱」海報打卡啊！ 記住重溫埋《基建遊一萱》全集數🈶：https://bit.ly/3T3BulT （薯圈我喺EP2~） #基建",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2MmRleVFaZGx2bXVKVmJvem1zckpZTlcxSEFHYVRuLXpJam1TQno1a0pLZndKUGZSRzN0U1N1dEpwckdzUGt0X2M3UHN4c0UzbzRDNWpB?oc=5",
+        "published_at": "2026-12-16T09:57:42+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "點解可以唔記得咗薯圈㗎？😝 BB 22/12 前嚟香港站，可以同「基建遊一萱」海報打卡啊！ 記住重溫埋《基建遊一萱》全集數🈶：https://bit.ly/3T3BulT （薯圈我喺EP2~） #基建遊一萱 #基建世一 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2MmRleVFaZGx2bXVKVmJvem1zckpZTlcxSEFHYVRuLXpJam1TQno1a0pLZndKUGZSRzN0U1N1dEpwckdzUGt0X2M3UHN4c0UzbzRDNWpB?oc=5",
+            "published_at": "2026-12-16T09:57:42+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
         "id": "dfabe85b65366473",
         "title": "鄧家彪（Bill Tang）. . 鄧家彪正在回應香港首個智慧綠色集體運輸系統 項目批出 - Facebook",
         "summary": "鄧家彪（Bill Tang）. . 鄧家彪正在回應香港首個智慧綠色集體運輸系統 項目批出 &nbsp;&nbsp; Facebook",
@@ -2091,7 +2203,10 @@
         "source": "香港基建工程新聞",
         "department": "發展局 / 路政署 / 運流局",
         "title": "立法會小組委員會審議北部都會區社區配套規劃- 香港 - 香港文匯報",
-        "id": "1e39f58f63af"
+        "id": "1e39f58f63af",
+        "sources_list": [
+          "香港基建工程新聞"
+        ]
       },
       "type": "Feature",
       "geometry": null
