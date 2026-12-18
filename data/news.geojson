@@ -1,15 +1,52 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-18T12:41:16.817040+00:00",
-    "total_records": 203,
-    "mapped_records": 103,
+    "generated_at": "2026-12-18T14:40:21.185238+00:00",
+    "total_records": 205,
+    "mapped_records": 105,
     "unmapped_records": 100,
-    "new_events": 8,
-    "merged_reports": 34,
+    "new_events": 2,
+    "merged_reports": 30,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16241,
+          22.33274
+        ]
+      },
+      "properties": {
+        "id": "641cc376358187f2",
+        "title": "今日新聞8分鐘｜內地翁大鬧UO｜女子高鐵遭夾衣拖行",
+        "summary": "筲箕灣爆水管｜水務署： 水管使用25年現鏽蝕　沖廁水供應已恢復 筲箕灣愛賢街及愛禮街交界、近愛東邨對開行人路今日（17日）中午有鹹水管爆裂。水 在Google 追蹤《香港01》 港聞 社會新聞 今日新",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "深水埗元州街新高登電腦廣場",
+        "has_location": true,
+        "hk80_northing": 821521,
+        "hk80_easting": 834778,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/社會新聞/60423533/今日新聞8分鐘-內地翁大鬧uo-女子高鐵遭夾衣拖行",
+        "published_at": "2026-12-18T13:00:22+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "今日新聞8分鐘｜內地翁大鬧UO｜女子高鐵遭夾衣拖行",
+            "url": "https://www.hk01.com/社會新聞/60423533/今日新聞8分鐘-內地翁大鬧uo-女子高鐵遭夾衣拖行",
+            "published_at": "2026-12-18T13:00:22+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -4470,6 +4507,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "8fd095087ac36662",
+        "title": "【洪水橋智慧綠色集體運輸系統分三期推展 西線首階段造價逾14億】 政府向交通事務委員會提交文件，洪水橋西綫首階段道程工程，（第一階段）擬議道路工程預計造價約14億380萬元，擬於2027年年初動工、2030 年完成，目標2031年啟用。為配合洪水橋／厦村新發展 - Instagram",
+        "summary": "【洪水橋智慧綠色集體運輸系統分三期推展 西線首階段造價逾14億】 政府向交通事務委員會提交文件，洪水橋西綫首階段道程工程，（第一階段）擬議道路工程預計造價約14億380萬元，擬於2027年年初動工、2",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "洪水橋西綫首階段道",
+        "has_location": true,
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oN1o2eTNDWlZVUVBMSFlWX0RaaTg1TlI2cEI1LXpxV1lRODNhUUdVVW4zTThmTGVNbHVsdzlNaDlET3FXemswMkZRRC1RNm94bGc?oc=5",
+        "published_at": "2026-12-14T00:00:04+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【洪水橋智慧綠色集體運輸系統分三期推展 西線首階段造價逾14億】 政府向交通事務委員會提交文件，洪水橋西綫首階段道程工程，（第一階段）擬議道路工程預計造價約14億380萬元，擬於2027年年初動工、2030 年完成，目標2031年啟用。為配合洪水橋／厦村新發展 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oN1o2eTNDWlZVUVBMSFlWX0RaaTg1TlI2cEI1LXpxV1lRODNhUUdVVW4zTThmTGVNbHVsdzlNaDlET3FXemswMkZRRC1RNm94bGc?oc=5",
+            "published_at": "2026-12-14T00:00:04+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.19539,
           22.43082
         ]
@@ -4663,7 +4737,7 @@
         "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4ekpGQzdmcXc4Z0Y5UmQ0UkNVUzFvQVQ1bUhHNXFIWWhYMnkzT0J0d0xlYVpYUDNPN1lZSmJsbzZCTi1SUkNKbHhaQk5Gbk10NVdNM3BDVXFLQkt0V0xEdzN0VVJFTnZ4TU1UT1RMMA?oc=5",
         "published_at": "2026-12-13T09:27:00+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "Google News HK",
@@ -4678,11 +4752,19 @@
             "url": "https://news.google.com/rss/articles/CBMi6wdBVV95cUxOaG0zRFBPUUZoQjJJVUowWDNFWG1CWmtrTDl4eFJnVkRaODB1cTFwYmF1dlFjXzU3N3RBcWNFaWlzOFNzQ1JjR0xuVFg3TUFvc01pdkxzNS1HUTFSbjdWTVlYcUlXYWpyS1Z2UnRZbV9sNGpVNy1vYzNaWkx2U0pEQXZGLXcyRDdJcm8zZWVZYmdFNTRQbEJQeFFTZGc3azUtN2xhZHgtYlduMnEwNGt6NURsUjNpRHA3dGFtRzVqZVAtRDlmSTZSTi1Jam1oTWZ1SWNmYVMyUzhVdkdBR2NrU25XQm5oS3V5V25SVko3dXFGUDEyWkhRNDFtNkxNdThkd3dkN3VudG00ZndpRzdsM3gwTUEtMm44M3BfWGRuMk5xYlZ2OGtWc2VWa3BVMTNnRVcySDBlOE44dHJZUUF0eUh4SWVBNUNRRmpfR0VGUHJYbjVuekpnN1M2a1ZjY3FNbGhrZFFzNXRpZDdVNk9BQ2M1c0llNHpFX0VtTmVUYkNxZndweXJxZURHenJvbXhVT2V1bzZhZFhlRlZrdUR1THZqSFNnX0hELXI0dUxBaFoxd1lhSmlzX0gySnp6QkVaS2I0Q1E0a2RYWFB1WmtxclZDVG9zQVBrRTZxelY3aGl1WFBiU05teFA1dnl3Vks0Z3RJdVFwMGdRS1B3U2l3MHJaQldDRHl0Mi12LVZ5bENNMF9vTU1JSk4tQ3NUajlodGo2Q1l4bUR2MHVkUnNUSGFIWDlHcU9MaEE4a2hKN01VdWFkSXR2SHhtNDhlSEUxSktyU1owQXdBZ2tPbm1pOEx6VV9Xc1dla28zako0Z0tPdU9Yb25BeXZzcjVKTTNUQU9OankxbWZIazFlbGcxZ3pPMXVZc0VIU0FtS2t0dDNMbzBCNHlnZlJwZXVUbzlWZGxWUC1TVDRZR0txRnBjd2w4UEZfSThGNmVRVXZYS1czRF9SMVZNeTRFZW5PcUhvNXVxWjdvdmdseC1mQjdsMFhjMEdxeU5oTnlsYXhHeHo4aDhmVEJtaVZjYjdJdWF6cERCd3ZOUldtbnpoWWRrMmxfb0ZfbnptRkNhUjFUZkdINFlzcFdPcXBZdmNHRFh6SEszTlJNU3FCcWZqYTJYZC1TalNCdzd5Qk9yUmVUR1BsZVZmbnc3Vkp2QUMwdU9Xc2hNVm5JU1I3YkZLRG5OaTdVaDFLaUZDYnVQbFVmZkNaYmNqdDExd1ZFYlRUWFU3TFZRX0wwWmVwUFNNc205dEFzVTNhQWFXUWVDSjhzbnlSeGxRUkR0bXZPWGFKNW5MN2QxWTBhYWhLeGVjVlAwZVJOQjRZdzZvMEZZ?oc=5",
             "published_at": "2026-12-13T04:49:17+00:00",
             "tier": "social"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【奪命意外】死者兒子：「在裡面吸煙都可以，不是很嚴格的地盤。」 #icablenews #news #hongkong #local #daily #工業意外 #長沙灣 #地盤 #墮坑 #工人 FB/IG @icable.news 一手掌握有線新聞，走在事實最前線！ - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4ZHJzbkNrM0dvTDFXNkszRlpxWkZiMDRVX2dBbW5NcFFuOWN0M1BlaVhLcVlBYzJmTFlsR255SS1MZXV4YkJzSUxIVGNCRUVWNWc?oc=5",
+            "published_at": "2026-12-13T08:24:47+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "Google News HK",
-          "Facebook 公開貼文"
+          "Facebook 公開貼文",
+          "Instagram 公開貼文"
         ]
       }
     },
