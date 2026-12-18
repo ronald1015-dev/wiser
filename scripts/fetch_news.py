@@ -218,7 +218,7 @@ def lookup_nearest_lamppost(lat: float, lon: float) -> Optional[str]:
             if d < best_d:
                 best_d = d
                 props = f.get("properties") or {}
-                best_no = props.get("LAMP_NO") or props.get("Lamp_No")
+                best_no = props.get("Lamp_Post_Number") or props.get("LAMP_NO") or props.get("Lamp_No")
         if best_no:
             return f"{best_no} ({int(round(best_d))}m)"
     except Exception:

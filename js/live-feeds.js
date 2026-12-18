@@ -1,38 +1,83 @@
 /**
- * Live Feeds Manager:
- * - Loads news.geojson (with automatic fallback to window.WISER_NEWS_DATA for local file:// viewing!)
- * - Loads layers_meta.json (with fallback to window.WISER_LAYERS_META)
- * - Loads real-time HKO Weather Warnings & District Rainfall directly from data.weather.gov.hk
- * - Optional 5-Minute Emergency Fast Mode (reloads HKO + news.geojson + optional Cloudflare Worker live RSS)
+ * Live Feeds Manager (Bloomberg-Grade Real-Time Worker + Static GitHub Fallback):
+ * - When workerProxyUrl is set (in config.js or localStorage):
+ *   * Normal load: GET <worker>/api/news (<30ms edge KV read)
+ *   * Clicking "刷新": POST <worker>/api/scrape-now (~2-4s live parallel sweep across all HK media — NO GitHub redirect!)
+ * - Merges with static GitHub Actions data/news.geojson so historical records are never lost!
  */
 window.LiveFeeds = (function () {
   const HKO_WARN_URL = "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc";
   const HKO_RAIN_URL = "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=tc";
 
-  async function fetchNewsGeoJSON() {
+  function getWorkerBaseUrl() {
+    const ls = (localStorage.getItem("wiser_worker_url") || "").trim();
+    const cfg = (window.WISER_CONFIG.workerProxyUrl || "").trim();
+    return (ls || cfg).replace(/\/$/, "");
+  }
+
+  async function fetchStaticNewsGeoJSON() {
     try {
       const resp = await fetch(`data/news.geojson?t=${Date.now()}`, { cache: "no-store" });
-      if (resp.ok) {
-        return await resp.json();
-      }
-    } catch {
-      // Expected when opening index.html directly via file://
-    }
-    if (window.WISER_NEWS_DATA) {
-      return window.WISER_NEWS_DATA;
-    }
+      if (resp.ok) return await resp.json();
+    } catch {}
+    if (window.WISER_NEWS_DATA) return window.WISER_NEWS_DATA;
     return { type: "FeatureCollection", metadata: {}, features: [] };
+  }
+
+  async function fetchNewsGeoJSON() {
+    const workerUrl = getWorkerBaseUrl();
+    const [staticRes, edgeRes] = await Promise.allSettled([
+      fetchStaticNewsGeoJSON(),
+      workerUrl
+        ? fetch(`${workerUrl}/api/news?t=${Date.now()}`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null))
+        : Promise.resolve(null)
+    ]);
+
+    const staticData = staticRes.status === "fulfilled" && staticRes.value ? staticRes.value : { metadata: {}, features: [] };
+    const edgeData = edgeRes.status === "fulfilled" && edgeRes.value ? edgeRes.value : null;
+
+    if (!edgeData) return staticData;
+
+    // Merge Edge KV real-time features + static GitHub features (edge takes priority for newest items)
+    const map = new Map();
+    for (const f of staticData.features || []) map.set(f.properties?.id || f.properties?.title, f);
+    for (const f of edgeData.features || []) map.set(f.properties?.id || f.properties?.title, f);
+
+    return {
+      type: "FeatureCollection",
+      metadata: {
+        ...(staticData.metadata || {}),
+        ...(edgeData.metadata || {}),
+        engine: "cloudflare-edge-3m"
+      },
+      features: Array.from(map.values())
+    };
+  }
+
+  /**
+   * Direct In-App Live Scrape (~2-4s parallel sweep across all HK media — ZERO GitHub redirect!)
+   */
+  async function triggerInstantScrape() {
+    const workerUrl = getWorkerBaseUrl();
+    if (!workerUrl) return null;
+    try {
+      const resp = await fetch(`${workerUrl}/api/scrape-now?t=${Date.now()}`, {
+        method: "POST",
+        cache: "no-store"
+      });
+      if (!resp.ok) return null;
+      return await resp.json();
+    } catch (err) {
+      console.warn("Instant Worker scrape failed:", err);
+      return null;
+    }
   }
 
   async function fetchLayersMeta() {
     try {
-      const resp = await fetch(`data/layers_meta.json?t=${Date.now()}`);
-      if (resp.ok) {
-        return await resp.json();
-      }
-    } catch {
-      // Expected when opening index.html directly via file://
-    }
+      const resp = await fetch(`data/layers_meta.json?t=${Date.now()}`, { cache: "no-store" });
+      if (resp.ok) return await resp.json();
+    } catch {}
     return window.WISER_LAYERS_META || null;
   }
 
@@ -47,12 +92,7 @@ window.LiveFeeds = (function () {
       for (const key of Object.keys(warnRes.value)) {
         const w = warnRes.value[key];
         if (w && w.name) {
-          warnings.push({
-            code: w.code || key,
-            name: w.name,
-            type: w.type || "",
-            issueTime: w.issueTime || ""
-          });
+          warnings.push({ code: w.code || key, name: w.name, type: w.type || "", issueTime: w.issueTime || "" });
         }
       }
     }
@@ -69,44 +109,23 @@ window.LiveFeeds = (function () {
         rainfallFeatures.push({
           type: "Feature",
           geometry: { type: "Point", coordinates: coord },
-          properties: {
-            place: item.place,
-            mm: mm,
-            label: `${item.place}\n${mm}mm`,
-            unit: item.unit || "mm",
-            time: rainfallTime
-          }
+          properties: { place: item.place, mm, label: `${item.place}\n${mm}mm`, unit: item.unit || "mm", time: rainfallTime }
         });
       }
     }
 
     return {
       warnings,
-      rainfallGeoJSON: {
-        type: "FeatureCollection",
-        features: rainfallFeatures
-      },
+      rainfallGeoJSON: { type: "FeatureCollection", features: rainfallFeatures },
       rainfallTime
     };
   }
 
-  async function fetchLiveWorkerNews() {
-    const proxyUrl = (window.WISER_CONFIG.workerProxyUrl || "").trim();
-    if (!proxyUrl) return null;
-    try {
-      const resp = await fetch(`${proxyUrl.replace(/\/$/, "")}/live-news?t=${Date.now()}`);
-      if (!resp.ok) return null;
-      return resp.json();
-    } catch (err) {
-      console.warn("Worker live news fetch failed:", err);
-      return null;
-    }
-  }
-
   return {
+    getWorkerBaseUrl,
     fetchNewsGeoJSON,
+    triggerInstantScrape,
     fetchLayersMeta,
-    fetchHKOData,
-    fetchLiveWorkerNews
+    fetchHKOData
   };
 })();

@@ -1,186 +1,272 @@
 <!DOCTYPE html>
-<html lang="zh-HK">
+<html lang="zh-HK" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Wiser — 香港工程基建與突發新聞地圖</title>
-  <meta name="theme-color" content="#0f172a" />
+  <title>Wiser HK — 香港工程基建與突發空間情報</title>
+  <meta name="theme-color" content="#060a13" />
   <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- Top Navigation Bar -->
-  <header class="topbar">
-    <div class="brand">
-      <div class="brand-logo">W</div>
-      <div>
-        <div class="brand-title">Wiser HK</div>
-        <div class="brand-sub">香港工程基建 · 突發新聞空間情報</div>
+  <!-- 100% Full-Bleed Map Canvas -->
+  <div id="map" class="map-fullbleed"></div>
+
+  <!-- Floating Live Civic Telemetry Bar (Top HUD) -->
+  <header class="hud-topbar">
+    <!-- Brand Capsule -->
+    <div class="hud-capsule brand-capsule">
+      <div class="brand-emblem" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2L21 7V17L12 22L3 17V7L12 2Z" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M7.5 9.5L10.2 15.5L12 11.5L13.8 15.5L16.5 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="brand-copy">
+        <div class="brand-name-row">
+          <span class="brand-title">WISER</span>
+          <span class="brand-region">HK</span>
+          <span class="live-pill"><span class="live-dot" id="liveDot"></span><span id="liveText">LIVE</span></span>
+        </div>
+        <div class="brand-sub">Spatial Civic Intelligence</div>
       </div>
     </div>
 
-    <div id="warningStrip" class="warning-strip" title="香港天文台實時警告"></div>
+    <!-- Center Civic Telemetry & Quick Region Jump -->
+    <div class="hud-capsule telemetry-capsule">
+      <div class="kpi-group">
+        <div class="kpi-item" title="目前所選時段事件總數">
+          <span class="kpi-label">事件</span>
+          <span class="kpi-val mono" id="kpiTotal">0</span>
+        </div>
+        <span class="kpi-sep"></span>
+        <div class="kpi-item" title="天文台實時最高分區雨量">
+          <span class="kpi-label">最高雨量</span>
+          <span class="kpi-val mono" id="kpiRain">-- mm</span>
+        </div>
+      </div>
+      <div id="warningStrip" class="warning-strip" title="香港天文台實時天氣警告"></div>
+      <div class="region-jump" role="group" aria-label="快速飛區">
+        <button class="reg-btn active" data-region="hk">全港</button>
+        <button class="reg-btn" data-region="hki">港島</button>
+        <button class="reg-btn" data-region="kln">九龍</button>
+        <button class="reg-btn" data-region="nt">新界</button>
+      </div>
+    </div>
 
-    <div class="topbar-controls">
-      <button id="btnEmergency" class="pill-btn" title="開啟後每 5 分鐘自動更新最新新聞與天文台實時資料">
-        <span>🚨</span>
-        <span id="emergencyLabel">5 分鐘快刷：關</span>
+    <!-- Right Action Controls -->
+    <div class="hud-capsule actions-capsule">
+      <button id="btnPitch3D" class="hud-btn" title="切換 2D 平面 / 3D 傾斜視角">
+        <span class="ico-slot" data-ico="cube"></span>
+        <span id="pitchLabel">3D</span>
       </button>
-      <button id="btnRefreshNow" class="pill-btn" title="立即重新載入新聞與天氣資料">
-        🔄 立即刷新
+      <button id="btnTheme" class="hud-btn" title="切換曜石暗夜 / 建築日光主題">
+        <span class="ico-slot" id="themeIcoSlot" data-ico="sun"></span>
       </button>
-      <button id="btnLocateMe" class="pill-btn" title="定位到我目前位置並查詢最近燈柱">
-        📍 我的位置
+      <button id="btnEmergency" class="hud-btn" title="開啟後每 5 分鐘自動更新最新新聞與天文台實時資料">
+        <span class="ico-slot" data-ico="radar"></span>
+        <span id="emergencyLabel">5分快刷</span>
+      </button>
+      <button id="btnRefreshNow" class="hud-btn" title="即時並發打撈全港最新新聞（駁好 Cloudflare Worker 約 3 秒完成）">
+        <span class="ico-slot" data-ico="refresh"></span>
+        <span class="hide-sm" id="refreshLabel">即刻打撈</span>
+      </button>
+      <button id="btnLocateMe" class="hud-btn" title="定位到我目前位置並查詢最近燈柱">
+        <span class="ico-slot" data-ico="locate"></span>
       </button>
     </div>
   </header>
 
-  <!-- 3-Column Command Center Workspace: [Left: Gov Layers] | [Center: Map] | [Right: All News] -->
-  <main class="app-body">
-    <!-- LEFT COLUMN: Government Layers & Basemaps -->
-    <aside id="leftSidebar" class="sidebar sidebar-left">
-      <div class="panel-header">
-        <span>🗺️ 政府圖層 On/Off</span>
-        <button class="icon-close-btn" id="btnCloseLeft" title="收起圖層欄">◀</button>
-      </div>
+  <!-- Bloomberg-Style Live P1 Breaking Ticker -->
+  <div id="breakingTicker" class="breaking-ticker" style="display:none;">
+    <span class="breaking-pill mono"><span class="breaking-dot"></span>P1 BREAKING</span>
+    <span id="breakingText" class="breaking-text"></span>
+    <button id="btnBreakingJump" class="breaking-jump-btn">直達現場</button>
+    <button id="btnBreakingClose" class="icon-btn" style="width:22px;height:22px;" title="收起快訊">
+      <span class="ico-slot" data-ico="close"></span>
+    </button>
+  </div>
 
-      <div class="panel-scroll">
-        <!-- Basemap Switcher -->
-        <div class="layer-section">
-          <div class="layer-section-title">
-            <span>🌍 地圖底圖切換</span>
-            <span style="font-weight:400; color:#94a3b8;">LandsD / Google</span>
-          </div>
-          <div class="basemap-grid">
-            <button class="basemap-btn active" data-basemap="landsd_topo">地政地形圖</button>
-            <button class="basemap-btn" data-basemap="landsd_imagery">地政航空相</button>
-            <button class="basemap-btn" data-basemap="google_maps">Google Maps</button>
-          </div>
+  <!-- Floating Re-open Pills (when panels are collapsed) -->
+  <button id="btnToggleLeft" class="hud-reopen reopen-left" title="展開政府圖層面板">
+    <span class="ico-slot" data-ico="layers"></span>
+    <span>圖層</span>
+  </button>
+  <button id="btnToggleRight" class="hud-reopen reopen-right" title="展開新聞情報流">
+    <span class="ico-slot" data-ico="feed"></span>
+    <span>情報 (<span id="fabNewsCount" class="mono">0</span>)</span>
+  </button>
+
+  <!-- Floating Toast & Pick-on-Map Banner -->
+  <div id="mapToast" class="map-toast"></div>
+  <div id="pickBanner" class="pick-banner" style="display:none;">
+    <span id="pickBannerText">請喺地圖上點擊正確位置</span>
+    <button id="btnCancelPick" class="glass-chip-btn" style="margin-left:10px;">取消</button>
+  </div>
+
+  <!-- LEFT FLOATING GLASS DRAWER: Basemaps & CSDI Government Layers -->
+  <aside id="leftSidebar" class="glass-panel panel-left">
+    <div class="panel-header">
+      <div class="panel-title">
+        <span class="ico-slot" data-ico="layers"></span>
+        <span>空間圖層與底圖</span>
+      </div>
+      <button class="icon-btn" id="btnCloseLeft" title="收起圖層欄">
+        <span class="ico-slot" data-ico="chevronLeft"></span>
+      </button>
+    </div>
+
+    <div class="panel-scroll">
+      <!-- Basemap Switcher -->
+      <div class="glass-section">
+        <div class="section-head">
+          <span class="section-title">地圖底圖</span>
+          <span class="section-meta mono">LandsD / Google</span>
         </div>
-
-        <!-- Dynamic Department Layer Groups injected by app.js -->
-        <div id="govLayerGroups"></div>
-
-        <!-- Custom Local GeoJSON / KML Import -->
-        <div class="layer-section">
-          <div class="layer-section-title">
-            <span>📂 匯入自訂工程圖層 (本地)</span>
-            <span style="font-weight:400; color:#94a3b8;">不上傳伺服器</span>
-          </div>
-          <label class="upload-box" for="customLayerFile">
-            點擊選擇 <strong>.geojson / .json / .kml</strong> 檔案<br />
-            <span style="font-size:10.5px;">適合疊加內部 1:1000 水管圖或地盤邊界</span>
-          </label>
-          <input id="customLayerFile" type="file" accept=".geojson,.json,.kml" style="display:none;" />
-          <div id="customLayerList" style="margin-top:8px; font-size:11px; color:#cbd5e1;"></div>
-        </div>
-      </div>
-    </aside>
-
-    <!-- CENTER: Map Canvas -->
-    <section class="map-wrap">
-      <button id="btnToggleLeft" class="map-fab fab-left" title="開關左側政府圖層欄">🗺️ 圖層</button>
-      <button id="btnToggleRight" class="map-fab fab-right" title="開關右側全部新聞欄">📰 新聞 (<span id="fabNewsCount">0</span>)</button>
-      <div id="mapToast" class="map-toast"></div>
-      <div id="pickBanner" class="pick-banner" style="display:none;">
-        <span id="pickBannerText">🎯 請喺地圖上點擊正確位置</span>
-        <button id="btnCancelPick" class="icon-close-btn" style="margin-left:8px;">取消</button>
-      </div>
-      <div id="map"></div>
-      <div id="coordBar" class="coord-bar">移動滑鼠或點擊地圖查看 WGS84 / HK80 坐標與最近燈柱</div>
-      <div id="landsdCredit" class="landsd-credit">© 香港特別行政區政府地政總署 Map from Lands Department · 數據來源：CSDI / 天文台</div>
-    </section>
-
-    <!-- RIGHT COLUMN: All News Feed (Mapped + Unmapped) -->
-    <aside id="rightSidebar" class="sidebar sidebar-right">
-      <div class="panel-header">
-        <span>📰 全部新聞 (<span id="newsCount">0</span>)</span>
-        <div style="display:flex;gap:4px;align-items:center;">
-          <button class="icon-close-btn" id="btnOpenManual" title="貼上私人群組 / WhatsApp 報料自動定位上圖">➕ 報料</button>
-          <button class="icon-close-btn" id="btnExportLearn" title="匯出你教過嘅地點修正字典 (location_corrections.json) 俾後端永久學習">💾 學習字典</button>
-          <button class="icon-close-btn" id="btnCloseRight" title="收起新聞欄">▶</button>
+        <div class="basemap-grid">
+          <button class="basemap-btn active" data-basemap="landsd_topo">地政地形圖</button>
+          <button class="basemap-btn" data-basemap="landsd_imagery">地政航空相</button>
+          <button class="basemap-btn" data-basemap="google_maps">Google Maps</button>
         </div>
       </div>
 
-      <!-- Mapped / Unmapped Filter Bar -->
-      <div class="loc-mode-bar">
-        <button class="loc-mode-btn active" data-locmode="all">全部 (<span id="cntAll">0</span>)</button>
-        <button class="loc-mode-btn" data-locmode="mapped">📍 已上圖 (<span id="cntMapped">0</span>)</button>
-        <button class="loc-mode-btn" data-locmode="unmapped">📋 未能定位 (<span id="cntUnmapped">0</span>)</button>
-      </div>
+      <!-- Dynamic Department Layer Groups injected by app.js -->
+      <div id="govLayerGroups"></div>
 
-      <!-- Source Trust Tier Bar (Media vs Social) -->
-      <div class="tier-mode-bar">
+      <!-- Custom Local GeoJSON / KML Import -->
+      <div class="glass-section">
+        <div class="section-head">
+          <span class="section-title">匯入自訂工程圖層</span>
+          <span class="section-meta">純本地載入</span>
+        </div>
+        <label class="upload-box" for="customLayerFile">
+          <span class="ico-slot" data-ico="upload"></span>
+          <span>選擇 <strong>.geojson / .json / .kml</strong></span>
+          <span class="upload-sub">疊加內部 1:1000 水管圖或地盤邊界</span>
+        </label>
+        <input id="customLayerFile" type="file" accept=".geojson,.json,.kml" style="display:none;" />
+        <div id="customLayerList" class="custom-layer-list"></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- RIGHT FLOATING GLASS DRAWER: All News Intelligence Feed -->
+  <aside id="rightSidebar" class="glass-panel panel-right">
+    <div class="panel-header">
+      <div class="panel-title">
+        <span class="ico-slot" data-ico="feed"></span>
+        <span>新聞情報流</span>
+        <span class="count-pill mono" id="newsCount">0</span>
+      </div>
+      <div class="panel-actions">
+        <button class="glass-chip-btn" id="btnOpenManual" title="貼上私人群組 / WhatsApp 報料自動定位上圖">
+          <span class="ico-slot" data-ico="plus"></span><span>報料</span>
+        </button>
+        <button class="glass-chip-btn" id="btnExportLearn" title="匯出學習字典 (location_corrections.json)">
+          <span class="ico-slot" data-ico="download"></span><span>學習</span>
+        </button>
+        <button class="icon-btn" id="btnCloseRight" title="收起新聞欄">
+          <span class="ico-slot" data-ico="chevronRight"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mapped / Unmapped & Source Trust Filter Strips -->
+    <div class="panel-controls-head">
+      <div class="seg-strip">
+        <button class="loc-mode-btn active" data-locmode="all">全部 <span id="cntAll" class="mono">0</span></button>
+        <button class="loc-mode-btn" data-locmode="mapped">已上圖 <span id="cntMapped" class="mono">0</span></button>
+        <button class="loc-mode-btn" data-locmode="unmapped">未定位 <span id="cntUnmapped" class="mono">0</span></button>
+      </div>
+      <div class="seg-strip tier-strip">
         <button class="tier-mode-btn active" data-tier="all">全部來源</button>
-        <button class="tier-mode-btn" data-tier="media">✅ 傳媒/官方</button>
-        <button class="tier-mode-btn" data-tier="social">💬 社交報料</button>
+        <button class="tier-mode-btn" data-tier="media">傳媒 / 官方</button>
+        <button class="tier-mode-btn" data-tier="social">社交報料</button>
       </div>
+    </div>
 
-      <div class="panel-scroll">
-        <div class="filter-bar">
-          <!-- Tactile Left/Right Sliding Time Range Switcher -->
-          <div id="timeSlider" class="time-slider" role="radiogroup" aria-label="時間範圍篩選">
-            <div id="timeSliderThumb" class="time-slider-thumb"></div>
-            <button class="time-seg-btn" data-hours="2" data-idx="0">2小時</button>
-            <button class="time-seg-btn active" data-hours="24" data-idx="1">24小時</button>
-            <button class="time-seg-btn" data-hours="168" data-idx="2">7日</button>
-          </div>
-          <div class="filter-row">
-            <input id="searchInput" class="search-input" type="search" placeholder="搜尋地點、街道、燈柱、標題..." />
-          </div>
-          <div id="catChips" class="cat-chips"></div>
+    <div class="panel-scroll">
+      <div class="filter-bar">
+        <!-- Tactile Left/Right Sliding Time Switcher -->
+        <div id="timeSlider" class="time-slider" role="radiogroup" aria-label="時間範圍篩選">
+          <div id="timeSliderThumb" class="time-slider-thumb"></div>
+          <button class="time-seg-btn" data-hours="2" data-idx="0">2小時</button>
+          <button class="time-seg-btn active" data-hours="24" data-idx="1">24小時</button>
+          <button class="time-seg-btn" data-hours="168" data-idx="2">7日</button>
         </div>
 
-        <div class="status-meta">
-          <span id="newsLastUpdated">新聞上次更新：載入中...</span>
-          <span id="newsCadenceTag">一般模式：每 2 小時</span>
+        <div class="search-wrap">
+          <span class="search-ico ico-slot" data-ico="search"></span>
+          <input id="searchInput" class="search-input" type="search" placeholder="搜尋地點、街道、燈柱、事件..." />
         </div>
 
-        <div id="newsList" class="news-list"></div>
+        <div id="catChips" class="cat-chips"></div>
       </div>
-    </aside>
-  </main>
 
-  <!-- Mobile Bottom Navigation Bar (only visible on small screens) -->
+      <div class="status-meta mono">
+        <span id="newsLastUpdated">更新：載入中...</span>
+        <span id="newsCadenceTag">每 2 小時自動</span>
+      </div>
+
+      <div id="newsList" class="news-list"></div>
+    </div>
+  </aside>
+
+  <!-- Bottom Floating Telemetry Coordinates & Attribution -->
+  <div class="hud-bottom-left">
+    <div id="coordBar" class="coord-bar mono">移動滑鼠或點擊地圖查看 WGS84 / HK80 坐標與最近燈柱</div>
+    <div id="landsdCredit" class="landsd-credit">© 香港特別行政區政府地政總署 Map from Lands Department · CSDI / HKO</div>
+  </div>
+
+  <!-- Mobile Bottom Navigation Bar -->
   <nav class="mobile-nav">
-    <button id="mobBtnMap" class="mob-nav-btn active">🗺️ 地圖</button>
-    <button id="mobBtnNews" class="mob-nav-btn">📰 全部新聞 (<span id="mobNewsCount">0</span>)</button>
-    <button id="mobBtnLayers" class="mob-nav-btn">🎛️ 政府圖層</button>
+    <button id="mobBtnMap" class="mob-nav-btn active">
+      <span class="ico-slot" data-ico="pin"></span><span>地圖</span>
+    </button>
+    <button id="mobBtnNews" class="mob-nav-btn">
+      <span class="ico-slot" data-ico="feed"></span><span>情報 (<span id="mobNewsCount" class="mono">0</span>)</span>
+    </button>
+    <button id="mobBtnLayers" class="mob-nav-btn">
+      <span class="ico-slot" data-ico="layers"></span><span>圖層</span>
+    </button>
   </nav>
 
   <!-- Manual Private Group Report Modal -->
   <div id="manualModal" class="modal-backdrop" style="display:none;">
     <div class="modal-card">
       <div class="modal-header">
-        <span>📝 手動貼上私人群組報料（自動定位上圖）</span>
-        <button class="icon-close-btn" id="btnCloseManual">✕</button>
+        <span>手動貼上私人群組報料（自動定位上圖）</span>
+        <button class="icon-btn" id="btnCloseManual"><span class="ico-slot" data-ico="close"></span></button>
       </div>
       <div class="modal-body">
-        <p style="font-size:11.5px;color:#94a3b8;line-height:1.45;">
-          私人群組（如 Facebook 需批核群組、WhatsApp 群）受權限保護不宜自動爬蟲。你可直接貼上群組文字，系統會即時用 <strong>地政總署 ALS API</strong> 定位並查 <strong>HK80 坐標及最近燈柱</strong>！
+        <p class="modal-hint">
+          私人群組（如 Facebook 需批核群組、WhatsApp 群）受權限保護。貼上文字後，系統會即時用 <strong>地政總署 ALS API</strong> 定位並查 <strong>HK80 坐標及最近燈柱</strong>。
         </p>
         <label class="modal-label">事件分類</label>
-        <select id="manCategory" class="select-input" style="width:100%;">
-          <option value="water">💧 爆水管 / 供水</option>
-          <option value="flooding">🌊 水浸 / 渠務</option>
-          <option value="slope">⛰️ 山泥傾瀉 / 斜坡</option>
-          <option value="tree">🌳 塌樹 / 障礙物</option>
-          <option value="traffic">🚧 封路 / 交通意外</option>
-          <option value="fire">🔥 火警 / 緊急救援</option>
-          <option value="power">⚡ 停電 / 電力設施</option>
-          <option value="industrial">🦺 工程意外 / 工傷</option>
-          <option value="construction">🏗️ 大型基建 / 工程</option>
+        <select id="manCategory" class="select-input">
+          <option value="water">爆水管 / 供水</option>
+          <option value="flooding">水浸 / 渠務</option>
+          <option value="slope">山泥傾瀉 / 斜坡</option>
+          <option value="tree">塌樹 / 障礙物</option>
+          <option value="traffic">封路 / 交通意外</option>
+          <option value="fire">火警 / 緊急救援</option>
+          <option value="power">停電 / 電力設施</option>
+          <option value="industrial">工程意外 / 工傷</option>
+          <option value="construction">大型基建 / 工程</option>
         </select>
-        <label class="modal-label">香港地點 / 街道 / 屋邨（留空會嘗試自動由內文抽取）</label>
-        <input id="manLocation" class="search-input" style="width:100%;" placeholder="例如：將軍澳寶琳北路景林邨 / 旺角彌敦道" />
+        <label class="modal-label">香港地點 / 街道 / 屋邨（留空會自動由內文抽取）</label>
+        <input id="manLocation" class="modal-input" placeholder="例如：將軍澳寶琳北路景林邨 / 旺角彌敦道" />
         <label class="modal-label">群組來源名稱</label>
-        <input id="manSource" class="search-input" style="width:100%;" value="私人群組報料" />
+        <input id="manSource" class="modal-input" value="私人群組報料" />
         <label class="modal-label">貼文內容 / 摘要</label>
-        <textarea id="manText" class="search-input" style="width:100%;height:78px;resize:vertical;" placeholder="貼上 Facebook 私人群組或 WhatsApp 報料文字..."></textarea>
-        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:6px;">
-          <button id="btnClearManual" class="pill-btn" type="button">清除全部手動報料</button>
-          <button id="btnSubmitManual" class="pill-btn" style="background:#0ea5e9;border-color:#0ea5e9;color:#fff;" type="button">📍 自動定位並上圖</button>
+        <textarea id="manText" class="modal-input" style="height:78px;resize:vertical;" placeholder="貼上群組報料文字..."></textarea>
+        <div class="modal-footer">
+          <button id="btnClearManual" class="glass-chip-btn" type="button">清除全部手動報料</button>
+          <button id="btnSubmitManual" class="primary-btn" type="button">自動定位並上圖</button>
         </div>
       </div>
     </div>
@@ -190,31 +276,30 @@
   <div id="fixLocModal" class="modal-backdrop" style="display:none;">
     <div class="modal-card">
       <div class="modal-header">
-        <span>✏️ 修正新聞位置（系統會自動記低，下次更醒目）</span>
-        <button class="icon-close-btn" id="btnCloseFixLoc">✕</button>
+        <span>修正新聞位置（系統自動學習）</span>
+        <button class="icon-btn" id="btnCloseFixLoc"><span class="ico-slot" data-ico="close"></span></button>
       </div>
       <div class="modal-body">
-        <div id="fixLocEventTitle" style="font-size:12px;font-weight:700;color:#e2e8f0;line-height:1.4;"></div>
+        <div id="fixLocEventTitle" class="fix-event-title"></div>
         <label class="modal-label">記低呢個地名（下次自動套用）：</label>
-        <input id="fixLocName" class="search-input" style="width:100%;" placeholder="例如：銅鑼灣百德新街 / 尖沙咀站" />
+        <input id="fixLocName" class="modal-input" placeholder="例如：銅鑼灣百德新街 / 尖沙咀站" />
 
-        <div style="display:flex;gap:6px;margin-top:4px;">
-          <button id="btnPickOnMap" class="pill-btn" style="flex:1;justify-content:center;background:#0ea5e9;border-color:#0ea5e9;color:#fff;" type="button">
-            🎯 喺地圖直接點選新位置
-          </button>
-        </div>
+        <button id="btnPickOnMap" class="primary-btn" style="width:100%;justify-content:center;" type="button">
+          <span class="ico-slot" data-ico="locate"></span>
+          <span>喺地圖直接點選新位置</span>
+        </button>
 
-        <label class="modal-label" style="margin-top:6px;">或者搜尋地政總署 ALS 候選地址（Top 5）：</label>
+        <label class="modal-label" style="margin-top:4px;">或者搜尋地政總署 ALS 候選地址（Top 5）：</label>
         <div style="display:flex;gap:6px;">
-          <input id="fixAlsQuery" class="search-input" style="flex:1;" placeholder="輸入街道 / 大廈 / 屋邨名搜尋..." />
-          <button id="btnSearchAls" class="pill-btn" type="button">🔍 搜尋</button>
+          <input id="fixAlsQuery" class="modal-input" style="flex:1;" placeholder="輸入街道 / 大廈 / 屋邨名搜尋..." />
+          <button id="btnSearchAls" class="glass-chip-btn" type="button">搜尋</button>
         </div>
         <div id="fixAlsResults" class="als-results"></div>
 
-        <label class="modal-label" style="margin-top:8px;border-top:1px solid #334155;padding-top:8px;">
-          或者 🔗 合併入現有啱位嘅新聞事件：
+        <label class="modal-label" style="margin-top:6px;border-top:1px solid var(--border);padding-top:8px;">
+          或者合併入現有啱位嘅新聞事件：
         </label>
-        <input id="fixMergeSearch" class="search-input" style="width:100%;" placeholder="篩選現有已上圖新聞（例如：啟德、爆水管、大埔道）..." />
+        <input id="fixMergeSearch" class="modal-input" placeholder="篩選現有已上圖新聞（例如：啟德、爆水管）..." />
         <div id="fixMergeResults" class="als-results"></div>
       </div>
     </div>
@@ -226,6 +311,7 @@
   <script src="data/layers-meta.js"></script>
 
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="js/icons.js"></script>
   <script src="js/config.js"></script>
   <script src="js/hk80.js"></script>
   <script src="js/csdi-client.js"></script>

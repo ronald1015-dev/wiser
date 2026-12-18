@@ -9,9 +9,8 @@ window.WISER_CONFIG = {
   minZoom: 9.5,
   maxZoom: 20,
 
-  // Optional: Paste your free Cloudflare Worker URL here to enable 5-min direct live RSS/TD fetch
-  // Leave empty ("") to use GitHub Pages static news.geojson + live HKO weather directly
-  workerProxyUrl: "",
+  // Bloomberg-Grade Cloudflare Workers Real-Time Edge Engine (3-min Cron + 3-sec in-app scrape)
+  workerProxyUrl: "https://wiser-realtime.ronald1015.workers.dev",
 
   // Your GitHub repo ("username/wiser") for quick link to manual GitHub Actions trigger
   githubRepo: "ronald1015-dev/wiser",

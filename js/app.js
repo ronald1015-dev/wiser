@@ -1,28 +1,52 @@
 /**
- * Wiser HK Main Application
- * 3-Column Command Center: [Left: Gov Layers] | [Center: MapLibre GL] | [Right: All News (Mapped + Unmapped)]
+ * Wiser HK — World-Class Spatial Civic Intelligence Engine
+ * Full-Bleed MapLibre GL + Cinematic 3D Intro + Animated SVG Radar Markers & Clusters
+ * + Obsidian Glass / Swiss Daylight Dual Theme + LandsD/Google/CSDI/HKO + Self-Learning Geocoding
  */
 (function () {
   const CFG = window.WISER_CONFIG;
+  const ICO = window.WISER_ICONS;
+
   let map;
   let activeBasemap = "landsd_topo";
+  let is3D = true;
   let allNewsFeatures = [];
+  let currentMappedFeatures = [];
   let newsMeta = {};
   let layersMeta = {};
   let selectedCategory = "all";
-  let selectedLocMode = "all"; // "all" | "mapped" | "unmapped"
-  let selectedTier = "all"; // "all" | "media" | "social"
-  let selectedHours = 24; // Default to 24h (middle segment of 2h / 24h / 7d)
+  let selectedLocMode = "all";
+  let selectedTier = "all";
+  let selectedHours = 24;
   let searchQuery = "";
   let emergencyMode = false;
   let emergencyTimer = null;
+  let edgePollTimer = null;
+  let breakingFeature = null;
+  let dismissedBreakingId = null;
   let viewportDebounce = null;
-  let pickingEvent = null; // When non-null, next map click sets this event's coordinates!
+  let pickingEvent = null;
   let editingEvent = null;
   const activeGovLayers = new Set();
   const customLayers = [];
+  const activeHtmlMarkers = new Map(); // id -> MapLibre Marker
 
-  // Self-learning local corrections store (merges data/location-corrections.js + localStorage)
+  const REGIONS = {
+    hk: { center: [114.1694, 22.312], zoom: 11.4 },
+    hki: { center: [114.180, 22.273], zoom: 13.2 },
+    kln: { center: [114.185, 22.323], zoom: 13.3 },
+    nt: { center: [114.115, 22.425], zoom: 11.6 }
+  };
+
+  const $ = (id) => document.getElementById(id);
+
+  function hydrateIcons() {
+    document.querySelectorAll(".ico-slot[data-ico]").forEach((el) => {
+      const fn = ICO.UI[el.dataset.ico];
+      if (fn) el.innerHTML = fn();
+    });
+  }
+
   function getCorrectionsStore() {
     const base = window.WISER_CORRECTIONS || { places: {}, eventOverrides: {}, merges: {}, hiddenIds: [] };
     let local = { places: {}, eventOverrides: {}, merges: {}, hiddenIds: [] };
@@ -46,8 +70,6 @@
     localStorage.setItem("wiser_corrections_v1", JSON.stringify(local));
   }
 
-  const $ = (id) => document.getElementById(id);
-
   function hasValidCoords(f) {
     return (
       f &&
@@ -59,7 +81,7 @@
     );
   }
 
-  function showToast(msg, duration = 3200) {
+  function showToast(msg, duration = 3400) {
     const el = $("mapToast");
     el.textContent = msg;
     el.style.display = "block";
@@ -76,7 +98,6 @@
       if (isNaN(d.getTime())) return isoStr;
       return d.toLocaleString("zh-HK", {
         timeZone: "Asia/Hong_Kong",
-        year: "numeric",
         month: "2-digit",
         day: "2-digit",
         hour: "2-digit",
@@ -88,6 +109,15 @@
     }
   }
 
+  /* ==================== THEME SWITCHING (OBSIDIAN <-> SWISS DAYLIGHT) ==================== */
+  function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+    localStorage.setItem("wiser_theme", theme);
+    const slot = $("themeIcoSlot");
+    if (slot) slot.innerHTML = theme === "dark" ? ICO.UI.sun() : ICO.UI.moon();
+  }
+
+  /* ==================== MAP INITIALIZATION + CINEMATIC 3D INTRO ==================== */
   function buildInitialMapStyle(bmKey) {
     const bm = CFG.basemaps[bmKey];
     return {
@@ -117,15 +147,17 @@
     map = new maplibregl.Map({
       container: "map",
       style: buildInitialMapStyle(activeBasemap),
-      center: CFG.defaultCenter,
-      zoom: CFG.defaultZoom,
+      center: [114.1694, 22.34],
+      zoom: 10.1,
+      pitch: 0,
+      bearing: -5,
       minZoom: CFG.minZoom,
       maxZoom: CFG.maxZoom,
       attributionControl: false
     });
 
     map.addControl(new maplibregl.NavigationControl({ showCompass: true }), "top-right");
-    map.addControl(new maplibregl.ScaleControl({ maxWidth: 120, unit: "metric" }), "bottom-right");
+    map.addControl(new maplibregl.ScaleControl({ maxWidth: 110, unit: "metric" }), "bottom-right");
 
     map.on("load", async () => {
       setupNewsLayers();
@@ -138,17 +170,29 @@
         if (l.defaultOn) activeGovLayers.add(l.id);
       }
       syncGovLayersVisibility();
+
+      // Cinematic 3D fly-in over Victoria Harbour & Hong Kong
+      setTimeout(() => {
+        map.easeTo({
+          center: REGIONS.hk.center,
+          zoom: REGIONS.hk.zoom,
+          pitch: 34,
+          bearing: 0,
+          duration: 1100,
+          easing: (t) => 1 - Math.pow(1 - t, 3)
+        });
+        $("btnPitch3D").classList.add("active");
+      }, 180);
     });
 
     map.on("mousemove", (e) => {
       const { lat, lng } = e.lngLat;
       const hk = window.HK80.wgs84ToHk80(lat, lng);
       $("coordBar").textContent =
-        `WGS84: ${lat.toFixed(5)}, ${lng.toFixed(5)}  |  HK80: N ${hk.northing}, E ${hk.easting}  |  Zoom: ${map.getZoom().toFixed(1)}`;
+        `WGS84 ${lat.toFixed(5)}, ${lng.toFixed(5)}  ·  HK80 N ${hk.northing} E ${hk.easting}  ·  Z ${map.getZoom().toFixed(1)}`;
     });
 
     map.on("click", async (e) => {
-      // If user is in "Pick New Location on Map" correction mode!
       if (pickingEvent) {
         const { lat, lng } = e.lngLat;
         const targetEv = pickingEvent;
@@ -158,7 +202,7 @@
         return;
       }
 
-      const hitLayers = ["news-points", ...Array.from(activeGovLayers).map((id) => `gov-${id}`)].filter(
+      const hitLayers = ["news-points-core", ...Array.from(activeGovLayers).map((id) => `gov-${id}`)].filter(
         (lid) => map.getLayer(lid)
       );
       const features = map.queryRenderedFeatures(e.point, { layers: hitLayers });
@@ -166,10 +210,10 @@
 
       const { lat, lng } = e.lngLat;
       const hk = window.HK80.wgs84ToHk80(lat, lng);
-      const popup = new maplibregl.Popup({ maxWidth: "300px" })
+      const popup = new maplibregl.Popup({ maxWidth: "310px" })
         .setLngLat([lng, lat])
         .setHTML(`
-          <div class="popup-title">📍 地點工程資訊</div>
+          <div class="popup-title">${ICO.UI.pin(15)}<span>地點工程資訊</span></div>
           <div class="popup-eng-box">
             WGS84: ${lat.toFixed(5)}, ${lng.toFixed(5)}<br/>
             HK80 : N ${hk.northing}, E ${hk.easting}<br/>
@@ -183,15 +227,15 @@
         ? `<strong>${lp.lampNo}</strong>（約 ${lp.distanceM}m · ${lp.street || lp.district}）`
         : "250m 內未搵到路政署燈柱";
       popup.setHTML(`
-        <div class="popup-title">📍 地點工程資訊</div>
+        <div class="popup-title">${ICO.UI.pin(15)}<span>地點工程資訊</span></div>
         <div class="popup-eng-box">
           WGS84: ${lat.toFixed(5)}, ${lng.toFixed(5)}<br/>
           HK80 : N ${hk.northing}, E ${hk.easting}<br/>
           最近燈柱：${lpText}
         </div>
         <div class="popup-actions">
-          <a class="popup-btn" target="_blank" href="https://www.google.com/maps?q=${lat},${lng}">Google Maps</a>
-          <button class="popup-btn" onclick="window._wiserEnableLayer('hyd_lamppost')">顯示附近燈柱</button>
+          <a class="popup-btn" target="_blank" href="https://www.google.com/maps?q=${lat},${lng}">${ICO.UI.external(11)} Google Maps</a>
+          <button class="popup-btn" onclick="window._wiserEnableLayer('hyd_lamppost')">${ICO.UI.lamp(12)} 顯示附近燈柱</button>
         </div>
       `);
     });
@@ -211,31 +255,30 @@
     const bm = CFG.basemaps[bmKey];
 
     const src = map.getSource("basemap_tiles");
-    if (src && src.setTiles) {
-      src.setTiles(bm.tiles);
-    }
+    if (src && src.setTiles) src.setTiles(bm.tiles);
     if (map.getLayer("label-layer")) {
       map.setLayoutProperty("label-layer", "visibility", bm.showLandsdLabel === false ? "none" : "visible");
     }
-    $("landsdCredit").textContent = `${bm.attribution} · 數據來源：CSDI / 天文台`;
+    $("landsdCredit").textContent = `${bm.attribution} · CSDI / HKO`;
     document.querySelectorAll(".basemap-btn").forEach((b) => {
       b.classList.toggle("active", b.dataset.basemap === bmKey);
     });
   }
 
-  /* ==================== NEWS LAYERS & RIGHT COLUMN LIST ==================== */
+  /* ==================== ANIMATED SVG RADAR MARKERS + GLOWING MAP POINTS ==================== */
   function setupNewsLayers() {
     map.addSource("news-source", {
       type: "geojson",
       data: { type: "FeatureCollection", features: [] }
     });
 
+    // Native WebGL glowing halo + core underneath DOM radar markers (instant, zero-lag at all zoom levels)
     map.addLayer({
-      id: "news-pulse",
+      id: "news-points-halo",
       type: "circle",
       source: "news-source",
       paint: {
-        "circle-radius": 15,
+        "circle-radius": 18,
         "circle-color": ["get", "color"],
         "circle-opacity": 0.28,
         "circle-stroke-width": 1.5,
@@ -244,32 +287,104 @@
     });
 
     map.addLayer({
-      id: "news-points",
+      id: "news-points-core",
       type: "circle",
       source: "news-source",
       paint: {
-        "circle-radius": 8,
+        "circle-radius": 7,
         "circle-color": ["get", "color"],
+        "circle-opacity": 0.95,
         "circle-stroke-width": 2,
         "circle-stroke-color": "#ffffff"
       }
     });
 
-    map.on("mouseenter", "news-points", () => (map.getCanvas().style.cursor = "pointer"));
-    map.on("mouseleave", "news-points", () => (map.getCanvas().style.cursor = ""));
-    map.on("click", "news-points", (e) => {
+    map.on("mouseenter", "news-points-core", () => (map.getCanvas().style.cursor = "pointer"));
+    map.on("mouseleave", "news-points-core", () => (map.getCanvas().style.cursor = ""));
+    map.on("click", "news-points-core", (e) => {
       const f = e.features && e.features[0];
-      if (f) openNewsPopup(f);
+      if (!f) return;
+      const full = currentMappedFeatures.find((x) => x.properties.id === f.properties.id) || f;
+      openNewsPopup(full);
     });
   }
 
+  function renderAllRadarMarkers(mappedFeatures) {
+    clearAllRadarMarkers();
+    if (!map) return;
+
+    for (const fullFeat of mappedFeatures) {
+      if (!hasValidCoords(fullFeat)) continue;
+      const p = fullFeat.properties;
+      const id = p.id || `${fullFeat.geometry.coordinates.join(",")}_${p.title}`;
+      const count = (Array.isArray(p.reports) && p.reports.length) || p.report_count || 1;
+      const isSocial = p.source_tier === "social";
+
+      const el = document.createElement("div");
+      el.className = `radar-marker ${isSocial ? "social-pin" : ""}`;
+      el.style.setProperty("--m-color", p.color || "#38bdf8");
+      el.title = `${p.location_name || "香港"} · ${p.title}`;
+      el.innerHTML = `
+        <span class="radar-ring"></span>
+        <span class="radar-core">${ICO.catIcon(p.category, 14)}</span>
+        ${count > 1 ? `<span class="radar-multi-count">${count}</span>` : ""}
+        ${p.location_name ? `<span class="radar-label">${p.location_name.slice(0, 8)}</span>` : ""}
+      `;
+      el.onclick = (ev) => {
+        ev.stopPropagation();
+        openNewsPopup(fullFeat);
+      };
+
+      const marker = new maplibregl.Marker({ element: el, anchor: "center" })
+        .setLngLat(fullFeat.geometry.coordinates)
+        .addTo(map);
+      activeHtmlMarkers.set(id, marker);
+    }
+  }
+
+  function inferPriority(p) {
+    if (p.priority) return p.priority;
+    if (["water", "flooding", "slope", "industrial", "fire"].includes(p.category)) return "P1";
+    if (["power", "tree", "traffic"].includes(p.category)) return "P2";
+    return "P3";
+  }
+
+  function updateBreakingTicker() {
+    const ticker = $("breakingTicker");
+    if (!ticker) return;
+    const cutoff = Date.now() - 12 * 3600 * 1000;
+    const p1 = allNewsFeatures.find((f) => {
+      const p = f.properties || {};
+      if (p.id === dismissedBreakingId) return false;
+      const pr = inferPriority(p);
+      const ts = new Date(p.published_at || 0).getTime();
+      return pr === "P1" && hasValidCoords(f) && !isNaN(ts) && ts >= cutoff;
+    });
+
+    if (!p1) {
+      ticker.style.display = "none";
+      breakingFeature = null;
+      return;
+    }
+
+    breakingFeature = p1;
+    const p = p1.properties;
+    $("breakingText").textContent = `${p.location_name ? "[" + p.location_name + "] " : ""}${p.title}`;
+    ticker.style.display = "flex";
+  }
+  function clearAllRadarMarkers() {
+    for (const m of activeHtmlMarkers.values()) m.remove();
+    activeHtmlMarkers.clear();
+  }
+
+  /* ==================== CATEGORY CHIPS & FILTERS ==================== */
   function renderCategoryChips(counts = {}) {
     const wrap = $("catChips");
     wrap.innerHTML = "";
     const totalCount = counts._total || 0;
     const allChip = document.createElement("button");
     allChip.className = `cat-chip ${selectedCategory === "all" ? "active" : ""}`;
-    allChip.textContent = `全部 (${totalCount})`;
+    allChip.innerHTML = `<span>全部</span><span class="mono">(${totalCount})</span>`;
     allChip.onclick = () => {
       selectedCategory = "all";
       applyNewsFilters();
@@ -280,10 +395,8 @@
       const n = counts[key] || 0;
       const chip = document.createElement("button");
       chip.className = `cat-chip ${selectedCategory === key ? "active" : ""}`;
-      chip.textContent = `${cat.icon} ${cat.label.split(" / ")[0]} (${n})`;
-      if (n === 0 && selectedCategory !== key) {
-        chip.style.opacity = "0.55";
-      }
+      chip.innerHTML = `${ICO.catIcon(key, 12)}<span>${cat.label.split(" / ")[0]}</span><span class="mono">(${n})</span>`;
+      if (n === 0 && selectedCategory !== key) chip.style.opacity = "0.48";
       chip.onclick = () => {
         selectedCategory = key;
         applyNewsFilters();
@@ -295,11 +408,9 @@
   function applyNewsFilters() {
     const now = Date.now();
     const q = searchQuery.trim().toLowerCase();
-
     const corr = getCorrectionsStore();
     const hiddenSet = new Set(corr.hiddenIds || []);
 
-    // Step 1: Filter by hidden + trust tier + selected duration + search (compute live category counts!)
     const preCategory = allNewsFeatures.filter((f) => {
       const p = f.properties || {};
       if (hiddenSet.has(p.id)) return false;
@@ -317,7 +428,6 @@
       return true;
     });
 
-    // Compute live per-category counts for the currently selected duration & source tier
     const catCounts = { _total: preCategory.length };
     for (const f of preCategory) {
       const c = (f.properties && f.properties.category) || "other";
@@ -325,13 +435,11 @@
     }
     renderCategoryChips(catCounts);
 
-    // Step 2: Apply selected category filter
     const baseFiltered =
       selectedCategory === "all"
         ? preCategory
         : preCategory.filter((f) => ((f.properties && f.properties.category) || "other") === selectedCategory);
 
-    // Enrich with category metadata & mapped status
     const enrichedAll = baseFiltered.map((f) => {
       const cat = CFG.categories[f.properties.category] || CFG.categories.other;
       const mapped = hasValidCoords(f);
@@ -341,7 +449,6 @@
         properties: {
           ...f.properties,
           color: cat.color,
-          icon: cat.icon,
           category_label: cat.label
         }
       };
@@ -349,24 +456,24 @@
 
     const mappedItems = enrichedAll.filter((f) => f._mapped);
     const unmappedItems = enrichedAll.filter((f) => !f._mapped);
+    currentMappedFeatures = mappedItems;
 
-    // Update counts in UI
     $("cntAll").textContent = enrichedAll.length;
     $("cntMapped").textContent = mappedItems.length;
     $("cntUnmapped").textContent = unmappedItems.length;
     $("newsCount").textContent = enrichedAll.length;
     $("fabNewsCount").textContent = enrichedAll.length;
     $("mobNewsCount").textContent = enrichedAll.length;
+    $("kpiTotal").textContent = preCategory.length;
 
-    // Only plot mapped items on the MapLibre map!
     if (map && map.getSource("news-source")) {
       map.getSource("news-source").setData({
         type: "FeatureCollection",
         features: mappedItems
       });
     }
+    renderAllRadarMarkers(mappedItems);
 
-    // Filter right-hand column by locMode
     let listToRender = enrichedAll;
     if (selectedLocMode === "mapped") listToRender = mappedItems;
     else if (selectedLocMode === "unmapped") listToRender = unmappedItems;
@@ -377,7 +484,7 @@
   function renderNewsList(features) {
     const list = $("newsList");
     if (features.length === 0) {
-      list.innerHTML = `<div style="text-align:center;color:#94a3b8;padding:24px 8px;font-size:12px;">此篩選條件下暫無新聞。</div>`;
+      list.innerHTML = `<div style="text-align:center;color:var(--text-muted);padding:28px 10px;font-size:12px;">此篩選條件下暫無新聞，可向左或向右撥動時間軸（如 7日）。</div>`;
       return;
     }
 
@@ -385,60 +492,69 @@
     for (const f of features) {
       const p = f.properties;
       const isMapped = f._mapped;
-      const reports = Array.isArray(p.reports) && p.reports.length > 0
-        ? p.reports
-        : [{ source: p.source || "新聞", title: p.title, url: p.url }];
+      const reports =
+        Array.isArray(p.reports) && p.reports.length > 0
+          ? p.reports
+          : [{ source: p.source || "新聞", title: p.title, url: p.url }];
       const reportCount = reports.length;
 
       const card = document.createElement("div");
       card.className = `news-card ${isMapped ? "" : "unmapped"}`;
-      card.style.borderLeftColor = isMapped ? p.color : "#64748b";
+      card.style.borderLeftColor = isMapped ? p.color : "var(--text-muted)";
 
       const locBadge = isMapped
-        ? `<span class="loc-tag">📍 ${p.location_name || "香港"}</span>`
-        : `<span class="loc-tag unmapped-tag">📋 未能定位（無明確地點）</span>`;
+        ? `<span class="loc-tag">${ICO.UI.pin(11)}<span>${p.location_name || "香港"}</span></span>`
+        : `<span class="loc-tag unmapped-tag">未定位（無明確地點）</span>`;
 
-      const multiBadge = reportCount > 1
-        ? `<span class="multi-src-badge">📰 ${reportCount} 間報道</span>`
-        : "";
+      const multiBadge =
+        reportCount > 1 ? `<span class="multi-src-badge mono">${reportCount} 間報道</span>` : "";
+
+      const prio = inferPriority(p);
+      const prioBadge =
+        prio === "P1"
+          ? `<span class="prio-badge prio-P1">P1</span>`
+          : prio === "P2"
+          ? `<span class="prio-badge prio-P2">P2</span>`
+          : "";
 
       const tier = p.source_tier || "media";
       const tierBadge =
         tier === "social"
-          ? `<span class="social-tier-badge">💬 網民報料(未證實)</span>`
+          ? `<span class="social-tier-badge">${ICO.UI.chat(10)}<span>網民報料</span></span>`
           : tier === "manual"
-          ? `<span class="manual-tier-badge">📝 手動群組報料</span>`
+          ? `<span class="manual-tier-badge">手動報料</span>`
           : p.has_social
-          ? `<span class="social-tier-badge">✅ 傳媒+網民</span>`
+          ? `<span class="social-tier-badge">${ICO.UI.check(10)}<span>傳媒+網民</span></span>`
           : "";
 
       const sourceLinksHtml = reports
         .map((r) =>
           r.url
-            ? `<a class="src-link-chip" target="_blank" rel="noopener" href="${r.url}" onclick="event.stopPropagation()">${r.source} ↗</a>`
+            ? `<a class="src-link-chip" target="_blank" rel="noopener" href="${r.url}" onclick="event.stopPropagation()"><span>${r.source}</span>${ICO.UI.external(10)}</a>`
             : `<span class="src-link-chip">${r.source}</span>`
         )
         .join("");
 
       card.innerHTML = `
         <div class="news-card-header">
-          <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
-            <span class="news-badge" style="background:${p.color}">${p.icon} ${p.category_label}</span>
+          <div class="badge-row">
+            ${prioBadge}
+            <span class="news-badge" style="background:${p.color}">${ICO.catIcon(p.category, 11)}<span>${p.category_label.split(" / ")[0]}</span></span>
             ${multiBadge}
             ${tierBadge}
           </div>
-          <span class="news-time">${formatHKTime(p.published_at)}</span>
+          <span class="news-time mono">${formatHKTime(p.published_at)}</span>
         </div>
         <div class="news-title">${p.title}</div>
         ${p.summary && p.summary !== p.title ? `<div class="news-summary">${p.summary}</div>` : ""}
         <div class="news-footer">
           <div class="news-footer-tags">
             ${locBadge}
-            ${isMapped && p.nearest_lamppost ? `<span class="loc-tag">💡 燈柱 ${p.nearest_lamppost}</span>` : ""}
+            ${isMapped && p.nearest_lamppost ? `<span class="loc-tag mono">${ICO.UI.lamp(11)}<span>${p.nearest_lamppost}</span></span>` : ""}
           </div>
           <div style="display:flex;gap:4px;">
-            <button class="card-action-btn" data-act="fix" title="人手修正位置（系統會記低）">${isMapped ? "✏️ 改位置" : "📍 上圖"}</button>
-            <button class="card-action-btn" data-act="hide" title="隱藏此無關新聞">🙈</button>
+            <button class="card-action-btn" data-act="fix" title="修正位置或合併事件">${ICO.UI.edit(11)}<span>${isMapped ? "改位置" : "上圖"}</span></button>
+            <button class="card-action-btn" data-act="hide" title="隱藏無關新聞">${ICO.UI.eyeOff(11)}</button>
           </div>
         </div>
         <div class="src-links-row">${sourceLinksHtml}</div>
@@ -460,13 +576,11 @@
       card.onclick = () => {
         if (isMapped) {
           const [lon, lat] = f.geometry.coordinates;
-          map.flyTo({ center: [lon, lat], zoom: 16.5, speed: 1.4 });
+          map.flyTo({ center: [lon, lat], zoom: 16.5, pitch: is3D ? 42 : 0, speed: 1.4 });
           openNewsPopup(f);
-          if (window.innerWidth <= 960) {
-            setMobileView("map");
-          }
+          if (window.innerWidth <= 980) setMobileView("map");
         } else {
-          showToast("此新聞未有明確地點坐標，可點擊下方各媒體連結閱讀原文");
+          showToast("此新聞未有明確地點，可按「改位置 / 上圖」或點擊下方連結閱讀原文");
         }
       };
       list.appendChild(card);
@@ -482,7 +596,6 @@
         : window.HK80.wgs84ToHk80(lat, lon);
     const cat = CFG.categories[p.category] || CFG.categories.other;
 
-    // MapLibre serializes nested arrays in properties to JSON strings on map clicks
     let reports = p.reports;
     if (typeof reports === "string") {
       try { reports = JSON.parse(reports); } catch { reports = []; }
@@ -494,14 +607,14 @@
     const mediaLinksHtml = reports
       .map((r) =>
         r.url
-          ? `<a class="popup-btn" target="_blank" rel="noopener" href="${r.url}">${r.source} ↗</a>`
+          ? `<a class="popup-btn" target="_blank" rel="noopener" href="${r.url}"><span>${r.source}</span>${ICO.UI.external(10)}</a>`
           : ""
       )
       .join("");
 
     const renderHTML = (lpText) => `
-      <div class="popup-title">${cat.icon} ${p.title}</div>
-      <div class="popup-meta">${formatHKTime(p.published_at)} · 共 ${reports.length} 間媒體報道 · ${p.department || "相關部門"}</div>
+      <div class="popup-title"><span style="color:${cat.color}">${ICO.catIcon(p.category, 15)}</span><span>${p.title}</span></div>
+      <div class="popup-meta mono">${formatHKTime(p.published_at)} · 共 ${reports.length} 間報道 · ${p.department || "相關部門"}</div>
       <div class="popup-summary">${p.summary || ""}</div>
       <div class="popup-eng-box">
         地點：${p.location_name || "香港"}<br/>
@@ -511,33 +624,29 @@
       </div>
       <div class="popup-actions">
         <button class="popup-btn" onclick="window._wiserEnableCategoryLayers('${p.category}', ${lon}, ${lat})">
-          ⚡ 一鍵開相關部門圖層
+          ${ICO.UI.bolt(11)}<span>相關部門圖層</span>
         </button>
         <button class="popup-btn" onclick="window._wiserFixEventById('${p.id}')">
-          ✏️ 改位置
+          ${ICO.UI.edit(11)}<span>改位置 / 合併</span>
         </button>
         ${mediaLinksHtml}
       </div>
     `;
 
-    const initialLp = p.nearest_lamppost
-      ? `<strong>${p.nearest_lamppost}</strong>`
-      : "查詢路政署 API 中...";
-
-    const popup = new maplibregl.Popup({ maxWidth: "340px" })
+    const initialLp = p.nearest_lamppost ? `<strong>${p.nearest_lamppost}</strong>` : "查詢路政署 API 中...";
+    const popup = new maplibregl.Popup({ maxWidth: "350px" })
       .setLngLat([lon, lat])
       .setHTML(renderHTML(initialLp))
       .addTo(map);
 
     if (!p.nearest_lamppost) {
       const lp = await window.CSDIClient.findNearestLamppost(lat, lon);
-      const lpText = lp
-        ? `<strong>${lp.lampNo}</strong>（約 ${lp.distanceM}m）`
-        : "250m 內未搵到燈柱";
+      const lpText = lp ? `<strong>${lp.lampNo}</strong>（約 ${lp.distanceM}m）` : "250m 內未搵到燈柱";
       popup.setHTML(renderHTML(lpText));
     }
   }
 
+  /* ==================== LOCATION CORRECTION & MERGE ENGINE ==================== */
   window._wiserFixEventById = function (id) {
     const f = allNewsFeatures.find((x) => x.properties && x.properties.id === id);
     if (f) openFixLocModal(f);
@@ -575,7 +684,6 @@
         return true;
       })
       .sort((a, b) => {
-        // Prioritize same category first, then newest
         const aSame = a.properties.category === srcCat ? 1 : 0;
         const bSame = b.properties.category === srcCat ? 1 : 0;
         if (aSame !== bSame) return bSame - aSame;
@@ -584,20 +692,19 @@
       .slice(0, 12);
 
     if (candidates.length === 0) {
-      box.innerHTML = `<div style="font-size:11px;color:#94a3b8;">搵唔到其他已上圖新聞可合併。</div>`;
+      box.innerHTML = `<div style="font-size:11px;color:var(--text-muted);">搵唔到其他已上圖新聞可合併。</div>`;
       return;
     }
 
     box.innerHTML = "";
     for (const target of candidates) {
       const tp = target.properties;
-      const cat = CFG.categories[tp.category] || CFG.categories.other;
       const btn = document.createElement("button");
       btn.className = "als-cand-item";
       btn.innerHTML = `
-        <strong>${cat.icon} 📍 ${tp.location_name || "香港"}</strong>
-        <span style="color:#7dd3fc;font-size:10px;"> (${(tp.reports && tp.reports.length) || 1}間報)</span><br/>
-        <span style="font-size:11px;color:#cbd5e1;">${(tp.title || "").slice(0, 48)}</span>
+        <strong>${tp.location_name || "香港"}</strong>
+        <span class="mono" style="color:var(--accent);font-size:10px;"> (${(tp.reports && tp.reports.length) || 1}間報)</span><br/>
+        <span style="font-size:11px;color:var(--text-secondary);">${(tp.title || "").slice(0, 48)}</span>
       `;
       btn.onclick = () => mergeEventIntoTarget(editingEvent, target);
       box.appendChild(btn);
@@ -607,13 +714,14 @@
   function mergeEventIntoTarget(sourceFeat, targetFeat) {
     const sp = sourceFeat.properties;
     const tp = targetFeat.properties;
-
-    const srcReports = Array.isArray(sp.reports) && sp.reports.length > 0
-      ? sp.reports
-      : [{ source: sp.source || "新聞", title: sp.title, url: sp.url, published_at: sp.published_at, tier: sp.source_tier || "media" }];
-    const tgtReports = Array.isArray(tp.reports) && tp.reports.length > 0
-      ? [...tp.reports]
-      : [{ source: tp.source || "新聞", title: tp.title, url: tp.url, published_at: tp.published_at, tier: tp.source_tier || "media" }];
+    const srcReports =
+      Array.isArray(sp.reports) && sp.reports.length > 0
+        ? sp.reports
+        : [{ source: sp.source || "新聞", title: sp.title, url: sp.url, published_at: sp.published_at, tier: sp.source_tier || "media" }];
+    const tgtReports =
+      Array.isArray(tp.reports) && tp.reports.length > 0
+        ? [...tp.reports]
+        : [{ source: tp.source || "新聞", title: tp.title, url: tp.url, published_at: tp.published_at, tier: tp.source_tier || "media" }];
 
     for (const r of srcReports) {
       if (!tgtReports.some((x) => (r.url && x.url === r.url) || (x.source === r.source && x.title === r.title))) {
@@ -638,7 +746,7 @@
       map.flyTo({ center: targetFeat.geometry.coordinates, zoom: Math.max(map.getZoom(), 15.5) });
       openNewsPopup(targetFeat);
     }
-    showToast(`🔗 已合併入「${tp.location_name || tp.title.slice(0, 18)}」（現共 ${tp.report_count} 間報道）`);
+    showToast(`已合併入「${tp.location_name || tp.title.slice(0, 18)}」（共 ${tp.report_count} 間報道）`);
   }
 
   function exitPickMode() {
@@ -667,7 +775,6 @@
       store.eventOverrides[p.id] = {
         lat, lon, location_name: finalLocName, hk80_northing: hk.northing, hk80_easting: hk.easting, nearest_lamppost: lpStr
       };
-      // Learn place name -> coordinates so future scrapes never mislocate it again!
       if (finalLocName && finalLocName.length >= 2 && finalLocName !== "已手動修正位置") {
         store.places = store.places || {};
         store.places[finalLocName] = { lat, lon, hk80_northing: hk.northing, hk80_easting: hk.easting };
@@ -676,7 +783,7 @@
 
     applyNewsFilters();
     map.flyTo({ center: [lon, lat], zoom: 16.5 });
-    showToast(`✅ 已修正「${finalLocName}」並記低學習！${lpStr ? " 最近燈柱：" + lpStr : ""}`);
+    showToast(`已修正「${finalLocName}」並記低學習${lpStr ? " · 燈柱 " + lpStr : ""}`);
   }
 
   window._wiserEnableCategoryLayers = function (catKey, lon, lat) {
@@ -688,7 +795,7 @@
     }
     map.flyTo({ center: [lon, lat], zoom: Math.max(map.getZoom(), 16.5), speed: 1.4 });
     syncGovLayersVisibility();
-    showToast(`已開啟「${cat.label}」相關政府工程圖層並放大至現場`);
+    showToast(`已開啟「${cat.label}」相關政府工程圖層`);
   };
 
   window._wiserEnableLayer = function (lid) {
@@ -713,9 +820,9 @@
       paint: {
         "circle-radius": ["interpolate", ["linear"], ["get", "mm"], 0, 12, 10, 18, 30, 24, 70, 30],
         "circle-color": ["step", ["get", "mm"], "#38bdf8", 1, "#2563eb", 20, "#f59e0b", 50, "#ef4444"],
-        "circle-opacity": 0.45,
+        "circle-opacity": 0.36,
         "circle-stroke-width": 1.5,
-        "circle-stroke-color": "#e0f2fe"
+        "circle-stroke-color": "#bae6fd"
       }
     });
 
@@ -723,28 +830,18 @@
       id: "gov-hko_rainfall-label",
       type: "symbol",
       source: "hko-rainfall-src",
-      layout: {
-        "text-field": ["get", "label"],
-        "text-size": 11,
-        "text-allow-overlap": true
-      },
-      paint: {
-        "text-color": "#ffffff",
-        "text-halo-color": "#0f172a",
-        "text-halo-width": 1.5
-      }
+      layout: { "text-field": ["get", "label"], "text-size": 10.5, "text-allow-overlap": true },
+      paint: { "text-color": "#ffffff", "text-halo-color": "#060a13", "text-halo-width": 1.5 }
     });
   }
 
   async function loadLayersMeta() {
-    const meta = await window.LiveFeeds.fetchLayersMeta();
-    layersMeta = meta || {};
+    layersMeta = (await window.LiveFeeds.fetchLayersMeta()) || {};
   }
 
   function renderLayerControls() {
     const container = $("govLayerGroups");
     container.innerHTML = "";
-
     const groups = {};
     for (const l of CFG.govLayers) {
       if (!groups[l.dept]) groups[l.dept] = { deptName: l.deptName, layers: [] };
@@ -753,35 +850,33 @@
 
     for (const [dept, g] of Object.entries(groups)) {
       const sec = document.createElement("div");
-      sec.className = "layer-section";
+      sec.className = "glass-section";
       sec.style.marginBottom = "10px";
 
       const monthlyInfo = layersMeta.lastMonthlySync
-        ? `月度同步：${formatHKTime(layersMeta.lastMonthlySync)}`
-        : "CSDI 實時接口";
+        ? `月度同步 ${formatHKTime(layersMeta.lastMonthlySync)}`
+        : "CSDI 實時";
 
       sec.innerHTML = `
-        <div class="layer-section-title">
-          <span>${g.deptName}</span>
-          <span style="font-weight:400; font-size:10px; color:#94a3b8;">${dept === "HKO" ? "實時 API" : monthlyInfo}</span>
+        <div class="section-head">
+          <span class="section-title">${g.deptName}</span>
+          <span class="section-meta mono">${dept === "HKO" ? "LIVE API" : monthlyInfo}</span>
         </div>
       `;
 
       for (const l of g.layers) {
-        const layerMeta = layersMeta.layers && layersMeta.layers[l.id];
+        const lm = layersMeta.layers && layersMeta.layers[l.id];
         const updatedText =
           l.mode === "live_hko"
-            ? `<div class="layer-updated" id="meta-hko_rainfall">上次更新：實時載入中...</div>`
-            : `<div class="layer-updated" id="meta-${l.id}">上次更新：${
-                layerMeta && layerMeta.lastUpdated ? formatHKTime(layerMeta.lastUpdated) : "按視野實時查詢 CSDI"
-              }</div>`;
+            ? `<div class="layer-updated mono" id="meta-hko_rainfall">更新：實時載入中...</div>`
+            : `<div class="layer-updated mono" id="meta-${l.id}">更新：${lm && lm.lastUpdated ? formatHKTime(lm.lastUpdated) : "按視野查詢 CSDI"}</div>`;
 
         const row = document.createElement("div");
         row.className = "layer-item";
         row.innerHTML = `
           <div class="layer-info">
             <div class="layer-name-row">
-              <span class="color-dot" style="background:${l.color}"></span>
+              <span class="color-dot" style="background:${l.color};color:${l.color}"></span>
               <span>${l.name}</span>
             </div>
             <div class="layer-desc">${l.description}</div>
@@ -798,17 +893,15 @@
           if (cb.checked) {
             activeGovLayers.add(l.id);
             if (l.mode === "wfs_viewport" && map.getZoom() < l.minZoom) {
-              showToast(`請放大地圖至 Zoom ${l.minZoom}+ 以載入「${l.name}」`);
+              showToast(`請放大至 Zoom ${l.minZoom}+ 以載入「${l.name}」`);
             }
           } else {
             activeGovLayers.delete(l.id);
           }
           syncGovLayersVisibility();
         };
-
         sec.appendChild(row);
       }
-
       container.appendChild(sec);
     }
   }
@@ -818,30 +911,17 @@
     const lid = `gov-${layerDef.id}`;
     if (map.getSource(srcId)) return;
 
-    map.addSource(srcId, {
-      type: "geojson",
-      data: { type: "FeatureCollection", features: [] }
-    });
+    map.addSource(srcId, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
 
     if (layerDef.geomType === "line") {
       map.addLayer(
-        {
-          id: lid,
-          type: "line",
-          source: srcId,
-          paint: { "line-color": layerDef.color, "line-width": layerDef.lineWidth || 2.5, "line-opacity": 0.9 }
-        },
-        "news-pulse"
+        { id: lid, type: "line", source: srcId, paint: { "line-color": layerDef.color, "line-width": layerDef.lineWidth || 2.5, "line-opacity": 0.9 } },
+        "news-points-halo"
       );
     } else if (layerDef.geomType === "polygon") {
       map.addLayer(
-        {
-          id: lid,
-          type: "fill",
-          source: srcId,
-          paint: { "fill-color": layerDef.color, "fill-opacity": 0.32, "fill-outline-color": layerDef.color }
-        },
-        "news-pulse"
+        { id: lid, type: "fill", source: srcId, paint: { "fill-color": layerDef.color, "fill-opacity": 0.3, "fill-outline-color": layerDef.color } },
+        "news-points-halo"
       );
     } else {
       map.addLayer(
@@ -853,10 +933,10 @@
             "circle-radius": layerDef.id === "hyd_lamppost" ? 4.5 : 6,
             "circle-color": layerDef.color,
             "circle-stroke-width": 1.2,
-            "circle-stroke-color": "#0f172a"
+            "circle-stroke-color": "#060a13"
           }
         },
-        "news-pulse"
+        "news-points-halo"
       );
     }
 
@@ -865,8 +945,7 @@
     map.on("click", lid, (e) => {
       const f = e.features && e.features[0];
       if (!f) return;
-      const props = f.properties || {};
-      const rows = Object.entries(props)
+      const rows = Object.entries(f.properties || {})
         .filter(([k, v]) => v !== null && v !== "" && k !== "GmlID" && k !== "OBJECTID")
         .slice(0, 10)
         .map(([k, v]) => `<div><strong>${k}:</strong> ${v}</div>`)
@@ -904,7 +983,6 @@
         map.setLayoutProperty(lid, "visibility", "none");
       }
     }
-
     await refreshActiveViewportWFS();
   }
 
@@ -922,85 +1000,66 @@
               return;
             }
           }
-        } catch {
-          // On file:// protocol, fall through to live CSDI WFS
-        }
+        } catch {}
       }
-      const data = await window.CSDIClient.fetchWFS(
-        layerDef.serviceId,
-        layerDef.typeName,
-        null,
-        layerDef.maxFeatures || 300
-      );
+      const data = await window.CSDIClient.fetchWFS(layerDef.serviceId, layerDef.typeName, null, layerDef.maxFeatures || 300);
       src.setData(data);
       const metaEl = $(`meta-${layerDef.id}`);
-      if (metaEl) metaEl.textContent = `上次更新：${formatHKTime(new Date().toISOString())} (CSDI 實時)`;
-    } catch (err) {
-      console.warn(`Layer ${layerDef.id} load failed:`, err);
-      showToast(`載入「${layerDef.name}」失敗，請稍後再試`);
+      if (metaEl) metaEl.textContent = `更新：${formatHKTime(new Date().toISOString())} (CSDI)`;
+    } catch {
+      showToast(`載入「${layerDef.name}」失敗`);
     }
   }
 
   async function refreshActiveViewportWFS() {
     if (!map) return;
     const zoom = map.getZoom();
-    const bounds = map.getBounds();
-    const bbox = [bounds.getWest(), bounds.getSouth(), bounds.getEast(), bounds.getNorth()];
+    const b = map.getBounds();
+    const bbox = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()];
 
     for (const l of CFG.govLayers) {
-      if (l.mode !== "wfs_viewport" || !activeGovLayers.has(l.id)) continue;
-      if (zoom < l.minZoom) continue;
+      if (l.mode !== "wfs_viewport" || !activeGovLayers.has(l.id) || zoom < l.minZoom) continue;
       ensureGovMapLayer(l);
       try {
         const data = await window.CSDIClient.fetchWFS(l.serviceId, l.typeName, bbox, l.maxFeatures || 350);
         const src = map.getSource(`src-${l.id}`);
         if (src) src.setData(data);
         const metaEl = $(`meta-${l.id}`);
-        if (metaEl) {
-          metaEl.textContent = `上次更新：${formatHKTime(new Date().toISOString())} (${data.features.length} 項)`;
-        }
-      } catch (err) {
-        console.warn(`Viewport WFS ${l.id} failed:`, err);
-      }
+        if (metaEl) metaEl.textContent = `更新：${formatHKTime(new Date().toISOString())} (${data.features.length})`;
+      } catch {}
     }
   }
 
   /* ==================== LIVE REFRESH & 5-MIN EMERGENCY MODE ==================== */
-  async function refreshAllLiveData(showFeedback = true) {
+  async function refreshAllLiveData(showFeedback = true, runLiveScrape = false) {
     try {
-      const [newsData, hkoData, workerNews] = await Promise.all([
+      const hasWorker = Boolean(window.LiveFeeds.getWorkerBaseUrl());
+      const [scrapeData, newsData, hkoData] = await Promise.all([
+        runLiveScrape && hasWorker ? window.LiveFeeds.triggerInstantScrape() : Promise.resolve(null),
         window.LiveFeeds.fetchNewsGeoJSON().catch(() => ({ type: "FeatureCollection", features: [] })),
-        window.LiveFeeds.fetchHKOData().catch(() => ({ warnings: [], rainfallGeoJSON: { type: "FeatureCollection", features: [] } })),
-        emergencyMode ? window.LiveFeeds.fetchLiveWorkerNews() : Promise.resolve(null)
+        window.LiveFeeds.fetchHKOData().catch(() => ({ warnings: [], rainfallGeoJSON: { type: "FeatureCollection", features: [] } }))
       ]);
 
-      // Merge GitHub Actions / local news + optional Cloudflare Worker + locally saved manual private-group reports
       const mergedMap = new Map();
-      for (const f of newsData.features || []) {
-        mergedMap.set(f.properties.id || f.properties.title, f);
-      }
-      if (workerNews && workerNews.features) {
-        for (const f of workerNews.features) {
-          mergedMap.set(f.properties.id || f.properties.title, f);
-        }
+      for (const f of newsData.features || []) mergedMap.set(f.properties.id || f.properties.title, f);
+      if (scrapeData && scrapeData.features) {
+        for (const f of scrapeData.features) mergedMap.set(f.properties.id || f.properties.title, f);
       }
       try {
-        const manualSaved = JSON.parse(localStorage.getItem("wiser_manual_reports") || "[]");
-        for (const mf of manualSaved) {
+        for (const mf of JSON.parse(localStorage.getItem("wiser_manual_reports") || "[]")) {
           mergedMap.set(mf.properties.id, mf);
         }
       } catch {}
 
-      allNewsFeatures = Array.from(mergedMap.values()).sort((a, b) => {
-        return new Date(b.properties.published_at || 0) - new Date(a.properties.published_at || 0);
-      });
+      allNewsFeatures = Array.from(mergedMap.values()).sort(
+        (a, b) => new Date(b.properties.published_at || 0) - new Date(a.properties.published_at || 0)
+      );
 
-      // Apply saved event overrides, learned place corrections & manual merges immediately!
+      // Apply saved manual merges, event overrides & learned places
       const corr = getCorrectionsStore();
       const byId = new Map(allNewsFeatures.map((f) => [f.properties && f.properties.id, f]));
       for (const [srcId, tgtId] of Object.entries(corr.merges || {})) {
-        const sf = byId.get(srcId);
-        const tf = byId.get(tgtId);
+        const sf = byId.get(srcId), tf = byId.get(tgtId);
         if (!sf || !tf || sf === tf) continue;
         const sp = sf.properties, tp = tf.properties;
         const sReps = Array.isArray(sp.reports) && sp.reports.length ? sp.reports : [{ source: sp.source || "新聞", title: sp.title, url: sp.url, published_at: sp.published_at, tier: sp.source_tier || "media" }];
@@ -1032,98 +1091,101 @@
           if (cp.hk80_easting) p.hk80_easting = cp.hk80_easting;
         }
       }
-      newsMeta = newsData.metadata || {};
 
-      $("newsLastUpdated").textContent = `新聞上次更新：${formatHKTime(newsMeta.generated_at || new Date().toISOString())}`;
-      if (CFG.githubRepo && !emergencyMode) {
+      newsMeta = (scrapeData && scrapeData.metadata) || newsData.metadata || {};
+      $("newsLastUpdated").textContent = `更新 ${formatHKTime(newsMeta.generated_at || new Date().toISOString())}`;
+      if (hasWorker && !emergencyMode) {
+        $("newsCadenceTag").textContent = "EDGE 3分鐘自動打撈";
+        $("liveText").textContent = "EDGE 3M";
+        if (!edgePollTimer) {
+          edgePollTimer = setInterval(() => refreshAllLiveData(false, false), 30 * 1000);
+        }
+      } else if (CFG.githubRepo && !emergencyMode) {
         $("newsCadenceTag").innerHTML =
-          `每 2 小時自動 · <a href="https://github.com/${CFG.githubRepo}/actions/workflows/update-news.yml" target="_blank" rel="noopener" style="color:#38bdf8;text-decoration:none;">⚡ 立即雲端抓取 ↗</a>`;
+          `每 2 小時 · <a href="https://github.com/${CFG.githubRepo}/actions/workflows/update-news.yml" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">雲端抓取 ↗</a>`;
       }
       applyNewsFilters();
+      updateBreakingTicker();
 
+      // Update HKO warnings strip & Max Rainfall KPI
       const strip = $("warningStrip");
       strip.innerHTML = "";
-      if (hkoData.warnings && hkoData.warnings.length > 0) {
-        for (const w of hkoData.warnings) {
-          const b = document.createElement("span");
-          b.className = "warning-badge";
-          b.textContent = `⚠️ ${w.name}${w.type ? " (" + w.type + ")" : ""}`;
-          strip.appendChild(b);
+      for (const w of hkoData.warnings || []) {
+        const b = document.createElement("span");
+        b.className = "warning-badge";
+        b.innerHTML = `${ICO.UI.alert(11)}<span>${w.name}${w.type ? " " + w.type : ""}</span>`;
+        strip.appendChild(b);
+      }
+
+      const rainFeats = (hkoData.rainfallGeoJSON && hkoData.rainfallGeoJSON.features) || [];
+      if (rainFeats.length > 0) {
+        let maxR = rainFeats[0];
+        for (const rf of rainFeats) {
+          if ((rf.properties.mm || 0) > (maxR.properties.mm || 0)) maxR = rf;
         }
+        $("kpiRain").textContent =
+          maxR.properties.mm > 0 ? `${maxR.properties.mm}mm ${maxR.properties.place}` : "0 mm";
       }
 
       if (map && map.getSource("hko-rainfall-src")) {
         map.getSource("hko-rainfall-src").setData(hkoData.rainfallGeoJSON);
         const hkoMetaEl = $("meta-hko_rainfall");
-        if (hkoMetaEl) {
-          hkoMetaEl.textContent = `上次更新：${formatHKTime(hkoData.rainfallTime || new Date().toISOString())}`;
-        }
+        if (hkoMetaEl) hkoMetaEl.textContent = `更新：${formatHKTime(hkoData.rainfallTime || new Date().toISOString())}`;
       }
 
       if (showFeedback) {
-        const tsStr = formatHKTime(newsMeta.generated_at || new Date().toISOString());
-        showToast(`✅ 已刷新最新資料（更新時間：${tsStr}，共 ${allNewsFeatures.length} 宗）`, 3800);
+        const ms = newsMeta.scrape_duration_ms ? ` · ${(newsMeta.scrape_duration_ms / 1000).toFixed(1)}s` : "";
+        const modeTag = runLiveScrape && hasWorker ? "⚡ 已即時重掃全港媒體" : "已刷新最新資料";
+        showToast(`${modeTag}（${formatHKTime(newsMeta.generated_at || new Date().toISOString())}${ms} · 共 ${allNewsFeatures.length} 宗）`, 3800);
       }
-    } catch (err) {
-      console.error("Refresh failed:", err);
-      if (showFeedback) showToast("⚠️ 更新失敗，請檢查網絡連線");
+    } catch {
+      if (showFeedback) showToast("更新失敗，請檢查網絡連線");
     }
   }
 
   function toggleEmergencyMode() {
     emergencyMode = !emergencyMode;
     const btn = $("btnEmergency");
-    const label = $("emergencyLabel");
-    const cadence = $("newsCadenceTag");
+    const dot = $("liveDot");
+    const liveTxt = $("liveText");
 
     if (emergencyMode) {
       btn.classList.add("active-emergency");
-      label.textContent = "5 分鐘快刷：開";
-      cadence.textContent = "🚨 緊急模式：每 5 分鐘自動更新";
-      showToast("🚨 已開啟緊急模式：每 5 分鐘自動刷新新聞與天文台實時資料");
+      dot.classList.add("emergency");
+      liveTxt.textContent = "5M";
+      $("emergencyLabel").textContent = "5分快刷:開";
+      $("newsCadenceTag").textContent = "緊急模式：每 5 分鐘";
+      showToast("已開啟緊急模式：每 5 分鐘自動刷新新聞與實時天氣");
       refreshAllLiveData(false);
-      emergencyTimer = setInterval(() => {
-        refreshAllLiveData(false);
-      }, 5 * 60 * 1000);
+      emergencyTimer = setInterval(() => refreshAllLiveData(false), 5 * 60 * 1000);
     } else {
       btn.classList.remove("active-emergency");
-      label.textContent = "5 分鐘快刷：關";
-      cadence.textContent = "一般模式：每 2 小時";
+      dot.classList.remove("emergency");
+      liveTxt.textContent = "LIVE";
+      $("emergencyLabel").textContent = "5分快刷";
       clearInterval(emergencyTimer);
       emergencyTimer = null;
+      refreshAllLiveData(false);
       showToast("已切回一般模式（每 2 小時自動更新）");
     }
   }
 
   /* ==================== CUSTOM GEOJSON / KML LOCAL IMPORT ==================== */
   function parseSimpleKMLToGeoJSON(xmlText) {
-    const parser = new DOMParser();
-    const doc = parser.parseFromString(xmlText, "text/xml");
-    const placemarks = Array.from(doc.getElementsByTagName("Placemark"));
+    const doc = new DOMParser().parseFromString(xmlText, "text/xml");
     const features = [];
-
-    for (const pm of placemarks) {
-      const name = pm.getElementsByTagName("name")[0]?.textContent || "KML 項目";
+    for (const pm of Array.from(doc.getElementsByTagName("Placemark"))) {
+      const name = pm.getElementsByTagName("name")[0]?.textContent || "KML";
       const desc = pm.getElementsByTagName("description")[0]?.textContent || "";
       const coordEl = pm.getElementsByTagName("coordinates")[0];
       if (!coordEl) continue;
-
-      const pts = coordEl.textContent
-        .trim()
-        .split(/\s+/)
-        .map((pair) => pair.split(",").map(Number))
-        .filter((arr) => arr.length >= 2 && !isNaN(arr[0]) && !isNaN(arr[1]))
-        .map((arr) => [arr[0], arr[1]]);
-
-      if (pts.length === 0) continue;
-      let geometry;
-      if (pm.getElementsByTagName("Polygon").length > 0 && pts.length >= 3) {
-        geometry = { type: "Polygon", coordinates: [pts] };
-      } else if (pm.getElementsByTagName("LineString").length > 0 && pts.length >= 2) {
-        geometry = { type: "LineString", coordinates: pts };
-      } else {
-        geometry = { type: "Point", coordinates: pts[0] };
-      }
+      const pts = coordEl.textContent.trim().split(/\s+/).map((p) => p.split(",").map(Number)).filter((a) => a.length >= 2 && !isNaN(a[0]) && !isNaN(a[1])).map((a) => [a[0], a[1]]);
+      if (!pts.length) continue;
+      const geometry = pm.getElementsByTagName("Polygon").length && pts.length >= 3
+        ? { type: "Polygon", coordinates: [pts] }
+        : pm.getElementsByTagName("LineString").length && pts.length >= 2
+        ? { type: "LineString", coordinates: pts }
+        : { type: "Point", coordinates: pts[0] };
       features.push({ type: "Feature", geometry, properties: { name, description: desc } });
     }
     return { type: "FeatureCollection", features };
@@ -1133,51 +1195,63 @@
     const reader = new FileReader();
     reader.onload = () => {
       try {
-        let geojson;
-        if (file.name.toLowerCase().endsWith(".kml")) {
-          geojson = parseSimpleKMLToGeoJSON(reader.result);
-        } else {
-          geojson = JSON.parse(reader.result);
-        }
+        const geojson = file.name.toLowerCase().endsWith(".kml")
+          ? parseSimpleKMLToGeoJSON(reader.result)
+          : JSON.parse(reader.result);
         if (!geojson || !geojson.features) throw new Error("格式不正確");
-
         const cid = `custom-${Date.now()}`;
-        const color = "#10b981";
         map.addSource(cid, { type: "geojson", data: geojson });
-        map.addLayer({ id: `${cid}-line`, type: "line", source: cid, paint: { "line-color": color, "line-width": 3 } });
-        map.addLayer({
-          id: `${cid}-pt`,
-          type: "circle",
-          source: cid,
-          paint: { "circle-radius": 5, "circle-color": color, "circle-stroke-color": "#fff", "circle-stroke-width": 1.5 }
-        });
-
+        map.addLayer({ id: `${cid}-line`, type: "line", source: cid, paint: { "line-color": "#10b981", "line-width": 3 } });
+        map.addLayer({ id: `${cid}-pt`, type: "circle", source: cid, paint: { "circle-radius": 5, "circle-color": "#10b981", "circle-stroke-color": "#fff", "circle-stroke-width": 1.5 } });
         customLayers.push({ id: cid, name: file.name, count: geojson.features.length });
-        $("customLayerList").innerHTML = customLayers
-          .map((c) => `<div>✅ ${c.name} (${c.count} 個物件)</div>`)
-          .join("");
-        showToast(`✅ 已本地載入自訂圖層：${file.name}`);
+        $("customLayerList").innerHTML = customLayers.map((c) => `<div>+ ${c.name} (${c.count})</div>`).join("");
+        showToast(`已本地載入圖層：${file.name}`);
       } catch (err) {
-        showToast(`❌ 匯入失敗：${err.message}`);
+        showToast(`匯入失敗：${err.message}`);
       }
     };
     reader.readAsText(file);
   }
 
-  /* ==================== PANEL TOGGLES & MOBILE NAV ==================== */
+  /* ==================== UI EVENT BINDING ==================== */
   function setMobileView(view) {
     $("leftSidebar").classList.toggle("mob-open", view === "layers");
     $("rightSidebar").classList.toggle("mob-open", view === "news");
     $("mobBtnMap").classList.toggle("active", view === "map");
     $("mobBtnNews").classList.toggle("active", view === "news");
     $("mobBtnLayers").classList.toggle("active", view === "layers");
-    if (view === "map" && map) setTimeout(() => map.resize(), 120);
   }
 
   function bindUI() {
+    hydrateIcons();
+    applyTheme(localStorage.getItem("wiser_theme") || "dark");
     renderCategoryChips();
 
-    // Mapped / Unmapped / All switcher
+    // Theme toggle
+    $("btnTheme").onclick = () => {
+      const cur = document.documentElement.getAttribute("data-theme") || "dark";
+      applyTheme(cur === "dark" ? "light" : "dark");
+    };
+
+    // 2D / 3D pitch toggle
+    $("btnPitch3D").onclick = () => {
+      is3D = !is3D;
+      $("btnPitch3D").classList.toggle("active", is3D);
+      $("pitchLabel").textContent = is3D ? "3D" : "2D";
+      map.easeTo({ pitch: is3D ? 40 : 0, duration: 600 });
+    };
+
+    // Region quick-jump
+    document.querySelectorAll(".reg-btn").forEach((btn) => {
+      btn.onclick = () => {
+        const reg = REGIONS[btn.dataset.region];
+        if (!reg) return;
+        document.querySelectorAll(".reg-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        map.flyTo({ center: reg.center, zoom: reg.zoom, pitch: is3D ? 35 : 0, speed: 1.35 });
+      };
+    });
+
+    // Mapped/Unmapped & Trust Tier switchers
     document.querySelectorAll(".loc-mode-btn").forEach((btn) => {
       btn.onclick = () => {
         selectedLocMode = btn.dataset.locmode;
@@ -1185,8 +1259,6 @@
         applyNewsFilters();
       };
     });
-
-    // Source Trust Tier switcher (All / Media / Social 24h)
     document.querySelectorAll(".tier-mode-btn").forEach((btn) => {
       btn.onclick = () => {
         selectedTier = btn.dataset.tier;
@@ -1195,6 +1267,99 @@
       };
     });
 
+    // Basemaps
+    document.querySelectorAll(".basemap-btn").forEach((btn) => {
+      btn.onclick = () => switchBasemap(btn.dataset.basemap);
+    });
+
+    // Search + Tactile Time Slider
+    $("searchInput").oninput = (e) => {
+      searchQuery = e.target.value;
+      applyNewsFilters();
+    };
+
+    const timeSlider = $("timeSlider");
+    const timeThumb = $("timeSliderThumb");
+    const timeBtns = Array.from(timeSlider.querySelectorAll(".time-seg-btn"));
+    function selectTimeIndex(idx) {
+      const clamped = Math.max(0, Math.min(timeBtns.length - 1, idx));
+      selectedHours = Number(timeBtns[clamped].dataset.hours);
+      timeThumb.style.transform = `translateX(${clamped * 100}%)`;
+      timeBtns.forEach((b, i) => b.classList.toggle("active", i === clamped));
+      applyNewsFilters();
+    }
+    timeBtns.forEach((btn, idx) => (btn.onclick = () => selectTimeIndex(idx)));
+    let draggingSlider = false;
+    const pickIdx = (x) => Math.floor(((x - timeSlider.getBoundingClientRect().left) / Math.max(1, timeSlider.getBoundingClientRect().width)) * timeBtns.length);
+    timeSlider.addEventListener("pointerdown", (e) => { draggingSlider = true; timeSlider.setPointerCapture(e.pointerId); selectTimeIndex(pickIdx(e.clientX)); });
+    timeSlider.addEventListener("pointermove", (e) => { if (draggingSlider) selectTimeIndex(pickIdx(e.clientX)); });
+    timeSlider.addEventListener("pointerup", () => (draggingSlider = false));
+    timeSlider.addEventListener("pointercancel", () => (draggingSlider = false));
+
+    // Floating Glass Panel Collapse/Expand
+    const toggleLeft = () => $("leftSidebar").classList.toggle("collapsed");
+    const toggleRight = () => {
+      const collapsed = $("rightSidebar").classList.toggle("collapsed");
+      document.body.classList.toggle("right-collapsed", collapsed);
+    };
+    $("btnToggleLeft").onclick = toggleLeft;
+    $("btnCloseLeft").onclick = toggleLeft;
+    $("btnToggleRight").onclick = toggleRight;
+    $("btnCloseRight").onclick = toggleRight;
+
+    // Mobile nav
+    $("mobBtnMap").onclick = () => setMobileView("map");
+    $("mobBtnNews").onclick = () => setMobileView("news");
+    $("mobBtnLayers").onclick = () => setMobileView("layers");
+
+    // Bloomberg Breaking Ticker buttons
+    $("btnBreakingJump").onclick = () => {
+      if (!breakingFeature || !hasValidCoords(breakingFeature)) return;
+      map.flyTo({ center: breakingFeature.geometry.coordinates, zoom: 16.5, pitch: is3D ? 42 : 0, speed: 1.5 });
+      openNewsPopup(breakingFeature);
+    };
+    $("btnBreakingClose").onclick = () => {
+      if (breakingFeature) dismissedBreakingId = breakingFeature.properties.id;
+      $("breakingTicker").style.display = "none";
+    };
+
+    // Topbar actions
+    $("btnEmergency").onclick = toggleEmergencyMode;
+    $("btnRefreshNow").onclick = async () => {
+      const btn = $("btnRefreshNow");
+      const lbl = $("refreshLabel");
+      const hasWorker = Boolean(window.LiveFeeds.getWorkerBaseUrl());
+      btn.disabled = true;
+      if (lbl) lbl.textContent = hasWorker ? "打撈中..." : "刷新中...";
+      await refreshAllLiveData(true, true);
+      if (lbl) lbl.textContent = "即刻打撈";
+      btn.disabled = false;
+    };
+
+    $("btnLocateMe").onclick = () => {
+      if (!navigator.geolocation) return showToast("瀏覽器不支援 GPS 定位");
+      navigator.geolocation.getCurrentPosition(
+        async (pos) => {
+          const { latitude: lat, longitude: lon } = pos.coords;
+          map.flyTo({ center: [lon, lat], zoom: 17 });
+          const hk = window.HK80.wgs84ToHk80(lat, lon);
+          const lp = await window.CSDIClient.findNearestLamppost(lat, lon);
+          new maplibregl.Popup()
+            .setLngLat([lon, lat])
+            .setHTML(`
+              <div class="popup-title">${ICO.UI.locate(14)}<span>我的目前位置</span></div>
+              <div class="popup-eng-box">
+                WGS84: ${lat.toFixed(5)}, ${lon.toFixed(5)}<br/>
+                HK80 : N ${hk.northing}, E ${hk.easting}<br/>
+                最近燈柱：${lp ? `<strong>${lp.lampNo}</strong>（約 ${lp.distanceM}m）` : "250m 內未搵到"}
+              </div>
+            `)
+            .addTo(map);
+        },
+        () => showToast("未能取得 GPS 位置，請允許定位權限")
+      );
+    };
+
     // Location Correction Modal & Export Learning Dictionary
     $("btnCloseFixLoc").onclick = () => ($("fixLocModal").style.display = "none");
     $("fixMergeSearch").oninput = (e) => renderMergeCandidates(e.target.value);
@@ -1202,10 +1367,10 @@
       if (!editingEvent) return;
       pickingEvent = editingEvent;
       $("fixLocModal").style.display = "none";
-      $("pickBannerText").textContent = `🎯 請喺地圖上點擊「${($("fixLocName").value || editingEvent.properties.title).slice(0, 20)}」嘅正確位置`;
+      $("pickBannerText").textContent = `請喺地圖點擊「${($("fixLocName").value || editingEvent.properties.title).slice(0, 20)}」嘅正確位置`;
       $("pickBanner").style.display = "flex";
       if (map) map.getCanvas().style.cursor = "crosshair";
-      if (window.innerWidth <= 960) setMobileView("map");
+      if (window.innerWidth <= 980) setMobileView("map");
     };
     $("btnCancelPick").onclick = exitPickMode;
 
@@ -1213,15 +1378,12 @@
       const q = ($("fixAlsQuery").value || "").trim();
       const box = $("fixAlsResults");
       if (!q) return;
-      box.innerHTML = `<div style="font-size:11px;color:#94a3b8;">查詢地政總署 ALS 中...</div>`;
+      box.innerHTML = `<div style="font-size:11px;color:var(--text-muted);">查詢地政總署 ALS 中...</div>`;
       try {
-        const resp = await fetch(`https://www.als.gov.hk/lookup?q=${encodeURIComponent(q)}&n=5`, {
-          headers: { Accept: "application/json" }
-        });
-        const data = await resp.json();
-        const list = data.SuggestedAddress || [];
-        if (list.length === 0) {
-          box.innerHTML = `<div style="font-size:11px;color:#f59e0b;">搵唔到相符地址，建議用上面「🎯 喺地圖直接點選」。</div>`;
+        const resp = await fetch(`https://www.als.gov.hk/lookup?q=${encodeURIComponent(q)}&n=5`, { headers: { Accept: "application/json" } });
+        const list = (await resp.json()).SuggestedAddress || [];
+        if (!list.length) {
+          box.innerHTML = `<div style="font-size:11px;color:var(--warning);">搵唔到相符地址，建議用上面「喺地圖直接點選」。</div>`;
           return;
         }
         box.innerHTML = "";
@@ -1234,7 +1396,7 @@
           const bldg = chi.BuildingName || chi.ChiStreet?.StreetName || q;
           const btn = document.createElement("button");
           btn.className = "als-cand-item";
-          btn.innerHTML = `<strong>${bldg}</strong> <span style="color:#7dd3fc;">(${dist})</span><br/><span style="font-size:10px;color:#94a3b8;">${Number(geo0.Latitude).toFixed(5)}, ${Number(geo0.Longitude).toFixed(5)}</span>`;
+          btn.innerHTML = `<strong>${bldg}</strong> <span style="color:var(--accent);">(${dist})</span><br/><span class="mono" style="font-size:10px;color:var(--text-muted);">${Number(geo0.Latitude).toFixed(5)}, ${Number(geo0.Longitude).toFixed(5)}</span>`;
           btn.onclick = async () => {
             const ev = editingEvent;
             const locLabel = ($("fixLocName").value || q).trim();
@@ -1244,7 +1406,7 @@
           box.appendChild(btn);
         }
       } catch {
-        box.innerHTML = `<div style="font-size:11px;color:#ef4444;">ALS 查詢失敗，請直接用「🎯 喺地圖直接點選」。</div>`;
+        box.innerHTML = `<div style="font-size:11px;color:var(--danger);">ALS 查詢失敗，請改用地圖直接點選。</div>`;
       }
     };
 
@@ -1257,7 +1419,7 @@
       a.href = URL.createObjectURL(blob);
       a.download = "location_corrections.json";
       a.click();
-      showToast(`💾 已匯出學習字典（共 ${Object.keys(merged.places).length} 個地名規則），覆蓋入 data/location_corrections.json 即可永久生效！`, 5000);
+      showToast(`已匯出學習字典（${Object.keys(merged.places).length} 個地名規則）`, 4200);
     };
 
     // Manual Private Group Report Modal
@@ -1274,24 +1436,17 @@
       const src = ($("manSource").value || "私人群組報料").trim();
       const text = ($("manText").value || "").trim();
       let loc = ($("manLocation").value || "").trim();
-      if (!text && !loc) {
-        showToast("請填寫地點或貼上群組內容");
-        return;
-      }
+      if (!text && !loc) return showToast("請填寫地點或貼上群組內容");
       if (!loc) {
         const m = text.match(/((?:中西區|中環|灣仔|銅鑼灣|北角|太古|柴灣|香港仔|尖沙咀|油麻地|旺角|深水埗|長沙灣|紅磡|土瓜灣|九龍城|黃大仙|觀塘|將軍澳|西貢|荃灣|葵涌|青衣|沙田|大圍|馬鞍山|大埔|粉嶺|上水|元朗|天水圍|屯門|東涌)(?:[\u4e00-\u9fff0-9]{0,10}(?:道|街|路|邨|苑|大廈|站|隧道))?)/);
         if (m) loc = m[1];
       }
-
       showToast("正在向地政總署 ALS 定位並查詢最近燈柱...");
       let geom = null, hkN = null, hkE = null, lpStr = "";
       if (loc) {
         try {
-          const r = await fetch(`https://www.als.gov.hk/lookup?q=${encodeURIComponent(loc)}&n=1`, {
-            headers: { Accept: "application/json" }
-          });
-          const data = await r.json();
-          const g0 = data?.SuggestedAddress?.[0]?.Address?.PremisesAddress?.GeospatialInformation;
+          const r = await fetch(`https://www.als.gov.hk/lookup?q=${encodeURIComponent(loc)}&n=1`, { headers: { Accept: "application/json" } });
+          const g0 = (await r.json())?.SuggestedAddress?.[0]?.Address?.PremisesAddress?.GeospatialInformation;
           const g = Array.isArray(g0) ? g0[0] : g0;
           if (g?.Latitude && g?.Longitude) {
             const lat = Number(g.Latitude), lon = Number(g.Longitude);
@@ -1303,158 +1458,36 @@
           }
         } catch {}
       }
-
       const nowIso = new Date().toISOString();
       const title = text.length > 55 ? text.slice(0, 55) + "..." : (text || loc);
       const feat = {
         type: "Feature",
         geometry: geom,
         properties: {
-          id: `manual_${Date.now()}`,
-          title,
-          summary: text || loc,
-          category: cat,
-          department: "手動群組報料",
-          location_name: geom ? loc : "",
-          has_location: Boolean(geom),
-          hk80_northing: hkN,
-          hk80_easting: hkE,
-          nearest_lamppost: lpStr,
-          source: src,
-          source_tier: "manual",
-          has_social: true,
-          url: "",
-          published_at: nowIso,
-          report_count: 1,
+          id: `manual_${Date.now()}`, title, summary: text || loc, category: cat, department: "手動群組報料",
+          location_name: geom ? loc : "", has_location: Boolean(geom), hk80_northing: hkN, hk80_easting: hkE,
+          nearest_lamppost: lpStr, source: src, source_tier: "manual", has_social: true, url: "",
+          published_at: nowIso, report_count: 1,
           reports: [{ source: src, title, url: "", published_at: nowIso, tier: "manual" }]
         }
       };
-
       const saved = JSON.parse(localStorage.getItem("wiser_manual_reports") || "[]");
       saved.unshift(feat);
       localStorage.setItem("wiser_manual_reports", JSON.stringify(saved.slice(0, 100)));
-
       $("manText").value = "";
       $("manLocation").value = "";
       $("manualModal").style.display = "none";
       await refreshAllLiveData(false);
       if (geom) {
         map.flyTo({ center: geom.coordinates, zoom: 16.5 });
-        showToast(`✅ 已成功定位「${loc}」並加入地圖！`);
+        showToast(`已成功定位「${loc}」並加入地圖`);
       } else {
-        showToast("已加入右欄列表（未能自動搵到坐標，建議補充街道名）");
+        showToast("已加入右欄列表（未能自動搵到坐標）");
       }
-    };
-
-    // Basemaps
-    document.querySelectorAll(".basemap-btn").forEach((btn) => {
-      btn.onclick = () => switchBasemap(btn.dataset.basemap);
-    });
-
-    // Filters
-    $("searchInput").oninput = (e) => {
-      searchQuery = e.target.value;
-      applyNewsFilters();
-    };
-
-    // Tactile Left/Right Sliding Time Switcher (supports click + mouse/touch drag!)
-    const timeSlider = $("timeSlider");
-    const timeThumb = $("timeSliderThumb");
-    const timeBtns = Array.from(timeSlider.querySelectorAll(".time-seg-btn"));
-
-    function selectTimeIndex(idx) {
-      const clamped = Math.max(0, Math.min(timeBtns.length - 1, idx));
-      const btn = timeBtns[clamped];
-      selectedHours = Number(btn.dataset.hours);
-      timeThumb.style.transform = `translateX(${clamped * 100}%)`;
-      timeBtns.forEach((b, i) => b.classList.toggle("active", i === clamped));
-      applyNewsFilters();
-    }
-
-    timeBtns.forEach((btn, idx) => {
-      btn.onclick = () => selectTimeIndex(idx);
-    });
-
-    // Pointer drag / swipe left-right on the pill slider
-    let draggingSlider = false;
-    function pickIndexFromClientX(clientX) {
-      const rect = timeSlider.getBoundingClientRect();
-      const ratio = (clientX - rect.left) / Math.max(1, rect.width);
-      return Math.floor(ratio * timeBtns.length);
-    }
-    timeSlider.addEventListener("pointerdown", (e) => {
-      draggingSlider = true;
-      timeSlider.setPointerCapture(e.pointerId);
-      selectTimeIndex(pickIndexFromClientX(e.clientX));
-    });
-    timeSlider.addEventListener("pointermove", (e) => {
-      if (!draggingSlider) return;
-      selectTimeIndex(pickIndexFromClientX(e.clientX));
-    });
-    timeSlider.addEventListener("pointerup", () => (draggingSlider = false));
-    timeSlider.addEventListener("pointercancel", () => (draggingSlider = false));
-
-    // Desktop sidebars collapse/expand
-    const toggleLeft = () => {
-      $("leftSidebar").classList.toggle("collapsed");
-      setTimeout(() => map && map.resize(), 260);
-    };
-    const toggleRight = () => {
-      $("rightSidebar").classList.toggle("collapsed");
-      setTimeout(() => map && map.resize(), 260);
-    };
-    $("btnToggleLeft").onclick = toggleLeft;
-    $("btnCloseLeft").onclick = toggleLeft;
-    $("btnToggleRight").onclick = toggleRight;
-    $("btnCloseRight").onclick = toggleRight;
-
-    // Mobile bottom nav
-    $("mobBtnMap").onclick = () => setMobileView("map");
-    $("mobBtnNews").onclick = () => setMobileView("news");
-    $("mobBtnLayers").onclick = () => setMobileView("layers");
-
-    // Topbar buttons
-    $("btnEmergency").onclick = toggleEmergencyMode;
-    $("btnRefreshNow").onclick = async () => {
-      const btn = $("btnRefreshNow");
-      btn.disabled = true;
-      btn.textContent = "⏳ 刷新中...";
-      await refreshAllLiveData(true);
-      btn.textContent = "🔄 立即刷新";
-      btn.disabled = false;
-    };
-
-    $("btnLocateMe").onclick = () => {
-      if (!navigator.geolocation) {
-        showToast("你的瀏覽器不支援 GPS 定位");
-        return;
-      }
-      navigator.geolocation.getCurrentPosition(
-        async (pos) => {
-          const { latitude: lat, longitude: lon } = pos.coords;
-          map.flyTo({ center: [lon, lat], zoom: 17 });
-          const hk = window.HK80.wgs84ToHk80(lat, lon);
-          const lp = await window.CSDIClient.findNearestLamppost(lat, lon);
-          new maplibregl.Popup()
-            .setLngLat([lon, lat])
-            .setHTML(`
-              <div class="popup-title">📍 我的目前位置</div>
-              <div class="popup-eng-box">
-                WGS84: ${lat.toFixed(5)}, ${lon.toFixed(5)}<br/>
-                HK80 : N ${hk.northing}, E ${hk.easting}<br/>
-                最近燈柱：${lp ? `<strong>${lp.lampNo}</strong>（約 ${lp.distanceM}m）` : "250m 內未搵到"}
-              </div>
-            `)
-            .addTo(map);
-        },
-        () => showToast("未能取得 GPS 位置，請允許定位權限")
-      );
     };
 
     $("customLayerFile").onchange = (e) => {
-      if (e.target.files && e.target.files[0]) {
-        handleCustomFileUpload(e.target.files[0]);
-      }
+      if (e.target.files && e.target.files[0]) handleCustomFileUpload(e.target.files[0]);
     };
   }
 

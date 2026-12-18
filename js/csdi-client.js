@@ -123,9 +123,9 @@ window.CSDIClient = (function () {
           bestDist = d;
           const p = f.properties || {};
           best = {
-            lampNo: p.LAMP_NO || p.Lamp_No || p.lamp_no || "未知",
-            street: p.PRIMARY_ST || p.Primary_St || "",
-            district: p.DISTRICT || p.District || "",
+            lampNo: p.Lamp_Post_Number || p.LAMP_NO || p.Lamp_No || p.lamp_no || "未知",
+            street: p.Location || p.PRIMARY_ST || p.Primary_St || "",
+            district: p.District || p.DISTRICT || "",
             distanceM: Math.round(d),
             lat: coords[1],
             lon: coords[0]
