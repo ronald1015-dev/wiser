@@ -1,15 +1,259 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-18T02:39:46.898310+00:00",
-    "total_records": 176,
-    "mapped_records": 87,
-    "unmapped_records": 89,
-    "new_events": 6,
-    "merged_reports": 27,
+    "generated_at": "2026-12-18T04:42:08.403122+00:00",
+    "total_records": 184,
+    "mapped_records": 94,
+    "unmapped_records": 90,
+    "new_events": 8,
+    "merged_reports": 31,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99572,
+          22.43545
+        ]
+      },
+      "properties": {
+        "id": "69eb6c91e2de5795",
+        "title": "​洪水橋／厦村新發展區智慧綠色集體運輸系統洪水橋西線公開招標",
+        "summary": "政府今日（十二月十八日）公布，行政長官會同行政會議已批准洪水橋／厦村新發展區智慧綠色集體運輸系統洪水橋西線項目的財務安排，並於今日就項目公開招標（招標編號：WD/06/2026），招標期於二○二七年六",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "洪水橋站和未來的港深西部鐵路",
+        "has_location": true,
+        "hk80_northing": 832906,
+        "hk80_easting": 817619,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800391.htm",
+        "published_at": "2026-12-18T04:32:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "​洪水橋／厦村新發展區智慧綠色集體運輸系統洪水橋西線公開招標",
+            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800391.htm",
+            "published_at": "2026-12-18T04:32:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "洪水橋智慧綠色集體運輸系統分三期推展 政府即日起就第一期工程招標 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxPdEVHM0wyZmE5VE1BRE1kUUkxS0xiLVBFbUVLcFhiMjA1OFV6MGgtZmRaWU1oRllQbjNYVkU0d3lVUTIzbWNva29aQUFPNHJZWHVYZUJfVVQtVkgyLXdkOVFyblBsNnhEaHo4UUtsS3d5cnRpUl8wYmRkQ29VTmZxck5jZEUxb05WRGF4UnJiMngzMEFyRW9QSm92dGhmSW5zVnZnSnR4ckpKdTFLR2VsZVE2Nm04bl8zUVVEdHptMWpEVXJpQUExeXNkcGxMWGh6M2NIdF9wSTVmdVhwUFhreTJPQWZBWVlhSUtIN3JIQ05CVG9HMnN0RFBaeHJ2T0cxZjdIcTlDcl9TOXIxUkJ6ZWVzclMwMThMbjdvS29LNjM0THhMT3RCUng2by15LVVPXzJFV3N4NnAyZjUycUZOcGFLU3pDOS13SHcxY1dsZkdFMGR3SnlWdUhrZkNDOHFadnlxQ0NEc3dObXJaNVlnUWY3d3JScU5KeWQ3OEtlaVphRDNFRFR5YWt4emVRQTg2R3ctU1JaM3VwYXFURURqNHgtUFJJSVZxaGdnODR0RTh5RDh2ZW5TN2RKaVlDMlJ2ZVVOT1g1clVhNmpM?oc=5",
+            "published_at": "2026-12-18T04:31:53+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "政府新聞公報",
+          "星島頭條"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12779,
+          22.50149
+        ]
+      },
+      "properties": {
+        "id": "677a8ed7c3500ddb",
+        "title": "古洞北公共運輸交匯處十二月二十日啓用 便利跨區往返",
+        "summary": "運輸署今日（十二月十八日）表示，位於古洞北第25區鄉梓路29號的古洞北公共運輸交匯處將於十二月二十日（星期日）啓用，以配合古洞北新發展區的房屋發展項目帶來的交通需求。 運輸署發言人說：「政府正全力推進",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "上水站",
+        "has_location": true,
+        "hk80_northing": 840209,
+        "hk80_easting": 831217,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800223.htm",
+        "published_at": "2026-12-18T03:09:02+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "古洞北公共運輸交匯處十二月二十日啓用 便利跨區往返",
+            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800223.htm",
+            "published_at": "2026-12-18T03:09:02+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.20919,
+          22.33585
+        ]
+      },
+      "properties": {
+        "id": "9913d92e52d61843",
+        "title": "位於油麻地的公眾停車場發展的道路工程建議刊憲",
+        "summary": "​政府今日（十二月十八日）刊憲，建議進行道路工程，以配合位於甘肅街與上海街交界的公眾停車場發展。 建議工程的詳情載於附件，公眾可於辦公時間在下列政府辦事處查閱有關工程的圖則和計劃︰ 香港中環統一碼頭道",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "油麻地的公眾停車場發展的道路",
+        "has_location": true,
+        "hk80_northing": 821866,
+        "hk80_easting": 839597,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800294.htm",
+        "published_at": "2026-12-18T03:02:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "位於油麻地的公眾停車場發展的道路工程建議刊憲",
+            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800294.htm",
+            "published_at": "2026-12-18T03:02:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "d7d46b61ed2f103a",
+        "title": "勞工處舉辦職業健康公開講座",
+        "summary": "​勞工處一月四日（星期一）舉辦「預防上肢勞損」講座，講解上肢勞損的成因和預防措施，並示範和練習工作間運動，以加強僱主及僱員對上肢勞損的認識。 講座於下午三時三十分在尖沙咀梳士巴利道十號香港太空館演講廳",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "尖沙咀梳士巴利道",
+        "has_location": true,
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121700240.htm",
+        "published_at": "2026-12-18T03:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "勞工處舉辦職業健康公開講座",
+            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121700240.htm",
+            "published_at": "2026-12-18T03:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9461,
+          22.2614
+        ]
+      },
+      "properties": {
+        "id": "01de7c7dd41dd3c1",
+        "title": "路政署招標承投「十一號幹線─北大嶼山交匯處」工程",
+        "summary": "路政署今日（十二月十八日）招標承投「十一號幹線─北大嶼山交匯處」工程（合約編號：HY/2027/02）。 工程預計於二○二七年中展開，需時約六十八個月完成。工程主要包括以下的設計及建造： 北大嶼山交匯",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "大嶼山巴士轉乘站",
+        "has_location": true,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800290.htm",
+        "published_at": "2026-12-18T03:00:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "路政署招標承投「十一號幹線─北大嶼山交匯處」工程",
+            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800290.htm",
+            "published_at": "2026-12-18T03:00:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "香港基建工程新聞",
+            "title": "路政署招標十一號幹線北大嶼山交匯處工程 - metrohk.com.hk",
+            "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPLXRUTUdVT19TdG52MGtpUEhKSnVwM1Y1cDlxWTIzbDRxMWlxWUxWSDdoWU9UVktiRkczSHhSMWpTRHBHTU91SnZXUW9MMjZBZVhENnRncUgyREtJcl94cDFENGNELWFNSTU5Zy1wZDdqM3Bjbzc2cDFEZnJ6SnJiZlpjRW5qUjQ0WExtNHd0LVlZV2FCOFI2MkxWN1dOeHFsNVU5a0ZrcWZWamEtaThZbC13UEl2RGhYT1M5VXdoVlF0S19YRzZ4QWxQZC1LeXdrdW5JS0g1ZldYQnRUTWxUZlY3T3hqVUJ6ZWQ2RDJJZl9qQUt2S2RndTVabk55LU9jUWdrNWEwczdEaDNrVlg4SHFtOHpMZHkxeHNVemtFMTA5TW8ycDJHcm96Z091S0oxbDROSWNUMHUwLXZROC1vOFpR?oc=5",
+            "published_at": "2026-12-18T03:00:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "政府新聞公報",
+          "香港基建工程新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18814,
+          22.3764
+        ]
+      },
+      "properties": {
+        "id": "ead2f13356976c79",
+        "title": "沙田石門住宅地暫收最少3份標書",
+        "summary": "沙田石門大涌橋路住宅地將在中午截標。在遞交標書現場所見，暫收3份標書，當中華懋獨資入標。 項目是今季賣地表內唯一地皮，市場估值分歧，預計介乎約24.1億元至42.8億元，相當於每平方呎樓面地價4500",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "沙田石門大涌橋路",
+        "has_location": true,
+        "hk80_northing": 826356,
+        "hk80_easting": 837428,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882007-20261218.htm",
+        "published_at": "2026-12-18T02:59:34+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "沙田石門住宅地暫收最少3份標書",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882007-20261218.htm",
+            "published_at": "2026-12-18T02:59:34+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -460,6 +704,37 @@
             "title": "銀行公會：提醒市民妥善保管個人資料 業界以AI對抗AI",
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1881935-20261217.htm",
             "published_at": "2026-12-17T12:34:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "787b1caa4b88c9d9",
+        "title": "3款無線充電器存過熱風險 海關發禁售令籲停用",
+        "summary": "香港近期接連發生多宗涉及俗稱「尿袋」外置充電器過熱及起火意外，尿袋安全不容忽視。海關提醒市民，3款具無線充電功能的外置充電器，有過熱及引致燒傷的潛在危險，呼籲市民立即停用。海關早前巡查並試購20款外置",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Yahoo 香港新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.news.yahoo.com/3%E6%AC%BE%E7%84%A1%E7%B7%9A%E5%85%85%E9%9B%BB%E5%99%A8%E5%AD%98%E9%81%8E%E7%86%B1%E9%A2%A8%E9%9A%AA-%E6%B5%B7%E9%97%9C%E7%99%BC%E7%A6%81%E5%94%AE%E4%BB%A4%E7%B1%B2%E5%81%9C%E7%94%A8-200000958.html",
+        "published_at": "2026-12-17T12:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "3款無線充電器存過熱風險 海關發禁售令籲停用",
+            "url": "https://hk.news.yahoo.com/3%E6%AC%BE%E7%84%A1%E7%B7%9A%E5%85%85%E9%9B%BB%E5%99%A8%E5%AD%98%E9%81%8E%E7%86%B1%E9%A2%A8%E9%9A%AA-%E6%B5%B7%E9%97%9C%E7%99%BC%E7%A6%81%E5%94%AE%E4%BB%A4%E7%B1%B2%E5%81%9C%E7%94%A8-200000958.html",
+            "published_at": "2026-12-17T12:00:00+00:00",
             "tier": "media"
           }
         ]
@@ -1357,7 +1632,10 @@
         "source": "香港基建工程新聞",
         "department": "發展局 / 路政署 / 運流局",
         "title": "香港置業：今年將軍澳30屋苑二手註冊創4年新高 受惠交通基建料明年破2千宗 |香港經濟日報 - 地產站",
-        "id": "bfbed7fb8175"
+        "id": "bfbed7fb8175",
+        "sources_list": [
+          "香港基建工程新聞"
+        ]
       },
       "type": "Feature",
       "geometry": {
@@ -2525,6 +2803,43 @@
       }
     },
     {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13381,
+          22.34338
+        ]
+      },
+      "properties": {
+        "id": "1ddc80cf1ba4c05b",
+        "title": "葵涌工廈食品工場爆炸現場未解封 部分租戶停電損失慘重 - on.cc東網",
+        "summary": "葵涌工廈食品工場爆炸現場未解封 部分租戶停電損失慘重 &nbsp;&nbsp; on.cc東網",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌",
+        "has_location": true,
+        "hk80_northing": 822700,
+        "hk80_easting": 831832,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU0FIcUVaVEF6Z2FYWE8yOTBDbF9id2RXeFZvQ2xuc2FaMV9rZHRkNE11M2w1Slk3STZuY19WX1IzRS1yS3lZR2J3OHgzemhxcFI3UTJBUE1hcHEwcFp5VWhhbEVHeFFqZzltZWtpX3ZwTTZiSzE2NG5YcTZDa0RGanRIMkZTTjZWeXlj?oc=5",
+        "published_at": "2026-12-15T04:59:57+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "葵涌工廈食品工場爆炸現場未解封 部分租戶停電損失慘重 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU0FIcUVaVEF6Z2FYWE8yOTBDbF9id2RXeFZvQ2xuc2FaMV9rZHRkNE11M2w1Slk3STZuY19WX1IzRS1yS3lZR2J3OHgzemhxcFI3UTJBUE1hcHEwcFp5VWhhbEVHeFFqZzltZWtpX3ZwTTZiSzE2NG5YcTZDa0RGanRIMkZTTjZWeXlj?oc=5",
+            "published_at": "2026-12-15T04:59:57+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
       "properties": {
         "source_tier": "media",
         "location_name": "大埔道",
@@ -3070,7 +3385,10 @@
         "source": "TVB 無綫新聞",
         "department": "水務署 (WSD)",
         "title": "錦綉花園業主團體促請水務署帶頭維修水管再收費 議員指代辦為「最後一步」 - TVB",
-        "id": "c7c82dc7b1ec"
+        "id": "c7c82dc7b1ec",
+        "sources_list": [
+          "TVB 無綫新聞"
+        ]
       },
       "type": "Feature",
       "geometry": null
