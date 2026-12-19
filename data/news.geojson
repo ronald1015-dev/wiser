@@ -1,15 +1,151 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-19T10:26:07.217948+00:00",
-    "total_records": 227,
-    "mapped_records": 114,
-    "unmapped_records": 113,
-    "new_events": 1,
+    "generated_at": "2026-12-19T12:35:13.275422+00:00",
+    "total_records": 231,
+    "mapped_records": 116,
+    "unmapped_records": 115,
+    "new_events": 4,
     "merged_reports": 30,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "8a9be66eadfb803a",
+        "title": "巡防艦宜陽號維修起火1死2傷 上士撲救時殉職",
+        "summary": "巡防艦宜陽號維修起火1死2傷 上士撲救時殉職",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219190007529-1219_00822_001.html",
+        "published_at": "2026-12-19T12:33:41.944489+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "巡防艦宜陽號維修起火1死2傷 上士撲救時殉職",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219190007529-1219_00822_001.html",
+            "published_at": "2026-12-19T12:33:41.944489+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "7fb3858eee75de82",
+        "title": "超跑賽撞車起火揭無消防演習 承辦商被罰50萬人民幣",
+        "summary": "超跑賽撞車起火揭無消防演習 承辦商被罰50萬人民幣",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219200130005-1219_00822_001.html",
+        "published_at": "2026-12-19T12:33:41.944391+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "超跑賽撞車起火揭無消防演習 承辦商被罰50萬人民幣",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219200130005-1219_00822_001.html",
+            "published_at": "2026-12-19T12:33:41.944391+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9586,
+          22.23495
+        ]
+      },
+      "properties": {
+        "id": "fe342116875b2c6c",
+        "title": "大嶼山私家車切線相撞 外籍女司機酒測超標5倍被捕",
+        "summary": "大嶼山私家車切線相撞 外籍女司機酒測超標5倍被捕",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "大嶼山",
+        "has_location": true,
+        "hk80_northing": 810709,
+        "hk80_easting": 813766,
+        "nearest_lamppost": "VC0167 (16m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219201149482-1219_00822_001.html",
+        "published_at": "2026-12-19T12:33:41.944331+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "大嶼山私家車切線相撞 外籍女司機酒測超標5倍被捕",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219201149482-1219_00822_001.html",
+            "published_at": "2026-12-19T12:33:41.944331+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1999,
+          22.3313
+        ]
+      },
+      "properties": {
+        "id": "dfc2b829de47cf0c",
+        "title": "土木工程拓展署：啟德智慧綠色集體運輸系統有機制調整票價",
+        "summary": "啟德智慧綠色集體運輸系統項目預計2031年通車，土木工程拓展署東拓展處處長梁中立表示，會有機制調整票價，將考慮通脹、系統維修費用及市民承擔能力等因素。 運輸及物流局局長陳美寶表示，洪水橋／厦村新發展區",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "洪水橋",
+        "has_location": true,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "DF3193 (142m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882153-20261219.htm",
+        "published_at": "2026-12-19T10:56:57+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "土木工程拓展署：啟德智慧綠色集體運輸系統有機制調整票價",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882153-20261219.htm",
+            "published_at": "2026-12-19T10:56:57+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -2659,7 +2795,7 @@
         "source_tier": "media",
         "location_name": "啟德站",
         "category": "construction",
-        "report_count": 4,
+        "report_count": 5,
         "published_at": "2026-12-16T12:44:32Z",
         "hk80_easting": 838640,
         "summary": "在Google 追蹤《香港01》 港聞 社會新聞 啟德綠色集運｜引入中車智軌 全程劃一收$6 繁忙時間2分鐘一班 撰文： 林彥汛 出版： 2026-12-16 20:44 更新： 2026-12-16 21:10 在Go...",
@@ -2696,6 +2832,13 @@
             "url": "https://news.google.com/rss/articles/CBMixAdBVV95cUxOaUZ5WTVsdEpDRF9ZM0tXMEZSVXNOVXMzaW1VT0tiVHNhMW1uMDNGd29JTXAxMmVUVk5xdHZVS0RVZl8tTlhwMkFBNjdMRlVCWFQxaVZ2MVBYa0pRc2U1ZGdGTkM1T3JSRDFmamVaeHdwTEtuS2lnaGdxT01qOGRZM09qY1JXN3l2OWRtME9CcnlOeVZDYWQ0XzhMMjcwMEl5QndGR01fNlZIWFVCeWo2NUc2em9JUmFBc211THVTZnBMUXRxVVNNdjhmazVVQjNQZnRUTTJUZ3pBazVLR25jS2xWX1JuSmxlNXRHRUhkOTNLMzBldnUtVU4zcWpDSDVCekVDc1cxd3QxV0ZINl84UWNYMU9GZEVUbkFEMUxBTUt2MWt1MGRXOF9Ob2pBbXpaMkRhVDAtblp2WDNtczVLV0ZDOUtGTXJDMldUZmR5ZU9tME4tWDRDQnhkd05EM05IRmdxa2ExUEhvbHVWNXpBbnlOQTZ0QmJ5UEstMGQ2YjMzbzFjOWFNTk9VU1NtT042SUlBZGRxcW1zWDc0R0JSUUpvczhpODY3Tkt5UzVXUVBvNVdNXzFKLUM1S1d0RWhEa2hMYlRjNnlFckN4cGNrUEV2TlQtMmZpbkM3MlZmMUtxWVBjSHdxVGJZaVM2bGdhSzF6bHctSmJlS28tb042T3RtWHp5NGdyZ3JEZWhDaUVRNUJfU0gteklpU2c0WUNHM2s1V1VxRFA3MDBtY3JFNWd1RGlYaHAxVmF4LXpMSEQyUHlFWUlad3owdDZRN0ViR0hZcWpacThDQmlka1pRcEJIYUh3eU9qQU1sWDVndDg1SFRVSVMzTTFiU2dWS1BJaFFXcmFNeWhReFpoUE1oSklTaFRZdHdMbUVZR2ZjRlZTUTlNa2hWT1ZCU2p4V1diYUpSdVB3MFpWckVVSmlRMllRbTkzQXNfRDZhel9ZUTNoMFQyaERjRGVmcVhtaVo3RDg1WFAxc3EyZHIzd01nZXZzTWg5YkNadXYwUVFoWTYyRE1EcFN6TjZaN1o3QW1TNjNQR05IQUltT2NTYy1RMUtwV2VMLW5uRjJWX0Z6d2EtclZEZGtKeDV4MkRWUUdzbGQxUTF1SU9XSDdmZnk5ZVlwSUFGRkdvUzlTdWYtTHdwZU02MlRYWGliNi1LQzZBMjlKbDRxaGJKWFFkNFlHblh6a3FCWTItdmJFNUZ1UFNjTmMxT1V4SGlMamxZUW9iTXZyc3JLeHNTSUhIWG5lVnhmQW1yMGVEWlJreFBKRmY4UkxQ?oc=5",
             "published_at": "2026-12-16T11:54:53+00:00",
             "tier": "social"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "運輸及物流局公布，啟德智慧綠色集體運輸系統項目的評標工作已完成，新鴻基地產發展有限公司及載通國際控股有限公司的子公司綠色智軌集團有限公司，在技術及價格建議取得最高合併評分，獲批項目。政府今日與綠色智軌就項目簽署臨時協議。 綠色智軌將會採用 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SdTJZY1NLZ2NhdmhkdG1HV1VmTk9PTzdJWEZQNnkyMDBZMlVaMGZVSnpvTG82NU5yVUZfVlE4RGpJWlY2WEhXaXVRbXNfTDl3Vmc?oc=5",
+            "published_at": "2026-12-16T10:44:57+00:00",
+            "tier": "social"
           }
         ],
         "source": "HK01 香港01",
@@ -2706,7 +2849,8 @@
           "HK01 香港01",
           "Now 新聞",
           "香港基建工程新聞",
-          "Facebook 公開貼文"
+          "Facebook 公開貼文",
+          "Instagram 公開貼文"
         ]
       },
       "type": "Feature",
@@ -7668,6 +7812,9 @@
             "published_at": "2026-08-25T07:00:00+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "Google News HK"
         ]
       }
     },
