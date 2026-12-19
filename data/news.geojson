@@ -1,15 +1,77 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-19T06:37:39.904187+00:00",
-    "total_records": 224,
+    "generated_at": "2026-12-19T08:33:07.985766+00:00",
+    "total_records": 226,
     "mapped_records": 113,
-    "unmapped_records": 111,
-    "new_events": 0,
-    "merged_reports": 29,
+    "unmapped_records": 113,
+    "new_events": 2,
+    "merged_reports": 31,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "698c16e038540d6a",
+        "title": "山景邨3小時2宗電動按摩椅起火 100人疏散檢2具貓屍",
+        "summary": "山景邨3小時2宗電動按摩椅起火 100人疏散檢2具貓屍",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219073805731-1219_00822_001.html",
+        "published_at": "2026-12-19T08:31:56.194444+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "山景邨3小時2宗電動按摩椅起火 100人疏散檢2具貓屍",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219073805731-1219_00822_001.html",
+            "published_at": "2026-12-19T08:31:56.194444+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "be3b772aa1e07750",
+        "title": "愉景灣食水管爆裂完成搶修供水逐步恢復 中電派員配合相關檢查及提供協助 - TVB",
+        "summary": "愉景灣食水管爆裂完成搶修供水逐步恢復 中電派員配合相關檢查及提供協助 &nbsp;&nbsp; TVB",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxOR0RXX09ROEl4LUFOYnhhamtFZXFWQmJndmNRRy1ZS1A2RmxUandGSUFhSHZRRjZjS0pKNTdOQXd2bEk0aTVteGxub3dIYlJfbDdMRlJQdGJ6U0VIblAyLVpwWC12QkpMUFFPemVqZWpqSmZiaU0xSTI5SjNFdFkzcm5qMWRwRk94S1pSYnRGdDhjbTNjcHRVNXVnWlJsd2ptMExMSDlscEdBalVTdFBmazJZVTdkcVMtYW9nb24xN25mYnN2S3l5Rnd0OUxJWHhzc0RVaXpScnpPXzFDbUxTQnlMaGlRMl9FQ2RzMTJYVURBVXRDX2gwR05oLUhOVmZuSHdIQVczVEZLbDNoZWV4aElEeG9naGVSV3dhNUZTampGeHFjd0VONGlsZU1Ja1FnMjh0dFYyclRHY0hnblZlWGhTWEZRVVZRdUlwaEZucy0wOWRtZjB4YWw0TnJWV2hYLXJ5UlplcDdyMVBta19QMlU4VjlqTFV2SFZsOGxmeUlndFRabTVDNVo3Vi0wUFlXRWZVYmhDci1MWHJFUlZnNnc3dktxMFpYM0FVVlFYcUNFNUZ0aU4yNVBQYUwydFhPU0hrU2ctdnVKVzNGamtQSVBxOA?oc=5",
+        "published_at": "2026-12-19T07:23:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "愉景灣食水管爆裂完成搶修供水逐步恢復 中電派員配合相關檢查及提供協助 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxOR0RXX09ROEl4LUFOYnhhamtFZXFWQmJndmNRRy1ZS1A2RmxUandGSUFhSHZRRjZjS0pKNTdOQXd2bEk0aTVteGxub3dIYlJfbDdMRlJQdGJ6U0VIblAyLVpwWC12QkpMUFFPemVqZWpqSmZiaU0xSTI5SjNFdFkzcm5qMWRwRk94S1pSYnRGdDhjbTNjcHRVNXVnWlJsd2ptMExMSDlscEdBalVTdFBmazJZVTdkcVMtYW9nb24xN25mYnN2S3l5Rnd0OUxJWHhzc0RVaXpScnpPXzFDbUxTQnlMaGlRMl9FQ2RzMTJYVURBVXRDX2gwR05oLUhOVmZuSHdIQVczVEZLbDNoZWV4aElEeG9naGVSV3dhNUZTampGeHFjd0VONGlsZU1Ja1FnMjh0dFYyclRHY0hnblZlWGhTWEZRVVZRdUlwaEZucy0wOWRtZjB4YWw0TnJWV2hYLXJ5UlplcDdyMVBta19QMlU4VjlqTFV2SFZsOGxmeUlndFRabTVDNVo3Vi0wUFlXRWZVYmhDci1MWHJFUlZnNnc3dktxMFpYM0FVVlFYcUNFNUZ0aU4yNVBQYUwydFhPU0hrU2ctdnVKVzNGamtQSVBxOA?oc=5",
+            "published_at": "2026-12-19T07:23:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -181,10 +243,10 @@
         "nearest_lamppost": "18117 (169m)",
         "source": "HK01 香港01",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://www.hk01.com/突發/60423648/香港仔華貴邨單位疑抽濕機起火-曾傳爆炸聲-附消委會安全5招",
         "published_at": "2026-12-19T03:09:50+00:00",
-        "report_count": 2,
+        "report_count": 5,
         "reports": [
           {
             "source": "HK01 香港01",
@@ -199,11 +261,35 @@
             "url": "https://hk.news.yahoo.com/%E9%A6%99%E6%B8%AF%E4%BB%94%E8%8F%AF%E8%B2%B4%E9%82%A8%E6%8A%BD%E6%BF%95%E6%A9%9F%E8%B5%B7%E7%81%AB-%E5%96%AE%E4%BD%8D-%E5%BA%A6%E5%82%B3%E5%87%BA%E7%88%86%E7%82%B8%E8%81%B2-035846876.html",
             "published_at": "2026-12-18T19:58:46+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "香港仔華貴邨華孝樓單位火警，消防員初步調查指涉及抽濕機。 https://p.nmg.com.hk/aeqx58 消防員初步調查認為，火警涉及一部抽濕機。 華貴邨華孝樓一個單位今早10時51分起火， 消防員於11時03分將火撲熄。 事件中10人疏散，未有受傷報告。 據報現場有煙冒出並傳出爆炸聲，多名居民報警。 本港過往不時發生涉及抽濕機的火警。 消委會過往亦公開提醒住戶注意抽濕機安全。 消委會指，抽濕機若出現異常聲響、氣味或震動， 應即時停用，並安排合資格技師檢查及維修。 消委會又提醒，操作期間不應阻塞入風口或出風口， 以免機身過熱，亦不宜長時間連續運作。 消委會並建議，不要將抽濕機放在滴水衣物下方。 停用時應先關機再拔除電源插頭，外出前亦應關掉。 #火警 #抽濕機 #消委會 #華貴邨 #Jetso熱話 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiwgdBVV95cUxOTXJCcEIzWUpQS2pjSFlLRXktQTdQNkFHdGhGdkg5QjJJbTFJN1J5REtHOGFkUGJIU0dXLTlHcmpQdFpmMDNxM0o0b0RvVXRRY2c5OTUwaVhycWVNQ0ZDaTdILW1ldGJxVEtSRmwtYURDeC1LYXBkY0VMVnhpRFpQY2hSM0pScGtPd3JZMlp4bmVxc0l4LWtWMDRYRGhUbHpxRjlxMVc2MExpQkwxYnNUZUFDYV9CcVFaaUo4THV0SzJEMUhhVUhFTmQtUUVhU0tiUFkyNTA3U2JZVzY3WkE0Ui1QZDg1YkxBWWVJSk1hUlJDNW5fMlpfUFY2NEFqQkVyTkcxWEo4aC12ZjEtbkZ0OTRUWjhteWRxMnI2S01zY2pWc25oZlk1b21DR2FpRGswUGhsZ1QyX19UYlFPVm9GLTROTWJ5bFZzeGtlcVlBRzcxVXZUa2tJMWdZQkplTWtwMlVhNmNIM2syaXZZMjZEX2VMTXJGcVJ2LVVzR1JydGt1UFFkSl9sM1Z2NWgtVDRkU2xrVWNnWXRzY0kyb2VsVWsyZ0NSS0NnTGxXRTBNRUF4YVR4M25VYVRSMzFwM3VwcWpQVjlreWxLS252eXBHMFJuZmFUZE5rWkoyY2VMYmRnLUdqVlZ4VDR6aUJZSmtDODRTM1lfX0NXSzFMeVRyT1YtMXd0SzR3RC1tdkIxcWVUVXczUUN3aW5NZHJOZzczZDJKUmhYenZqblhqd01pY0FkMkl5SVFGTXZIemJhQlJwWDN5a1g0VDNJVUcyTzlLaU80aU95SUxsTnI3Q1FyTFE1QXJiNlJxclFXVXdFMUdyTk83WmZJLXZNcDZlemdFRF8zaWh2OUY1WGZpWnhZT2c4MmFUX0xVUVR5NTRnczBGTkRRTDBNZVNzcUREeFVPdkI5UmlvSGNYSDM2QkJWblFsX014VkZ0emM1TVQxUnlHN2xQNGY3dWprRHZVZUdSem1YLVZyUjBQS1pTVXpHN19PUkEyeDhKa1RzUC10UHVXNUszUWFFRllLRmpnMXo5XzM4Y0xHTHFaSnAwbkcxN0ZyT1VIRnpxeHYtektrUVlHMTc2NVJibHNsd3hYZUhfR1FjYVNOaUFfREFKellJXy1aeXJJN0RkNE8wNUlLZnZDdFpvZlpWUXBJZ0dSTHdKUjR4RFFZZ3Ftcl9GLWhiQ2NRYnFYY3ZFQnBwU2piYlNjN0dZbUFHb3ZCZC1nOGt6T2pNYzYyUkduY1ZMYmxhTS0yWVVwM3hYX24zV2xYWVNFUQ?oc=5",
+            "published_at": "2026-12-19T08:15:49+00:00",
+            "tier": "social"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "華貴邨華孝樓火警一度傳出爆炸聲 約10人疏散無人受傷",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882146-20261219.htm",
+            "published_at": "2026-12-19T07:32:51+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Google News HK",
+            "title": "香港仔華貴邨華孝樓單位火警 消防初步調查指涉抽濕機 - 新假期",
+            "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSUZPb05ReUFuNXFhb0Zsd1FuMnlVa0xmMlhoMWZTa1VkZ0lETFJvOF9LMUFSMFZMWGJYUzVHUzAtdnRiSFVELTlOS0t0bVRBTEpmemRYajE1M1pGUE16QmVoS0pLRF9oQl96cHkxY1ItZ0J2RHR1X1N1Q20xY2NSZXlOMlMyNWFOV1lxd09JbHFUakI4WnhOY2NLUEp4WkxDeFVKcm9rSkthc0tYb3pSMHUzUjdSMS05X21ESDhDMWtRRmxEOW1IWFY2OGxFcVlLRTBzTWJMcWU2TzNHT0d5eTJVWjY1aEt1bTRPS0JHQWNLbWM0LVdaT0NWczNVYzNHQlBhYQ?oc=5",
+            "published_at": "2026-12-19T06:53:18+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "HK01 香港01",
-          "Yahoo 香港新聞"
+          "Yahoo 香港新聞",
+          "Facebook 公開貼文",
+          "RTHK 本地新聞",
+          "Google News HK"
         ]
       }
     },
