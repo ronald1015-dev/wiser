@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-19T08:33:07.985766+00:00",
-    "total_records": 226,
-    "mapped_records": 113,
+    "generated_at": "2026-12-19T10:26:07.217948+00:00",
+    "total_records": 227,
+    "mapped_records": 114,
     "unmapped_records": 113,
-    "new_events": 2,
-    "merged_reports": 31,
+    "new_events": 1,
+    "merged_reports": 30,
     "ai_enabled": true
   },
   "features": [
@@ -69,6 +69,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-19T07:23:00+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞"
         ]
       }
     },
@@ -190,7 +193,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1882139-20261219.htm",
         "published_at": "2026-12-19T03:37:55+00:00",
-        "report_count": 3,
+        "report_count": 4,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -212,12 +215,20 @@ window.WISER_NEWS_DATA = {
             "url": "https://hk.news.yahoo.com/%E5%B1%AF%E9%96%80%E5%B1%B1%E6%99%AF%E9%82%A8%E5%96%AE%E4%BD%8D%E8%B5%B7%E7%81%AB-%E7%96%8F%E6%95%A3100%E4%BA%BA-053304660.html",
             "published_at": "2026-12-18T21:33:04+00:00",
             "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "屯門山景邨單位起火 百人疏散一男子逃生時擦傷腳 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONEF5WDQwaGR3UkNZcTZFX190aFQ4aFlXcjYwdmN6c0kxZlNQMXBiRzZNWW9JVHpBemlWb3E0bmc3QWJMUXRlX1h0dTI1Rk1yc2NqQWQ4a1RtSHpDM3h4Vi1NWkRveGM1NU1uN1JoSUYzSTVMQmhmSmZ3NFltQlRFUWVkb1FRSWgyV2Zn?oc=5",
+            "published_at": "2026-12-19T03:14:43+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "RTHK 本地新聞",
           "HK01 香港01",
-          "Yahoo 香港新聞"
+          "Yahoo 香港新聞",
+          "on.cc 東網"
         ]
       }
     },
@@ -6691,6 +6702,43 @@ window.WISER_NEWS_DATA = {
           22.27426
         ],
         "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2006,
+          22.29046
+        ]
+      },
+      "properties": {
+        "id": "81538a39741007b5",
+        "title": "鰂魚涌七姊妹道爆水管｜水務署：沖廁水供應同晚恢復正常 - 香港01",
+        "summary": "鰂魚涌七姊妹道爆水管｜水務署：沖廁水供應同晚恢復正常 &nbsp;&nbsp; 香港01",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "鰂魚涌七姊妹道",
+        "has_location": true,
+        "hk80_northing": 816840,
+        "hk80_easting": 838713,
+        "nearest_lamppost": "35262 (101m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNTGdfdzVja09kSmQwRlQxbzV3WDJldEJHZUJISWxMMThkY2FlczBmcnVVU2JrWVpTdnhjVmJYei04SG4tWFV3TFA1OGI3MkpDRHAwYlBWdGZGYXBUdXV6RUVWbzR2Q2N1c1pyRDFzMklwdGlrOW9GTDNxcjdoaWRTbmV6MzlMM2Q5d3I2WUw4V1JjZW9QNHY1NzNEcmNFMjh1em54SDI0VmlIVnBva3RCV0phUER6Mzk4WlFVSDZYTVFYQW5ia2pJbl9YLWhPZTlYMDB6c1NQQkxlMjNUajF1aDZNUENNN0NKOEtNQTViWmtodnZ0OGkwdFI2TDNXMEc4ZXhFejBuRU4zd0RBUTZheWhaQTA4dkd2dExlZHlqaWNocEtQVzN1TDdOYkxkV2FuQ19NQkMzRE84LUVUMUNUV1VlTC1XdGVNUlg5QWZSckxLMl9ybUVHa25uOFRLUHEzbC0tU2hEZV81clNIZXlzaFdPaWhaUTgyUGZXbXY0dEY?oc=5",
+        "published_at": "2026-12-03T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "鰂魚涌七姊妹道爆水管｜水務署：沖廁水供應同晚恢復正常 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNTGdfdzVja09kSmQwRlQxbzV3WDJldEJHZUJISWxMMThkY2FlczBmcnVVU2JrWVpTdnhjVmJYei04SG4tWFV3TFA1OGI3MkpDRHAwYlBWdGZGYXBUdXV6RUVWbzR2Q2N1c1pyRDFzMklwdGlrOW9GTDNxcjdoaWRTbmV6MzlMM2Q5d3I2WUw4V1JjZW9QNHY1NzNEcmNFMjh1em54SDI0VmlIVnBva3RCV0phUER6Mzk4WlFVSDZYTVFYQW5ia2pJbl9YLWhPZTlYMDB6c1NQQkxlMjNUajF1aDZNUENNN0NKOEtNQTViWmtodnZ0OGkwdFI2TDNXMEc4ZXhFejBuRU4zd0RBUTZheWhaQTA4dkd2dExlZHlqaWNocEtQVzN1TDdOYkxkV2FuQ19NQkMzRE84LUVUMUNUV1VlTC1XdGVNUlg5QWZSckxLMl9ybUVHa25uOFRLUHEzbC0tU2hEZV81clNIZXlzaFdPaWhaUTgyUGZXbXY0dEY?oc=5",
+            "published_at": "2026-12-03T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
       }
     },
     {
