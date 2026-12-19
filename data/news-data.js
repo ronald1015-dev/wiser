@@ -1,15 +1,224 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-19T02:37:23.319272+00:00",
-    "total_records": 215,
-    "mapped_records": 110,
-    "unmapped_records": 105,
-    "new_events": 5,
-    "merged_reports": 28,
+    "generated_at": "2026-12-19T04:32:04.810262+00:00",
+    "total_records": 224,
+    "mapped_records": 113,
+    "unmapped_records": 111,
+    "new_events": 9,
+    "merged_reports": 25,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "a1239008560264f7",
+        "title": "華貴邨單位懷疑抽濕機起火冒煙 一度傳爆炸聲響 - on.cc東網",
+        "summary": "華貴邨單位懷疑抽濕機起火冒煙 一度傳爆炸聲響 &nbsp;&nbsp; on.cc東網",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ3ZySTdWMTdxZnA4eDExcHJpTjlCV3JjZEl4S1U4ZmRFTmVRdGdxQXNIaGFQWFUtWDRUZXZuQXo1di1uUmJJVnNNRS15Unphci1kR2JHSGZpTXFZUW1ob1paeVFTRExtZjdoelJheE5lQmNoOU1jYWREVkVyV3pOOVh2MDRjbnBqaUhr?oc=5",
+        "published_at": "2026-12-19T03:55:06+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "華貴邨單位懷疑抽濕機起火冒煙 一度傳爆炸聲響 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ3ZySTdWMTdxZnA4eDExcHJpTjlCV3JjZEl4S1U4ZmRFTmVRdGdxQXNIaGFQWFUtWDRUZXZuQXo1di1uUmJJVnNNRS15Unphci1kR2JHSGZpTXFZUW1ob1paeVFTRExtZjdoelJheE5lQmNoOU1jYWREVkVyV3pOOVh2MDRjbnBqaUhr?oc=5",
+            "published_at": "2026-12-19T03:55:06+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "16b1e50dc7e9c1fb",
+        "title": "僱主及僱員在寒冷天氣應採取預防措施",
+        "summary": "電台及電視台當值宣布員注意： 請立即播出下列特別報告，並在寒冷天氣警告生效時多次重播： 勞工處提醒僱主，由於寒冷天氣警告生效，僱主應採取適當的預防措施，例如提醒須在戶外或偏遠地方工作的僱員穿着合適的禦",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900283.htm",
+        "published_at": "2026-12-19T03:50:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "僱主及僱員在寒冷天氣應採取預防措施",
+            "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900283.htm",
+            "published_at": "2026-12-19T03:50:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "468e86d038ae366b",
+        "title": "天文台發出寒冷天氣警告",
+        "summary": "天文台早上11時45分發出寒冷天氣警告。 天文台同時發出特別天氣提示，表示一道冷鋒正橫過廣東沿岸，受其相關的強烈冬季季候風影響，本港今日天氣轉冷，北風增強及有雨。明日及星期一早晚寒冷，市區最低氣溫在1",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882140-20261219.htm",
+        "published_at": "2026-12-19T03:49:37+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "天文台發出寒冷天氣警告",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882140-20261219.htm",
+            "published_at": "2026-12-19T03:49:37+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.96507,
+          22.39656
+        ]
+      },
+      "properties": {
+        "id": "dc69881a97e34a74",
+        "title": "屯門山景邨發生火警 100人疏散無人傷",
+        "summary": "屯門山景邨早上發生火警，100人疏散，無人受傷。 警方早上7時半接報，指山景邨景富樓低座有單位發生火警，大約半小時後救熄，初步懷疑涉及嬰兒暖墊。 編輯：鍾慧儀",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "屯門山景邨",
+        "has_location": true,
+        "hk80_northing": 828604,
+        "hk80_easting": 814458,
+        "nearest_lamppost": "FB2995 (83m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882139-20261219.htm",
+        "published_at": "2026-12-19T03:37:55+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "屯門山景邨發生火警 100人疏散無人傷",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882139-20261219.htm",
+            "published_at": "2026-12-19T03:37:55+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "屯門山景邨單位疑電暖氈起火　消防升雲梯　疏散約100人｜有片",
+            "url": "https://www.hk01.com/突發/60423640/屯門山景邨單位疑電暖氈起火-消防升雲梯-疏散約100人-有片",
+            "published_at": "2026-12-19T02:53:25+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13803,
+          22.25017
+        ]
+      },
+      "properties": {
+        "id": "2b067b794f8320e0",
+        "title": "香港仔華貴邨單位疑抽濕機起火　曾傳爆炸聲　附消委會安全5招",
+        "summary": "今日（19日）上午10時51分，香港仔華貴邨華孝樓有單位發生火警。據報有煙冒出，並傳出爆炸聲，驚動多名住戶報案。火警於上午11時03分救熄，10人疏 在Google 追蹤《香港01》 港聞 突發 香港",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "香港仔華貴邨",
+        "has_location": true,
+        "hk80_northing": 812378,
+        "hk80_easting": 832264,
+        "nearest_lamppost": "18117 (169m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60423648/香港仔華貴邨單位疑抽濕機起火-曾傳爆炸聲-附消委會安全5招",
+        "published_at": "2026-12-19T03:09:50+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "香港仔華貴邨單位疑抽濕機起火　曾傳爆炸聲　附消委會安全5招",
+            "url": "https://www.hk01.com/突發/60423648/香港仔華貴邨單位疑抽濕機起火-曾傳爆炸聲-附消委會安全5招",
+            "published_at": "2026-12-19T03:09:50+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "108a3c78eb414d5b",
+        "title": "愉景灣有食水管爆裂 區議員稱正陸續恢復供水 - TVB",
+        "summary": "愉景灣有食水管爆裂 區議員稱正陸續恢復供水 &nbsp;&nbsp; TVB",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNNkJ6cTQtaWh2cDlaY04xcHBMT1dXUkpLWWtrRGlpWWFRcGhVRHozQUpJT0xXWUVDTWIwV0luOUN3dTRCcXFLWFN2cGdWTnUwTVlXSERnREJCTkViYmFqczdhR3VYbXdiVHd3M3c4cjRqNDhvTklPdUxiMmZuaDhtQWlidFgzTHVrdG9KYS1JUWo0SEtselJPWkJrS0hEQnpRc3JpUUVVUGE0NjhMYjUzbC1TTTZfRzVJZlVrSGdfWEs5UllHV1ZkN2FjSTZEa19FdVJKeWJGYXpMN1JsZ3hRSnFyUkdzd3U2SGc4MEY1RnZLM21uNlJySnNSLUlCQm1mRmpQaFpsRHA3VXhTZEczcFdNZnhwMzg0dWZxR296Z2xxNDkxSVRObFJLRWtwNXNqeDR3SzU4QQ?oc=5",
+        "published_at": "2026-12-19T03:02:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "愉景灣有食水管爆裂 區議員稱正陸續恢復供水 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNNkJ6cTQtaWh2cDlaY04xcHBMT1dXUkpLWWtrRGlpWWFRcGhVRHozQUpJT0xXWUVDTWIwV0luOUN3dTRCcXFLWFN2cGdWTnUwTVlXSERnREJCTkViYmFqczdhR3VYbXdiVHd3M3c4cjRqNDhvTklPdUxiMmZuaDhtQWlidFgzTHVrdG9KYS1JUWo0SEtselJPWkJrS0hEQnpRc3JpUUVVUGE0NjhMYjUzbC1TTTZfRzVJZlVrSGdfWEs5UllHV1ZkN2FjSTZEa19FdVJKeWJGYXpMN1JsZ3hRSnFyUkdzd3U2SGc4MEY1RnZLM21uNlJySnNSLUlCQm1mRmpQaFpsRHA3VXhTZEczcFdNZnhwMzg0dWZxR296Z2xxNDkxSVRObFJLRWtwNXNqeDR3SzU4QQ?oc=5",
+            "published_at": "2026-12-19T03:02:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -151,7 +360,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://www.hk01.com/01觀點/60423255/新地九巴中標啟德-智軌-擺脫港鐵獨市可破舊局-01觀點",
         "published_at": "2026-12-19T00:00:27+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "HK01 香港01",
@@ -159,7 +368,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.hk01.com/01觀點/60423255/新地九巴中標啟德-智軌-擺脫港鐵獨市可破舊局-01觀點",
             "published_at": "2026-12-19T00:00:27+00:00",
             "tier": "media"
+          },
+          {
+            "source": "香港基建工程新聞",
+            "title": "新地九巴中標啟德「智軌」 擺脫港鐵獨市可破舊局？｜01觀點 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNV055N3MxM2tSdnhJREFUNkVCdnc3b1MtZkFrRFhTMEZvVk9fWmgyMFF6VGprZmRhT0hPYk40bjg4YjR3RWJnX3NJQUw0a1Zra1laSVp6cUNJRHY5a2k1cVkycnM0WDc5cTFaVjlaeGxWcFdJaHZyWlhCcHRtOUtlc1FDUnMzbkN5WWNrbUJfSk83bnZaZk1jT1Rxa05rYXpabmFTYU5PZmNRRzBjQzVuay1pVzl5eHpkS2Q5VWRBcU54Y00xb1NaYWtvd2R0aE13V09QTVZ3RUxSb2tGX0lIZy1saExFYnhSdnpWWkNIVzRJNHJJcEJGY1BvdllrRkc0LV9EcXRIZ25DNGZQa2MwSmpoN3ktcm5MSkJ3UGFkOFJUTEVxc2h5U2ZyUUpSeTh1R1J5OXdaTXBJUlh3NkkxSmZ1eFdfN2RzM082X0llYWdOcDZwczBWRUwwMTdVWDdXOFgwVUdOaEhhdVJmcEcw?oc=5",
+            "published_at": "2026-12-19T00:00:27+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "香港基建工程新聞"
         ]
       }
     },
@@ -1869,6 +2089,43 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.18788,
+          22.30776
+        ]
+      },
+      "properties": {
+        "id": "3202f250a9e92367",
+        "title": "《基建提速提質提效 彰顯治理成效》 經民聯執委 卜國明 12月14日 文匯報 //6號幹線已於12月6日全線開通。這項重大基建不僅是香港高質量工程技術的一次集中展示，更是特區政府以創新科技推動基建、以跨部門協作保障安全高效的具體體現，值得社會各界深入了解。對市民而言，最直接的成果是出行時間大幅壓縮。6號幹線全線開通後，其中九龍灣段及油麻地段的隧道全長約7公里，往來將軍澳及油麻地繁忙時段行車時間將由以往約65分鐘大幅縮短至約12分鐘，顯著提升九龍東交通效率，為每日跨區通勤的市民帶來實實在在的便利。 憑藉技術與管理並重，油麻地段至今累計獲得近150項業界獎項，包括國際土力學及岩土工程學會頒發的傑出岩土工程項目獎，以及2026年GE Awards國際年度項目殊榮。九龍灣段在施工期間累積奪得逾140個獎項，與油麻地段相若，同樣達到國際標杆水平。獎項包括日內瓦國際發明展銀獎、美國愛迪生獎金獎，以及有「創科界奧斯卡」美譽的百大科技研發獎；其「常壓刀盤更換技術」更奪得第七屆國際設計安全獎。這些在在足證香港工程技術長期達到國際標杆水平。// 原文：https://reurl.cc/nynVM6 #樓宇安全 #宏福苑 #圍標刑事化 #立法會 #經民聯 #卜國明 --------------------------------------------- ▸歡迎即LIKE經民聯BPA專頁！支持我們的立法會、地區工作，一同促復甦、撐企業、保就業、惠民生！ ▸緊貼《經民聯》新媒體平台，獲取最新政策動態、民生資訊和活動訊息！ YouTube：https://www.youtube.com/@BPAHK WeChat：https://reurl.cc/vL5aVe - Facebook",
+        "summary": "《基建提速提質提效 彰顯治理成效》 經民聯執委 卜國明 12月14日 文匯報 //6號幹線已於12月6日全線開通。這項重大基建不僅是香港高質量工程技術的一次集中展示，更是特區政府以創新科技推動基建、以",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "九龍灣段及油麻地段的隧道",
+        "has_location": true,
+        "hk80_northing": 818755,
+        "hk80_easting": 837402,
+        "nearest_lamppost": "AA5231 (68m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMilgdBVV95cUxQcTZxQzhYcGFaSUpNVXY1QXhqTFJKU3gtNmFZdURybTVHQkpoUTdTcGJfS3JWT0VaVXJrcVlFdEYydDEyWHlVV0RTbVRHN3poVVVSeThoSGpFd3g3d2tPTXdFY29Qc3pvV0hiSDI4X0tGcHdZSmxqZWpLdGtNMnAzbVBnSUFVY1R4SGx3M1Y2Qm1qUGhweFd4VTU0bFFoVjJjTHVuX1h4NS1INXhCSkg5SnhUbW4zTFVvcEhWYVNkV1VSZThtdEFTaDRyVzhORFh6dllCLWdLY29TdDRNcVp1WEp6MkFDc2hVaEw4M3BCdGJidEdnejBQZmxqYjJYa01EYTFheUViUU9vLWxMd1Y0aFdlWDlVbUZFdFBXX0ZPMkU2Q0lfMFJ4eHpyRnJrMVlObFBSMWVKclFPOEJpODFWX3Izb1czRDVEdHZQTm96U3VaLUwxcWdRazRzWUNsNmdadDJRSzVIcVFRWDE5UjlRU1NVZjlYQmgxTnZTSld2N3A0YjhFcktKTjFiNFFHTGVDbzRTczBnWDNRNndmTGViVUh5QVR4aWhwMDAta0YwQU9uX1ZtbjB0cGkyMmhZM28tbnc5bk9uUmRhVEFRZTdFY0dpbXdBVy1yQjdkVEhyNFltaHVPZEFEY24xVk9FNTVCSmg4STZuRFhIbmI4dTZOVWYwTWpEUm1tVlQtTHZHSFJjUmU0VGxvYTZiUU5nNklzUU1hZ3U0OUFIVUdRZEJKWER5MzB2RmdFa0xIWDhpakVNU19RU2U5eDJzcl9kWDlkVjNXYkhxM1VJMFMwZGdxZ0RraUpmeGY5ZHJTR1FtMnhNMWpaeFljb0JCQ011aEkzNXJqOVU2RFBKb3lHcUZrSVkwb0VERHVKZEFEYzNvRnFwa0xDbWRtVFdVdEhwMVdlVVFpUVpudkVOd01XNEdhbDd0ampURlNicmpXVnJkUXc5dnNxc0Z4cUhMSGduME1JVVQ4THpCS3JNR3phc05ZTTN4eW41bkFqVGg3NFM1dkk5b2I2NDJNTGFrbGFCcmZJbzk1UVRKY01rbVhfVXljenNCSUR2NnBHZkdQakZyNkUweUt1SkVfOGQ2Y3I2TmJHX3I2emZxN09GenZPQS0yYW1PWGZHekNqTVM2Y0p0eS1PMFRVZmZxQUlXRF9nOVIzdHBDVTJRdEZwV2d6bUZjcW1LTUE4dk8wQzZhUVk3a21uakZRQUE?oc=5",
+        "published_at": "2026-12-17T07:57:35+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "《基建提速提質提效 彰顯治理成效》 經民聯執委 卜國明 12月14日 文匯報 //6號幹線已於12月6日全線開通。這項重大基建不僅是香港高質量工程技術的一次集中展示，更是特區政府以創新科技推動基建、以跨部門協作保障安全高效的具體體現，值得社會各界深入了解。對市民而言，最直接的成果是出行時間大幅壓縮。6號幹線全線開通後，其中九龍灣段及油麻地段的隧道全長約7公里，往來將軍澳及油麻地繁忙時段行車時間將由以往約65分鐘大幅縮短至約12分鐘，顯著提升九龍東交通效率，為每日跨區通勤的市民帶來實實在在的便利。 憑藉技術與管理並重，油麻地段至今累計獲得近150項業界獎項，包括國際土力學及岩土工程學會頒發的傑出岩土工程項目獎，以及2026年GE Awards國際年度項目殊榮。九龍灣段在施工期間累積奪得逾140個獎項，與油麻地段相若，同樣達到國際標杆水平。獎項包括日內瓦國際發明展銀獎、美國愛迪生獎金獎，以及有「創科界奧斯卡」美譽的百大科技研發獎；其「常壓刀盤更換技術」更奪得第七屆國際設計安全獎。這些在在足證香港工程技術長期達到國際標杆水平。// 原文：https://reurl.cc/nynVM6 #樓宇安全 #宏福苑 #圍標刑事化 #立法會 #經民聯 #卜國明 --------------------------------------------- ▸歡迎即LIKE經民聯BPA專頁！支持我們的立法會、地區工作，一同促復甦、撐企業、保就業、惠民生！ ▸緊貼《經民聯》新媒體平台，獲取最新政策動態、民生資訊和活動訊息！ YouTube：https://www.youtube.com/@BPAHK WeChat：https://reurl.cc/vL5aVe - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMilgdBVV95cUxQcTZxQzhYcGFaSUpNVXY1QXhqTFJKU3gtNmFZdURybTVHQkpoUTdTcGJfS3JWT0VaVXJrcVlFdEYydDEyWHlVV0RTbVRHN3poVVVSeThoSGpFd3g3d2tPTXdFY29Qc3pvV0hiSDI4X0tGcHdZSmxqZWpLdGtNMnAzbVBnSUFVY1R4SGx3M1Y2Qm1qUGhweFd4VTU0bFFoVjJjTHVuX1h4NS1INXhCSkg5SnhUbW4zTFVvcEhWYVNkV1VSZThtdEFTaDRyVzhORFh6dllCLWdLY29TdDRNcVp1WEp6MkFDc2hVaEw4M3BCdGJidEdnejBQZmxqYjJYa01EYTFheUViUU9vLWxMd1Y0aFdlWDlVbUZFdFBXX0ZPMkU2Q0lfMFJ4eHpyRnJrMVlObFBSMWVKclFPOEJpODFWX3Izb1czRDVEdHZQTm96U3VaLUwxcWdRazRzWUNsNmdadDJRSzVIcVFRWDE5UjlRU1NVZjlYQmgxTnZTSld2N3A0YjhFcktKTjFiNFFHTGVDbzRTczBnWDNRNndmTGViVUh5QVR4aWhwMDAta0YwQU9uX1ZtbjB0cGkyMmhZM28tbnc5bk9uUmRhVEFRZTdFY0dpbXdBVy1yQjdkVEhyNFltaHVPZEFEY24xVk9FNTVCSmg4STZuRFhIbmI4dTZOVWYwTWpEUm1tVlQtTHZHSFJjUmU0VGxvYTZiUU5nNklzUU1hZ3U0OUFIVUdRZEJKWER5MzB2RmdFa0xIWDhpakVNU19RU2U5eDJzcl9kWDlkVjNXYkhxM1VJMFMwZGdxZ0RraUpmeGY5ZHJTR1FtMnhNMWpaeFljb0JCQ011aEkzNXJqOVU2RFBKb3lHcUZrSVkwb0VERHVKZEFEYzNvRnFwa0xDbWRtVFdVdEhwMVdlVVFpUVpudkVOd01XNEdhbDd0ampURlNicmpXVnJkUXc5dnNxc0Z4cUhMSGduME1JVVQ4THpCS3JNR3phc05ZTTN4eW41bkFqVGg3NFM1dkk5b2I2NDJNTGFrbGFCcmZJbzk1UVRKY01rbVhfVXljenNCSUR2NnBHZkdQakZyNkUweUt1SkVfOGQ2Y3I2TmJHX3I2emZxN09GenZPQS0yYW1PWGZHekNqTVM2Y0p0eS1PMFRVZmZxQUlXRF9nOVIzdHBDVTJRdEZwV2d6bUZjcW1LTUE4dk8wQzZhUVk3a21uakZRQUE?oc=5",
+            "published_at": "2026-12-17T07:57:35+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           113.941,
           22.2891
         ]
@@ -2072,6 +2329,37 @@ window.WISER_NEWS_DATA = {
             "title": "#井水集【啟德「智運」啟航】 特區政府昨日公布啟德智慧綠色集體運輸系統招標結果，由新鴻基地產與載通國際合資的綠色智軌集團以33億元中標，將引進中車「智軌」系統，預計2031年通車。這項全長約3.5公里、設6個高架車站的基建拍板落實，將打通啟德跑道區居民盼望已久的交通「最後一公里」，更標誌着香港公共運輸發展邁入新里程。 細觀今次項目推進，展現出「三個新」的突破。其一，技術新。昔日啟德單軌因技術困難、造價高昂而擱置，如今借力內地成熟技術，柳暗花明。新系統電池驅動、膠輪行駛，零排放、低噪音，毋須架空電纜，基建輕巧、維修簡單，既降成本，亦縮工期。 其二，模式新。這是本港首個以公開招標及「公共運輸引導發展」推展的同類項目。政府以技術六成、價格四成引入競爭；中標者負責融資、設計、建造、營運及維修，沿線三幅用地發展權提供財務資助。交通帶動發展，發展反哺交通。 其三，制度新。刊憲與招標同步，令落成提早三年；《陸上集體運輸系統條例草案》以技術中立的四層規管，保障安全與服務。政策、技術、制度三管齊下，顯示政府拆牆鬆綁、提速提效的決心。 這些特點充分體現特區政府擔當作為的管治態度，事實上，啟德項目的成功招標，對香港未來城市建設具有深遠示範意義。這是善用國家先進基建科技破解本地民生痛點的生動實踐。內地「智軌」技術成熟且已有多條路線營運，引入香港既能提速提效，亦能帶動九龍東商住、旅遊與體育文化設施緊密串聯。同時，這為東九龍、洪水橋這兩個智慧綠色集體運輸項目樹立了可複製的參照。 當然，由於項目「前所未有」，一些工程標準及連接規劃、運作方式需要密切跟進。而中標財團亦應積極回應社會訴求，深化車站無縫接駁及延伸安排，與巴士及港鐵形成高效聯動，讓這條綠色新動脈早日通車，不僅達到便民利民的目標，更要成為香港基建發展的創新標杆與成功典範。 - Facebook",
             "url": "https://news.google.com/rss/articles/CBMi3gdBVV95cUxPRDFPZGtTVTkxY3I0RG1rWUl1ajNZdjlTTV9qTnhKbW9BRWgyMjFGSTQ1bnVKUHBqaVZ5SFNQOE15UFNVbTh1dXgyeUwyT2ZZUWtKc0sxZmRpSjQ5dllYTkszRjJCRW9zRk16YThjWHd0d2NuYVpqYmZDWGRUSjh5RlFYSHR1NXN2UjlLT24xSWxyRmI2MzZKZk94bHN6NUUxUzh1UnNZM1g4eUJ0QTVZM293WkY5c2pHQTl2OTkwSE81OV8wSDJSUHgzS1Y2NzFaWXRLS3lldlBha0pCbVctOG0zQjZuZHB4QVV0UTVNRktrYkQydEh5MlMzYXBkQXljc2pJNHJXN3JJa0NkTWVhaV9hVnhmOHhwemZlcnB5bWdTU0dhaWZUSEZHZGhXbkZxY0twblZmd0p5ZktFNmZfLV9vNXNONUluU0lZWFd5TUw2R3VJV2pUcUVTdnp5TW5xTHAwOEtlMHA0MjZ4cGQ3dTJ0UFM0a0xWSmhVamFydnB4Z09vbTU1TlllemFiSTNDZWhJbXdTUDVsSUN3ZG5DbVBSLUxFUUdmM0h3T3RrNEJ1RVB3d2VxQmJodVdzQUh2bExpYU1xS3lGTk81RE9SanBDLW02OWFJYjZ6SXJubENENHk3ZE5BQUtvQmRqbmFKajVmMVlvMjk3Y1FVdzZmbVpWbHQ5X1BVMW9sZkFnLXFVaHhWUEg3S3psUFFnR29oMDlTRi1aNHZPUDZ2Q2dtc3hKRzZXVGszalJiTURKd1c0eEd6R3A4MFFMcTd2bmZGb3Q5eWVCWXcyQm1aVWpUb1A3ZVdsLUR6aXVKT0pDNXBGMmZrOWluQ0R6MmdDdFVqMlQ2ajRtU2s5cDIzLXQ0RUwyT0RNNEFFcjVpVHpqVHZLQ2NrTDhIQVNYNzlMRjJVX0p0R3VPWGgyX0Nxb1BlRG5Od2ZJQWFYdmJnSkNGaHJvNmtVUW1qX2tCT3puMUtYNUxlZVJzWGFVS0k2cUotX3l6YWFfZmhCX2FmcVo0TGpFX0tZZjNyTWxfS1NsVllrT3pYblFNd240STgxWm8tR3BicUVLQ2ZoVERMc2loanp3M1R2VUJHU2JhRXdWZTRQbDdLLXFMZlk1d3NCVmk5RVM5YU5pTm02eEN3YjRLV3ZBUFBXeDMtNUZQWENxT2lXWGEyTTBUaGxXU1JleTI1MldsY1VtSW5QVlFyVzEtOEZYSG51S3BMaGM2cWM4VVRhY2lEeVFHX2FicVlJVWp4QzM2S3FHQTFwMktXN1BLT3EyZ2o0M05TVnZKQ2otMDkwUkptVXBuUEhyVTBlQlE?oc=5",
             "published_at": "2026-12-17T02:29:17+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "3d70da7b1cbded9e",
+        "title": "文匯報 | 2026-12-16 | A09 | 要聞 代表委員：五中全會精神為港找準發展定位 //港區全國人大代表、經民聯副主席梁美芬表示，香港要搭上國家發展的高速快車，必須以香港第一個五年規劃作為起點，進行自我完善、自我淨化、實事求是，集中精力做大事，將北部都會區做大做強，令粵港澳大灣區成為世界一流灣區。展望未來，國家「十五五」規劃開局，明年亦迎來香港回歸30周年。香港應把握北部都會區與河套深港科技創新合作區等機遇，發揮科研、融資與國際化優勢，結合大灣區產業鏈與市場，做好「超級聯繫人」、「超級增值人」角色，為青年拓寬創科與工程出路，讓發展成果切實惠及市民。// - Facebook",
+        "summary": "文匯報 | 2026-12-16 | A09 | 要聞 代表委員：五中全會精神為港找準發展定位 //港區全國人大代表、經民聯副主席梁美芬表示，香港要搭上國家發展的高速快車，必須以香港第一個五年規劃作為",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMi-AZBVV95cUxNcmJuQTUyOE1QVkp6bzlXTUJOYjFKdTBMdDVlcDhUMnl1cTF5VGFlTmIxZTZEVThwMzd6RWxfYUNBZ3M4ZkdaTHV1OXhmeHctSGVQZl9PZ1dvNUtOVVNPYmU5a1l2Y0N3TWpOVk9MSW55dUF5dkVyQkhhLWxvdW9WRU1Lek1RRVpMaFRRZzRJSDdfR2c3Q04ydkRsMTJ3NGNHWDNldXpJMFY2ZGw2R2xWUklwZGVJZldjV2U5YlFHbjdIRVlDQUJlMmxrZ0tvdTh6SE4ycGZzM01NSHJBQk1wUGFGa3JBSGZTdGZMMDdzanRrYl9UOXJLV2JPdkxkS2prUTI0UXpqSkoxdzZRLWthOE11QTY1UVZ5bENzdE1QYWx0NFVwd2FkNkMtYTZjeDlGZ1UtN1FscURTaWZWYXR1cWFfR1ZQTm01NlpXX3NqX3ZPNWhHU3RIMGFZT1Q3SDRlclU5azM2UWM5QjA0YjA2dEJaRlRiX19NeVRrOWhIOEF5NTBoVl8wUUNMYUc1UGxTTzMwOWlmSnduVXRkT0w0ekRucjVHWEVFbjFnSGV0RTh5blE4bUpHSWRyRHVJNkFreDdOMEtmSndpMEdnWFpnZFZBNGdwbVE0MWJNMXhzUFNTU21wQnd0RGE2Y1N3ZHNmSkJ0b2NWTV9sZFlmU3J0TC1sWDVQTkZZbkJQbzM5dl9iblVkOU9aWWhHSkM1cEhmaXpHaEM5T2UyX21LaEhXdy14YVp4Vk9saUhDTmxFVllKZ0pLTGo2aXZueDFtMHBZdmwyYzF3WUNWY1RmUXFjUFlJd3U3MGFOR0YweHZuTlNHT2NoaTlMNmpuYldOMlNNcjVQem0tQUN5a1gzaVM4UExqZFIwUHV0cUV0eDVsTXlzbV9QY0tLVW1EZ1VTZERDWVhLMjdHRjdZRGpFaUZkTjdrVm9oYzFPN09fRllXR2FrQkNMYTRJOEJMbTJrV0tERmhNMFViN0VuazFIVTJ3SHZ5djc1VEFOcUdVVU1kNklRcXlQNWxCa1BNZmc4QUlvdDNJTXFnRnh4LTN4Q0l3bUU4T3YxQmd0ejNlUU5lZlpzTFU2UW1qampBUE1FM3dUa0RYTVFaSWhRVVh1WURoalJuQ1lTTWFMaXNXV1pyRkhxVDc1aHlUSkVvc3F0eGkxa0hENjAtalY?oc=5",
+        "published_at": "2026-12-17T02:24:09+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "文匯報 | 2026-12-16 | A09 | 要聞 代表委員：五中全會精神為港找準發展定位 //港區全國人大代表、經民聯副主席梁美芬表示，香港要搭上國家發展的高速快車，必須以香港第一個五年規劃作為起點，進行自我完善、自我淨化、實事求是，集中精力做大事，將北部都會區做大做強，令粵港澳大灣區成為世界一流灣區。展望未來，國家「十五五」規劃開局，明年亦迎來香港回歸30周年。香港應把握北部都會區與河套深港科技創新合作區等機遇，發揮科研、融資與國際化優勢，結合大灣區產業鏈與市場，做好「超級聯繫人」、「超級增值人」角色，為青年拓寬創科與工程出路，讓發展成果切實惠及市民。// - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi-AZBVV95cUxNcmJuQTUyOE1QVkp6bzlXTUJOYjFKdTBMdDVlcDhUMnl1cTF5VGFlTmIxZTZEVThwMzd6RWxfYUNBZ3M4ZkdaTHV1OXhmeHctSGVQZl9PZ1dvNUtOVVNPYmU5a1l2Y0N3TWpOVk9MSW55dUF5dkVyQkhhLWxvdW9WRU1Lek1RRVpMaFRRZzRJSDdfR2c3Q04ydkRsMTJ3NGNHWDNldXpJMFY2ZGw2R2xWUklwZGVJZldjV2U5YlFHbjdIRVlDQUJlMmxrZ0tvdTh6SE4ycGZzM01NSHJBQk1wUGFGa3JBSGZTdGZMMDdzanRrYl9UOXJLV2JPdkxkS2prUTI0UXpqSkoxdzZRLWthOE11QTY1UVZ5bENzdE1QYWx0NFVwd2FkNkMtYTZjeDlGZ1UtN1FscURTaWZWYXR1cWFfR1ZQTm01NlpXX3NqX3ZPNWhHU3RIMGFZT1Q3SDRlclU5azM2UWM5QjA0YjA2dEJaRlRiX19NeVRrOWhIOEF5NTBoVl8wUUNMYUc1UGxTTzMwOWlmSnduVXRkT0w0ekRucjVHWEVFbjFnSGV0RTh5blE4bUpHSWRyRHVJNkFreDdOMEtmSndpMEdnWFpnZFZBNGdwbVE0MWJNMXhzUFNTU21wQnd0RGE2Y1N3ZHNmSkJ0b2NWTV9sZFlmU3J0TC1sWDVQTkZZbkJQbzM5dl9iblVkOU9aWWhHSkM1cEhmaXpHaEM5T2UyX21LaEhXdy14YVp4Vk9saUhDTmxFVllKZ0pLTGo2aXZueDFtMHBZdmwyYzF3WUNWY1RmUXFjUFlJd3U3MGFOR0YweHZuTlNHT2NoaTlMNmpuYldOMlNNcjVQem0tQUN5a1gzaVM4UExqZFIwUHV0cUV0eDVsTXlzbV9QY0tLVW1EZ1VTZERDWVhLMjdHRjdZRGpFaUZkTjdrVm9oYzFPN09fRllXR2FrQkNMYTRJOEJMbTJrV0tERmhNMFViN0VuazFIVTJ3SHZ5djc1VEFOcUdVVU1kNklRcXlQNWxCa1BNZmc4QUlvdDNJTXFnRnh4LTN4Q0l3bUU4T3YxQmd0ejNlUU5lZlpzTFU2UW1qampBUE1FM3dUa0RYTVFaSWhRVVh1WURoalJuQ1lTTWFMaXNXV1pyRkhxVDc1aHlUSkVvc3F0eGkxa0hENjAtalY?oc=5",
+            "published_at": "2026-12-17T02:24:09+00:00",
             "tier": "social"
           }
         ]
@@ -3373,6 +3661,37 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXk5WUgzMGRHd2NWNnFPc2xyQlMwOWYzcHYwTU5uNTlzLTRwREhzUkN1RGNBR1ZPQkozUEgwMGdqejRTR2JqdjdtRURXX1FwTEswcnJhTFdsTHNYbVY1YlRpeFAzd09JOE1HWnVZcmlGZzB6c3R0SE9rWXVRZ3hwbHhHNE0xRVNocURJ?oc=5",
             "published_at": "2026-12-15T13:31:23+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "7d08c6301950819a",
+        "title": "【前島之鑑】香港明日大嶼投機經驗輸出全球？ 政府經常自豪香港大型基建傲視全球，如北都將成經濟重要引擎，但全球學術界是否有相近樂觀的理解？ 最近國際城市地理學界的權威期刊之一《Urban Geography》一篇研究馬來西亞「森林城市」(Forest City)的論文 ，深入探討這個天價人工島淪為鬼城的背景下，當地漁民如何在失敗的巨型基建陰影下求存。 當論文討論到為何巨型造城工程頻繁爆煲時，將研究社數年前討論明日大嶼人工島風險的《問題島途》報告列為關鍵參考。研究社的大型研究發佈過往常被學術界引用，而這次的討論觀點有點不同，值得和大家分享： ▶️ 香港經驗「反客為主」 以往引述本研的學術論文，香港多數是被研究主題，或以既有理論延伸進一步解釋香港的城市現象。但這篇論文則以香港明日大嶼為範本之一，解釋投機性城市主義(speculative urbanism)如何在亞洲運作，由以往參照大局理解自己，變成輸出經驗建立共通性，凸顯大型基建背後相近的邏輯。 香港明日大嶼的融資模式以以政府包底、引入私人資金的「公私營合作」(Public Private Partnership, PPP），論文提及《問題島途》報告中國際大型填海案例：由香港明日大嶼出發，引介韓國、印尼、馬來西亞、巴林的案例，以總結這類巨型工程的共同邏輯都是以PPP為主，指出雖然由私人出資，但最後仍是由公帑承擔項目財政風險，這分析成為了論文的重要討論之一。 ▶️ 提防投機由海上移至陸地 明日大嶼已成明日黃花，成為警醒外國同類基建風險的案例，但論文的分析對香港仍有參考價值。 文章討論「森林城市」大量空置住宅「砸貨」，成為舉世知名的爛尾島後，當地政府將投機規劃的主題重新包裝為「下一個深圳」，以發展成鄰近新加坡的經濟特區為目標。不過「森林城市」轉型似是會失敗，最新消息指當地大量空置住宅成為了電騙基地，由下一個深圳變成了下一個KK園【註】。 作者以森林城市為例，指出投機城市主義有「變種」的特性：當大型造城計劃失敗時，當局會轉移目標或發展主題，或轉移開發位置 (new zone or new branding)，換湯不換 - Facebook",
+        "summary": "【前島之鑑】香港明日大嶼投機經驗輸出全球？ 政府經常自豪香港大型基建傲視全球，如北都將成經濟重要引擎，但全球學術界是否有相近樂觀的理解？ 最近國際城市地理學界的權威期刊之一《Urban Geograp",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMimwhBVV95cUxOZUxtWWNlYVl4OExXWDJ5ZXdEU1d5MExXdzJrbGFTb2NBM3pYNXlmN3NqQjJMMW1GU3JhZzZIS2FkUk5XdnJMMlYwQ2hLRGdpQjU2UHI0NDZqN3g2LTVXVmQwVVVpeDBMT2wtbmh4UUpUajNsa01wSnZjUEY5SVJoUGhPQUdSYVBRTjlOUVhNUFlRYUd2aVVZNEF1T2NJeGdYMktDc1VOMGNWRFotN0wwdU1SZFJtQkNiSklnb0pmcXRzMmg3SDJXbmZxaG5GaHBVU3NFNkdPRUNNYWJPbnhCSHM1OVZvNnpMbTJiNHJoN2dRTUtnalcxdVIzZVZZLUlWRVVhYk0zQlQ3WmdBdWxLd0V6RnFvZUVxQmxqRlVhWTRtalhwMGNaWHRzRDJrZXNWUUhDWWNuSzFZbTM1SXBTUWFNSzI2a2YyeVJEQ203RXJGV1NFYUlfVHc2bjB2WnpzTUMyMWthd1FHZ0x4cWo2SFl0VmpuMlNwLXBiOHJOUTFHQ1ZOV2VJZmNGemxBaEtIMDYxVkZmVFYwRHFoMXQzRGlXZlpyaUltbTlHTlplaVk4dzJ4cEZsZlRmSlZzLUhRSGtMeWVlV3kxQUlYOTdJOU5wMVpQRkphR2poNnJ3NGhnSkQ4WXRRdGxXdmRqOUJqdjZ5eTY3cTgzWGtqMV9NMjhvOGNMaUt3MGJrVlRWYll0MzdZd0duVXhhaGFpSWUzV09yNXR6ODJMLXFFUFZmY19PS2JrRkNsSnpuSlltdFRFSC1lRXpPc1FFeDFyV2ZZR1dKREVlUTJ6ZGdwbGxJSHVJSTR6bnhtZU9UZXo3ZXNMc2k2VUlITWJTWHY5WHZJckthVDJvcE5jMW1GMFJwZ1ZXZFJ1QWJvNXZwOXE2bnRXSkY0VjhfVWwxWGhyQ1RUaFFVWVVvMWdQYmZFeVRZRVVLWFhFY3BGRGk3MF9pRUEyUldseWxhUURqbmhrb0N5akxHWVlieDJZWlpFZFN5aVdqYVBKSGljWnRXbTJfVFJMTDNBY1kxblZCRnBQd1A4eDRzTzhQRlJsdXdQSlBjZ3d0bm10WWtHOXQ5X2owdDRUVHdPS0ZqWGV4QUNyOWFxckd0dUVTamlzblpTaC1kd2NQREs5Mnh2QnRQN2ttQ0JiWFhrLVdwYlZPTWRnakc0bEQ5TGJZand2V25wSjBHMlg0SUJvTGxhR2pETFdEU2o3d3hxN3pmS1dkMXBDeTVNMDBCTlNQd09SU3NLYWNfby1TXzZWNENpVUhfdml3SFFvQmdscm5IWlBnblNEZDVLZThGbERZOC12STBSWGZTWkVVcVhIRW9RMjBSMFRqam1ZQ05zYmh2RXVBYmgzZDZUMXluT3c4eGhxQkM5c1JTN1FoNnE2a2dSaEtv?oc=5",
+        "published_at": "2026-12-15T11:32:55+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【前島之鑑】香港明日大嶼投機經驗輸出全球？ 政府經常自豪香港大型基建傲視全球，如北都將成經濟重要引擎，但全球學術界是否有相近樂觀的理解？ 最近國際城市地理學界的權威期刊之一《Urban Geography》一篇研究馬來西亞「森林城市」(Forest City)的論文 ，深入探討這個天價人工島淪為鬼城的背景下，當地漁民如何在失敗的巨型基建陰影下求存。 當論文討論到為何巨型造城工程頻繁爆煲時，將研究社數年前討論明日大嶼人工島風險的《問題島途》報告列為關鍵參考。研究社的大型研究發佈過往常被學術界引用，而這次的討論觀點有點不同，值得和大家分享： ▶️ 香港經驗「反客為主」 以往引述本研的學術論文，香港多數是被研究主題，或以既有理論延伸進一步解釋香港的城市現象。但這篇論文則以香港明日大嶼為範本之一，解釋投機性城市主義(speculative urbanism)如何在亞洲運作，由以往參照大局理解自己，變成輸出經驗建立共通性，凸顯大型基建背後相近的邏輯。 香港明日大嶼的融資模式以以政府包底、引入私人資金的「公私營合作」(Public Private Partnership, PPP），論文提及《問題島途》報告中國際大型填海案例：由香港明日大嶼出發，引介韓國、印尼、馬來西亞、巴林的案例，以總結這類巨型工程的共同邏輯都是以PPP為主，指出雖然由私人出資，但最後仍是由公帑承擔項目財政風險，這分析成為了論文的重要討論之一。 ▶️ 提防投機由海上移至陸地 明日大嶼已成明日黃花，成為警醒外國同類基建風險的案例，但論文的分析對香港仍有參考價值。 文章討論「森林城市」大量空置住宅「砸貨」，成為舉世知名的爛尾島後，當地政府將投機規劃的主題重新包裝為「下一個深圳」，以發展成鄰近新加坡的經濟特區為目標。不過「森林城市」轉型似是會失敗，最新消息指當地大量空置住宅成為了電騙基地，由下一個深圳變成了下一個KK園【註】。 作者以森林城市為例，指出投機城市主義有「變種」的特性：當大型造城計劃失敗時，當局會轉移目標或發展主題，或轉移開發位置 (new zone or new branding)，換湯不換 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMimwhBVV95cUxOZUxtWWNlYVl4OExXWDJ5ZXdEU1d5MExXdzJrbGFTb2NBM3pYNXlmN3NqQjJMMW1GU3JhZzZIS2FkUk5XdnJMMlYwQ2hLRGdpQjU2UHI0NDZqN3g2LTVXVmQwVVVpeDBMT2wtbmh4UUpUajNsa01wSnZjUEY5SVJoUGhPQUdSYVBRTjlOUVhNUFlRYUd2aVVZNEF1T2NJeGdYMktDc1VOMGNWRFotN0wwdU1SZFJtQkNiSklnb0pmcXRzMmg3SDJXbmZxaG5GaHBVU3NFNkdPRUNNYWJPbnhCSHM1OVZvNnpMbTJiNHJoN2dRTUtnalcxdVIzZVZZLUlWRVVhYk0zQlQ3WmdBdWxLd0V6RnFvZUVxQmxqRlVhWTRtalhwMGNaWHRzRDJrZXNWUUhDWWNuSzFZbTM1SXBTUWFNSzI2a2YyeVJEQ203RXJGV1NFYUlfVHc2bjB2WnpzTUMyMWthd1FHZ0x4cWo2SFl0VmpuMlNwLXBiOHJOUTFHQ1ZOV2VJZmNGemxBaEtIMDYxVkZmVFYwRHFoMXQzRGlXZlpyaUltbTlHTlplaVk4dzJ4cEZsZlRmSlZzLUhRSGtMeWVlV3kxQUlYOTdJOU5wMVpQRkphR2poNnJ3NGhnSkQ4WXRRdGxXdmRqOUJqdjZ5eTY3cTgzWGtqMV9NMjhvOGNMaUt3MGJrVlRWYll0MzdZd0duVXhhaGFpSWUzV09yNXR6ODJMLXFFUFZmY19PS2JrRkNsSnpuSlltdFRFSC1lRXpPc1FFeDFyV2ZZR1dKREVlUTJ6ZGdwbGxJSHVJSTR6bnhtZU9UZXo3ZXNMc2k2VUlITWJTWHY5WHZJckthVDJvcE5jMW1GMFJwZ1ZXZFJ1QWJvNXZwOXE2bnRXSkY0VjhfVWwxWGhyQ1RUaFFVWVVvMWdQYmZFeVRZRVVLWFhFY3BGRGk3MF9pRUEyUldseWxhUURqbmhrb0N5akxHWVlieDJZWlpFZFN5aVdqYVBKSGljWnRXbTJfVFJMTDNBY1kxblZCRnBQd1A4eDRzTzhQRlJsdXdQSlBjZ3d0bm10WWtHOXQ5X2owdDRUVHdPS0ZqWGV4QUNyOWFxckd0dUVTamlzblpTaC1kd2NQREs5Mnh2QnRQN2ttQ0JiWFhrLVdwYlZPTWRnakc0bEQ5TGJZand2V25wSjBHMlg0SUJvTGxhR2pETFdEU2o3d3hxN3pmS1dkMXBDeTVNMDBCTlNQd09SU3NLYWNfby1TXzZWNENpVUhfdml3SFFvQmdscm5IWlBnblNEZDVLZThGbERZOC12STBSWGZTWkVVcVhIRW9RMjBSMFRqam1ZQ05zYmh2RXVBYmgzZDZUMXluT3c4eGhxQkM5c1JTN1FoNnE2a2dSaEtv?oc=5",
+            "published_at": "2026-12-15T11:32:55+00:00",
+            "tier": "social"
           }
         ]
       }
