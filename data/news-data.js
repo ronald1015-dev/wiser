@@ -1,15 +1,52 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-19T18:29:31.125402+00:00",
-    "total_records": 231,
-    "mapped_records": 116,
+    "generated_at": "2026-12-19T20:27:29.765032+00:00",
+    "total_records": 232,
+    "mapped_records": 117,
     "unmapped_records": 115,
-    "new_events": 0,
-    "merged_reports": 30,
+    "new_events": 1,
+    "merged_reports": 26,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15602,
+          22.24994
+        ]
+      },
+      "properties": {
+        "id": "35802854f66fbc84",
+        "title": "4小時3宗涉電器火警 香港仔抽濕機短路焚宅 - 東方日報",
+        "summary": "4小時3宗涉電器火警 香港仔抽濕機短路焚宅 &nbsp;&nbsp; 東方日報",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "香港仔抽濕機短路",
+        "has_location": true,
+        "hk80_northing": 812353,
+        "hk80_easting": 834118,
+        "nearest_lamppost": "38428 (3m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQQmNzc2hjQ3J5UlZlS25pT3UyUDhFeXN0SFBzQVVPZGZyd25Pc1dOTDFsbi1iMEVIQUFVeDhXTVpTbVpXZ1gyMWhub3VlSDZ0aXlJOERiSnFFeXJYR1lqQW1VSmt1ZmxIN19iM3daY3M0OFJVM3hCOVdMUThOajBlb0JJU0g2VXpEUFlqM1BBUFFMVnEwa1NwbmM4NkV6VnRJRzYxRGIxdUZWRVpHZzd6ZnhkV3VtWTJucUotOG1iTFdNQ2dDM2NIRDN5T01fMnhDLUFWSjE2WFJ1akR3S19GcDlRQUJ0U3o1STI4WDE3cVhJZWlUakZ6MzRneklieDJtOHRfeVA0a1JmaEpxcXRMVW9rbXRBb0ZnQXpJRVFVNi1sUGJlM09JS1FKdW52QTBzcWJmc3NXR2hCNWs4bnhFUHRVOEtWc1dZbm1VcE00S2pYcFZhWlZpcWlvMWZ5OGUzRVY1ZjFhRmJhSEpTR19DeC0zdkRLWW1TNFBkQWxRTGI?oc=5",
+        "published_at": "2026-12-19T19:38:49+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "4小時3宗涉電器火警 香港仔抽濕機短路焚宅 - 東方日報",
+            "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQQmNzc2hjQ3J5UlZlS25pT3UyUDhFeXN0SFBzQVVPZGZyd25Pc1dOTDFsbi1iMEVIQUFVeDhXTVpTbVpXZ1gyMWhub3VlSDZ0aXlJOERiSnFFeXJYR1lqQW1VSmt1ZmxIN19iM3daY3M0OFJVM3hCOVdMUThOajBlb0JJU0g2VXpEUFlqM1BBUFFMVnEwa1NwbmM4NkV6VnRJRzYxRGIxdUZWRVpHZzd6ZnhkV3VtWTJucUotOG1iTFdNQ2dDM2NIRDN5T01fMnhDLUFWSjE2WFJ1akR3S19GcDlRQUJ0U3o1STI4WDE3cVhJZWlUakZ6MzRneklieDJtOHRfeVA0a1JmaEpxcXRMVW9rbXRBb0ZnQXpJRVFVNi1sUGJlM09JS1FKdW52QTBzcWJmc3NXR2hCNWs4bnhFUHRVOEtWc1dZbm1VcE00S2pYcFZhWlZpcWlvMWZ5OGUzRVY1ZjFhRmJhSEpTR19DeC0zdkRLWW1TNFBkQWxRTGI?oc=5",
+            "published_at": "2026-12-19T19:38:49+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -134,7 +171,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1882153-20261219.htm",
         "published_at": "2026-12-19T10:56:57+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -142,7 +179,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1882153-20261219.htm",
             "published_at": "2026-12-19T10:56:57+00:00",
             "tier": "media"
+          },
+          {
+            "source": "香港基建工程新聞",
+            "title": "土木工程拓展署：啟德智慧綠色集體運輸系統有機制調整票價 - 香港電台新聞網",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ra1dVMmNyVUlZX2w4N3pyTFFNRVp5UUllWERnaHpDbWZYRnlLWjMwN1czZk1zUlhEQnNQSlNLTTdBMGNtYzFzaFZ1cFVhbEx3UzBpcEtZVTAyTlhUMXRucURoZi1fRHRseDZGV3Y0MA?oc=5",
+            "published_at": "2026-12-19T10:56:00+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "香港基建工程新聞"
         ]
       }
     },
