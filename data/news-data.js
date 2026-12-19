@@ -1,15 +1,52 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-18T22:27:08.016426+00:00",
-    "total_records": 207,
-    "mapped_records": 106,
-    "unmapped_records": 101,
-    "new_events": 0,
+    "generated_at": "2026-12-19T00:42:36.713846+00:00",
+    "total_records": 210,
+    "mapped_records": 107,
+    "unmapped_records": 103,
+    "new_events": 3,
     "merged_reports": 30,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19674,
+          22.32536
+        ]
+      },
+      "properties": {
+        "id": "e3ce215c4a03753c",
+        "title": "新地九巴中標啟德「智軌」　擺脫港鐵獨市可破舊局？｜01觀點",
+        "summary": "啟德智慧綠色集體運輸系統招標日前（12月16日）揭曉，由新鴻基地產與載通國際（九巴及龍運母公司）合組的「綠色智軌集團」中標，標誌着香港集體運 在Google 追蹤《香港01》 觀點 01觀點 新地九巴",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "啟德",
+        "has_location": true,
+        "hk80_northing": 820704,
+        "hk80_easting": 838315,
+        "nearest_lamppost": "DF4206 (123m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/01觀點/60423255/新地九巴中標啟德-智軌-擺脫港鐵獨市可破舊局-01觀點",
+        "published_at": "2026-12-19T00:00:27+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "新地九巴中標啟德「智軌」　擺脫港鐵獨市可破舊局？｜01觀點",
+            "url": "https://www.hk01.com/01觀點/60423255/新地九巴中標啟德-智軌-擺脫港鐵獨市可破舊局-01觀點",
+            "published_at": "2026-12-19T00:00:27+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -417,7 +454,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1882027-20261218.htm",
         "published_at": "2026-12-18T05:05:58+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -432,11 +469,19 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSks4bjdWeTR5TWpVTEZISTRvNThuMFpIMFg0YW1XYUdtTm9kNHQ3ajhPamdiMEQ4cnY1dDg2WEJ2eS0zaEQtRFc4dkhGeWJwSWd5ZVZmdnZYRDlTajVhUkdRYUpZdVRBV0ZLaVZpMkhOamV0NTZvQTAtTk1WMVVKeHZRR3VPc0ZfRURr?oc=5",
             "published_at": "2026-12-18T05:35:03+00:00",
             "tier": "media"
+          },
+          {
+            "source": "香港基建工程新聞",
+            "title": "洪水橋綠色集體運輸系統招標 洪水橋近田心路用地獲批作財務資助 - 香港電台新聞網",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94V0NKazZGaWZ5Y0JXVFpjTGRpWlU5YWljOVYyY00xQk5mQThUaW5jYi1IQ3IxMUI4dDdfZ2Ffay1HZ3hUdUhKUFd2a0NucHE0S00xeHQySW9XMkgzWmpzMjhKeVBNTnd5d01YREtoNA?oc=5",
+            "published_at": "2026-12-18T05:05:00+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "RTHK 本地新聞",
-          "on.cc 東網"
+          "on.cc 東網",
+          "香港基建工程新聞"
         ]
       }
     },
@@ -6393,6 +6438,37 @@ window.WISER_NEWS_DATA = {
       "type": "Feature",
       "geometry": null,
       "properties": {
+        "id": "5246817f19df9534",
+        "title": "渠務署建坪輋蓄洪池容量如泳池運用大數據及AI等創新科技提升水浸預測與監測能力- 香港 - 香港文匯報",
+        "summary": "渠務署建坪輋蓄洪池容量如泳池運用大數據及AI等創新科技提升水浸預測與監測能力- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "flooding",
+        "department": "渠務署 (DSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxSTFLZnpDclVudTJrU0syNVhCR3RudzJ1Y184MThFMmlPSGxuanlQMGhHbFkyYzFQSXB1czdSYWtaZU5WS0lsVlg1cTh0QU03UXYyTXM1N3pkSi1PbFA1R1gwVmY2czIzaVNhblZjMXduVmRMMGFN?oc=5",
+        "published_at": "2026-11-23T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "渠務署建坪輋蓄洪池容量如泳池運用大數據及AI等創新科技提升水浸預測與監測能力- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxSTFLZnpDclVudTJrU0syNVhCR3RudzJ1Y184MThFMmlPSGxuanlQMGhHbFkyYzFQSXB1czdSYWtaZU5WS0lsVlg1cTh0QU03UXYyTXM1N3pkSi1PbFA1R1gwVmY2czIzaVNhblZjMXduVmRMMGFN?oc=5",
+            "published_at": "2026-11-23T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
         "id": "8dced61b542c4c99",
         "title": "致命工業意外頻現不止 被斥香港之恥 - on.cc東網",
         "summary": "致命工業意外頻現不止 被斥香港之恥 &nbsp;&nbsp; on.cc東網",
@@ -6959,6 +7035,37 @@ window.WISER_NEWS_DATA = {
             "title": "香港科技大學（廣州）與香港水務署簽署合作備忘錄 攜手共建大灣區智慧水生態 - hkust(gz)",
             "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPeFNaZC1sVVBUTWFmSjFpV3JTS0VfV2FjazhJNjAtSWtjVV96QV9lbk5SRFlCTmcxMW1aTmJmTjZLYkY3dnUzV0o2dUhyeWdrX0puczRhU1lfanpacVlfdHdwZmtaU2twWGVwX25kV2dCdXJJOEQ1T3FWbWlGY3ViMU5lUG5EbzNlckY0ZGJXeXhqQ1hBNnlnX2QzcGZZa0JNeW9NSi00UHRRZ0pqZkZEODBFcXNWS1hYcHFrdUxMb1YtOUJfVEd4cUJhWDBRUkVVLVJLNi1vZ0l2WWp4T21Oa3F5RWczbDAza0ZmaVNLZFB3cEdlMTYxRGhRcng0SWlmcTJZWm1JMXhqSV85OTRDWDRXaFFLOE5Oc0NTVDJPa0lPeEFGaWlQbjZDaUsxcDZfLUZRN2RyVURmWmJtaVFZNkRJOGdqYTVLY3pXdmZ4TWtJSVkyNzIwVnFwbVludUEtV0FzUW5kZzZXdlNjczNsVQ?oc=5",
             "published_at": "2026-08-24T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "40882ae29ff12d9f",
+        "title": "讓機器人獨自巡邏？香港水務署的“新同事”這麼厲害！ - www.hkcna.hk",
+        "summary": "讓機器人獨自巡邏？香港水務署的“新同事”這麼厲害！ &nbsp;&nbsp; www.hkcna.hk",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8taGRtcjgtSy14bGJOT1FGbVhhcjNNQThOZnhIaFJWYXJfczBsdWJPQzZGZzNoekY0RTJYT3I0aWFuOXdqY0gwZUNEcHdPWEFJT2hWS1BON3o4LWlRN3hTRlRGTFJHbDFwa3RhRWw5cw?oc=5",
+        "published_at": "2026-07-28T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "讓機器人獨自巡邏？香港水務署的“新同事”這麼厲害！ - www.hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8taGRtcjgtSy14bGJOT1FGbVhhcjNNQThOZnhIaFJWYXJfczBsdWJPQzZGZzNoekY0RTJYT3I0aWFuOXdqY0gwZUNEcHdPWEFJT2hWS1BON3o4LWlRN3hTRlRGTFJHbDFwa3RhRWw5cw?oc=5",
+            "published_at": "2026-07-28T07:00:00+00:00",
             "tier": "media"
           }
         ]
