@@ -1,15 +1,46 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-19T20:27:29.765032+00:00",
-    "total_records": 232,
+    "generated_at": "2026-12-19T22:24:10.233540+00:00",
+    "total_records": 234,
     "mapped_records": 117,
-    "unmapped_records": 115,
-    "new_events": 1,
-    "merged_reports": 26,
+    "unmapped_records": 117,
+    "new_events": 2,
+    "merged_reports": 27,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "c752f03583c5a768",
+        "title": "周日話題：門檻低 執法難 港雲端基建助長AI攻擊 - 20261220 - 副刊 - 明報新聞網",
+        "summary": "周日話題：門檻低 執法難 港雲端基建助長AI攻擊 - 20261220 - 副刊 &nbsp;&nbsp; 明報新聞網",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQdXpSNUVGZXN0ZlZQZWV1ZUQtczc5bFdLUFVqbERrUDAydm5XLUI1dXJtQ1lIazZ0UE42ZE05dVJKeFNBWnN0VHJSTHNlXzIyYzBDRlVQbFFTQ3JwX2d6bHpqU01rY192MXBDcE1SVFJ5QWlPd2JFWVZCU2tVakZuMUNkYW13cFZLOGVfaEowZGZhSURJT3RsNVN5S0pkUVFxdC1BV2pVVC1ZbjdLUXNpa2Eybm5sd1JUeExCVjl2MGNBaVctZG0wc0pQVFFRcTBhN3pZN3V6VEVCblMxWjRpMHg3b0k1RFpBdE5QU2N3Wklkei1Cdk1hRFpwRXQyT0F1bGFLR1otTDA0UllkMG5YWV9kMXp5UmgzaldBMjl5eGRyaS1ldzR4UDJjSjZmd3ByZ3ZCYzZfdHdIOVJoNlgtUFFValhVNURYWkJfWEJlQmpiRXM2czB3X2pnN2ZZRTJLV2tNaFRxY0pPYXRqYkQtd0FRSm5NdXdwOFE?oc=5",
+        "published_at": "2026-12-19T20:30:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "周日話題：門檻低 執法難 港雲端基建助長AI攻擊 - 20261220 - 副刊 - 明報新聞網",
+            "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQdXpSNUVGZXN0ZlZQZWV1ZUQtczc5bFdLUFVqbERrUDAydm5XLUI1dXJtQ1lIazZ0UE42ZE05dVJKeFNBWnN0VHJSTHNlXzIyYzBDRlVQbFFTQ3JwX2d6bHpqU01rY192MXBDcE1SVFJ5QWlPd2JFWVZCU2tVakZuMUNkYW13cFZLOGVfaEowZGZhSURJT3RsNVN5S0pkUVFxdC1BV2pVVC1ZbjdLUXNpa2Eybm5sd1JUeExCVjl2MGNBaVctZG0wc0pQVFFRcTBhN3pZN3V6VEVCblMxWjRpMHg3b0k1RFpBdE5QU2N3Wklkei1Cdk1hRFpwRXQyT0F1bGFLR1otTDA0UllkMG5YWV9kMXp5UmgzaldBMjl5eGRyaS1ldzR4UDJjSjZmd3ByZ3ZCYzZfdHdIOVJoNlgtUFFValhVNURYWkJfWEJlQmpiRXM2czB3X2pnN2ZZRTJLV2tNaFRxY0pPYXRqYkQtd0FRSm5NdXdwOFE?oc=5",
+            "published_at": "2026-12-19T20:30:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -42,6 +73,37 @@ window.WISER_NEWS_DATA = {
             "title": "4小時3宗涉電器火警 香港仔抽濕機短路焚宅 - 東方日報",
             "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQQmNzc2hjQ3J5UlZlS25pT3UyUDhFeXN0SFBzQVVPZGZyd25Pc1dOTDFsbi1iMEVIQUFVeDhXTVpTbVpXZ1gyMWhub3VlSDZ0aXlJOERiSnFFeXJYR1lqQW1VSmt1ZmxIN19iM3daY3M0OFJVM3hCOVdMUThOajBlb0JJU0g2VXpEUFlqM1BBUFFMVnEwa1NwbmM4NkV6VnRJRzYxRGIxdUZWRVpHZzd6ZnhkV3VtWTJucUotOG1iTFdNQ2dDM2NIRDN5T01fMnhDLUFWSjE2WFJ1akR3S19GcDlRQUJ0U3o1STI4WDE3cVhJZWlUakZ6MzRneklieDJtOHRfeVA0a1JmaEpxcXRMVW9rbXRBb0ZnQXpJRVFVNi1sUGJlM09JS1FKdW52QTBzcWJmc3NXR2hCNWs4bnhFUHRVOEtWc1dZbm1VcE00S2pYcFZhWlZpcWlvMWZ5OGUzRVY1ZjFhRmJhSEpTR19DeC0zdkRLWW1TNFBkQWxRTGI?oc=5",
             "published_at": "2026-12-19T19:38:49+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "a66fb2bf2950b643",
+        "title": "兩公屋起火疑家電短路惹禍 - 星島頭條",
+        "summary": "兩公屋起火疑家電短路惹禍 &nbsp;&nbsp; 星島頭條",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWUd6Q09BaEtYb2t5cU9YenFCWVdpYzZsdzlsc3dqSVhFcWxaSC1YX0E0dVJiRjdXSXJvVzBadUNTcV9WVFEyY0hyQi1Vdy12bWZoS2h6U21HQXBWdWRPRXpiUTVoSXFxSXFEQVliMlFiOXNyZ1FacDIzREQxSlNxTE5UR3ZaUUs4MlhpWHdyZW96c0tYb052ZlFsVnNGY2FxNWkyTEpHOURIV203N2wxM2YyajBWWmZEcGltWWFtWVozVEJCWGlGYUh3VXJNdkd6VGExdHlaN2lCY0ZUcVd6VlJkZ1R6ekZ3d3pfSkVUMA?oc=5",
+        "published_at": "2026-12-19T19:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "兩公屋起火疑家電短路惹禍 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWUd6Q09BaEtYb2t5cU9YenFCWVdpYzZsdzlsc3dqSVhFcWxaSC1YX0E0dVJiRjdXSXJvVzBadUNTcV9WVFEyY0hyQi1Vdy12bWZoS2h6U21HQXBWdWRPRXpiUTVoSXFxSXFEQVliMlFiOXNyZ1FacDIzREQxSlNxTE5UR3ZaUUs4MlhpWHdyZW96c0tYb052ZlFsVnNGY2FxNWkyTEpHOURIV203N2wxM2YyajBWWmZEcGltWWFtWVozVEJCWGlGYUh3VXJNdkd6VGExdHlaN2lCY0ZUcVd6VlJkZ1R6ekZ3d3pfSkVUMA?oc=5",
+            "published_at": "2026-12-19T19:00:00+00:00",
             "tier": "media"
           }
         ]
