@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-19T04:32:04.810262+00:00",
+    "generated_at": "2026-12-19T06:37:39.904187+00:00",
     "total_records": 224,
     "mapped_records": 113,
     "unmapped_records": 111,
-    "new_events": 9,
-    "merged_reports": 25,
+    "new_events": 0,
+    "merged_reports": 29,
     "ai_enabled": true
   },
   "features": [
@@ -128,7 +128,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1882139-20261219.htm",
         "published_at": "2026-12-19T03:37:55+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -143,11 +143,19 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.hk01.com/突發/60423640/屯門山景邨單位疑電暖氈起火-消防升雲梯-疏散約100人-有片",
             "published_at": "2026-12-19T02:53:25+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "屯門山景邨單位起火 疏散100人",
+            "url": "https://hk.news.yahoo.com/%E5%B1%AF%E9%96%80%E5%B1%B1%E6%99%AF%E9%82%A8%E5%96%AE%E4%BD%8D%E8%B5%B7%E7%81%AB-%E7%96%8F%E6%95%A3100%E4%BA%BA-053304660.html",
+            "published_at": "2026-12-18T21:33:04+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "RTHK 本地新聞",
-          "HK01 香港01"
+          "HK01 香港01",
+          "Yahoo 香港新聞"
         ]
       }
     },
@@ -176,7 +184,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://www.hk01.com/突發/60423648/香港仔華貴邨單位疑抽濕機起火-曾傳爆炸聲-附消委會安全5招",
         "published_at": "2026-12-19T03:09:50+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "HK01 香港01",
@@ -184,7 +192,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.hk01.com/突發/60423648/香港仔華貴邨單位疑抽濕機起火-曾傳爆炸聲-附消委會安全5招",
             "published_at": "2026-12-19T03:09:50+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "香港仔華貴邨抽濕機起火 單位一度傳出爆炸聲",
+            "url": "https://hk.news.yahoo.com/%E9%A6%99%E6%B8%AF%E4%BB%94%E8%8F%AF%E8%B2%B4%E9%82%A8%E6%8A%BD%E6%BF%95%E6%A9%9F%E8%B5%B7%E7%81%AB-%E5%96%AE%E4%BD%8D-%E5%BA%A6%E5%82%B3%E5%87%BA%E7%88%86%E7%82%B8%E8%81%B2-035846876.html",
+            "published_at": "2026-12-18T19:58:46+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "Yahoo 香港新聞"
         ]
       }
     },
@@ -6545,6 +6564,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-05T08:00:00+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "Google News HK"
         ]
       }
     },
