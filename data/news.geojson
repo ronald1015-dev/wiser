@@ -1,15 +1,131 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-19T00:42:36.713846+00:00",
-    "total_records": 210,
-    "mapped_records": 107,
-    "unmapped_records": 103,
-    "new_events": 3,
-    "merged_reports": 30,
+    "generated_at": "2026-12-19T02:37:23.319272+00:00",
+    "total_records": 215,
+    "mapped_records": 110,
+    "unmapped_records": 105,
+    "new_events": 5,
+    "merged_reports": 28,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99351,
+          22.43105
+        ]
+      },
+      "properties": {
+        "id": "130acc473c432d12",
+        "title": "陳美寶稱洪水橋已建好低空經濟展示區 屬「北都速度」最佳示範",
+        "summary": "政府昨日就洪水橋／厦村新發展區智慧綠色集體運輸系統第一期洪水橋西線的系統採購及營運合約公開招標。運輸及物流局局長陳美寶說，土木工程拓展署已於今年4月就洪水橋西線（第一階段）的擬議道路工程合約展開同步招",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "洪水橋系統會採用環保路",
+        "has_location": true,
+        "hk80_northing": 832419,
+        "hk80_easting": 817391,
+        "nearest_lamppost": "AD2828 (47m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882127-20261219.htm",
+        "published_at": "2026-12-19T02:23:15+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "陳美寶稱洪水橋已建好低空經濟展示區 屬「北都速度」最佳示範",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882127-20261219.htm",
+            "published_at": "2026-12-19T02:23:15+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "香港基建工程新聞",
+            "title": "港府全力推進北都公交基建 洪水橋西線智運系統昨起招標 2031年首階段通車 - 香港商报",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pbzREd0Zwd0ZNMzFEMzlRRGVWRmZEWExOcEhNeXBqNEx2U2FaYTRkdkluVVZOdktBc2xvcUd0TjJZOEVpcWNSYjFpa290QkY0clB3bTB1MjBySkViVDhtVXRBYjdxNDBUUkRYZGgxeUhiV3oxN2c?oc=5",
+            "published_at": "2026-12-19T01:53:51+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "香港基建工程新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2288,
+          22.27717
+        ]
+      },
+      "properties": {
+        "id": "f9784df992b2972e",
+        "title": "筲箕灣望隆街峻峰花園外老翁捱的士撞　一度昏迷　 送院搶救",
+        "summary": "今日（19日）早上7時54分，筲箕灣望隆街、峻峰花園外發生交通意外。據報一名老翁被的士撞倒，一度昏迷。人員到場將傷者送往東區醫院搶救，並調查事 在Google 追蹤《香港01》 港聞 突發 筲箕灣望隆",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "筲箕灣停車場出入口外撞到橫過馬路",
+        "has_location": true,
+        "hk80_northing": 815369,
+        "hk80_easting": 841619,
+        "nearest_lamppost": "36276 (51m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60423619/筲箕灣望隆街峻峰花園外老翁捱的士撞-一度昏迷-送院搶救",
+        "published_at": "2026-12-19T01:01:31+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "筲箕灣望隆街峻峰花園外老翁捱的士撞　一度昏迷　 送院搶救",
+            "url": "https://www.hk01.com/突發/60423619/筲箕灣望隆街峻峰花園外老翁捱的士撞-一度昏迷-送院搶救",
+            "published_at": "2026-12-19T01:01:31+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "3308c8c4fff101e1",
+        "title": "「香港最美女消防員」？發生火警時， #消防員 會出動救火保障市民生命財產安全，而本港社交平台Threads近日瘋傳相片，火警救災現場出現一名「女消防員」，身穿藍色工作服及「黃金戰衣」，英姿颯颯步履生風，引來大批網民直呼「好型好靚」，又形容是「全香港最靚消防 - Instagram",
+        "summary": "「香港最美女消防員」？發生火警時， #消防員 會出動救火保障市民生命財產安全，而本港社交平台Threads近日瘋傳相片，火警救災現場出現一名「女消防員」，身穿藍色工作服及「黃金戰衣」，英姿颯颯步履生風",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Cbm8yQnNaSFRjTzJYdE5qRG03Tk5EclVWRE1CRUVjYnhHZWhnWUNHTjRFRkZzaks0ZGhLRWJTbEdTRjhNTFFDTUVtTHF1SHV0OHc?oc=5",
+        "published_at": "2026-12-19T01:00:06+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "「香港最美女消防員」？發生火警時， #消防員 會出動救火保障市民生命財產安全，而本港社交平台Threads近日瘋傳相片，火警救災現場出現一名「女消防員」，身穿藍色工作服及「黃金戰衣」，英姿颯颯步履生風，引來大批網民直呼「好型好靚」，又形容是「全香港最靚消防 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Cbm8yQnNaSFRjTzJYdE5qRG03Tk5EclVWRE1CRUVjYnhHZWhnWUNHTjRFRkZzaks0ZGhLRWJTbEdTRjhNTFFDTUVtTHF1SHV0OHc?oc=5",
+            "published_at": "2026-12-19T01:00:06+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -1920,6 +2036,43 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0ZkMHgzOHJiWXNtenhrUXFCOURSRUxYWDloeWVsb2w3QmlLZ1RHRnlTejQ5VFdFN0RQZGp3Y3FMaTI5dHNBUnM1UXBHWUlMdFdqVThnQU9rSHR1RzZhcV9iTjlZeUV6WU1rUkxvdjBEb3QyU0tjNVlRa1RmbHB1VWpwaDJXZS1YbXp3?oc=5",
             "published_at": "2026-12-17T02:43:13+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19197,
+          22.32993
+        ]
+      },
+      "properties": {
+        "id": "ee567b10925c0934",
+        "title": "#井水集【啟德「智運」啟航】 特區政府昨日公布啟德智慧綠色集體運輸系統招標結果，由新鴻基地產與載通國際合資的綠色智軌集團以33億元中標，將引進中車「智軌」系統，預計2031年通車。這項全長約3.5公里、設6個高架車站的基建拍板落實，將打通啟德跑道區居民盼望已久的交通「最後一公里」，更標誌着香港公共運輸發展邁入新里程。 細觀今次項目推進，展現出「三個新」的突破。其一，技術新。昔日啟德單軌因技術困難、造價高昂而擱置，如今借力內地成熟技術，柳暗花明。新系統電池驅動、膠輪行駛，零排放、低噪音，毋須架空電纜，基建輕巧、維修簡單，既降成本，亦縮工期。 其二，模式新。這是本港首個以公開招標及「公共運輸引導發展」推展的同類項目。政府以技術六成、價格四成引入競爭；中標者負責融資、設計、建造、營運及維修，沿線三幅用地發展權提供財務資助。交通帶動發展，發展反哺交通。 其三，制度新。刊憲與招標同步，令落成提早三年；《陸上集體運輸系統條例草案》以技術中立的四層規管，保障安全與服務。政策、技術、制度三管齊下，顯示政府拆牆鬆綁、提速提效的決心。 這些特點充分體現特區政府擔當作為的管治態度，事實上，啟德項目的成功招標，對香港未來城市建設具有深遠示範意義。這是善用國家先進基建科技破解本地民生痛點的生動實踐。內地「智軌」技術成熟且已有多條路線營運，引入香港既能提速提效，亦能帶動九龍東商住、旅遊與體育文化設施緊密串聯。同時，這為東九龍、洪水橋這兩個智慧綠色集體運輸項目樹立了可複製的參照。 當然，由於項目「前所未有」，一些工程標準及連接規劃、運作方式需要密切跟進。而中標財團亦應積極回應社會訴求，深化車站無縫接駁及延伸安排，與巴士及港鐵形成高效聯動，讓這條綠色新動脈早日通車，不僅達到便民利民的目標，更要成為香港基建發展的創新標杆與成功典範。 - Facebook",
+        "summary": "#井水集【啟德「智運」啟航】 特區政府昨日公布啟德智慧綠色集體運輸系統招標結果，由新鴻基地產與載通國際合資的綠色智軌集團以33億元中標，將引進中車「智軌」系統，預計2031年通車。這項全長約3.5公里",
+        "category": "power",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "啟德跑道",
+        "has_location": true,
+        "hk80_northing": 821210,
+        "hk80_easting": 837823,
+        "nearest_lamppost": "AB1252 (20m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMi3gdBVV95cUxPRDFPZGtTVTkxY3I0RG1rWUl1ajNZdjlTTV9qTnhKbW9BRWgyMjFGSTQ1bnVKUHBqaVZ5SFNQOE15UFNVbTh1dXgyeUwyT2ZZUWtKc0sxZmRpSjQ5dllYTkszRjJCRW9zRk16YThjWHd0d2NuYVpqYmZDWGRUSjh5RlFYSHR1NXN2UjlLT24xSWxyRmI2MzZKZk94bHN6NUUxUzh1UnNZM1g4eUJ0QTVZM293WkY5c2pHQTl2OTkwSE81OV8wSDJSUHgzS1Y2NzFaWXRLS3lldlBha0pCbVctOG0zQjZuZHB4QVV0UTVNRktrYkQydEh5MlMzYXBkQXljc2pJNHJXN3JJa0NkTWVhaV9hVnhmOHhwemZlcnB5bWdTU0dhaWZUSEZHZGhXbkZxY0twblZmd0p5ZktFNmZfLV9vNXNONUluU0lZWFd5TUw2R3VJV2pUcUVTdnp5TW5xTHAwOEtlMHA0MjZ4cGQ3dTJ0UFM0a0xWSmhVamFydnB4Z09vbTU1TlllemFiSTNDZWhJbXdTUDVsSUN3ZG5DbVBSLUxFUUdmM0h3T3RrNEJ1RVB3d2VxQmJodVdzQUh2bExpYU1xS3lGTk81RE9SanBDLW02OWFJYjZ6SXJubENENHk3ZE5BQUtvQmRqbmFKajVmMVlvMjk3Y1FVdzZmbVpWbHQ5X1BVMW9sZkFnLXFVaHhWUEg3S3psUFFnR29oMDlTRi1aNHZPUDZ2Q2dtc3hKRzZXVGszalJiTURKd1c0eEd6R3A4MFFMcTd2bmZGb3Q5eWVCWXcyQm1aVWpUb1A3ZVdsLUR6aXVKT0pDNXBGMmZrOWluQ0R6MmdDdFVqMlQ2ajRtU2s5cDIzLXQ0RUwyT0RNNEFFcjVpVHpqVHZLQ2NrTDhIQVNYNzlMRjJVX0p0R3VPWGgyX0Nxb1BlRG5Od2ZJQWFYdmJnSkNGaHJvNmtVUW1qX2tCT3puMUtYNUxlZVJzWGFVS0k2cUotX3l6YWFfZmhCX2FmcVo0TGpFX0tZZjNyTWxfS1NsVllrT3pYblFNd240STgxWm8tR3BicUVLQ2ZoVERMc2loanp3M1R2VUJHU2JhRXdWZTRQbDdLLXFMZlk1d3NCVmk5RVM5YU5pTm02eEN3YjRLV3ZBUFBXeDMtNUZQWENxT2lXWGEyTTBUaGxXU1JleTI1MldsY1VtSW5QVlFyVzEtOEZYSG51S3BMaGM2cWM4VVRhY2lEeVFHX2FicVlJVWp4QzM2S3FHQTFwMktXN1BLT3EyZ2o0M05TVnZKQ2otMDkwUkptVXBuUEhyVTBlQlE?oc=5",
+        "published_at": "2026-12-17T02:29:17+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "#井水集【啟德「智運」啟航】 特區政府昨日公布啟德智慧綠色集體運輸系統招標結果，由新鴻基地產與載通國際合資的綠色智軌集團以33億元中標，將引進中車「智軌」系統，預計2031年通車。這項全長約3.5公里、設6個高架車站的基建拍板落實，將打通啟德跑道區居民盼望已久的交通「最後一公里」，更標誌着香港公共運輸發展邁入新里程。 細觀今次項目推進，展現出「三個新」的突破。其一，技術新。昔日啟德單軌因技術困難、造價高昂而擱置，如今借力內地成熟技術，柳暗花明。新系統電池驅動、膠輪行駛，零排放、低噪音，毋須架空電纜，基建輕巧、維修簡單，既降成本，亦縮工期。 其二，模式新。這是本港首個以公開招標及「公共運輸引導發展」推展的同類項目。政府以技術六成、價格四成引入競爭；中標者負責融資、設計、建造、營運及維修，沿線三幅用地發展權提供財務資助。交通帶動發展，發展反哺交通。 其三，制度新。刊憲與招標同步，令落成提早三年；《陸上集體運輸系統條例草案》以技術中立的四層規管，保障安全與服務。政策、技術、制度三管齊下，顯示政府拆牆鬆綁、提速提效的決心。 這些特點充分體現特區政府擔當作為的管治態度，事實上，啟德項目的成功招標，對香港未來城市建設具有深遠示範意義。這是善用國家先進基建科技破解本地民生痛點的生動實踐。內地「智軌」技術成熟且已有多條路線營運，引入香港既能提速提效，亦能帶動九龍東商住、旅遊與體育文化設施緊密串聯。同時，這為東九龍、洪水橋這兩個智慧綠色集體運輸項目樹立了可複製的參照。 當然，由於項目「前所未有」，一些工程標準及連接規劃、運作方式需要密切跟進。而中標財團亦應積極回應社會訴求，深化車站無縫接駁及延伸安排，與巴士及港鐵形成高效聯動，讓這條綠色新動脈早日通車，不僅達到便民利民的目標，更要成為香港基建發展的創新標杆與成功典範。 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi3gdBVV95cUxPRDFPZGtTVTkxY3I0RG1rWUl1ajNZdjlTTV9qTnhKbW9BRWgyMjFGSTQ1bnVKUHBqaVZ5SFNQOE15UFNVbTh1dXgyeUwyT2ZZUWtKc0sxZmRpSjQ5dllYTkszRjJCRW9zRk16YThjWHd0d2NuYVpqYmZDWGRUSjh5RlFYSHR1NXN2UjlLT24xSWxyRmI2MzZKZk94bHN6NUUxUzh1UnNZM1g4eUJ0QTVZM293WkY5c2pHQTl2OTkwSE81OV8wSDJSUHgzS1Y2NzFaWXRLS3lldlBha0pCbVctOG0zQjZuZHB4QVV0UTVNRktrYkQydEh5MlMzYXBkQXljc2pJNHJXN3JJa0NkTWVhaV9hVnhmOHhwemZlcnB5bWdTU0dhaWZUSEZHZGhXbkZxY0twblZmd0p5ZktFNmZfLV9vNXNONUluU0lZWFd5TUw2R3VJV2pUcUVTdnp5TW5xTHAwOEtlMHA0MjZ4cGQ3dTJ0UFM0a0xWSmhVamFydnB4Z09vbTU1TlllemFiSTNDZWhJbXdTUDVsSUN3ZG5DbVBSLUxFUUdmM0h3T3RrNEJ1RVB3d2VxQmJodVdzQUh2bExpYU1xS3lGTk81RE9SanBDLW02OWFJYjZ6SXJubENENHk3ZE5BQUtvQmRqbmFKajVmMVlvMjk3Y1FVdzZmbVpWbHQ5X1BVMW9sZkFnLXFVaHhWUEg3S3psUFFnR29oMDlTRi1aNHZPUDZ2Q2dtc3hKRzZXVGszalJiTURKd1c0eEd6R3A4MFFMcTd2bmZGb3Q5eWVCWXcyQm1aVWpUb1A3ZVdsLUR6aXVKT0pDNXBGMmZrOWluQ0R6MmdDdFVqMlQ2ajRtU2s5cDIzLXQ0RUwyT0RNNEFFcjVpVHpqVHZLQ2NrTDhIQVNYNzlMRjJVX0p0R3VPWGgyX0Nxb1BlRG5Od2ZJQWFYdmJnSkNGaHJvNmtVUW1qX2tCT3puMUtYNUxlZVJzWGFVS0k2cUotX3l6YWFfZmhCX2FmcVo0TGpFX0tZZjNyTWxfS1NsVllrT3pYblFNd240STgxWm8tR3BicUVLQ2ZoVERMc2loanp3M1R2VUJHU2JhRXdWZTRQbDdLLXFMZlk1d3NCVmk5RVM5YU5pTm02eEN3YjRLV3ZBUFBXeDMtNUZQWENxT2lXWGEyTTBUaGxXU1JleTI1MldsY1VtSW5QVlFyVzEtOEZYSG51S3BMaGM2cWM4VVRhY2lEeVFHX2FicVlJVWp4QzM2S3FHQTFwMktXN1BLT3EyZ2o0M05TVnZKQ2otMDkwUkptVXBuUEhyVTBlQlE?oc=5",
+            "published_at": "2026-12-17T02:29:17+00:00",
+            "tier": "social"
           }
         ]
       }
@@ -3949,7 +4102,10 @@
         "source": "TVB 無綫新聞",
         "department": "消防處 (FSD)",
         "title": "荃灣食物製作工場起火傳出爆炸聲波及其他單位 有傷者近九成皮膚燒傷 - TVB",
-        "id": "10ffdc98e504"
+        "id": "10ffdc98e504",
+        "sources_list": [
+          "TVB 無綫新聞"
+        ]
       },
       "type": "Feature",
       "geometry": {
@@ -6558,6 +6714,37 @@
             "source": "Google News HK",
             "title": "建造業致命工業意外居高不下 議員形容是香港恥辱 - on.cc東網",
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ2JySy0yQ2pCbzkzZW9CMXZZQW5JT2RQVUFyOTlUTjhrUVVrQW1NbDlpRGtmbnEzWnFYbkxReXAwaEJnRmlPd1NWb0VwU2hlZ0NkM1BycGtNUG8xbFpKelo4QWpzc0ViV2ZEM2VhSmVYVHhoVDlCNjJoZVI4RDBMWmZTYU5KQk04V1JZ?oc=5",
+            "published_at": "2026-11-20T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "2c4f5dfec5dd06ee",
+        "title": "工業意外｜港建造業意外死亡率較星洲高4倍 黃國形容是「香港之恥」 - 香港經濟日報HKET",
+        "summary": "工業意外｜港建造業意外死亡率較星洲高4倍 黃國形容是「香港之恥」 &nbsp;&nbsp; 香港經濟日報HKET",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxNU19Da2pRTFVOZ2JDZEgtVndBS1FGbUdFTGhvSDVmNzVTRkE1MUNHNzl0bnI2VVBhSEpvVndicmROSVh2cGxrRUV2Y0tXUHhPaVFyMFlyNGxQYmx5dm92R2dkWUM0cHdyRWRxTkdRb1ZhbTZkM3JPbEVvcG9iQlhveDRBbkZVZVVZT3RBQVRZekRBUHk5aG1Yc1JXNVBtOTJFRFVnUDNnR3VlcHlBZFR4NmlfTkdEWExNSGNka3Qyc0UyU3Etd3dnUUZISll2OFZkQUpPZjVBWm9TbDhBYVd3em9SMU9lUUhWTjd3X1dIa0FhenFpZVJnTnNVZ203VjBuejFubEFwdllkS2RhZlNPS2ZKbjc5WTgzeExGZ3Mxc2NwdDVYczNsNW5lYkU0akpuOFV0aXBrNk9vSU1FT2h4OG1wSnlvYkU0UzFyUTJ4c2RUTlE4Q0dKa2ZKeGh5amNWUVZRaWI0ZURvOFpjRlo3cjdfVmQzR0w3SkxZaEREZmFrWXFNYm04aFdfU0FwUzdjS2g1RU16NmdPalhkUjJESUgyVVVxUFFCYUV0Q0ZqWXBVRVZ6eXFuN0ViREIzV0NHSUVncA?oc=5",
+        "published_at": "2026-11-20T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "工業意外｜港建造業意外死亡率較星洲高4倍 黃國形容是「香港之恥」 - 香港經濟日報HKET",
+            "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxNU19Da2pRTFVOZ2JDZEgtVndBS1FGbUdFTGhvSDVmNzVTRkE1MUNHNzl0bnI2VVBhSEpvVndicmROSVh2cGxrRUV2Y0tXUHhPaVFyMFlyNGxQYmx5dm92R2dkWUM0cHdyRWRxTkdRb1ZhbTZkM3JPbEVvcG9iQlhveDRBbkZVZVVZT3RBQVRZekRBUHk5aG1Yc1JXNVBtOTJFRFVnUDNnR3VlcHlBZFR4NmlfTkdEWExNSGNka3Qyc0UyU3Etd3dnUUZISll2OFZkQUpPZjVBWm9TbDhBYVd3em9SMU9lUUhWTjd3X1dIa0FhenFpZVJnTnNVZ203VjBuejFubEFwdllkS2RhZlNPS2ZKbjc5WTgzeExGZ3Mxc2NwdDVYczNsNW5lYkU0akpuOFV0aXBrNk9vSU1FT2h4OG1wSnlvYkU0UzFyUTJ4c2RUTlE4Q0dKa2ZKeGh5amNWUVZRaWI0ZURvOFpjRlo3cjdfVmQzR0w3SkxZaEREZmFrWXFNYm04aFdfU0FwUzdjS2g1RU16NmdPalhkUjJESUgyVVVxUFFCYUV0Q0ZqWXBVRVZ6eXFuN0ViREIzV0NHSUVncA?oc=5",
             "published_at": "2026-11-20T08:00:00+00:00",
             "tier": "media"
           }
