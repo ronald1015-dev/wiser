@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-19T12:35:13.275422+00:00",
+    "generated_at": "2026-12-19T14:25:31.061020+00:00",
     "total_records": 231,
     "mapped_records": 116,
     "unmapped_records": 115,
-    "new_events": 4,
-    "merged_reports": 30,
+    "new_events": 0,
+    "merged_reports": 28,
     "ai_enabled": true
   },
   "features": [
