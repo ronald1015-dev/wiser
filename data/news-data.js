@@ -1,15 +1,83 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-19T22:24:10.233540+00:00",
-    "total_records": 234,
-    "mapped_records": 117,
-    "unmapped_records": 117,
+    "generated_at": "2026-12-20T00:33:35.614970+00:00",
+    "total_records": 236,
+    "mapped_records": 118,
+    "unmapped_records": 118,
     "new_events": 2,
-    "merged_reports": 27,
+    "merged_reports": 26,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16092,
+          22.45061
+        ]
+      },
+      "properties": {
+        "id": "4e50bb9b6ae4fe11",
+        "title": "大埔太和路的士自炒翻側 的哥一度被困",
+        "summary": "大埔太和路的士自炒翻側 的哥一度被困",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "大埔太和路",
+        "has_location": true,
+        "hk80_northing": 834574,
+        "hk80_easting": 834626,
+        "nearest_lamppost": "EA7930 (182m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220073811303-1220_00822_001.html",
+        "published_at": "2026-12-20T00:32:34.234655+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "大埔太和路的士自炒翻側 的哥一度被困",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220073811303-1220_00822_001.html",
+            "published_at": "2026-12-20T00:32:34.234655+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "66f081b0d6c4c793",
+        "title": "僱主及僱員在寒冷天氣應採取預防措施",
+        "summary": "電台及電視台當值宣布員注意： 請立即播出下列特別報告，並在寒冷天氣警告生效時多次重播： 勞工處提醒僱主，由於寒冷天氣警告生效，僱主應採取適當的預防措施，例如提醒須在戶外或偏遠地方工作的僱員穿着合適的禦",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/20/P2026121900690.htm",
+        "published_at": "2026-12-19T22:45:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "僱主及僱員在寒冷天氣應採取預防措施",
+            "url": "https://www.info.gov.hk/gia/general/202612/20/P2026121900690.htm",
+            "published_at": "2026-12-19T22:45:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -284,6 +352,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-19T08:31:56.194444+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "on.cc 東網"
         ]
       }
     },
