@@ -1,15 +1,119 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-20T14:42:47.263789+00:00",
-    "total_records": 254,
-    "mapped_records": 129,
-    "unmapped_records": 125,
+    "generated_at": "2026-12-20T16:48:15.961273+00:00",
+    "total_records": 258,
+    "mapped_records": 130,
+    "unmapped_records": 128,
     "new_events": 4,
-    "merged_reports": 23,
+    "merged_reports": 22,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "72df4446c3cc3ee3",
+        "title": "大帽山跌穿零度　最低氣溫跌至-0.6度　運輸署宣布封路禁上山",
+        "summary": "【香港天文台／HKO／明天的天氣／寒冷天氣警告／冷鋒／季候風】寒冷天氣警告正在生效，截至今晚8時，天文台大帽山自動氣象站錄得零下0.2度；同晚10 在Google 追蹤《香港01》 港聞 天氣 大帽山",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/天氣/60424038/大帽山跌穿零度-最低氣溫跌至-0-6度-運輸署宣布封路禁上山",
+        "published_at": "2026-12-20T15:39:04+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "大帽山跌穿零度　最低氣溫跌至-0.6度　運輸署宣布封路禁上山",
+            "url": "https://www.hk01.com/天氣/60424038/大帽山跌穿零度-最低氣溫跌至-0-6度-運輸署宣布封路禁上山",
+            "published_at": "2026-12-20T15:39:04+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "寒流襲港｜大帽山跌穿零度錄-0.6度 運輸署晚上宣佈封路禁上山 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOekozMC1jTnE3bWN1TGxSZ1lQVHh3aGRWd0FNMXpZVzFnVTd4RElrY242U0NmSXYwRExGdVc2eUlKQ0lqM3JXX25YVEVqT2hPNG5pQ3ZSYWhla2lLcE5GSy0zQ0hudEZYR29YdEJ0YmVhVnZzWVdoRTBWSm11UGZFS25HdVFYNEZueEZMVFhRckt0WWJ1bjM0OC15T0dPY1JLWDNwMG0wcG92Z3BLVDA3S0pncDFDVE90end6VjZSOTBWcmFscEhDWndfbWFpQTF6UVBuTTRfZ3RFcEdkUUNvTk1sckF2UXZTNktjVkk2MlFQUEhmbVNTYWZYa05yRXI3N3FQRlVZMUVJbDFpQkpKNzRrbjdCeXNQN0tUX3h0a2RRWlpPeWM4TUV1cGlWVWdXaXhLWlBzMlBXS0NmNzdvOWR4elo1aEZmZ3dZTHV2elJCYmJQZUlyc3BibER3aHdJRWF4TDdlVHFTbEhOemFndXI2bzVvTHJmVVpmNmxGZDh2b2FmM05XX2REUl9HaEk?oc=5",
+            "published_at": "2026-12-20T15:18:06+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "星島頭條"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "c74c78feec559606",
+        "title": "周日晚各區氣溫普遍在10度以下　大帽山錄得負0.6度　警封路禁市民上山",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=673964",
+        "published_at": "2026-12-20T15:37:25+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "周日晚各區氣溫普遍在10度以下　大帽山錄得負0.6度　警封路禁市民上山",
+            "url": "https://news.now.com/home/local/player?newsId=673964",
+            "published_at": "2026-12-20T15:37:25+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "eaa6b63f86f57060",
+        "title": "因寒冷天氣 大帽山道來回方向近荃錦公路全線封閉",
+        "summary": "運輸署宣布，因寒冷天氣，大帽山道來回方向近荃錦公路的全線封閉。 編輯：許敬軒",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882245-20261220.htm",
+        "published_at": "2026-12-20T15:10:21+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "因寒冷天氣 大帽山道來回方向近荃錦公路全線封閉",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882245-20261220.htm",
+            "published_at": "2026-12-20T15:10:21+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -239,6 +343,43 @@ window.WISER_NEWS_DATA = {
         "sources_list": [
           "HK01 香港01",
           "Yahoo 香港新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19554,
+          22.28866
+        ]
+      },
+      "properties": {
+        "id": "8ec44aa9a4ec6b3f",
+        "title": "香港水務署職員遺失電子手帳 炮台山 495 名住宅用戶姓名住址外洩 - TechRitual",
+        "summary": "香港水務署職員遺失電子手帳 炮台山 495 名住宅用戶姓名住址外洩 &nbsp;&nbsp; TechRitual",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "炮台山",
+        "has_location": true,
+        "hk80_northing": 816640,
+        "hk80_easting": 838192,
+        "nearest_lamppost": "39248 (52m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MeWhZUXdzT3E2TFVaNlFVM3pDeUROcjRaUExMdHhOTUVEa2I1XzhjRU5CYUg5RGNXVU9HbXNuYzA5dDh4YWg0ZFJ4LXNNN0ZJUS1sNUFJR2dPRWJjV2pJYlVsbVU?oc=5",
+        "published_at": "2026-12-20T06:32:04+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "香港水務署職員遺失電子手帳 炮台山 495 名住宅用戶姓名住址外洩 - TechRitual",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MeWhZUXdzT3E2TFVaNlFVM3pDeUROcjRaUExMdHhOTUVEa2I1XzhjRU5CYUg5RGNXVU9HbXNuYzA5dDh4YWg0ZFJ4LXNNN0ZJUS1sNUFJR2dPRWJjV2pJYlVsbVU?oc=5",
+            "published_at": "2026-12-20T06:32:04+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
