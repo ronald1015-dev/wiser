@@ -1,15 +1,46 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-20T08:37:04.794872+00:00",
-    "total_records": 247,
-    "mapped_records": 126,
-    "unmapped_records": 121,
-    "new_events": 3,
-    "merged_reports": 24,
+    "generated_at": "2026-12-20T10:27:49.214330+00:00",
+    "total_records": 249,
+    "mapped_records": 127,
+    "unmapped_records": 122,
+    "new_events": 2,
+    "merged_reports": 26,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "5dba0fad58ab4b2c",
+        "title": "勞工處長許澤森指致命工業意外走勢偏高　研工人續牌加重安全培訓",
+        "summary": "勞工處處長許澤森今日（20日）於無綫電視節目《講清講楚》稱，整體工業意外數字較去年改善，但當中有24宗致命工業意外，走勢偏高，值得關注，又指 在Google 追蹤《香港01》 港聞 社會新聞 勞工處長",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/社會新聞/60423954/勞工處長許澤森指致命工業意外走勢偏高-研工人續牌加重安全培訓",
+        "published_at": "2026-12-20T09:07:09+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "勞工處長許澤森指致命工業意外走勢偏高　研工人續牌加重安全培訓",
+            "url": "https://www.hk01.com/社會新聞/60423954/勞工處長許澤森指致命工業意外走勢偏高-研工人續牌加重安全培訓",
+            "published_at": "2026-12-20T09:07:09+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -36,6 +67,43 @@ window.WISER_NEWS_DATA = {
             "title": "今年致命工傷達24宗處偏高水平 多宗高空墮亡屬可避免",
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220161117458-1220_00822_001.html",
             "published_at": "2026-12-20T08:36:09.934589+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15662,
+          22.33483
+        ]
+      },
+      "properties": {
+        "id": "7d3ed0135c9d0e96",
+        "title": "長沙灣致命工業意外 許澤森稱黏貼化學物有毒損害人體",
+        "summary": "長沙灣早前發生致命工業意外，一名工人在深約5米的深坑內鋪設物料時懷疑暈倒，最終不治。勞工處處長許澤森表示，初步調查發現，工人事發時進行黏貼工序，採用的化學物二氯甲烷有毒，揮發後對人體有害，當時工人沒有",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "長沙灣",
+        "has_location": true,
+        "hk80_northing": 821753,
+        "hk80_easting": 834181,
+        "nearest_lamppost": "DF5045 (26m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882222-20261220.htm",
+        "published_at": "2026-12-20T08:33:18+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "長沙灣致命工業意外 許澤森稱黏貼化學物有毒損害人體",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882222-20261220.htm",
+            "published_at": "2026-12-20T08:33:18+00:00",
             "tier": "media"
           }
         ]
@@ -103,7 +171,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://www.hk01.com/突發/60423904/有片-金鐘的士自炒剷上石壆-車頭直插草叢-司機稱閃避出事",
         "published_at": "2026-12-20T06:46:41+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "HK01 香港01",
@@ -111,7 +179,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.hk01.com/突發/60423904/有片-金鐘的士自炒剷上石壆-車頭直插草叢-司機稱閃避出事",
             "published_at": "2026-12-20T06:46:41+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "金鐘的士落斜閃途人自炒剷花槽 司機無受傷自行爬出車",
+            "url": "https://hk.news.yahoo.com/%E9%87%91%E9%90%98%E7%9A%84%E5%A3%AB%E8%90%BD%E6%96%9C%E9%96%83%E9%80%94%E4%BA%BA%E8%87%AA%E7%82%92%E5%89%B7%E8%8A%B1%E6%A7%BD-%E5%8F%B8%E6%A9%9F%E7%84%A1%E5%8F%97%E5%82%B7%E8%87%AA%E8%A1%8C%E7%88%AC%E5%87%BA%E8%BB%8A-085711290.html",
+            "published_at": "2026-12-20T00:57:11+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "Yahoo 香港新聞"
         ]
       }
     },
@@ -3517,6 +3596,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-16T11:11:52+00:00",
             "tier": "social"
           }
+        ],
+        "sources_list": [
+          "Facebook 公開貼文"
         ]
       }
     },
