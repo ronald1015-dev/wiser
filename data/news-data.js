@@ -1,15 +1,94 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-20T00:33:35.614970+00:00",
-    "total_records": 236,
-    "mapped_records": 118,
-    "unmapped_records": 118,
+    "generated_at": "2026-12-20T02:31:50.970581+00:00",
+    "total_records": 238,
+    "mapped_records": 119,
+    "unmapped_records": 119,
     "new_events": 2,
-    "merged_reports": 26,
+    "merged_reports": 28,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.94363,
+          22.29399
+        ]
+      },
+      "properties": {
+        "id": "61e21bc8496dadc6",
+        "title": "東涌沙田2宗交通意外 2男女司機「吹波波」超標近3倍被捕",
+        "summary": "東涌沙田2宗交通意外 2男女司機「吹波波」超標近3倍被捕",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "東涌",
+        "has_location": true,
+        "hk80_northing": 817249,
+        "hk80_easting": 812233,
+        "nearest_lamppost": "FC1963 (40m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220090923258-1220_00822_001.html",
+        "published_at": "2026-12-20T02:30:37.670626+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "東涌沙田2宗交通意外 2男女司機「吹波波」超標近3倍被捕",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220090923258-1220_00822_001.html",
+            "published_at": "2026-12-20T02:30:37.670626+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "東涌沙田一日兩宗酒駕撞車　兩司機吹波超標近3倍被捕",
+            "url": "https://www.hk01.com/突發/60423851/東涌沙田一日兩宗酒駕撞車-兩司機吹波超標近3倍被捕",
+            "published_at": "2026-12-20T02:07:16+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "c2f6c8d9e1f1a7b0",
+        "title": "黃色火災危險警告",
+        "summary": "電台、電視台當值宣布員注意： 為大眾安全起見，請播放下列警告： 火災危險警告 天文台今日（十二月二十日）已發出黃色火災危險警告，表示火警容易發生，市民應小心防火，郊遊人士亦應小心防止山火。",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/20/P2026122000205.htm",
+        "published_at": "2026-12-20T01:00:49+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "黃色火災危險警告",
+            "url": "https://www.info.gov.hk/gia/general/202612/20/P2026122000205.htm",
+            "published_at": "2026-12-20T01:00:49+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -7585,6 +7664,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-11-15T08:00:00+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "Google News HK"
         ]
       }
     },
