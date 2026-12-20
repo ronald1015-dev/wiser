@@ -1,15 +1,114 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-20T16:48:15.961273+00:00",
-    "total_records": 258,
-    "mapped_records": 130,
-    "unmapped_records": 128,
-    "new_events": 4,
-    "merged_reports": 22,
+    "generated_at": "2026-12-20T18:40:51.276661+00:00",
+    "total_records": 261,
+    "mapped_records": 131,
+    "unmapped_records": 130,
+    "new_events": 3,
+    "merged_reports": 20,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12649,
+          22.50095
+        ]
+      },
+      "properties": {
+        "id": "6ee100a54011560c",
+        "title": "港鐵上水站垃圾桶起火　多人合力倒水　的士司機幫手獲讚｜有片",
+        "summary": "上水發生火警。有網民今日（21日）凌晨在Threads表示「大讚的士司機，見到起咗好大火，即刻攞咗支大水過嚟幫手救火」，同時上載一段影片，現場是港 在Google 追蹤《香港01》 港聞 突發 港鐵上",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "上水站對開彩園路行人路",
+        "has_location": true,
+        "hk80_northing": 840149,
+        "hk80_easting": 831084,
+        "nearest_lamppost": "EB5520 (94m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60424051/港鐵上水站垃圾桶起火-多人合力倒水-的士司機幫手獲讚-有片",
+        "published_at": "2026-12-20T18:38:56+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "港鐵上水站垃圾桶起火　多人合力倒水　的士司機幫手獲讚｜有片",
+            "url": "https://www.hk01.com/突發/60424051/港鐵上水站垃圾桶起火-多人合力倒水-的士司機幫手獲讚-有片",
+            "published_at": "2026-12-20T18:38:56+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "bd824f0ae0b2ba10",
+        "title": "寒流襲港｜大帽山跌穿冰點錄-0.6度 警方深夜封路 市民撲空無緣登山 - 星島頭條",
+        "summary": "寒流襲港｜大帽山跌穿冰點錄-0.6度 警方深夜封路 市民撲空無緣登山 &nbsp;&nbsp; 星島頭條",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNUFVTTVpsV3lJMDRBc3F1bFF5Smw0anEzUVdzUkpWSDk0WC1XemRINE1PWFJfcktvc3M1OVVjb1RSNTJSUnlZekZCRDh4S3l4Z1I3Mm5hYVF6d1ZvSzJHa29Ua3gtVmtnU2ZGWllNVFJ5UzRpSlpyaFlkeDR5VHUyTl9RSmVwWW1qWFJQcmtham9Ma0UtSWpkWXNuelNqb2xfVXM3S1NrdkFISGlWREVjRDVnTTh4MXBXQVNKS3FhckhNdldFV1hFZG5pTzFtbTdVYW9zcHF5eGh0ZFZWV2NJR0RMRWFUMmMzcnk0N2hBelRKb1FCVlVaOEhncVRBMEV4dkdwRlIzYXl5bFhGbUwydE9lVkY4WlVhMlhCV241THgweURMX0VjeTVUOHo1WXg1UlA0S3NhMkl6TWtib3VLcElOaWNYU3hwaDFKdWdKQTIyblFMc0JjNm5OcDR5VlV2TEV1b1ZtTmFHZ2Y0X09rU2tpakN6TGducU5ZNDJMVEZpQnR5M3E1T095ZGV5TFFyZmpKNFl2V0JjUDVZMGgzOWxBdUpyalk2?oc=5",
+        "published_at": "2026-12-20T17:35:40+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "寒流襲港｜大帽山跌穿冰點錄-0.6度 警方深夜封路 市民撲空無緣登山 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNUFVTTVpsV3lJMDRBc3F1bFF5Smw0anEzUVdzUkpWSDk0WC1XemRINE1PWFJfcktvc3M1OVVjb1RSNTJSUnlZekZCRDh4S3l4Z1I3Mm5hYVF6d1ZvSzJHa29Ua3gtVmtnU2ZGWllNVFJ5UzRpSlpyaFlkeDR5VHUyTl9RSmVwWW1qWFJQcmtham9Ma0UtSWpkWXNuelNqb2xfVXM3S1NrdkFISGlWREVjRDVnTTh4MXBXQVNKS3FhckhNdldFV1hFZG5pTzFtbTdVYW9zcHF5eGh0ZFZWV2NJR0RMRWFUMmMzcnk0N2hBelRKb1FCVlVaOEhncVRBMEV4dkdwRlIzYXl5bFhGbUwydE9lVkY4WlVhMlhCV241THgweURMX0VjeTVUOHo1WXg1UlA0S3NhMkl6TWtib3VLcElOaWNYU3hwaDFKdWdKQTIyblFMc0JjNm5OcDR5VlV2TEV1b1ZtTmFHZ2Y0X09rU2tpakN6TGducU5ZNDJMVEZpQnR5M3E1T095ZGV5TFFyZmpKNFl2V0JjUDVZMGgzOWxBdUpyalk2?oc=5",
+            "published_at": "2026-12-20T17:35:40+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "802a3077de3367f4",
+        "title": "寒流襲港市區低見9.9度 大帽山跌破冰點封路 - on.cc東網",
+        "summary": "寒流襲港市區低見9.9度 大帽山跌破冰點封路 &nbsp;&nbsp; on.cc東網",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVHBUNEhzY0lGdDQ3OVJ6akJsb3NvN3I2VEs2TzJzSUlwZy1oTHpldURJUWF6SXlHQUxoV0J5T2k4REhIRzNDRGpPc0lETUlMMzh0cFhDbldKX1BFSXNvTE9HdnlWYnU4MHBMWWVEcUFKNkFaVUFhOVRLbF90S2hjMjJxU0lFdkEyNkNF?oc=5",
+        "published_at": "2026-12-20T16:57:50+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "寒流襲港市區低見9.9度 大帽山跌破冰點封路 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVHBUNEhzY0lGdDQ3OVJ6akJsb3NvN3I2VEs2TzJzSUlwZy1oTHpldURJUWF6SXlHQUxoV0J5T2k4REhIRzNDRGpPc0lETUlMMzh0cFhDbldKX1BFSXNvTE9HdnlWYnU4MHBMWWVEcUFKNkFaVUFhOVRLbF90S2hjMjJxU0lFdkEyNkNF?oc=5",
+            "published_at": "2026-12-20T16:57:50+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -380,6 +479,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-20T06:32:04+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "Google News HK"
         ]
       }
     },
