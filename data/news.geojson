@@ -1,15 +1,108 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-20T02:31:50.970581+00:00",
-    "total_records": 238,
-    "mapped_records": 119,
-    "unmapped_records": 119,
-    "new_events": 2,
-    "merged_reports": 28,
+    "generated_at": "2026-12-20T04:31:59.897249+00:00",
+    "total_records": 241,
+    "mapped_records": 121,
+    "unmapped_records": 120,
+    "new_events": 3,
+    "merged_reports": 30,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.29695,
+          22.38881
+        ]
+      },
+      "properties": {
+        "id": "805d1d0f34c9d29c",
+        "title": "西貢大網仔路2私家車疑迎頭相撞釀3傷 現場來回線一度封閉",
+        "summary": "西貢大網仔路2私家車疑迎頭相撞釀3傷 現場來回線一度封閉",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "西貢大網仔路",
+        "has_location": true,
+        "hk80_northing": 827735,
+        "hk80_easting": 848633,
+        "nearest_lamppost": "EA0234 (234m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220095109217-1220_00822_001.html",
+        "published_at": "2026-12-20T04:30:47.740072+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "西貢大網仔路2私家車疑迎頭相撞釀3傷 現場來回線一度封閉",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220095109217-1220_00822_001.html",
+            "published_at": "2026-12-20T04:30:47.740072+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "西貢大網仔路兩私家車迎頭相撞　3人受傷送院　交通一度擠塞",
+            "url": "https://www.hk01.com/突發/60423879/西貢大網仔路兩私家車迎頭相撞-3人受傷送院-交通一度擠塞",
+            "published_at": "2026-12-20T04:06:36+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "西貢大網仔路兩私家車迎頭相撞 3人輕傷",
+            "url": "https://hk.news.yahoo.com/%E8%A5%BF%E8%B2%A2%E5%A4%A7%E7%B6%B2%E4%BB%94%E8%B7%AF%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%BF%8E%E9%A0%AD%E7%9B%B8%E6%92%9E-3%E4%BA%BA%E8%BC%95%E5%82%B7-033000356.html",
+            "published_at": "2026-12-19T19:30:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01",
+          "Yahoo 香港新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.23693,
+          22.31761
+        ]
+      },
+      "properties": {
+        "id": "9ca085263f0a6103",
+        "title": "珍惜生命｜秀茂坪寶達邨女子墮樓　當場不治",
+        "summary": "今日（20日）凌晨4時49分，警方接獲秀茂坪寶達邨達顯樓的保安報案，指發現一名女子倒臥在上址一平台，懷疑她從高處墮下。人員接報到場，證實48歲姓 在Google 追蹤《香港01》 港聞 突發 珍惜生命",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "秀茂坪寶達邨",
+        "has_location": true,
+        "hk80_northing": 819847,
+        "hk80_easting": 842456,
+        "nearest_lamppost": "AB5407 (82m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60423867/珍惜生命-秀茂坪寶達邨女子墮樓-當場不治",
+        "published_at": "2026-12-20T03:27:50+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "珍惜生命｜秀茂坪寶達邨女子墮樓　當場不治",
+            "url": "https://www.hk01.com/突發/60423867/珍惜生命-秀茂坪寶達邨女子墮樓-當場不治",
+            "published_at": "2026-12-20T03:27:50+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -1162,6 +1255,37 @@
             "title": "香港引入央企「智軌」行走首個智慧集運系統 地產商奪標 料中港企業聯手成趨勢 - RFI",
             "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPRnkxY05kSWpNOHFPaUNJejA2WFdaQXNBeXZWUk9MLThhckVBdThzTjVRZ0FzVVVSNFQ0cFlvR2Q0U25OZmYtRU1OVUJGN2didEhFMDBQN1hXLUx6bnVCYnlmOGUyWGdLWVZOQWZkN0ZWbGNhZVhkcjFCOHlIWGVpN01OdUZpSkFfRXVtVVFJMU94NjYwMVhyRUpfOTVMSl82eVRraHhmMzk2MjVNLTltZXA0ejc5NXdJOUw5REw5MjhlMGNaY2thTFVOTzVYNHpSWGJuUENlRXZxWkpGMTFQRGlDOVVXa3hpMjBxa2hrU0Y0RzI4bFRZWG92RGtDa0oyLWk3QnMwLXdxcUtCUWZnd21pTkNNWXVRRUVmS096Wm4zUGtuSVc3SWNyWklLQm5fTHJzSE9RRk5xZ3ZmcnM3YUowMDRIWW54eGZYXzlwaXlQSTF6UnEtNlZnRHRmd2FuYzc2aXJIYW10LUNhdDVnWUJqWnFqQ2V1U29NTDlDSTE0NlNIejBDRC1EMXl3X1ZyRXJGT003dXY5MDBKN2lxS1lXMS1TTG5FTHg5N2VZcHNNMVpsUFFWMzZ0anQ3X2F5bEVjMEg4T3JnMFBDX2hnZ2diZmVJWjVNeXY0S2FuRnFXQkM1blU4UWpfRGNKZjlOell4Ymg4aS04N3BZ?oc=5",
             "published_at": "2026-12-18T08:21:33+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "6ea7682977ea57e7",
+        "title": "《大行》花旗降長江基建(01038.HK)目標價至70元管理層指引特別股息預期降溫- 財經新聞Financial News - AAstocks",
+        "summary": "《大行》花旗降長江基建(01038.HK)目標價至70元管理層指引特別股息預期降溫- 財經新聞Financial News &nbsp;&nbsp; AAstocks",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92UW50UHNpMjRsZ2ZuQW1wUjVBM1dOOERoQ1l2VV9xU3ZrbkduNmpyWE5JMUZ1X3pMVE0tWm5QaUpRX1hlR3JWUWgwLU1URzk3R3VJejNnR3FoLThxTXBKZXdrbmFTWlNRcmYzcDk3NGw?oc=5",
+        "published_at": "2026-12-18T07:24:33+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "《大行》花旗降長江基建(01038.HK)目標價至70元管理層指引特別股息預期降溫- 財經新聞Financial News - AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92UW50UHNpMjRsZ2ZuQW1wUjVBM1dOOERoQ1l2VV9xU3ZrbkduNmpyWE5JMUZ1X3pMVE0tWm5QaUpRX1hlR3JWUWgwLU1URzk3R3VJejNnR3FoLThxTXBKZXdrbmFTWlNRcmYzcDk3NGw?oc=5",
+            "published_at": "2026-12-18T07:24:33+00:00",
             "tier": "media"
           }
         ]
