@@ -1,15 +1,120 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-20T18:40:51.276661+00:00",
-    "total_records": 261,
-    "mapped_records": 131,
-    "unmapped_records": 130,
-    "new_events": 3,
+    "generated_at": "2026-12-20T20:42:58.212904+00:00",
+    "total_records": 266,
+    "mapped_records": 134,
+    "unmapped_records": 132,
+    "new_events": 5,
     "merged_reports": 20,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13189,
+          22.5162
+        ]
+      },
+      "properties": {
+        "id": "46f1e80dd76beef6",
+        "title": "上水垃圾桶起火 兩男一女途人合力將火救熄 獲網民大讚",
+        "summary": "上水垃圾桶起火 兩男一女途人合力將火救熄 獲網民大讚",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "上水",
+        "has_location": true,
+        "hk80_northing": 841837,
+        "hk80_easting": 831640,
+        "nearest_lamppost": "VD0571 (11m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261221/bkn-20261221030021844-1221_00822_001.html",
+        "published_at": "2026-12-20T20:42:02.983764+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "上水垃圾桶起火 兩男一女途人合力將火救熄 獲網民大讚",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261221/bkn-20261221030021844-1221_00822_001.html",
+            "published_at": "2026-12-20T20:42:02.983764+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "2d3bf813c318a1f9",
+        "title": "現場特寫/河套香港園區開園一周年基建招商政策全速推進一區兩園，創科熱土赫然成形- 要聞 - 大公文匯網",
+        "summary": "現場特寫/河套香港園區開園一周年基建招商政策全速推進一區兩園，創科熱土赫然成形- 要聞 &nbsp;&nbsp; 大公文匯網",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XVGNoNVBFSUo5TlV1X3ZHLXZBZk1wa2l2dFV6eFhaS0szZGM0MmZ1OUM1Tnd6dG9IRklsbmxQMWpiVnl3MUhPMWNxTGl1VVF4d0tzY09NMTA2WlZGZE1BWk9SM3JYR284ZnlmUDRnZ0ZxS05L?oc=5",
+        "published_at": "2026-12-20T20:20:54+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "現場特寫/河套香港園區開園一周年基建招商政策全速推進一區兩園，創科熱土赫然成形- 要聞 - 大公文匯網",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XVGNoNVBFSUo5TlV1X3ZHLXZBZk1wa2l2dFV6eFhaS0szZGM0MmZ1OUM1Tnd6dG9IRklsbmxQMWpiVnl3MUhPMWNxTGl1VVF4d0tzY09NMTA2WlZGZE1BWk9SM3JYR284ZnlmUDRnZ0ZxS05L?oc=5",
+            "published_at": "2026-12-20T20:20:54+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19554,
+          22.28866
+        ]
+      },
+      "properties": {
+        "id": "467856ea40530705",
+        "title": "香港水務署職員遺失電子手帳 炮台山 495 名住宅用戶姓名住址外洩 - TechRitual",
+        "summary": "香港水務署職員遺失電子手帳 炮台山 495 名住宅用戶姓名住址外洩 &nbsp;&nbsp; TechRitual",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "炮台山",
+        "has_location": true,
+        "hk80_northing": 816640,
+        "hk80_easting": 838192,
+        "nearest_lamppost": "39248 (52m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtc2tLT2ZWdmZiMmlMZG41cndGTWxWbUF0Q2RTR2p2NHhYazFOemRHZHVUUGllSy1DWTdINXBfVS1zRzIyMVBCVy1nVE00dVM2VGZKN3NjVUxmY1dxekhkZUgyNDR0ZXlK?oc=5",
+        "published_at": "2026-12-20T19:27:08+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "香港水務署職員遺失電子手帳 炮台山 495 名住宅用戶姓名住址外洩 - TechRitual",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtc2tLT2ZWdmZiMmlMZG41cndGTWxWbUF0Q2RTR2p2NHhYazFOemRHZHVUUGllSy1DWTdINXBfVS1zRzIyMVBCVy1nVE00dVM2VGZKN3NjVUxmY1dxekhkZUgyNDR0ZXlK?oc=5",
+            "published_at": "2026-12-20T19:27:08+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -208,6 +313,37 @@
             "title": "因寒冷天氣 大帽山道來回方向近荃錦公路全線封閉",
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1882245-20261220.htm",
             "published_at": "2026-12-20T15:10:21+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "c3f2fb36af8d5cee",
+        "title": "台灣彰化縣芳苑工業區發生嚴重火警 - hkcna.hk",
+        "summary": "台灣彰化縣芳苑工業區發生嚴重火警 &nbsp;&nbsp; hkcna.hk",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qYm1qaWFtRC1pSjQ5ZGRIMDQzYVg3WEoyU3RpYWE4QXh3bE1qeFlkcC1USm5QVkgxd0JPcWR6S0pZd3d0ZXRzTlNMWlV1UzFCd1JOTzhrQzZxX18yVU1TZ3cxRzhCdWE3WmtieXcwOA?oc=5",
+        "published_at": "2026-12-20T12:07:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "台灣彰化縣芳苑工業區發生嚴重火警 - hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qYm1qaWFtRC1pSjQ5ZGRIMDQzYVg3WEoyU3RpYWE4QXh3bE1qeFlkcC1USm5QVkgxd0JPcWR6S0pZd3d0ZXRzTlNMWlV1UzFCd1JOTzhrQzZxX18yVU1TZ3cxRzhCdWE3WmtieXcwOA?oc=5",
+            "published_at": "2026-12-20T12:07:00+00:00",
             "tier": "media"
           }
         ]
@@ -9192,6 +9328,43 @@
           22.33483
         ],
         "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18667,
+          22.26951
+        ]
+      },
+      "properties": {
+        "id": "5711f07a83bdf73a",
+        "title": "灣仔住宅單位疑冷氣機短路火警 有住客不適送院 - TVB",
+        "summary": "灣仔住宅單位疑冷氣機短路火警 有住客不適送院 &nbsp;&nbsp; TVB",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "灣仔住宅單位疑冷氣機短路",
+        "has_location": true,
+        "hk80_northing": 814519,
+        "hk80_easting": 837278,
+        "nearest_lamppost": "15896 (14m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNQjVzb1pWRmxCd1BCV05iaVV4ZzlyS1VmZlNsWUtleFVwdEpjVFNCU1c0MFI4NmVSeUxhX05VUVFRcENPaVc2bHRDODF2TmV1dkRkT3UtUDFGQlJnVzl3bDR3eGJVdC1CNVQ3dnd3RkxnZ1NWNEFULW1ZTlJYRU8wNXBrZWs1elc4Q3F4VXAtNG1FVm9JY3pXcndzdEZwVlM2RXlRazFmcHZFdTl2aHNLZjF5YnhJM09ibjVDTmhPWTBuQWRjRm1rMnZIMFBiQ3JjLXRTTnJWcXQzMVNwcGdlMzl4Vko0YXhiVDUxQUNoNzdCbkZHTmRYbHBSS0tadFJzc1dFaUQ5X1JGaWZSejNPZE9zNlRhVWxreGhDMFpjQnBRSU9BeTZFaDludVRDaWNXU2pLRkpyRl83LTNJU2Y4NDZtM2YydGZkUEVlZGNrRVJPeEhNUGFMdW50LVNFczVZd3NyUnJIMUtvSS1qdVM0b0VTdHV5NEZ0Z2dVbENXZ294OEJaNEpIN0hHSEhqTXBXNmhqUXlpaFg2U2tCdGFXdnlUTVpOM3phRXRQbHNfZDEtX0FnRi1xdENPeHl6cUh0RlNLRDlWeEwzbzhyU1hlUG9pbm81MnlpTkxTZjZ3Q29LdGd0TVB4Umdn?oc=5",
+        "published_at": "2025-11-09T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "灣仔住宅單位疑冷氣機短路火警 有住客不適送院 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNQjVzb1pWRmxCd1BCV05iaVV4ZzlyS1VmZlNsWUtleFVwdEpjVFNCU1c0MFI4NmVSeUxhX05VUVFRcENPaVc2bHRDODF2TmV1dkRkT3UtUDFGQlJnVzl3bDR3eGJVdC1CNVQ3dnd3RkxnZ1NWNEFULW1ZTlJYRU8wNXBrZWs1elc4Q3F4VXAtNG1FVm9JY3pXcndzdEZwVlM2RXlRazFmcHZFdTl2aHNLZjF5YnhJM09ibjVDTmhPWTBuQWRjRm1rMnZIMFBiQ3JjLXRTTnJWcXQzMVNwcGdlMzl4Vko0YXhiVDUxQUNoNzdCbkZHTmRYbHBSS0tadFJzc1dFaUQ5X1JGaWZSejNPZE9zNlRhVWxreGhDMFpjQnBRSU9BeTZFaDludVRDaWNXU2pLRkpyRl83LTNJU2Y4NDZtM2YydGZkUEVlZGNrRVJPeEhNUGFMdW50LVNFczVZd3NyUnJIMUtvSS1qdVM0b0VTdHV5NEZ0Z2dVbENXZ294OEJaNEpIN0hHSEhqTXBXNmhqUXlpaFg2U2tCdGFXdnlUTVpOM3phRXRQbHNfZDEtX0FnRi1xdENPeHl6cUh0RlNLRDlWeEwzbzhyU1hlUG9pbm81MnlpTkxTZjZ3Q29LdGd0TVB4Umdn?oc=5",
+            "published_at": "2025-11-09T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
       }
     },
     {
