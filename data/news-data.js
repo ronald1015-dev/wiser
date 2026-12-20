@@ -1,15 +1,89 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-20T04:31:59.897249+00:00",
-    "total_records": 241,
-    "mapped_records": 121,
+    "generated_at": "2026-12-20T06:40:26.492832+00:00",
+    "total_records": 244,
+    "mapped_records": 124,
     "unmapped_records": 120,
     "new_events": 3,
-    "merged_reports": 30,
+    "merged_reports": 28,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.97482,
+          22.39848
+        ]
+      },
+      "properties": {
+        "id": "9a6a5f12f829e683",
+        "title": "講清講楚｜屯門火警反映地盤禁煙仍有漏網之魚 許澤森：永遠有人心存僥倖 - TVB",
+        "summary": "講清講楚｜屯門火警反映地盤禁煙仍有漏網之魚 許澤森：永遠有人心存僥倖 &nbsp;&nbsp; TVB",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "屯門",
+        "has_location": true,
+        "hk80_northing": 828815,
+        "hk80_easting": 815462,
+        "nearest_lamppost": "FB2734 (56m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNVVBmcUpDUEQzc053NjRRLU50NGYydGdtWTJiNzZIeDlDdy1HV19fSEhjUjZpTzBoaHQzUkY1UmM4ZlotR19GOUY2ZXlRVXJ0YV9jV3UtT0oxZUg1Y1Y4WGtJNVRCbFdMTGUzb3Zac2luQ25uMWx0U2d0NnVYM2R4YXhkLVBjLXFsVXk5MVIwb1N1UFYydENYSmEyaE9rZy1jZHJ6QUJROGFnY0x0a0szRkZJYUxoaTVHb2FrTkVudGs3TTdobDVkR1RHZS1LT0N1UXhYT1pvOHRqSGRVV2Z0ODAzbWdnU1hLSkdsZ3BBUWpDd0ZVb1l1WlB4a1JUaWI5ZkN5QVpSWGdvXy1rMmxVb2JvWXIzZ1VHSXRYVkN5d1VFbnZFQzQxeE9YbjR0MWItWlpRNDFzWlJTWElvTVFJRlR3cVdJT3V6a1BaQm8xNU1wcG11a2tsSmktNHdDRm90eGlVUDhoNmNiN3BEdEZzSTJZQTQwUDBZWEZfUlRnQkZ4NEI1YkdLbFB1TmI0UzdjVzlqeW9meU45clA0aGExTmhrMWJ2V0pzcUJFczd1cGUxZ0tZSm9xdVQ5bw?oc=5",
+        "published_at": "2026-12-20T05:54:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "講清講楚｜屯門火警反映地盤禁煙仍有漏網之魚 許澤森：永遠有人心存僥倖 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNVVBmcUpDUEQzc053NjRRLU50NGYydGdtWTJiNzZIeDlDdy1HV19fSEhjUjZpTzBoaHQzUkY1UmM4ZlotR19GOUY2ZXlRVXJ0YV9jV3UtT0oxZUg1Y1Y4WGtJNVRCbFdMTGUzb3Zac2luQ25uMWx0U2d0NnVYM2R4YXhkLVBjLXFsVXk5MVIwb1N1UFYydENYSmEyaE9rZy1jZHJ6QUJROGFnY0x0a0szRkZJYUxoaTVHb2FrTkVudGs3TTdobDVkR1RHZS1LT0N1UXhYT1pvOHRqSGRVV2Z0ODAzbWdnU1hLSkdsZ3BBUWpDd0ZVb1l1WlB4a1JUaWI5ZkN5QVpSWGdvXy1rMmxVb2JvWXIzZ1VHSXRYVkN5d1VFbnZFQzQxeE9YbjR0MWItWlpRNDFzWlJTWElvTVFJRlR3cVdJT3V6a1BaQm8xNU1wcG11a2tsSmktNHdDRm90eGlVUDhoNmNiN3BEdEZzSTJZQTQwUDBZWEZfUlRnQkZ4NEI1YkdLbFB1TmI0UzdjVzlqeW9meU45clA0aGExTmhrMWJ2V0pzcUJFczd1cGUxZ0tZSm9xdVQ5bw?oc=5",
+            "published_at": "2026-12-20T05:54:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.10589,
+          22.34243
+        ]
+      },
+      "properties": {
+        "id": "259d81732341cae4",
+        "title": "運輸署稱汀九橋智慧公路結合AI技術 識別事故需時大減近9成",
+        "summary": "運輸署表示，汀九橋南行線智慧公路自2024年12月底起啟用，至今運作暢順。智慧公路結合AI技術與高解析度鏡頭自動偵測交通事故，即時向青馬管制區管控人員發出警示，大幅提升應變效率。 署方說，本月12日早",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "青衣方向路",
+        "has_location": true,
+        "hk80_northing": 822596,
+        "hk80_easting": 828956,
+        "nearest_lamppost": "GC1268 (129m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882216-20261220.htm",
+        "published_at": "2026-12-20T05:26:34+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "運輸署稱汀九橋智慧公路結合AI技術 識別事故需時大減近9成",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882216-20261220.htm",
+            "published_at": "2026-12-20T05:26:34+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -91,7 +165,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://www.hk01.com/突發/60423867/珍惜生命-秀茂坪寶達邨女子墮樓-當場不治",
         "published_at": "2026-12-20T03:27:50+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "HK01 香港01",
@@ -99,7 +173,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.hk01.com/突發/60423867/珍惜生命-秀茂坪寶達邨女子墮樓-當場不治",
             "published_at": "2026-12-20T03:27:50+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "珍惜生命｜秀茂坪寶達邨財困女墮樓當場不治",
+            "url": "https://hk.news.yahoo.com/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E7%A7%80%E8%8C%82%E5%9D%AA%E5%AF%B6%E9%81%94%E9%82%A8%E8%B2%A1%E5%9B%B0%E5%A5%B3%E5%A2%AE%E6%A8%93%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB-053000163.html",
+            "published_at": "2026-12-19T21:30:00+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "Yahoo 香港新聞"
         ]
       }
     },
@@ -128,7 +213,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220090923258-1220_00822_001.html",
         "published_at": "2026-12-20T02:30:37.670626+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -143,11 +228,19 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.hk01.com/突發/60423851/東涌沙田一日兩宗酒駕撞車-兩司機吹波超標近3倍被捕",
             "published_at": "2026-12-20T02:07:16+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "東涌及沙田一日兩宗酒駕撞車 一男一女司機酒測超標近3倍被捕",
+            "url": "https://hk.news.yahoo.com/%E6%9D%B1%E6%B6%8C%E5%8F%8A%E6%B2%99%E7%94%B0-%E6%97%A5%E5%85%A9%E5%AE%97%E9%85%92%E9%A7%95%E6%92%9E%E8%BB%8A-%E7%94%B7-%E5%A5%B3%E5%8F%B8%E6%A9%9F%E9%85%92%E6%B8%AC%E8%B6%85%E6%A8%99%E8%BF%913%E5%80%8D%E8%A2%AB%E6%8D%95-050000967.html",
+            "published_at": "2026-12-19T21:00:00+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "on.cc 東網",
-          "HK01 香港01"
+          "HK01 香港01",
+          "Yahoo 香港新聞"
         ]
       }
     },
@@ -1956,6 +2049,43 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.19674,
+          22.32536
+        ]
+      },
+      "properties": {
+        "id": "9e9ec91d7b9da6fb",
+        "title": "料2031通車！📍 #啟德 #啟德發展 #集體運輸系統 #綠色智軌 #啟德居民 #香港交通 #高架車站 - Facebook",
+        "summary": "料2031通車！📍 #啟德 #啟德發展 #集體運輸系統 #綠色智軌 #啟德居民 #香港交通 #高架車站 &nbsp;&nbsp; Facebook",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "啟德",
+        "has_location": true,
+        "hk80_northing": 820704,
+        "hk80_easting": 838315,
+        "nearest_lamppost": "DF4206 (123m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOcnZ5dEZpQk5NdjB5X1lDNXVBZHFuS200TlUyeUw4dkJ1WWFGMktya3VtbnNpc2ZyQ1BnbWg0WUxoOXBsN2p2cWx6c2RCZVltSjRjb1NrV2wtcElRd2g5bjhuTVhVXzBOMWRIbmdDR0lMVzhRNGxpME9CNTNrZzVvMXFiRTZqeGFxTGFVbE5hR1NDOHhuSmtWS0EyTDdSbS1ta2M5cXdwcklCWFhTWElSZjVfeEZYb3lsU0ZJTU9MaGhYN3hUN3BxSlFiNjZqdUZ0TkVsN1ZuNVJaaFJmMkxUTVdzQkRveF95c0gtcUxhZHJwa21nQk1mWVRjQVRvaTlYTVZHNG1oclVBOXJmQ09aNmtFX3ZLekhrWW1NQUIyWW52NEJZSGxjcmlZTlVpblpsaFZ4NjU3QUljdVlNYnJtSWZtdWtZVzR0MW95UG9MQWJFOHZLSkFZbDVVckRobHZMaHVwRUozNkQ3MWppRlFodmcyYU1jRFlyRHZQazZlbnJrM1dnRjktTUpGQVl5N0JsNVBLNHktVmlPYkFfb20wUDVTMU1acl92ZEtId2NpRTNWdFlkMk5EZWlhaTZ6dzMybGZpWkN6MXp3c2Vjc3NKMDJ5YTRuNG54S0U1MW1rZDZUNzFaUWxua2JXSlhwUQ?oc=5",
+        "published_at": "2026-12-18T00:30:01+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "料2031通車！📍 #啟德 #啟德發展 #集體運輸系統 #綠色智軌 #啟德居民 #香港交通 #高架車站 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOcnZ5dEZpQk5NdjB5X1lDNXVBZHFuS200TlUyeUw4dkJ1WWFGMktya3VtbnNpc2ZyQ1BnbWg0WUxoOXBsN2p2cWx6c2RCZVltSjRjb1NrV2wtcElRd2g5bjhuTVhVXzBOMWRIbmdDR0lMVzhRNGxpME9CNTNrZzVvMXFiRTZqeGFxTGFVbE5hR1NDOHhuSmtWS0EyTDdSbS1ta2M5cXdwcklCWFhTWElSZjVfeEZYb3lsU0ZJTU9MaGhYN3hUN3BxSlFiNjZqdUZ0TkVsN1ZuNVJaaFJmMkxUTVdzQkRveF95c0gtcUxhZHJwa21nQk1mWVRjQVRvaTlYTVZHNG1oclVBOXJmQ09aNmtFX3ZLekhrWW1NQUIyWW52NEJZSGxjcmlZTlVpblpsaFZ4NjU3QUljdVlNYnJtSWZtdWtZVzR0MW95UG9MQWJFOHZLSkFZbDVVckRobHZMaHVwRUozNkQ3MWppRlFodmcyYU1jRFlyRHZQazZlbnJrM1dnRjktTUpGQVl5N0JsNVBLNHktVmlPYkFfb20wUDVTMU1acl92ZEtId2NpRTNWdFlkMk5EZWlhaTZ6dzMybGZpWkN6MXp3c2Vjc3NKMDJ5YTRuNG54S0U1MW1rZDZUNzFaUWxua2JXSlhwUQ?oc=5",
+            "published_at": "2026-12-18T00:30:01+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.23862,
           22.29879
         ]
@@ -2480,7 +2610,7 @@ window.WISER_NEWS_DATA = {
         "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQX3ZDVExRUlkzLXVYSUh3bThRTUx2Z3pzeTNYc0hFOC1TQWxSMWUzTHRvT3RyWnk0eDAwbUdPUXN2MUh0eEVRcWpnRXQ2Zlp2d1hZRGg0NjdSVjFvQm03R2tPUmc5cDBFeF8wQUdZaE9KM3dwZHhmNWV0WFl5ZmhQYUNiMktEdjJ1YjV0a2txYXdiYXcwMjJWdHplbm1jQXZFb016T2RRdFBUcmtfb3NjUmhUM3pXbUJoUTVuX1dqdW5pTVJ1QnJpMkdHTFVCRkZrVnVqRXZpMFpGZFVCRVNDUEF5Qkx2UG5Pbk10UEF6dWFGd2FDZ2tRQi1zR3hXT3NsUXZSbmd0bWpMZXdYeVpqaFg2RXF0c19qRnpOLW5qd2ZoSUJ0ZEN4cEZQQ1JOMVF3U3NUNWQ2c01xZ3dKUXE4NW5ZNTQtWTRJU3R5OGVFR1ZZMXlsczFBT1VVa2s3Zkhjb1JIRHNLUzg?oc=5",
         "published_at": "2026-12-17T11:02:00+00:00",
-        "report_count": 4,
+        "report_count": 5,
         "reports": [
           {
             "source": "TVB 無綫新聞",
@@ -2509,13 +2639,21 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMi-AVBVV95cUxNcmN2MHk5TUpKekFPMUZIYTIwdDhSUDVqcUZvdEZ0VGdOQmhSd01rTXE4YWVTUWxVaUxnOUxmcjFZTE56eW5FY2hRaUJNcXl5QWhJZUJaX1Q3SmR6TDhQemNwWkN3ZkhSMEVrVkFnRTdrWUdFNHlubjZ3UUJoeFFmbzF0VTRVTEtnQmZfamFPNktYY1RwSDhpUmhMb2U2NTZHbHViSVJKbERHbkFYcS1mY0Nsc3JsUkFBSTZYSnIxVG5nWldGSnI5cnpMZmlCSkpVZFA5TDhJS0R2eW1VUVV6MHhXZzVKWGdmR2dMQ1BXV0w5NGF0ZkNGcENBRF84RGtmNUY5aHI0alVkS1hYREJnN0xsSUpLR1ZudGQ4SzM5R0NzWHZidFRrcjZHbUtPdzVtU1FUenFEZjlDcmlMeXBocHpMUUl3Q09pSkZydGtvSVdQM0xuYko0MjgzSEQxcGtKOHZWanZQZTY2V19PR0VxUm1uNV93SFUxOE5DZUNRZTZqYlRYRWg5Q3B6U2YzbldtM2E4S21sUDRqUnAzQUZGWGtOOUh3WXF6bi1JUWVlcmtyWXJQeXpIMlR2eGJ2NldFaDdqOXBKc0xjeFNHN1JBSmtJaWt5TkZvUUw4N00zVlZ2UlRKWXNhUXA0dVpvZ1BnSzRlUk16OGVNQmxNa2xsa1JQUExCWm85U2RBQXRvT01UWWRnSm42T1hUS1JlQUZOa3lzNm5ib3RUS2pqQnlEWU1ySlhnTzFMTU1fRkphVFFDbmQwbGJJazcyOVM5SnQwbzRPWWRSX0JfUmdOTV9PMDNYUnZHbGxNczBiMjZYaUZqQjB3UEgxZzBpSUhlVU9HbjhXaU5wSlg5eDZLbVMwbUtMamEtYlpJTC1pRVR5X3pvMndmZ0NVaU1GamhFY1RKWkxMZVNrQllIN2s4N25MOEt0RDRZUEVzNG9fdHY3RnVyU19QYVNLYU8tREpGNHdUQnJhaFI0U25kbk9NN29pRHJJZUNra3ZJ?oc=5",
             "published_at": "2026-12-17T13:00:06+00:00",
             "tier": "social"
+          },
+          {
+            "source": "星島頭條",
+            "title": "筲箕灣地底水管爆裂 澎湃水柱橫越4行車線 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOdHVJTFd6TGd3cFF0R0NUZWxnVVMzVXlJSlM5VzRqRlBGd2FiT2E1dXZaNl9xWHhhM3h2bTItbko2T1piRVVWVDRtakVLSEJpTW0wczZNaWxlSFg5LVBFMWNpM25lWFh0Rzk2Q1FUeHVBTnNFVWNaZTRYanZxYWVaTElSM29NVUhCZjdjcERsTWpucXlUVlQ3SXZvT1FULTVFMWxyR0V6YTBfNG1UanNPRzZucVJwU2luX3Z3QzhHaGdkakFEaUROelYwMjgwUXRvVkY2NEkzcXR5RUJWbnM3X1RSSExtYlFZWUh5bmpTaEhuTUxoOVk2SkpLbXJJdTBfSjdBSDNiamJEaEwzcFJpWUhpRDJNZzZpdEh5b0VfVWtTVGJRWlNRa1VpbkRtZE1JVWlsSnY4dw?oc=5",
+            "published_at": "2026-12-17T06:10:24+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "TVB 無綫新聞",
           "on.cc 東網",
           "HK01 香港01",
-          "Facebook 公開貼文"
+          "Facebook 公開貼文",
+          "星島頭條"
         ]
       }
     },
