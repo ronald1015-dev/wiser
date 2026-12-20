@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-20T12:36:03.828582+00:00",
-    "total_records": 250,
-    "mapped_records": 127,
-    "unmapped_records": 123,
-    "new_events": 1,
-    "merged_reports": 24,
+    "generated_at": "2026-12-20T14:42:47.263789+00:00",
+    "total_records": 254,
+    "mapped_records": 129,
+    "unmapped_records": 125,
+    "new_events": 4,
+    "merged_reports": 23,
     "ai_enabled": true
   },
   "features": [
@@ -152,6 +152,43 @@ window.WISER_NEWS_DATA = {
             "title": "順利邨道近順天邨塌樹　往秀茂坪方向兩線全封　交通受阻",
             "url": "https://www.hk01.com/突發/60423936/順利邨道近順天邨塌樹-往秀茂坪方向兩線全封-交通受阻",
             "published_at": "2026-12-20T07:59:54+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.24943,
+          22.32685
+        ]
+      },
+      "properties": {
+        "id": "f655ca3184137de3",
+        "title": "有片丨6號幹線正式全線開通 將軍澳去油麻地快到12分鐘 - 香港商报",
+        "summary": "有片丨6號幹線正式全線開通 將軍澳去油麻地快到12分鐘 &nbsp;&nbsp; 香港商报",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "將軍澳",
+        "has_location": true,
+        "hk80_northing": 820871,
+        "hk80_easting": 843743,
+        "nearest_lamppost": "EA1062 (136m)",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtU0pGMlBSOThkN0NJN3phdFEza3ZQRFdNNUZ0VTdraEdYWHdpNklOTXJnTFY1SHRJZFE0MVF1V1VzaktCYWItbHRmZ2dkVjdMdkRPUWItYTZKYzZ0ZU5fa1EzWFJ0TkhpbGx2eWlManBBOTRMOUE?oc=5",
+        "published_at": "2026-12-20T07:09:52+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "有片丨6號幹線正式全線開通 將軍澳去油麻地快到12分鐘 - 香港商报",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtU0pGMlBSOThkN0NJN3phdFEza3ZQRFdNNUZ0VTdraEdYWHdpNklOTXJnTFY1SHRJZFE0MVF1V1VzaktCYWItbHRmZ2dkVjdMdkRPUWItYTZKYzZ0ZU5fa1EzWFJ0TkhpbGx2eWlManBBOTRMOUE?oc=5",
+            "published_at": "2026-12-20T07:09:52+00:00",
             "tier": "media"
           }
         ]
@@ -1107,6 +1144,37 @@ window.WISER_NEWS_DATA = {
             "title": "愉景灣有食水管爆裂 區議員稱正陸續恢復供水 - TVB",
             "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNNkJ6cTQtaWh2cDlaY04xcHBMT1dXUkpLWWtrRGlpWWFRcGhVRHozQUpJT0xXWUVDTWIwV0luOUN3dTRCcXFLWFN2cGdWTnUwTVlXSERnREJCTkViYmFqczdhR3VYbXdiVHd3M3c4cjRqNDhvTklPdUxiMmZuaDhtQWlidFgzTHVrdG9KYS1JUWo0SEtselJPWkJrS0hEQnpRc3JpUUVVUGE0NjhMYjUzbC1TTTZfRzVJZlVrSGdfWEs5UllHV1ZkN2FjSTZEa19FdVJKeWJGYXpMN1JsZ3hRSnFyUkdzd3U2SGc4MEY1RnZLM21uNlJySnNSLUlCQm1mRmpQaFpsRHA3VXhTZEczcFdNZnhwMzg0dWZxR296Z2xxNDkxSVRObFJLRWtwNXNqeDR3SzU4QQ?oc=5",
             "published_at": "2026-12-19T03:02:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "f0dd72a4e6f31f5e",
+        "title": "愉景灣有食水管爆裂 多戶受影響 水務署派水車供水 - 香港01",
+        "summary": "愉景灣有食水管爆裂 多戶受影響 水務署派水車供水 &nbsp;&nbsp; 香港01",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOZ25UVEhlYWVaUFJWSE5kR0RHZ19UYmlXZlFBNVhLaVVrc3BDZHFNQmtnR19iNVVoOU9RWThOdHR2Y2dzWHFnbjI1WWtPcFhaNnhvSDY5ekJCQlpCdVB2MmRnbzM0ak5kb0hKb0RvdG5ZaGJBc3B6ZHQ0cGFmOEhUVlQxbk96bHdMaHBUN0NIaTdhTE1CWVhJcUVqN0hQN3NKbmpNY2dyYkZaVkNLMTd6U2Q5YXR4UVliSS03eEx5cXY5NEVkTE02SG02TjFJU3hNQlV2azBaNWRCWmpIc0ZPcVFCOUs3Y0FhWVdDeVZPZk50WkxJbllnZDdEWG5hSUJWLUJ5UVhhdDFMbUR4c2EyazZhcHpkelB1TlVKNkx1OEk3NmtHWkVvdTVWWW9ydUZORTNhcFE2QlFwMFpxWGRNYkY1cVlrQWVzZmE2VzY4dm9Zd3YtdjZlbVpLbzd2Smluc0xYMmhJT0U?oc=5",
+        "published_at": "2026-12-19T02:52:50+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "愉景灣有食水管爆裂 多戶受影響 水務署派水車供水 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOZ25UVEhlYWVaUFJWSE5kR0RHZ19UYmlXZlFBNVhLaVVrc3BDZHFNQmtnR19iNVVoOU9RWThOdHR2Y2dzWHFnbjI1WWtPcFhaNnhvSDY5ekJCQlpCdVB2MmRnbzM0ak5kb0hKb0RvdG5ZaGJBc3B6ZHQ0cGFmOEhUVlQxbk96bHdMaHBUN0NIaTdhTE1CWVhJcUVqN0hQN3NKbmpNY2dyYkZaVkNLMTd6U2Q5YXR4UVliSS03eEx5cXY5NEVkTE02SG02TjFJU3hNQlV2azBaNWRCWmpIc0ZPcVFCOUs3Y0FhWVdDeVZPZk50WkxJbllnZDdEWG5hSUJWLUJ5UVhhdDFMbUR4c2EyazZhcHpkelB1TlVKNkx1OEk3NmtHWkVvdTVWWW9ydUZORTNhcFE2QlFwMFpxWGRNYkY1cVlrQWVzZmE2VzY4dm9Zd3YtdjZlbVpLbzd2Smluc0xYMmhJT0U?oc=5",
+            "published_at": "2026-12-19T02:52:50+00:00",
             "tier": "media"
           }
         ]
@@ -5031,6 +5099,43 @@ window.WISER_NEWS_DATA = {
       }
     },
     {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.03204,
+          22.44517
+        ]
+      },
+      "properties": {
+        "id": "095ab3d7bd5cce4b",
+        "title": "為加快北部都會區發展步伐，特區政府積極推行原址換地政策。繼上月接納新田科技城首宗換地申請後，地政總署最新公布再接納多一宗申請。該項目坐落元朗石湖圍，屬於新田科技城第1D及4B區，由新地與香港置地共同持有，兩幅地皮總面積約190萬平方呎，預計總可 - Instagram",
+        "summary": "為加快北部都會區發展步伐，特區政府積極推行原址換地政策。繼上月接納新田科技城首宗換地申請後，地政總署最新公布再接納多一宗申請。該項目坐落元朗石湖圍，屬於新田科技城第1D及4B區，由新地與香港置地共同持",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "元朗",
+        "has_location": true,
+        "hk80_northing": 833978,
+        "hk80_easting": 821359,
+        "nearest_lamppost": "FA8567 (46m)",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGWUpMT0ItYjVLVDBudjY4cjFWNnFoSFFlUWJ0Z0lITnlnLUREVmFFb29LTDFfVVpzVnIzZ2pKakJYbno4UzhNVHlkYzgzV0ZJR2c?oc=5",
+        "published_at": "2026-12-15T00:00:21+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "為加快北部都會區發展步伐，特區政府積極推行原址換地政策。繼上月接納新田科技城首宗換地申請後，地政總署最新公布再接納多一宗申請。該項目坐落元朗石湖圍，屬於新田科技城第1D及4B區，由新地與香港置地共同持有，兩幅地皮總面積約190萬平方呎，預計總可 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGWUpMT0ItYjVLVDBudjY4cjFWNnFoSFFlUWJ0Z0lITnlnLUREVmFFb29LTDFfVVpzVnIzZ2pKakJYbno4UzhNVHlkYzgzV0ZJR2c?oc=5",
+            "published_at": "2026-12-15T00:00:21+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
       "properties": {
         "source_tier": "media",
         "location_name": "",
@@ -5752,6 +5857,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-14T07:24:06+00:00",
             "tier": "social"
           }
+        ],
+        "sources_list": [
+          "Instagram 公開貼文"
         ]
       }
     },
@@ -7901,6 +8009,37 @@ window.WISER_NEWS_DATA = {
             "title": "審計署批渠務署勘測失準監管不力 促全面檢討工程管理 翠屏河活化延誤兼超支 額外逾1.2億公帑埋單 - 香港文匯報",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ydXZfREpqcHBOM0V6eXhtVmNOUUluMlhTSnZYNkRkNWF5OWd3akNWTGdmU3F6SVhjLS1RamU2Y3VJaHI5NkNWaVVTQTRYRlBUUHBHS1pHRlU5SnVjdjVqaDFQemRGa05FRFp0QTA2NmRFZGhjaUU4?oc=5",
             "published_at": "2026-11-26T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b0ae7ebd9c63de24",
+        "title": "台灣一塑膠廠房發生火警 - hkcna.hk",
+        "summary": "台灣一塑膠廠房發生火警 &nbsp;&nbsp; hkcna.hk",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfREJwbWlnQzFsWHQtcVc1ejJ4TXRlOUJIR0JIdk9BSXZhRjFXY0hnTmhHdm1pSU8tV2QyU09hRWk3X2lPNjdVZDNtMzYxNUhTOHV2NUpDTGxvTlBRN1RGWUJhbV81ZE9BVzNlWlVaRQ?oc=5",
+        "published_at": "2026-11-25T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "台灣一塑膠廠房發生火警 - hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfREJwbWlnQzFsWHQtcVc1ejJ4TXRlOUJIR0JIdk9BSXZhRjFXY0hnTmhHdm1pSU8tV2QyU09hRWk3X2lPNjdVZDNtMzYxNUhTOHV2NUpDTGxvTlBRN1RGWUJhbV81ZE9BVzNlWlVaRQ?oc=5",
+            "published_at": "2026-11-25T08:00:00+00:00",
             "tier": "media"
           }
         ]
