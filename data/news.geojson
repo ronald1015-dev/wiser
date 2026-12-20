@@ -1,15 +1,120 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-20T06:40:26.492832+00:00",
-    "total_records": 244,
-    "mapped_records": 124,
-    "unmapped_records": 120,
+    "generated_at": "2026-12-20T08:37:04.794872+00:00",
+    "total_records": 247,
+    "mapped_records": 126,
+    "unmapped_records": 121,
     "new_events": 3,
-    "merged_reports": 28,
+    "merged_reports": 24,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "91858ad53d50286d",
+        "title": "今年致命工傷達24宗處偏高水平 多宗高空墮亡屬可避免",
+        "summary": "今年致命工傷達24宗處偏高水平 多宗高空墮亡屬可避免",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220161117458-1220_00822_001.html",
+        "published_at": "2026-12-20T08:36:09.934589+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "今年致命工傷達24宗處偏高水平 多宗高空墮亡屬可避免",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220161117458-1220_00822_001.html",
+            "published_at": "2026-12-20T08:36:09.934589+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22544,
+          22.32969
+        ]
+      },
+      "properties": {
+        "id": "e02c8e93afc8f490",
+        "title": "順利邨道近順天邨塌樹　往秀茂坪方向兩線全封　交通受阻",
+        "summary": "秀茂坪順利邨道有樹木塌下，阻礙行車線。今日（20日）下午3時18分，有駕駛人士報案指，順利邨道近順天邨有樹木塌下，往秀茂坪方向兩條行車線均被阻 在Google 追蹤《香港01》 港聞 突發 順利邨道近",
+        "category": "tree",
+        "department": "康文署 / 路政署",
+        "location_name": "秀茂坪順利邨道",
+        "has_location": true,
+        "hk80_northing": 821184,
+        "hk80_easting": 841271,
+        "nearest_lamppost": "AB2388 (166m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60423936/順利邨道近順天邨塌樹-往秀茂坪方向兩線全封-交通受阻",
+        "published_at": "2026-12-20T07:59:54+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "順利邨道近順天邨塌樹　往秀茂坪方向兩線全封　交通受阻",
+            "url": "https://www.hk01.com/突發/60423936/順利邨道近順天邨塌樹-往秀茂坪方向兩線全封-交通受阻",
+            "published_at": "2026-12-20T07:59:54+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16416,
+          22.27808
+        ]
+      },
+      "properties": {
+        "id": "ae3b24d5e27af21f",
+        "title": "有片｜金鐘的士自炒剷上石壆　車頭直插草叢　司機稱閃避出事",
+        "summary": "今日（20日）下午1時49分，警方接獲報案，指正義道及金鐘道交界發生交通意外，一輛的士失事剷上花槽石壆，司機一度被困。網上影片及圖片可見，一輛 在Google 追蹤《香港01》 港聞 突發 有片｜金鐘",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "金鐘道",
+        "has_location": true,
+        "hk80_northing": 815469,
+        "hk80_easting": 834958,
+        "nearest_lamppost": "30741 (124m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60423904/有片-金鐘的士自炒剷上石壆-車頭直插草叢-司機稱閃避出事",
+        "published_at": "2026-12-20T06:46:41+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜金鐘的士自炒剷上石壆　車頭直插草叢　司機稱閃避出事",
+            "url": "https://www.hk01.com/突發/60423904/有片-金鐘的士自炒剷上石壆-車頭直插草叢-司機稱閃避出事",
+            "published_at": "2026-12-20T06:46:41+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
