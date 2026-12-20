@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-20T20:42:58.212904+00:00",
-    "total_records": 266,
+    "generated_at": "2026-12-20T22:35:38.830965+00:00",
+    "total_records": 267,
     "mapped_records": 134,
-    "unmapped_records": 132,
-    "new_events": 5,
-    "merged_reports": 20,
+    "unmapped_records": 133,
+    "new_events": 1,
+    "merged_reports": 21,
     "ai_enabled": true
   },
   "features": [
@@ -5096,6 +5096,37 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXk5WUgzMGRHd2NWNnFPc2xyQlMwOWYzcHYwTU5uNTlzLTRwREhzUkN1RGNBR1ZPQkozUEgwMGdqejRTR2JqdjdtRURXX1FwTEswcnJhTFdsTHNYbVY1YlRpeFAzd09JOE1HWnVZcmlGZzB6c3R0SE9rWXVRZ3hwbHhHNE0xRVNocURJ?oc=5",
             "published_at": "2026-12-15T13:31:23+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b7a0a501cebc63c0",
+        "title": "好開心再次同香港消防處合作，為大家介紹「樓宇應急先鋒計劃」同《樓宇應急準備約章》！👨‍🚒👩‍🚒 簽署咗約章嘅公司，即係承諾會為員工提供消防安全相關培訓，咁我哋住起上嚟都放心好多啦！嚟緊計劃仲會走入屋苑，教居民點樣睇年檢證書、識別火警隱患同正確使用滅 - Instagram",
+        "summary": "好開心再次同香港消防處合作，為大家介紹「樓宇應急先鋒計劃」同《樓宇應急準備約章》！👨‍🚒👩‍🚒 簽署咗約章嘅公司，即係承諾會為員工提供消防安全相關培訓，咁我哋住起上嚟都放心好多啦！嚟緊計劃仲會走入屋苑",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QelkwVl9XY0E0UkRoYVhvRDhjR2JGdWNjZVZ0WU9fbGpPYlNBeEhLNTE2NTZidDFuT3EyaGpmWjlHT1RJdnowbW1mZXJwQVNLN1BzbmJR?oc=5",
+        "published_at": "2026-12-15T12:40:22+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "好開心再次同香港消防處合作，為大家介紹「樓宇應急先鋒計劃」同《樓宇應急準備約章》！👨‍🚒👩‍🚒 簽署咗約章嘅公司，即係承諾會為員工提供消防安全相關培訓，咁我哋住起上嚟都放心好多啦！嚟緊計劃仲會走入屋苑，教居民點樣睇年檢證書、識別火警隱患同正確使用滅 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QelkwVl9XY0E0UkRoYVhvRDhjR2JGdWNjZVZ0WU9fbGpPYlNBeEhLNTE2NTZidDFuT3EyaGpmWjlHT1RJdnowbW1mZXJwQVNLN1BzbmJR?oc=5",
+            "published_at": "2026-12-15T12:40:22+00:00",
+            "tier": "social"
           }
         ]
       }
