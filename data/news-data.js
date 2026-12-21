@@ -1,15 +1,131 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-21T10:45:22.049822+00:00",
-    "total_records": 289,
-    "mapped_records": 150,
-    "unmapped_records": 139,
-    "new_events": 4,
-    "merged_reports": 23,
+    "generated_at": "2026-12-21T12:47:00.217173+00:00",
+    "total_records": 296,
+    "mapped_records": 155,
+    "unmapped_records": 141,
+    "new_events": 7,
+    "merged_reports": 14,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19674,
+          22.32536
+        ]
+      },
+      "properties": {
+        "id": "a6318094c69da621",
+        "title": "啟德墮螢幕意外｜演唱會後運送每塊7公斤LED　突滑落擊中工人頭部",
+        "summary": "啟德發生工業意外。今日（21日）下午近2時，據報啟德主場館內一部螢幕，由約2米高處墮下，擊中一名男職員，他隨即陷入昏迷，其同事見狀報警求助。 在Google 追蹤《香港01》 港聞 突發 啟德墮螢幕意",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "啟德",
+        "has_location": true,
+        "hk80_northing": 820704,
+        "hk80_easting": 838315,
+        "nearest_lamppost": "DF4206 (123m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60424420/啟德墮螢幕意外-演唱會後運送每塊7公斤led-突滑落擊中工人頭部",
+        "published_at": "2026-12-21T12:39:38+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "啟德墮螢幕意外｜演唱會後運送每塊7公斤LED　突滑落擊中工人頭部",
+            "url": "https://www.hk01.com/突發/60424420/啟德墮螢幕意外-演唱會後運送每塊7公斤led-突滑落擊中工人頭部",
+            "published_at": "2026-12-21T12:39:38+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "啟德體育園有電視屏幕疑從約2米高墜下 一名員工被擊中受傷",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882356-20261221.htm",
+            "published_at": "2026-12-21T11:17:13+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17192,
+          22.45986
+        ]
+      },
+      "properties": {
+        "id": "4411b0416d948d11",
+        "title": "大埔婚禮奇景｜富亨邨現「陸上扒龍船」　長輩彩虹爆炸頭打鑼迎親",
+        "summary": "屋邨樓下竟然上演「陸上扒龍船」？社交平台Threads早前瘋傳多段影片及相片，指大埔富亨邨亨耀樓對開，有大批婦女打鑼起舞，手持綴有金色流蘇的彩棒 在Google 追蹤《香港01》 社區 18區新聞 大",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "大埔富亨邨",
+        "has_location": true,
+        "hk80_northing": 835598,
+        "hk80_easting": 835758,
+        "nearest_lamppost": "EA8574 (182m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/18區新聞/60424372/大埔婚禮奇景-富亨邨現-陸上扒龍船-長輩彩虹爆炸頭打鑼迎親",
+        "published_at": "2026-12-21T10:48:01+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "大埔婚禮奇景｜富亨邨現「陸上扒龍船」　長輩彩虹爆炸頭打鑼迎親",
+            "url": "https://www.hk01.com/18區新聞/60424372/大埔婚禮奇景-富亨邨現-陸上扒龍船-長輩彩虹爆炸頭打鑼迎親",
+            "published_at": "2026-12-21T10:48:01+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "f3743d0caaf19514",
+        "title": "AI股調整結束？城堡證券半年來首轉看好：企業支出重拾增長、基建股估值已大幅回落 - 香港經濟日報HKET",
+        "summary": "AI股調整結束？城堡證券半年來首轉看好：企業支出重拾增長、基建股估值已大幅回落 &nbsp;&nbsp; 香港經濟日報HKET",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd0JlVHl2Q1NMcTdReVVaOXlCblBWSTJ0UEFSYldpTVp6Nm5jWkwtbzVmWVNrQkFhUDIyUXhRTmNnNFZidWFJOU1nMkplTFZEU0pBUVFReE5uUHdLckRUVGxyMWZwLUxMNHluUnB6Rl9zWW9SVFRyaVdyeTJrZmM0YUFXR3lqM3JuUWZZaHFXTkFWYUE?oc=5",
+        "published_at": "2026-12-21T10:42:51+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "AI股調整結束？城堡證券半年來首轉看好：企業支出重拾增長、基建股估值已大幅回落 - 香港經濟日報HKET",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd0JlVHl2Q1NMcTdReVVaOXlCblBWSTJ0UEFSYldpTVp6Nm5jWkwtbzVmWVNrQkFhUDIyUXhRTmNnNFZidWFJOU1nMkplTFZEU0pBUVFReE5uUHdLckRUVGxyMWZwLUxMNHluUnB6Rl9zWW9SVFRyaVdyeTJrZmM0YUFXR3lqM3JuUWZZaHFXTkFWYUE?oc=5",
+            "published_at": "2026-12-21T10:42:51+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -136,6 +252,37 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100294.htm",
             "published_at": "2026-12-21T08:30:00+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "54cc4c63ddeb8171",
+        "title": "上月，很高興有機會在香港演藝學院向約300位香港運輸署同事作分享，題目為《前海發展規劃、深港協同與北部都會區接軌的聯動發展》。 首先，衷心感謝運輸署署長謝詠誼 Winnie 的邀請，並帶領團隊全程參與。署長和同事們的重視，讓我有機會就前海發展規劃、深港協 - Instagram",
+        "summary": "上月，很高興有機會在香港演藝學院向約300位香港運輸署同事作分享，題目為《前海發展規劃、深港協同與北部都會區接軌的聯動發展》。 首先，衷心感謝運輸署署長謝詠誼 Winnie 的邀請，並帶領團隊全程參與",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TQXVBbXB0WGlaWjM2NXpTR0dCb0xJQ25qYUdGbDdyWGNWRjIzODUzSnRtUmV0Q1k2VDg5TXdteTd6enZJclc0T0g1bm8tMGxmOXc?oc=5",
+        "published_at": "2026-12-21T06:59:16+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "上月，很高興有機會在香港演藝學院向約300位香港運輸署同事作分享，題目為《前海發展規劃、深港協同與北部都會區接軌的聯動發展》。 首先，衷心感謝運輸署署長謝詠誼 Winnie 的邀請，並帶領團隊全程參與。署長和同事們的重視，讓我有機會就前海發展規劃、深港協 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TQXVBbXB0WGlaWjM2NXpTR0dCb0xJQ25qYUdGbDdyWGNWRjIzODUzSnRtUmV0Q1k2VDg5TXdteTd6enZJclc0T0g1bm8tMGxmOXc?oc=5",
+            "published_at": "2026-12-21T06:59:16+00:00",
+            "tier": "social"
           }
         ]
       }
@@ -365,7 +512,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://www.hk01.com/突發/60424160/跑馬地晉源街讓線路口2車相撞-嚴重損毀-3人輕傷清醒送院",
         "published_at": "2026-12-21T04:31:28+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "HK01 香港01",
@@ -373,7 +520,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.hk01.com/突發/60424160/跑馬地晉源街讓線路口2車相撞-嚴重損毀-3人輕傷清醒送院",
             "published_at": "2026-12-21T04:31:28+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "跑馬地私家車與七人車相撞 3人輕傷送院",
+            "url": "https://hk.news.yahoo.com/%E8%B7%91%E9%A6%AC%E5%9C%B0%E7%A7%81%E5%AE%B6%E8%BB%8A%E8%88%87%E4%B8%83%E4%BA%BA%E8%BB%8A%E7%9B%B8%E6%92%9E-3%E4%BA%BA%E8%BC%95%E5%82%B7%E9%80%81%E9%99%A2-070241117.html",
+            "published_at": "2026-12-20T23:02:41+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "Yahoo 香港新聞"
         ]
       }
     },
@@ -554,6 +712,43 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.19243,
+          22.28037
+        ]
+      },
+      "properties": {
+        "id": "64fbc0f3d4770c91",
+        "title": "#A1 【現場特寫/河套香港園區開園一周年 基建招商政策全速推進 一區兩園，創科熱土赫然成形】 【編者按】探索跨境協同新機制 河套香港園區開園一周年，是觀察深港創科協同一個恰到好處的節點。過去一年，園區招商與基建進度亮眼，兩地在科研貨物、人才通關等要素流動上陸續推出突破措施，把「一區兩園」從規劃藍圖推向真實運作。 硬件陸續落成、政策試點逐步落地，跨境創科生態在探索中走向成熟。生物樣本、科研數據、資金等敏感要素的規則對接，仍在突破，也是河套這塊「一國兩制」試驗田最核心的考題。 《大公報》實地察看河套園區的進展，深深感受到「河套速度」。回望這一年的河套建設，既是制度創新的進展，也呈現了科研團隊面對的實際問題。河套的意義，在於嘗試建立一套可持續、可複製的跨境協同機制，讓香港的國際科研優勢與深圳產業鏈真正互補，走出屬於大灣區的創新道路，成為深港共創的創新紐帶。 明天（22日）是港深創新及科技園（河套香港園區）開園一周年的日子，這片承載港深兩地創科協同期望的土地，正從藍圖走入現實。工地日夜趕工、樓宇相繼落成、企業加速集聚，硬件建設跑出新速度…… 大公報記者深入現場，透過與保安、科研人員、承建商的交談，記錄園區的最新進展，發現「一區兩園」正在從規劃成為實景，這片赫然成形的創科熱土正在創造奇跡。\\大公報記者 湯嘉平（文） 林少權、黃洋港（圖） 12月的落馬洲，風自深圳河吹來，帶着工地塵土的氣息。河套香港園區開園一周年前夕，大公報記者走進這片備受矚目的跨境創科平台。 最先映入眼簾的並非林立吊臂，而是一塊嶄新掛牌──「河套學研壹號」，格外醒目。向西眺望，跨河連接橋橋身已然成形，工程人員仍在橋頭作業，車輛通車日期尚未敲定。 配套逐步補齊，連接港九新界 一年前的12月22日，河套香港園區正式開園。當日現場仍是大片圍板與泥地；如今多幢樓宇投入運作、企業陸續進駐，工地施工仍在晝夜不停，泥頭車往來穿梭。一目了然的變化隨處可見：新招牌、新餐廳、有工作人員進出的辦公樓…… 園區保安李先生見證着這一年的變樣。「一年前剛來時，園區一片寂靜；如今上下班時段路上已見人流。」他說，園區配套正逐步補齊，人才公寓對面陸續開設餐飲店舖，園區短途巴士除原有落馬洲、粉嶺班次，新增了直達銅鑼灣、九龍路線。 一名半年前隨首批企業入駐的年輕科研人員張先生接受採訪時，不願披露所屬機構。他說「初抵園區時 - Facebook",
+        "summary": "#A1 【現場特寫/河套香港園區開園一周年 基建招商政策全速推進 一區兩園，創科熱土赫然成形】 【編者按】探索跨境協同新機制 河套香港園區開園一周年，是觀察深港創科協同一個恰到好處的節點。過去一年，園",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "銅鑼灣",
+        "has_location": true,
+        "hk80_northing": 815722,
+        "hk80_easting": 837871,
+        "nearest_lamppost": "30302 (86m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMi3gdBVV95cUxNS0czcGh6US15d1ZybWI1V2RsNU5LblVpTmlwaV9oWmhIRWl0NXdMaWVPM1Bmc3g1MS1oejlicm1xTGJhRHdQWUlYNGtFMGxwRU1UZVBnUW1pWUw1cVFTWThoa2s2Ym9Db1VPSS1aS2M3MW1JQ283Nl9zY2hJZGhSa3pKSlB5bE1kSnpreDdiUTdlVFdBSWV4MXEtenJDajhuUklwMVRnN05ObGl3SXdKckZIYUdMYlN4UnAzRHJ6eUlMeC0tcFRXSmkybUtxX1RVN3FmbzlTb0hvZ1JDcDFVVnpJQXAxdTF0ZjMybTB4OTRIc0NIMFZtVXNOcUoxem91bTJSUGJTVTdkNndpbUtsSFY4RUFWU2w2UzZYY0x0OUFTN2R4Qk9pR3FtRFJHZGdLUXFZNmZiaHNaeXpXWWdzZWxnNmdsSTZFenpNN0wwOHNYUEVEOG9US2xNeWN3N0FWd2dxWmY5RHdYUW1ueHZZeElPaDdCTjZVbS1EWVpBcXhycmNhRmdJd2xhUnZ1eGVlWlZEaVRYVEdNNG1zNmhjX08yUGZWdUI2cl8zQmhndzY2Sk9sUmVrVjNHRVlENkxUT1J5bExpN3NMXy1ZcXBtRC1oSW5rbC04MTVLTHFxdFA5OXJmbUp2bHNmdjBVY2NxajI0N1NTOXV1UkY2OXB5TW9qZHVGdmhTZUZ2Q3JlT1ZaRkRDZWgweDNXSTdqei1kUFJ3S0x0YzRqbm5zejhnZ1JRR2NIeFhxTHE4d0FNUk5VY1lYOTU5OUwzRnoxS0tMS3dtNXlSamdYbXpHYTE1Q0pvaU1BelVmUDhQOTBNYzhraUFneF9oSHdjazhEbWdoSFg3MDg0dGphUDcwZnF0U3BBaGNUQ3hDdDBXNXNmcHpsNmpxc3dCMUNoLTR5R1NQakpLYzg1N0VZTUFvdjJIQnVYLVRUai16Z3B3UVVjV3FpcjUtdTVBTEdVbUo2MFMwVEZKWXp5cDFmWk4tZ1B0QWg3MEN0Z3BOVG4xZ2c3VlZ0YzZlTlVaR3IzSVFfMDVQOERudS1kTGd3dEtVR2pENkE5N0VLb0E0eE9kRzkxVUNSSXFyVF9JOWstTUZBY2g1VTVzLWFNMWk0LUdKRWNxWS1HQldnSWhBaThQUU85UVBRUkVuUjRaNFBEVEVLdVVFS0ZhejVEN2QxeU9BRE1jY21WLVdJaG0zc250cmMxdmdZa0JjWFpkbDd4dWFaQ1FfVmtyNmNMbERrX3BqU3NhMjloemZiSnhLN2xIWjltbjQ4SDhCYUlhbktDR3k2bFBNNS1sX0VWUWI5V0pSZXc?oc=5",
+        "published_at": "2026-12-21T02:15:12+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "#A1 【現場特寫/河套香港園區開園一周年 基建招商政策全速推進 一區兩園，創科熱土赫然成形】 【編者按】探索跨境協同新機制 河套香港園區開園一周年，是觀察深港創科協同一個恰到好處的節點。過去一年，園區招商與基建進度亮眼，兩地在科研貨物、人才通關等要素流動上陸續推出突破措施，把「一區兩園」從規劃藍圖推向真實運作。 硬件陸續落成、政策試點逐步落地，跨境創科生態在探索中走向成熟。生物樣本、科研數據、資金等敏感要素的規則對接，仍在突破，也是河套這塊「一國兩制」試驗田最核心的考題。 《大公報》實地察看河套園區的進展，深深感受到「河套速度」。回望這一年的河套建設，既是制度創新的進展，也呈現了科研團隊面對的實際問題。河套的意義，在於嘗試建立一套可持續、可複製的跨境協同機制，讓香港的國際科研優勢與深圳產業鏈真正互補，走出屬於大灣區的創新道路，成為深港共創的創新紐帶。 明天（22日）是港深創新及科技園（河套香港園區）開園一周年的日子，這片承載港深兩地創科協同期望的土地，正從藍圖走入現實。工地日夜趕工、樓宇相繼落成、企業加速集聚，硬件建設跑出新速度…… 大公報記者深入現場，透過與保安、科研人員、承建商的交談，記錄園區的最新進展，發現「一區兩園」正在從規劃成為實景，這片赫然成形的創科熱土正在創造奇跡。\\大公報記者 湯嘉平（文） 林少權、黃洋港（圖） 12月的落馬洲，風自深圳河吹來，帶着工地塵土的氣息。河套香港園區開園一周年前夕，大公報記者走進這片備受矚目的跨境創科平台。 最先映入眼簾的並非林立吊臂，而是一塊嶄新掛牌──「河套學研壹號」，格外醒目。向西眺望，跨河連接橋橋身已然成形，工程人員仍在橋頭作業，車輛通車日期尚未敲定。 配套逐步補齊，連接港九新界 一年前的12月22日，河套香港園區正式開園。當日現場仍是大片圍板與泥地；如今多幢樓宇投入運作、企業陸續進駐，工地施工仍在晝夜不停，泥頭車往來穿梭。一目了然的變化隨處可見：新招牌、新餐廳、有工作人員進出的辦公樓…… 園區保安李先生見證着這一年的變樣。「一年前剛來時，園區一片寂靜；如今上下班時段路上已見人流。」他說，園區配套正逐步補齊，人才公寓對面陸續開設餐飲店舖，園區短途巴士除原有落馬洲、粉嶺班次，新增了直達銅鑼灣、九龍路線。 一名半年前隨首批企業入駐的年輕科研人員張先生接受採訪時，不願披露所屬機構。他說「初抵園區時 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi3gdBVV95cUxNS0czcGh6US15d1ZybWI1V2RsNU5LblVpTmlwaV9oWmhIRWl0NXdMaWVPM1Bmc3g1MS1oejlicm1xTGJhRHdQWUlYNGtFMGxwRU1UZVBnUW1pWUw1cVFTWThoa2s2Ym9Db1VPSS1aS2M3MW1JQ283Nl9zY2hJZGhSa3pKSlB5bE1kSnpreDdiUTdlVFdBSWV4MXEtenJDajhuUklwMVRnN05ObGl3SXdKckZIYUdMYlN4UnAzRHJ6eUlMeC0tcFRXSmkybUtxX1RVN3FmbzlTb0hvZ1JDcDFVVnpJQXAxdTF0ZjMybTB4OTRIc0NIMFZtVXNOcUoxem91bTJSUGJTVTdkNndpbUtsSFY4RUFWU2w2UzZYY0x0OUFTN2R4Qk9pR3FtRFJHZGdLUXFZNmZiaHNaeXpXWWdzZWxnNmdsSTZFenpNN0wwOHNYUEVEOG9US2xNeWN3N0FWd2dxWmY5RHdYUW1ueHZZeElPaDdCTjZVbS1EWVpBcXhycmNhRmdJd2xhUnZ1eGVlWlZEaVRYVEdNNG1zNmhjX08yUGZWdUI2cl8zQmhndzY2Sk9sUmVrVjNHRVlENkxUT1J5bExpN3NMXy1ZcXBtRC1oSW5rbC04MTVLTHFxdFA5OXJmbUp2bHNmdjBVY2NxajI0N1NTOXV1UkY2OXB5TW9qZHVGdmhTZUZ2Q3JlT1ZaRkRDZWgweDNXSTdqei1kUFJ3S0x0YzRqbm5zejhnZ1JRR2NIeFhxTHE4d0FNUk5VY1lYOTU5OUwzRnoxS0tMS3dtNXlSamdYbXpHYTE1Q0pvaU1BelVmUDhQOTBNYzhraUFneF9oSHdjazhEbWdoSFg3MDg0dGphUDcwZnF0U3BBaGNUQ3hDdDBXNXNmcHpsNmpxc3dCMUNoLTR5R1NQakpLYzg1N0VZTUFvdjJIQnVYLVRUai16Z3B3UVVjV3FpcjUtdTVBTEdVbUo2MFMwVEZKWXp5cDFmWk4tZ1B0QWg3MEN0Z3BOVG4xZ2c3VlZ0YzZlTlVaR3IzSVFfMDVQOERudS1kTGd3dEtVR2pENkE5N0VLb0E0eE9kRzkxVUNSSXFyVF9JOWstTUZBY2g1VTVzLWFNMWk0LUdKRWNxWS1HQldnSWhBaThQUU85UVBRUkVuUjRaNFBEVEVLdVVFS0ZhejVEN2QxeU9BRE1jY21WLVdJaG0zc250cmMxdmdZa0JjWFpkbDd4dWFaQ1FfVmtyNmNMbERrX3BqU3NhMjloemZiSnhLN2xIWjltbjQ4SDhCYUlhbktDR3k2bFBNNS1sX0VWUWI5V0pSZXc?oc=5",
+            "published_at": "2026-12-21T02:15:12+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.19674,
           22.32536
         ]
@@ -650,6 +845,43 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiqwdBVV95cUxQcmlVVDhabkIzQVl5ZkdSOU4ydGxqNXZSQW5QMUJ5Q3RieV9xcDg0U3JoX2hERzhqcEh0YTJNekJNOEpBSWRYMzBwNm5qWW1jU2xhamcteGVKVkNjak01NkstUHRrTmpWM1JXLWt1bmlHR3ZrUEhxNm1hVm9mTDN1MEFTdGRJT2RWOHhZbXJjSnNzMkItQlpsbXg3cTdpdVhYd2RoVFhNLTI0RjdTN2REcW5OYUtVV2lNMXA5WVZNR0NCcDFMT21GSTF6bmlLVUgycFEzZ2pOWkE2RUVaTDlaM0xSVHhjVXJVaTlpcnZHd240X2J6XzhIT1FvdkpwWG9JbFI1MmlSdlNPSEhYMDZON3lIbm5LMTlTZ0dMaHNsdGMyZmhycjF6ZW9UTVdTZWFoQVFpUjdHNjZmTzFUQmt6aFktQkFIdFZjMFRWTU9tMlBWc1FHT3QzOHV6UmxOc3k5WEttdGZGTFZPVHQtRnI0b25iT2dqdVZMLUxQQng1aWNsRFBiNTE1RlR5V1dZb0x5enhacldRZTVGY0ZKOXR1aHZwenBYV21MZkFBZjE5WWxLQW13ZDVZZ0ExOXp5RkwtVVZpa1h4WVlVZFpFTnFVUXJ2SWlmWFRLSFFaR08zN0lXVHluUkxyXzZITUhSWVhScTlwWl9GdWcwVzNmYzQ3TWhJX1Z0TDF5ckFzUlkyQkVqRThBTmFFTF9aVHhlMzA0NDF6WkZtS08zZnRzd2ZsVzVjaEhzWW52ZzlZbEthOEphOE1laHdXeVA5X0FkUm9acXoyQ0xKMzQxdDkxTnR6TjV6QU1KWjRJSnBDcEJ4UzJ6b1RpV3lnU0x0Z0tGOENhb2RhaGtXeWFTYW5iYlVUTDN3TzNrVWt5VlVVeUtiZXZxZlNMb19lMnRXSU1ISFNyc21kQ3FSbTYzajJ2MVBHYlM5RWdDREtnUzIwbXFzYWZncFRqbE0zY2R4dXdscy12N2NXeXBTMGxHZHFPeEx0Q0NvNlpZNl9JRWFhNEFYY1lVWml1LXg5Z1lrRWJQLVpUWXMydmxEODBHamw5cFh3T09EbzRqc2hJUGJORWkxUDlmSjNJdFJ3ZXlFZmJqTXZuWVhaX0NJc2N2RTFTbjJEVXE2ekZncVFyTXR5R181NDBGNHhFejU3eTBTVk4xUlhOMHl6QlJQUVNCVkxBUlk2NDlzTmlaR0ppRTRBSXA4TUlCN2J0TjRad2pGa01jR0h1em5xWEp5QThCQUE?oc=5",
             "published_at": "2026-12-21T01:56:47+00:00",
             "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16907,
+          22.29352
+        ]
+      },
+      "properties": {
+        "id": "55f9573d02a6ee32",
+        "title": "聖誕節2026｜城巴加強機場及口岸服務 石澳總站變飄雪小屋推打卡換禮活動",
+        "summary": "城巴今年推出一系列活動，與市民及旅客共慶聖誕。石澳巴士總站化身期間限定的飄雪聖誕小屋，配合聖誕主題巴士，為大家送上耳目一新的冬日體驗。此外，因應假期的外遊及跨境出行高峰，城巴將全面加強多條機場及口岸 ",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "灣仔碼頭巴士站",
+        "has_location": true,
+        "hk80_northing": 817178,
+        "hk80_easting": 835464,
+        "nearest_lamppost": "DF0736 (31m)",
+        "source": "Yahoo 香港新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.news.yahoo.com/%E8%81%96%E8%AA%95%E7%AF%802026-%E5%9F%8E%E5%B7%B4%E5%8A%A0%E5%BC%B7%E6%A9%9F%E5%A0%B4%E5%8F%8A%E5%8F%A3%E5%B2%B8%E6%9C%8D%E5%8B%99-%E7%9F%B3%E6%BE%B3%E7%B8%BD%E7%AB%99%E8%AE%8A%E9%A3%84%E9%9B%AA%E5%B0%8F%E5%B1%8B%E6%8E%A8%E6%89%93%E5%8D%A1%E6%8F%9B%E7%A6%AE%E6%B4%BB%E5%8B%95-085105568.html",
+        "published_at": "2026-12-21T00:51:05+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "聖誕節2026｜城巴加強機場及口岸服務 石澳總站變飄雪小屋推打卡換禮活動",
+            "url": "https://hk.news.yahoo.com/%E8%81%96%E8%AA%95%E7%AF%802026-%E5%9F%8E%E5%B7%B4%E5%8A%A0%E5%BC%B7%E6%A9%9F%E5%A0%B4%E5%8F%8A%E5%8F%A3%E5%B2%B8%E6%9C%8D%E5%8B%99-%E7%9F%B3%E6%BE%B3%E7%B8%BD%E7%AB%99%E8%AE%8A%E9%A3%84%E9%9B%AA%E5%B0%8F%E5%B1%8B%E6%8E%A8%E6%89%93%E5%8D%A1%E6%8F%9B%E7%A6%AE%E6%B4%BB%E5%8B%95-085105568.html",
+            "published_at": "2026-12-21T00:51:05+00:00",
+            "tier": "media"
           }
         ]
       }
@@ -765,6 +997,43 @@ window.WISER_NEWS_DATA = {
             "title": "僱主及僱員在寒冷天氣應採取預防措施",
             "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122000772.htm",
             "published_at": "2026-12-20T22:45:24+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1277,
+          22.5011
+        ]
+      },
+      "properties": {
+        "id": "7a2707b88d97b8ab",
+        "title": "秀茂坪邨爆水管 巨大水柱噴射如噴泉（有片）",
+        "summary": "今日（21日）中午12時許，秀茂坪邨秀暉樓附近爆水管，大量鹹水從地底噴出，水柱噴湧而出如同噴泉，高達兩至三層樓高，有小巴經過時被「洗車」。途人發現報警，水務署派員到場關上水掣，同時圍封涉事範圍進行維修",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "秀茂坪邨",
+        "has_location": true,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "AJ0142 (17m)",
+        "source": "Yahoo 香港新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.news.yahoo.com/%E7%A7%80%E8%8C%82%E5%9D%AA%E9%82%A8%E7%88%86%E6%B0%B4%E7%AE%A1-%E5%B7%A8%E5%A4%A7%E6%B0%B4%E6%9F%B1%E5%99%B4%E5%B0%84%E5%A6%82%E5%99%B4%E6%B3%89-%E6%9C%89%E7%89%87-064417457.html",
+        "published_at": "2026-12-20T22:44:17+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "秀茂坪邨爆水管 巨大水柱噴射如噴泉（有片）",
+            "url": "https://hk.news.yahoo.com/%E7%A7%80%E8%8C%82%E5%9D%AA%E9%82%A8%E7%88%86%E6%B0%B4%E7%AE%A1-%E5%B7%A8%E5%A4%A7%E6%B0%B4%E6%9F%B1%E5%99%B4%E5%B0%84%E5%A6%82%E5%99%B4%E6%B3%89-%E6%9C%89%E7%89%87-064417457.html",
+            "published_at": "2026-12-20T22:44:17+00:00",
             "tier": "media"
           }
         ]
