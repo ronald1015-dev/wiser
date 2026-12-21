@@ -97,17 +97,21 @@ const DISTRICT_CENTROIDS = {
   "大嶼山": [22.2614, 113.9461], "長洲": [22.2085, 114.0282], "南丫島": [22.2266, 114.1114]
 };
 
-const NOISE_RX = /現貨發售|合金車仔|玩具|模型|優惠碼|限時優惠|好人好事合集|懶人包|今日新聞\d+分鐘|火警演習|消防演習|疏散演習|公開聆訊|帳目委員會/;
-const FOREIGN_RX = /秘魯|東京|日本|台灣|台北|高雄|韓國|首爾|泰國|曼谷|印尼|菲律賓|馬來西亞|新加坡|美國|英國|倫敦|紐約|加拿大|澳洲|俄羅斯|烏克蘭|以色列|四川/;
+const NOISE_RX = /現貨發售|合金車仔|玩具|模型|優惠碼|限時優惠|好人好事合集|懶人包|今日新聞\d+分鐘|(?:火警|消防|疏散|逃生|防火|防汛|救援|應急)[\u4e00-\u9fff]{0,6}演習|防災應急活動|應急教育日|防火應急|火警調查犬|火警偵測系統|專題講座|攤位遊戲|聖誕好去處|賞楓好去處|親子好去處|火災危險警告|十級火警|過熱火警風險|海關發禁售令|公開聆訊|帳目委員會|預言|靈媒|行貨\s*[•・,，]?\s*\d+\s*手|0首|先驗後買|高價收車|保證(?:車輛)?(?:冇|無|沒有)[\u4e00-\u9fff，,、\/]{0,10}水浸|(?:冇|無)撞過[，,\s]*(?:冇|無)水浸/;
+const FOREIGN_RX = /秘魯|東京|日本|台灣|台北|高雄|韓國|首爾|泰國|曼谷|印尼|菲律賓|馬來西亞|新加坡|美國|英國|倫敦|紐約|加拿大|澳洲|俄羅斯|烏克蘭|以色列|四川|華盛頓|彰化|捷運|巡防艦|宜陽號|人民幣|以色利/;
 const SUICIDE_RX = /珍惜生命|防止自殺|求助熱線|撒瑪利亞|生命熱線|輕生|尋短|自殺|燒炭|企圖自殺|企跳|危坐|墮樓/;
 const WORKER_CONTEXT_RX = /地盤|工地|工人|男工|女工|工友|工業意外|工程意外|棚架|吊船|竹棚/;
+
+const FIRE_FP_STRIP_RX = /爆炸頭|爆炸性|爆炸糖|火警逃生|火警演習|火警調查犬|火警偵測|火警風險|火災危險警告|十級火警/g;
+const FLOOD_FP_STRIP_RX = /(?:熱|溫|冷|冰|鹽|藥|無|冇|未|防)水浸|水浸(?:熱|軟|泡|車)|沒有[\u4e00-\u9fff，,、\/]{0,10}水浸/g;
+const WATER_VALVE_STRIP_RX = /關上水掣|上水掣|關上水喉/g;
 
 const CATEGORY_RULES = [
   ["water", "水務署 (WSD)", "P1", /爆水管|爆喉|食水管|鹹水管|水管爆裂|暫停食水|爆鹹水|爆食水/],
   ["flooding", "渠務署 (DSD)", "P1", /嚴重水浸|水浸|渠務署|雨水渠|排水渠|明渠|排洪|水深/],
   ["slope", "土木工程拓展署 (CEDD)", "P1", /山泥傾瀉|塌山泥|斜坡倒塌|擋土牆|落石|斜坡/],
   ["industrial", "勞工處 / 屋宇署", "P1", /工業意外|工程意外|地盤意外|奪命工傷|致命工傷|工傷|工人墮|男工墮|女工墮|工友墮|墮棚|塌棚|裝修工|工人被壓|工人觸電|天秤倒塌|密閉空間/],
-  ["fire", "消防處 (FSD)", "P1", /三級火|二級火|火警|棚架起火|棚網起火|起火|爆炸|煤氣洩漏/],
+  ["fire", "消防處 (FSD)", "P1", /三級火|二級火|四級火|火警|棚架起火|棚網起火|起火|爆炸|煤氣洩漏/],
   ["power", "機電工程署 / 電力公司", "P2", /停電|電力故障|電壓驟降|電纜故障|變電站/],
   ["tree", "康文署 / 路政署", "P2", /塌樹|大樹倒塌|樹枝塌下/],
   ["traffic", "運輸署 (TD)", "P2", /全線封閉|路陷|地陷|封路|交通意外|相撞|翻側|直撼|交通受阻/],
@@ -136,8 +140,47 @@ const RELATED_CATS = new Set(["water", "flooding", "traffic", "fire", "industria
 const AREA_INFRA_CATS = new Set(["water", "flooding", "slope", "power", "tree", "industrial", "construction"]);
 const PRIO_RANK = { P1: 1, P2: 2, P3: 3 };
 
+function decodeHtmlEntities(s) {
+  let out = String(s || "");
+  for (let i = 0; i < 2; i++) {
+    out = out
+      .replace(/&amp;/gi, "&")
+      .replace(/&nbsp;/gi, " ")
+      .replace(/&lt;/gi, "<")
+      .replace(/&gt;/gi, ">")
+      .replace(/&quot;/gi, '"')
+      .replace(/&#39;|&apos;/gi, "'")
+      .replace(/&#(\d+);/g, (_, n) => {
+        const code = Number(n);
+        return code >= 32 && code <= 1114111 ? String.fromCodePoint(code) : " ";
+      })
+      .replace(/&#x([0-9a-f]+);/gi, (_, h) => {
+        const code = parseInt(h, 16);
+        return code >= 32 && code <= 1114111 ? String.fromCodePoint(code) : " ";
+      });
+  }
+  return out;
+}
+
 function cleanHtml(s) {
-  return (s || "").replace(/<!\[CDATA\[|\]\]>/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  return decodeHtmlEntities((s || "").replace(/<!\[CDATA\[|\]\]>/g, ""))
+    .replace(/<[^>]*>/g, " ")
+    .replace(/<[a-zA-Z!/][^>]*$/, "")
+    .replace(/https?:\/\/\S+/gi, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function sanitizeSummary(rawSummary, title) {
+  let clean = cleanHtml(rawSummary)
+    .replace(/(?:記得Follow埋我哋|【立即下載】|最多香港人用的新聞App)[\s\S]*$/i, "")
+    .trim();
+  const norm = (x) => (x || "").replace(/[^\u4e00-\u9fffA-Za-z0-9]/g, "").toLowerCase();
+  const sN = norm(clean);
+  const tN = norm(coreTitle(title));
+  if (sN.length < 6) return "";
+  if (tN && (sN === tN || (sN.startsWith(tN) && sN.length - tN.length <= 24))) return "";
+  return clean.slice(0, 120);
 }
 
 function hashId(str) {
@@ -174,8 +217,13 @@ function classifyRule(text) {
   if (SUICIDE_RX.test(text) && !WORKER_CONTEXT_RX.test(text)) {
     return { category: "other", department: "警務處 / 救護", priority: "P3" };
   }
+  const stripped = (text || "").replace(FIRE_FP_STRIP_RX, "").replace(FLOOD_FP_STRIP_RX, "");
   for (const [cat, dept, prio, rx] of CATEGORY_RULES) {
-    if (rx.test(text)) return { category: cat, department: dept, priority: prio };
+    if (cat === "fire" || cat === "flooding") {
+      if (rx.test(stripped)) return { category: cat, department: dept, priority: prio };
+    } else if (rx.test(text)) {
+      return { category: cat, department: dept, priority: prio };
+    }
   }
   return null;
 }
@@ -197,7 +245,8 @@ function normalizeEventProps(props) {
 }
 
 function extractBestHKLocation(title, desc) {
-  const extractFromText = (txt) => {
+  const extractFromText = (rawTxt) => {
+    const txt = (rawTxt || "").replace(WATER_VALVE_STRIP_RX, "");
     if (!txt) return "";
     // 1. Exact known landmark
     for (const k of LANDMARK_KEYS_DESC) {
@@ -461,31 +510,33 @@ async function extractWithGeminiFlash(items, apiKey) {
 
 /* ==================== 3-LAYER SMART HK GEOCODER (WITH ALS JSON HEADER) ==================== */
 async function geocodeSmartHK(locName, fullText) {
+  const cleanFull = (fullText || "").replace(WATER_VALVE_STRIP_RX, "");
+  const cleanLoc = (locName || "").replace(WATER_VALVE_STRIP_RX, "").trim();
   // Layer 1: Built-in verified landmark dictionary (exact precision)
   for (const k of LANDMARK_KEYS_DESC) {
-    if ((locName && locName.includes(k)) || (fullText && fullText.includes(k))) {
-      return { ...LANDMARK_DICT[k], resolvedName: locName || k, precision: "exact" };
+    if ((cleanLoc && cleanLoc.includes(k)) || (cleanFull && cleanFull.includes(k))) {
+      return { ...LANDMARK_DICT[k], resolvedName: cleanLoc || k, precision: "exact" };
     }
   }
 
-  if (!locName) return null;
+  if (!cleanLoc) return null;
 
   // Layer 2: District Fence (check locName first, then fullText)
   let expCenter = null;
   for (const dk of DISTRICT_KEYS_DESC) {
-    if (locName.includes(dk)) { expCenter = DISTRICT_CENTROIDS[dk]; break; }
+    if (cleanLoc.includes(dk)) { expCenter = DISTRICT_CENTROIDS[dk]; break; }
   }
   if (!expCenter) {
     for (const dk of DISTRICT_KEYS_DESC) {
-      if (fullText && fullText.includes(dk)) { expCenter = DISTRICT_CENTROIDS[dk]; break; }
+      if (cleanFull && cleanFull.includes(dk)) { expCenter = DISTRICT_CENTROIDS[dk]; break; }
     }
   }
 
   // Layer 3: LandsD ALS Top-5 with explicit Accept: application/json header & District Fence
-  if (!DISTRICT_CENTROIDS[locName]) {
+  if (!DISTRICT_CENTROIDS[cleanLoc]) {
     try {
       const resp = await safeFetch(
-        `https://www.als.gov.hk/lookup?q=${encodeURIComponent(locName)}&n=5`,
+        `https://www.als.gov.hk/lookup?q=${encodeURIComponent(cleanLoc)}&n=5`,
         3800,
         { Accept: "application/json" }
       );
@@ -507,7 +558,7 @@ async function geocodeSmartHK(locName, fullText) {
             lon,
             hk80_northing: Math.round(Number(g.Northing || 0)) || null,
             hk80_easting: Math.round(Number(g.Easting || 0)) || null,
-            resolvedName: locName,
+            resolvedName: cleanLoc,
             precision: "exact"
           };
           if (score >= 50) return cand;
@@ -677,16 +728,28 @@ async function runRealtimeIngest(env, forceNow = false) {
     };
   }
 
-  // Self-heal & consolidate existing KV events (cleans old misclassified/unmerged records!)
+  // Self-heal & consolidate existing KV events (cleans old misclassified/unmerged/HTML-dirty records!)
   const existing = [];
   for (const oldFeat of rawExisting) {
     if (!oldFeat || !oldFeat.properties) continue;
+    oldFeat.properties.title = cleanHtml(oldFeat.properties.title);
+    oldFeat.properties.summary = sanitizeSummary(oldFeat.properties.summary, oldFeat.properties.title);
+    const oldText = `${oldFeat.properties.title} ${oldFeat.properties.summary}`;
     if (isNoiseOrForeign(oldFeat.properties.title, oldFeat.properties.summary)) continue;
     oldFeat.properties = normalizeEventProps(oldFeat.properties);
+    if ((oldFeat.properties.category === "fire" || oldFeat.properties.category === "flooding") && !classifyRule(oldText)) {
+      continue;
+    }
+    if (oldFeat.properties.location_name === "上水" && !oldText.replace(WATER_VALVE_STRIP_RX, "").includes("上水")) {
+      oldFeat.geometry = null;
+      oldFeat.properties.location_name = "";
+      oldFeat.properties.has_location = false;
+      oldFeat.properties.loc_precision = null;
+    }
     if (!oldFeat.geometry) {
       const bestLoc = extractBestHKLocation(oldFeat.properties.title, oldFeat.properties.summary);
       if (bestLoc) {
-        const g = await geocodeSmartHK(bestLoc, `${oldFeat.properties.title} ${oldFeat.properties.summary}`);
+        const g = await geocodeSmartHK(bestLoc, oldText);
         if (g) {
           oldFeat.geometry = { type: "Point", coordinates: [g.lon, g.lat] };
           oldFeat.properties.location_name = g.resolvedName;
@@ -742,14 +805,14 @@ async function runRealtimeIngest(env, forceNow = false) {
     let category = it.rule.category;
     let department = it.rule.department;
     let priority = it.rule.priority;
-    let summary = it.desc ? it.desc.slice(0, 95) : it.title;
+    let summary = sanitizeSummary(it.desc, it.title);
 
     if (ai) {
       locName = (ai.location_name || "").trim();
       category = ai.category || category;
       department = ai.department || department;
       priority = ai.priority || priority;
-      summary = ai.summary || summary;
+      summary = sanitizeSummary(ai.summary || summary, it.title);
     }
     if (!locName) {
       locName = extractBestHKLocation(it.title, it.desc);

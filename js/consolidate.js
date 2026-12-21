@@ -78,10 +78,13 @@ window.WiserConsolidate = (function () {
     "大嶼山": [22.2614, 113.9461], "長洲": [22.2085, 114.0282], "南丫島": [22.2266, 114.1114]
   };
 
-  const NOISE_RX = /現貨發售|合金車仔|玩具|模型|優惠碼|限時優惠|好人好事合集|懶人包|今日新聞\d+分鐘|火警演習|消防演習|疏散演習|公開聆訊|帳目委員會/;
-  const FOREIGN_RX = /秘魯|東京|日本|台灣|台北|高雄|韓國|首爾|泰國|曼谷|印尼|菲律賓|馬來西亞|新加坡|美國|英國|倫敦|紐約|加拿大|澳洲|俄羅斯|烏克蘭|以色列|四川/;
+  const NOISE_RX = /現貨發售|合金車仔|玩具|模型|優惠碼|限時優惠|好人好事合集|懶人包|今日新聞\d+分鐘|(?:火警|消防|疏散|逃生|防火|防汛|救援|應急)[\u4e00-\u9fff]{0,6}演習|防災應急活動|應急教育日|防火應急|火警調查犬|火警偵測系統|專題講座|攤位遊戲|聖誕好去處|賞楓好去處|親子好去處|火災危險警告|十級火警|過熱火警風險|海關發禁售令|公開聆訊|帳目委員會|預言|靈媒|行貨\s*[•・,，]?\s*\d+\s*手|0首|先驗後買|高價收車|保證(?:車輛)?(?:冇|無|沒有)[\u4e00-\u9fff，,、\/]{0,10}水浸|(?:冇|無)撞過[，,\s]*(?:冇|無)水浸/;
+  const FOREIGN_RX = /秘魯|東京|日本|台灣|台北|高雄|韓國|首爾|泰國|曼谷|印尼|菲律賓|馬來西亞|新加坡|美國|英國|倫敦|紐約|加拿大|澳洲|俄羅斯|烏克蘭|以色列|四川|華盛頓|彰化|捷運|巡防艦|宜陽號|人民幣|以色利/;
   const SUICIDE_RX = /珍惜生命|防止自殺|求助熱線|撒瑪利亞|生命熱線|輕生|尋短|自殺|燒炭|企圖自殺|企跳|危坐|墮樓/;
   const WORKER_CONTEXT_RX = /地盤|工地|工人|男工|女工|工友|工業意外|工程意外|棚架|吊船|竹棚/;
+  const FIRE_FP_STRIP_RX = /爆炸頭|爆炸性|爆炸糖|火警逃生|火警演習|火警調查犬|火警偵測|火警風險|火災危險警告|十級火警/g;
+  const FLOOD_FP_STRIP_RX = /(?:熱|溫|冷|冰|鹽|藥|無|冇|未|防)水浸|水浸(?:熱|軟|泡|車)|沒有[\u4e00-\u9fff，,、\/]{0,10}水浸/g;
+  const WATER_VALVE_STRIP_RX = /關上水掣|上水掣|關上水喉/g;
 
   const STOP_BIGRAMS = new Set([
     "香港", "新聞", "今日", "表示", "政府", "發生", "懷疑", "初步", "現場",
@@ -99,6 +102,61 @@ window.WiserConsolidate = (function () {
     if (!text) return false;
     for (const k of Object.keys(HK_LANDMARKS)) if (text.includes(k)) return true;
     for (const k of Object.keys(HK_DISTRICTS)) if (text.includes(k)) return true;
+    return false;
+  }
+
+  function decodeHtmlEntities(s) {
+    let out = String(s || "");
+    for (let i = 0; i < 2; i++) {
+      out = out
+        .replace(/&amp;/gi, "&")
+        .replace(/&nbsp;/gi, " ")
+        .replace(/&lt;/gi, "<")
+        .replace(/&gt;/gi, ">")
+        .replace(/&quot;/gi, '"')
+        .replace(/&#39;|&apos;/gi, "'")
+        .replace(/&#(\d+);/g, (_, n) => {
+          const code = Number(n);
+          return code >= 32 && code <= 1114111 ? String.fromCodePoint(code) : " ";
+        })
+        .replace(/&#x([0-9a-f]+);/gi, (_, h) => {
+          const code = parseInt(h, 16);
+          return code >= 32 && code <= 1114111 ? String.fromCodePoint(code) : " ";
+        });
+    }
+    return out;
+  }
+
+  function cleanHtmlText(s) {
+    return decodeHtmlEntities((s || "").replace(/<!\[CDATA\[|\]\]>/g, ""))
+      .replace(/<[^>]*>/g, " ")
+      .replace(/<[a-zA-Z!/][^>]*$/, "")
+      .replace(/https?:\/\/\S+/gi, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function sanitizeSummary(rawSummary, title) {
+    const clean = cleanHtmlText(rawSummary)
+      .replace(/(?:記得Follow埋我哋|【立即下載】|最多香港人用的新聞App)[\s\S]*$/i, "")
+      .trim();
+    const norm = (x) => (x || "").replace(/[^\u4e00-\u9fffA-Za-z0-9]/g, "").toLowerCase();
+    const sN = norm(clean);
+    const tN = norm(coreTitle(title));
+    if (sN.length < 6) return "";
+    if (tN && (sN === tN || (sN.startsWith(tN) && sN.length - tN.length <= 24))) return "";
+    return clean.slice(0, 120);
+  }
+
+  function isFalsePositiveCategory(title, summary, category) {
+    const raw = `${title || ""} ${summary || ""}`;
+    if (category === "fire") {
+      const stripped = raw.replace(FIRE_FP_STRIP_RX, "");
+      if (!/火警|三級火|二級火|四級火|起火|冒煙|縱火|祝融|爆炸|煤氣洩漏/.test(stripped)) return true;
+    } else if (category === "flooding") {
+      const stripped = raw.replace(FLOOD_FP_STRIP_RX, "");
+      if (!/水浸|渠務署|雨水渠|排水渠|明渠|排洪|淤塞|水深/.test(stripped)) return true;
+    }
     return false;
   }
 
@@ -125,7 +183,8 @@ window.WiserConsolidate = (function () {
     return p;
   }
 
-  function findGazetteerMatch(text) {
+  function findGazetteerMatch(rawText) {
+    const text = (rawText || "").replace(WATER_VALVE_STRIP_RX, "");
     if (!text) return null;
     let bestLm = "";
     for (const k of Object.keys(HK_LANDMARKS)) {
@@ -148,7 +207,7 @@ window.WiserConsolidate = (function () {
 
   function detectSubDistrict(f) {
     const p = f.properties || {};
-    const hay = `${p.location_name || ""} ${p.title || ""}`;
+    const hay = `${p.location_name || ""} ${p.title || ""}`.replace(WATER_VALVE_STRIP_RX, "");
     let best = "";
     for (const k of Object.keys(HK_DISTRICTS)) {
       if (hay.includes(k) && k.length > best.length) best = k;
@@ -230,9 +289,18 @@ window.WiserConsolidate = (function () {
 
   function cloneWithEnrichment(feat) {
     const props = normalizeCategory(feat.properties);
+    props.title = cleanHtmlText(props.title);
+    props.summary = sanitizeSummary(props.summary, props.title);
     let geom = feat.geometry && Array.isArray(feat.geometry.coordinates) && feat.geometry.coordinates.length >= 2
       ? { type: "Point", coordinates: [Number(feat.geometry.coordinates[0]), Number(feat.geometry.coordinates[1])] }
       : null;
+
+    if (props.location_name === "上水" && !`${props.title} ${props.summary}`.replace(WATER_VALVE_STRIP_RX, "").includes("上水")) {
+      geom = null;
+      props.location_name = "";
+      props.has_location = false;
+      props.loc_precision = null;
+    }
 
     if (geom && !props.loc_precision) {
       const locN = (props.location_name || "").trim();
@@ -388,11 +456,14 @@ window.WiserConsolidate = (function () {
   function consolidateFeatures(features) {
     if (!Array.isArray(features)) return [];
 
-    // 1. Filter noise & foreign news, normalize suicide category & enrich missing fallback coords
+    // 1. Sanitize HTML, filter noise/foreign/false-positive categories, normalize suicide & enrich coords
     const cleaned = [];
     for (const f of features) {
       if (!f || !f.properties) continue;
-      if (isNoiseOrForeign(f.properties.title, f.properties.summary)) continue;
+      const cleanT = cleanHtmlText(f.properties.title);
+      const cleanS = sanitizeSummary(f.properties.summary, cleanT);
+      if (isNoiseOrForeign(cleanT, cleanS)) continue;
+      if (isFalsePositiveCategory(cleanT, cleanS, f.properties.category)) continue;
       cleaned.push(cloneWithEnrichment(f));
     }
 
@@ -424,7 +495,10 @@ window.WiserConsolidate = (function () {
   }
 
   return {
+    cleanHtmlText,
+    sanitizeSummary,
     isNoiseOrForeign,
+    isFalsePositiveCategory,
     normalizeCategory,
     findGazetteerMatch,
     consolidateFeatures

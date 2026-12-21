@@ -112,10 +112,13 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 }
 
-IS_NOISE_RX = re.compile(r"(?:現貨發售|合金車仔|玩具|模型|優惠碼|限時優惠|好人好事合集|懶人包|今日新聞\d+分鐘|火警演習|消防演習|疏散演習|公開聆訊|帳目委員會)")
-FOREIGN_RX = re.compile(r"(?:秘魯|東京|日本|台灣|台北|高雄|韓國|首爾|泰國|曼谷|印尼|菲律賓|馬來西亞|新加坡|美國|英國|倫敦|紐約|加拿大|澳洲|俄羅斯|烏克蘭|以色列|四川)")
+IS_NOISE_RX = re.compile(r"(?:現貨發售|合金車仔|玩具|模型|優惠碼|限時優惠|好人好事合集|懶人包|今日新聞\d+分鐘|(?:火警|消防|疏散|逃生|防火|防汛|救援|應急)[\u4e00-\u9fff]{0,6}演習|防災應急活動|應急教育日|防火應急|火警調查犬|火警偵測系統|專題講座|攤位遊戲|聖誕好去處|賞楓好去處|親子好去處|火災危險警告|十級火警|過熱火警風險|海關發禁售令|公開聆訊|帳目委員會|預言|靈媒|行貨\s*[•・,，]?\s*\d+\s*手|0首|先驗後買|高價收車|保證(?:車輛)?(?:冇|無|沒有)[\u4e00-\u9fff，,、\/]{0,10}水浸|(?:冇|無)撞過[，,\s]*(?:冇|無)水浸)")
+FOREIGN_RX = re.compile(r"(?:秘魯|東京|日本|台灣|台北|高雄|韓國|首爾|泰國|曼谷|印尼|菲律賓|馬來西亞|新加坡|美國|英國|倫敦|紐約|加拿大|澳洲|俄羅斯|烏克蘭|以色列|四川|華盛頓|彰化|捷運|巡防艦|宜陽號|人民幣|以色利)")
 SUICIDE_RX = re.compile(r"(?:珍惜生命|防止自殺|求助熱線|撒瑪利亞|生命熱線|輕生|尋短|自殺|燒炭|企圖自殺|企跳|危坐|墮樓)")
 WORKER_CONTEXT_RX = re.compile(r"(?:地盤|工地|工人|男工|女工|工友|工業意外|工程意外|棚架|吊船|竹棚)")
+FIRE_FP_STRIP_RX = re.compile(r"(?:爆炸頭|爆炸性|爆炸糖|火警逃生|火警演習|火警調查犬|火警偵測|火警風險|火災危險警告|十級火警)")
+FLOOD_FP_STRIP_RX = re.compile(r"(?:(?:熱|溫|冷|冰|鹽|藥|無|冇|未|防)水浸|水浸(?:熱|軟|泡|車)|沒有[\u4e00-\u9fff，,、\/]{0,10}水浸)")
+WATER_VALVE_STRIP_RX = re.compile(r"(?:關上水掣|上水掣|關上水喉)")
 
 CATEGORY_RULES = [
     ("water", "水務署 (WSD)", ["爆水管", "爆喉", "食水管", "鹹水管", "水管爆裂", "暫停食水", "水務署", "爆鹹水", "爆食水"]),
@@ -164,7 +167,8 @@ def _clean_place_candidate(raw: str) -> str:
 
 def extract_best_hk_location(title: str, desc: str = "") -> str:
     """Two-pass extraction: prioritize title matches before falling back to article body intro."""
-    for seg in (title or "", desc or ""):
+    for raw_seg in (title or "", desc or ""):
+        seg = WATER_VALVE_STRIP_RX.sub("", raw_seg)
         if not seg:
             continue
         best_lm = ""
@@ -197,9 +201,11 @@ def _default_priority(cat: str) -> str:
 def classify_by_rules(text: str) -> Optional[Tuple[str, str]]:
     if SUICIDE_RX.search(text) and not WORKER_CONTEXT_RX.search(text):
         return "other", "警務處 / 救護"
+    stripped = FLOOD_FP_STRIP_RX.sub("", FIRE_FP_STRIP_RX.sub("", text or ""))
     for cat, dept, keywords in CATEGORY_RULES:
+        hay = stripped if cat in ("fire", "flooding") else text
         for kw in keywords:
-            if kw in text:
+            if kw in hay:
                 return cat, dept
     return None
 

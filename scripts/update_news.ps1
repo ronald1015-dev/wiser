@@ -244,10 +244,13 @@ function Get-SourceTier([string]$src) {
 Write-Host "Total raw headlines collected across 10 outlets: $($RawItems.Count)"
 
 # Noise/Foreign Filtering, Classification & HK Location Regex
-$NoiseRx = [regex]"現貨發售|合金車仔|玩具|模型|優惠碼|限時優惠|好人好事合集|懶人包|今日新聞\d+分鐘|火警演習|消防演習|疏散演習|公開聆訊|帳目委員會"
-$ForeignRx = [regex]"秘魯|東京|日本|台灣|台北|高雄|韓國|首爾|泰國|曼谷|印尼|菲律賓|馬來西亞|新加坡|美國|英國|倫敦|紐約|加拿大|澳洲|俄羅斯|烏克蘭|以色列|四川"
+$NoiseRx = [regex]"現貨發售|合金車仔|玩具|模型|優惠碼|限時優惠|好人好事合集|懶人包|今日新聞\d+分鐘|(?:火警|消防|疏散|逃生|防火|防汛|救援|應急)[\u4e00-\u9fff]{0,6}演習|防災應急活動|應急教育日|防火應急|火警調查犬|火警偵測系統|專題講座|攤位遊戲|聖誕好去處|賞楓好去處|親子好去處|火災危險警告|十級火警|過熱火警風險|海關發禁售令|公開聆訊|帳目委員會|預言|靈媒|行貨\s*[•・,，]?\s*\d+\s*手|0首|先驗後買|高價收車|保證(?:車輛)?(?:冇|無|沒有)[\u4e00-\u9fff，,、\/]{0,10}水浸|(?:冇|無)撞過[，,\s]*(?:冇|無)水浸"
+$ForeignRx = [regex]"秘魯|東京|日本|台灣|台北|高雄|韓國|首爾|泰國|曼谷|印尼|菲律賓|馬來西亞|新加坡|美國|英國|倫敦|紐約|加拿大|澳洲|俄羅斯|烏克蘭|以色列|四川|華盛頓|彰化|捷運|巡防艦|宜陽號|人民幣|以色利"
 $SuicideRx = [regex]"珍惜生命|防止自殺|求助熱線|撒瑪利亞|生命熱線|輕生|尋短|自殺|燒炭|企圖自殺|企跳|危坐|墮樓"
 $WorkerContextRx = [regex]"地盤|工地|工人|男工|女工|工友|工業意外|工程意外|棚架|吊船|竹棚"
+$FireFpStripRx = [regex]"爆炸頭|爆炸性|爆炸糖|火警逃生|火警演習|火警調查犬|火警偵測|火警風險|火災危險警告|十級火警"
+$FloodFpStripRx = [regex]"(?:熱|溫|冷|冰|鹽|藥|無|冇|未|防)水浸|水浸(?:熱|軟|泡|車)|沒有[\u4e00-\u9fff，,、\/]{0,10}水浸"
+$WaterValveStripRx = [regex]"關上水掣|上水掣|關上水喉"
 
 function Test-HasHKPlace([string]$t) {
   if (-not $t) { return $false }
@@ -271,12 +274,13 @@ function Get-DefaultPriority([string]$cat) {
 
 function Classify-Text([string]$t) {
   if ($SuicideRx.IsMatch($t) -and -not $WorkerContextRx.IsMatch($t)) { return @("other", "警務處 / 救護") }
+  $stripped = $FloodFpStripRx.Replace($FireFpStripRx.Replace($t, ""), "")
   if ($t -match "爆水管|爆喉|食水管|鹹水管|水管爆裂|暫停食水|水務署|爆鹹水|爆食水") { return @("water", "水務署 (WSD)") }
-  if ($t -match "水浸|嚴重水浸|渠務署|淤塞|雨水渠|排水渠|明渠|排洪") { return @("flooding", "渠務署 (DSD)") }
+  if ($stripped -match "水浸|嚴重水浸|渠務署|淤塞|雨水渠|排水渠|明渠|排洪") { return @("flooding", "渠務署 (DSD)") }
   if ($t -match "山泥傾瀉|斜坡|塌山泥|擋土牆|土力工程處|落石") { return @("slope", "土木工程拓展署 (CEDD)") }
   if ($t -match "塌樹|大樹倒塌|樹枝塌下|塌棚") { return @("tree", "康文署 / 路政署") }
   if ($t -match "封路|交通意外|全線封閉|行車線封閉|路陷|地陷|相撞|翻側|直撼|撞車|交通受阻") { return @("traffic", "運輸署 (TD)") }
-  if ($t -match "火警|三級火|二級火|起火|冒煙|棚架起火|棚架火|棚網|爆炸") { return @("fire", "消防處 (FSD)") }
+  if ($stripped -match "火警|三級火|二級火|四級火|起火|冒煙|棚架起火|棚架火|棚網|爆炸") { return @("fire", "消防處 (FSD)") }
   if ($t -match "停電|電力故障|電壓驟降|電纜|變電站") { return @("power", "機電工程署 / 中電 / 港燈") }
   if ($t -match "工業意外|工程意外|地盤意外|奪命工傷|致命工傷|工傷|墮棚|塌棚|工人墮|工人被壓|工人觸電|吊臂|吊運意外|天秤倒塌|密閉空間|勞工處") { return @("industrial", "勞工處 / 屋宇署 / 發展局") }
   if ($t -match "地盤|大型工程|基建工程|渠務工程|水務工程|道路工程|隧道工程|工程車|天秤|棚架|基建|挖掘|集體運輸|綠色集運|綠色運輸|智軌|北環綫|東九龍綫|填海|北部都會區|幹線|幹道|新鐵路|路政署") { return @("construction", "發展局 / 路政署 / 運流局") }
@@ -294,7 +298,8 @@ function Clean-PlaceCandidate([string]$s) {
 }
 
 function Extract-BestHKLocation([string]$title, [string]$desc) {
-  foreach ($seg in @($title, $desc)) {
+  foreach ($rawSeg in @($title, $desc)) {
+    $seg = if ($rawSeg) { $WaterValveStripRx.Replace($rawSeg, "") } else { "" }
     if (-not $seg) { continue }
     $bestLm = ""
     foreach ($lk in $Landmarks.Keys) {
