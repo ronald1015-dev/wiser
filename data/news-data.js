@@ -1,15 +1,120 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-20T22:35:38.830965+00:00",
-    "total_records": 267,
-    "mapped_records": 134,
-    "unmapped_records": 133,
-    "new_events": 1,
-    "merged_reports": 21,
+    "generated_at": "2026-12-21T01:01:20.674928+00:00",
+    "total_records": 271,
+    "mapped_records": 137,
+    "unmapped_records": 134,
+    "new_events": 4,
+    "merged_reports": 19,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9679,
+          22.39745
+        ]
+      },
+      "properties": {
+        "id": "421fe51f5bb5c6ab",
+        "title": "珍惜生命｜屯門工廈男子墮樓　當場不治",
+        "summary": "今日（21日）早上6時56分，警方接報，屯門建發街18至24號一幢工業大廈，一名年約40歲男子懷疑從高處墮下。救援人員到場，發現事主倒臥於停車場出口 在Google 追蹤《香港01》 港聞 突發 珍惜",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "屯門建發街18至24號一幢工業大廈",
+        "has_location": true,
+        "hk80_northing": 828702,
+        "hk80_easting": 814749,
+        "nearest_lamppost": "FC2934 (13m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60424063/珍惜生命-屯門工廈男子墮樓-當場不治",
+        "published_at": "2026-12-21T00:22:48+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "珍惜生命｜屯門工廈男子墮樓　當場不治",
+            "url": "https://www.hk01.com/突發/60424063/珍惜生命-屯門工廈男子墮樓-當場不治",
+            "published_at": "2026-12-21T00:22:48+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.24943,
+          22.32685
+        ]
+      },
+      "properties": {
+        "id": "5f3c0cf476e247d9",
+        "title": "兩大基建協同效應發威 將軍澳區潛力看漲｜樓‧言板 - TVB",
+        "summary": "兩大基建協同效應發威 將軍澳區潛力看漲｜樓‧言板 &nbsp;&nbsp; TVB",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "將軍澳",
+        "has_location": true,
+        "hk80_northing": 820871,
+        "hk80_easting": 843743,
+        "nearest_lamppost": "EA1062 (136m)",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOQ2djSVRZU0pXVmw2LUZOWTNYR1Fndl82RnEwalh6dG5YdVIyS2FlUFhRSlh4UkVPMngtUU1mYjlEUWJkSHg1ZEpuUjZhX184Z1dCSThOeEJFU1lCQWlTekNFc0J5b0ZKTlN5UXQ2WjRwZHBUR19WZ1lpaU5oQjJGTXpRTHBuNXludWEwamdLR0xsZkowR0ZWRWllUEpUQWNNVU1fQVpmTEo5THlEeUlhbVhtQnNseHMwR1U1Smc1ZjNNM0QzVVo2TnVOSDhVajNORDBicC1mWGtRNkNIZ29CWlltODZTZnlPY0VLMVRoYk5jNHFja2NSSFd2S0sweGtBeTREQTZhZWFnYWhLYTFhVE5sQ1VsNDNPNTBHXzBDczhhZEhFbF9tZEpDR1FlT09YV3oyT0pOb2VvX3RqWVBaTUx6UQ?oc=5",
+        "published_at": "2026-12-20T23:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "兩大基建協同效應發威 將軍澳區潛力看漲｜樓‧言板 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOQ2djSVRZU0pXVmw2LUZOWTNYR1Fndl82RnEwalh6dG5YdVIyS2FlUFhRSlh4UkVPMngtUU1mYjlEUWJkSHg1ZEpuUjZhX184Z1dCSThOeEJFU1lCQWlTekNFc0J5b0ZKTlN5UXQ2WjRwZHBUR19WZ1lpaU5oQjJGTXpRTHBuNXludWEwamdLR0xsZkowR0ZWRWllUEpUQWNNVU1fQVpmTEo5THlEeUlhbVhtQnNseHMwR1U1Smc1ZjNNM0QzVVo2TnVOSDhVajNORDBicC1mWGtRNkNIZ29CWlltODZTZnlPY0VLMVRoYk5jNHFja2NSSFd2S0sweGtBeTREQTZhZWFnYWhLYTFhVE5sQ1VsNDNPNTBHXzBDczhhZEhFbF9tZEpDR1FlT09YV3oyT0pOb2VvX3RqWVBaTUx6UQ?oc=5",
+            "published_at": "2026-12-20T23:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "1b62b85dfd7f45d0",
+        "title": "僱主及僱員在寒冷天氣應採取預防措施",
+        "summary": "電台及電視台當值宣布員注意： 請立即播出下列特別報告，並在寒冷天氣警告生效時多次重播： 勞工處提醒僱主，由於寒冷天氣警告生效，僱主應採取適當的預防措施，例如提醒須在戶外或偏遠地方工作的僱員穿着合適的禦",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122000772.htm",
+        "published_at": "2026-12-20T22:45:24+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "僱主及僱員在寒冷天氣應採取預防措施",
+            "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122000772.htm",
+            "published_at": "2026-12-20T22:45:24+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -9702,6 +9807,43 @@ window.WISER_NEWS_DATA = {
             "title": "香港仔漁光道熟食中心火警無人傷 火勢曾蔓延至兩個舖位 - TVB",
             "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxPanBNdGdYQ1JzZGxxZUhQM3NMX0lGRXRrR2otOExhUHIxdENKbldmOVZGbU1hUkg1TFNkcmZRVXR3ZzEwQU1Fa25tUXJYaURkb3ZBbXhndG9zTVgtelh4dWN1dEl4VVZET3AwMVdJYlhJTEVubHhyaG8xRm1oWkt1SWRmNGlxTWhVYjJjN2xVMWcyN2xLY0RxcFhKR0Q0dFhUU2ZoSTE1T2hCVnlLRDJQUlRXcmxvQnZWQS1yUFlNSXlKUWRQdlRBNkFhUkJXcHdDbGFCXzhPNS1FU2VkNXFtekQ3ZEtNcUpwTi0zUzg3NFZOUFN0VnhLQUowaHZ0em9kWU5XbFl5NUJMNFExODMzRXRvTW9fSzJtaGhGZmpMQ3BrNnFTNF9NX3ppWFVXcVozaW5iUGJHOXp6Nkl0MzNwSTdwX3JlVzAyeEl0QW94b0ROLUxlbFpRVHhMSmdDVklFdTF5c0ZWNW1sQTlMdzlBXzBydnctUDRKOF9iQUZqTjdYeDA4Qkt3V3VnaTZud29UQ0RNNlpYM0xrd2tJVzFCQW56OFo4YWVQWFhOdDlsZl9KOERZQ3B0WDMxWUtNbjJUc2stV3JCSUZibklqU1RLRUFqY2hXYVpWY0xWbU4tWVRCcFZUZG5IcmQ1bC13Ri1GOFBWZ1BBODRBRUVYWVUzczZINkhmcEFQRVRpNWJBSlJzLXZTdk1SSVIwRHc5MjNkV3czdVdUTDdubnNjNU9MeDBVRWJiRUVUb3c?oc=5",
             "published_at": "2018-12-01T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.93482,
+          22.28159
+        ]
+      },
+      "properties": {
+        "id": "c22b671823b2fc3a",
+        "title": "東涌逸東邨滿逸樓火警被救熄 - TVB",
+        "summary": "東涌逸東邨滿逸樓火警被救熄 &nbsp;&nbsp; TVB",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "東涌逸東邨",
+        "has_location": true,
+        "hk80_northing": 815877,
+        "hk80_easting": 811323,
+        "nearest_lamppost": "AC0293 (160m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPaFhCMlE5bGlNc2FBWnJiMVlJSnVpSmgwMWhOeVlVOVlzeTB2d2dLOUNvQ2VxM01CR1JUc2szaU9iblpWODV3dFJmNlplODI2cDJScjh2RV9jOVFYb0JWNWlybzk0Qm91RzYtOGR1bU9MMlRPZUlYZGc0YnRGcUVSam1ZVVoyRGVYVFZLcUZfUjBkUEdUYS1HNkIwVzR5RENLUGlESTlZaW5UOFlzX1U3ei1hZHdjbTc5TmhQeF9sMVVaNUFQWXJPY0hPMFlNRHhKaFVMWU9yUjJNMk5VYjh3RU1XWGFVV1lIeVJiY0pXRnlSeHpQaU1CR3Bscjd6T2xaUTRuY293aDlyblhQSDZaNVZuLUdfd1h2ZnJvQndEckRTUmRnbEdoOUVIUTdDVlFLUFNBSXBQUEhxbUVsUXl1WE54M1AtTVhxd09V?oc=5",
+        "published_at": "2014-10-01T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "東涌逸東邨滿逸樓火警被救熄 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPaFhCMlE5bGlNc2FBWnJiMVlJSnVpSmgwMWhOeVlVOVlzeTB2d2dLOUNvQ2VxM01CR1JUc2szaU9iblpWODV3dFJmNlplODI2cDJScjh2RV9jOVFYb0JWNWlybzk0Qm91RzYtOGR1bU9MMlRPZUlYZGc0YnRGcUVSam1ZVVoyRGVYVFZLcUZfUjBkUEdUYS1HNkIwVzR5RENLUGlESTlZaW5UOFlzX1U3ei1hZHdjbTc5TmhQeF9sMVVaNUFQWXJPY0hPMFlNRHhKaFVMWU9yUjJNMk5VYjh3RU1XWGFVV1lIeVJiY0pXRnlSeHpQaU1CR3Bscjd6T2xaUTRuY293aDlyblhQSDZaNVZuLUdfd1h2ZnJvQndEckRTUmRnbEdoOUVIUTdDVlFLUFNBSXBQUEhxbUVsUXl1WE54M1AtTVhxd09V?oc=5",
+            "published_at": "2014-10-01T07:00:00+00:00",
             "tier": "media"
           }
         ]
