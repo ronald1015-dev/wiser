@@ -1,7365 +1,2215 @@
 window.WISER_NEWS_DATA = {
-  "type": "FeatureCollection",
-  "metadata": {
-    "generated_at": "2026-12-18T14:40:21.185238+00:00",
-    "total_records": 205,
-    "mapped_records": 105,
-    "unmapped_records": 100,
-    "new_events": 2,
-    "merged_reports": 30,
-    "ai_enabled": true
-  },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.16241,
-          22.33274
-        ]
-      },
-      "properties": {
-        "id": "641cc376358187f2",
-        "title": "今日新聞8分鐘｜內地翁大鬧UO｜女子高鐵遭夾衣拖行",
-        "summary": "筲箕灣爆水管｜水務署： 水管使用25年現鏽蝕　沖廁水供應已恢復 筲箕灣愛賢街及愛禮街交界、近愛東邨對開行人路今日（17日）中午有鹹水管爆裂。水 在Google 追蹤《香港01》 港聞 社會新聞 今日新",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "深水埗元州街新高登電腦廣場",
-        "has_location": true,
-        "hk80_northing": 821521,
-        "hk80_easting": 834778,
-        "nearest_lamppost": "",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/社會新聞/60423533/今日新聞8分鐘-內地翁大鬧uo-女子高鐵遭夾衣拖行",
-        "published_at": "2026-12-18T13:00:22+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "今日新聞8分鐘｜內地翁大鬧UO｜女子高鐵遭夾衣拖行",
-            "url": "https://www.hk01.com/社會新聞/60423533/今日新聞8分鐘-內地翁大鬧uo-女子高鐵遭夾衣拖行",
-            "published_at": "2026-12-18T13:00:22+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.00164,
-          22.4502
-        ]
-      },
-      "properties": {
-        "id": "7beb073d6f373206",
-        "title": "​立法會鐵路事宜小組委員會參觀港鐵屯馬線洪水橋站（附圖）",
-        "summary": "下稿代立法會秘書處發出： 立法會鐵路事宜小組委員會今日（十二月十八日）參觀香港鐵路有限公&zwj;司（港鐵）屯馬線洪水橋站，了解該站工程的最新進展和施工挑戰。 &nbsp; 議員先聽取港鐵代表簡介洪水",
-        "category": "power",
-        "department": "機電工程署 / 中電 / 港燈",
-        "location_name": "洪水橋站位於屯馬線天水圍站",
-        "has_location": true,
-        "hk80_northing": 834539,
-        "hk80_easting": 818231,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800697.htm",
-        "published_at": "2026-12-18T11:22:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "​立法會鐵路事宜小組委員會參觀港鐵屯馬線洪水橋站（附圖）",
-            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800697.htm",
-            "published_at": "2026-12-18T11:22:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "c160762934fddfc1",
-        "title": "「惜水學堂」頒獎典禮圓滿結束（附圖）",
-        "summary": "水務署今日（十二月十八日）舉行二○二五／二六學年「惜水學堂」頒獎典禮，頒發超過240個獎項以嘉許各辦學團體、校長、老師及學生在校園積極培育節約用水風氣。頒獎嘉賓包括水務署署長黃恩諾、教育局首席教育主任",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121600261.htm",
-        "published_at": "2026-12-18T11:15:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "「惜水學堂」頒獎典禮圓滿結束（附圖）",
-            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121600261.htm",
-            "published_at": "2026-12-18T11:15:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "85b4bfb6f7f1afa1",
-        "title": "好人好事合集｜跳海救女、火海破窗、黑雨搬塌樹 9個生死救援瞬間",
-        "summary": "有人在巨浪中伸手托起男童，有人在火海邊奮力破開車門，有人在高速公路上冒險接過方向盤——面對突如其來的危險，這些平凡人沒有退縮，而是在 0.1 秒 在Google 追蹤《香港01》 港聞 突發 好人好事",
-        "category": "tree",
-        "department": "康文署 / 路政署",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60411742/好人好事合集-跳海救女-火海破窗-黑雨搬塌樹-9個生死救援瞬間",
-        "published_at": "2026-12-18T11:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "好人好事合集｜跳海救女、火海破窗、黑雨搬塌樹 9個生死救援瞬間",
-            "url": "https://www.hk01.com/突發/60411742/好人好事合集-跳海救女-火海破窗-黑雨搬塌樹-9個生死救援瞬間",
-            "published_at": "2026-12-18T11:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "da59929cd22bb638",
-        "title": "​立法會政府帳目委員會下星期一舉行公開聆訊",
-        "summary": "下稿代立法會秘書處發出： &nbsp; 立法會政府帳目委員會（帳委會）下星期一（十二月二十一日）就審計署署長第八十七號報告書有關「渠務署活化和改善河道及明渠的工作」（第七章），於上午九時在立法會綜合大",
-        "category": "flooding",
-        "department": "渠務署 (DSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800660.htm",
-        "published_at": "2026-12-18T10:35:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "​立法會政府帳目委員會下星期一舉行公開聆訊",
-            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800660.htm",
-            "published_at": "2026-12-18T10:35:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.17046,
-          22.45892
-        ]
-      },
-      "properties": {
-        "id": "0786f357c1c0800e",
-        "title": "珍惜生命｜大埔頌雅苑38歲男墮樓　送院不治",
-        "summary": "大埔有人墮樓。今午（18日）約1時半，一名男子被發現倒臥在頌雅路8號頌雅苑頌真閣簷篷，其家人懷疑他從高處墮下，報警求助。救援人員趕至，發現事 在Google 追蹤《香港01》 港聞 突發 珍惜生命｜大",
-        "category": "industrial",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "大埔頌雅苑",
-        "has_location": true,
-        "hk80_northing": 835494,
-        "hk80_easting": 835608,
-        "nearest_lamppost": "",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60423487/珍惜生命-大埔頌雅苑38歲男墮樓-送院不治",
-        "published_at": "2026-12-18T10:25:13+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "珍惜生命｜大埔頌雅苑38歲男墮樓　送院不治",
-            "url": "https://www.hk01.com/突發/60423487/珍惜生命-大埔頌雅苑38歲男墮樓-送院不治",
-            "published_at": "2026-12-18T10:25:13+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.20724,
-          22.38138
-        ]
-      },
-      "properties": {
-        "id": "7d1ac3072b57fa10",
-        "title": "政府將公開招標出售沙田用地",
-        "summary": "​地政總署今日（十二月十八日）公布，將公開招標出售位於新界沙田小瀝源源順圍與源康街交界的沙田市地段第624號用地，作學生宿舍發展。招標於十二月二十四日開始，二○二七年一月二十二日截標。 沙田市地段第6",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "沙田小瀝源源順圍與源康街",
-        "has_location": true,
-        "hk80_northing": 826908,
-        "hk80_easting": 839395,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800556.htm",
-        "published_at": "2026-12-18T09:15:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "政府將公開招標出售沙田用地",
-            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800556.htm",
-            "published_at": "2026-12-18T09:15:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "b9e81be0f80e06a2",
-        "title": "香港引入央企「智軌」行走首個智慧集運系統 地產商奪標 料中港企業聯手成趨勢 - RFI",
-        "summary": "香港引入央企「智軌」行走首個智慧集運系統 地產商奪標 料中港企業聯手成趨勢 &nbsp;&nbsp; RFI",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "香港基建工程新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPRnkxY05kSWpNOHFPaUNJejA2WFdaQXNBeXZWUk9MLThhckVBdThzTjVRZ0FzVVVSNFQ0cFlvR2Q0U25OZmYtRU1OVUJGN2didEhFMDBQN1hXLUx6bnVCYnlmOGUyWGdLWVZOQWZkN0ZWbGNhZVhkcjFCOHlIWGVpN01OdUZpSkFfRXVtVVFJMU94NjYwMVhyRUpfOTVMSl82eVRraHhmMzk2MjVNLTltZXA0ejc5NXdJOUw5REw5MjhlMGNaY2thTFVOTzVYNHpSWGJuUENlRXZxWkpGMTFQRGlDOVVXa3hpMjBxa2hrU0Y0RzI4bFRZWG92RGtDa0oyLWk3QnMwLXdxcUtCUWZnd21pTkNNWXVRRUVmS096Wm4zUGtuSVc3SWNyWklLQm5fTHJzSE9RRk5xZ3ZmcnM3YUowMDRIWW54eGZYXzlwaXlQSTF6UnEtNlZnRHRmd2FuYzc2aXJIYW10LUNhdDVnWUJqWnFqQ2V1U29NTDlDSTE0NlNIejBDRC1EMXl3X1ZyRXJGT003dXY5MDBKN2lxS1lXMS1TTG5FTHg5N2VZcHNNMVpsUFFWMzZ0anQ3X2F5bEVjMEg4T3JnMFBDX2hnZ2diZmVJWjVNeXY0S2FuRnFXQkM1blU4UWpfRGNKZjlOell4Ymg4aS04N3BZ?oc=5",
-        "published_at": "2026-12-18T08:21:33+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "香港基建工程新聞",
-            "title": "香港引入央企「智軌」行走首個智慧集運系統 地產商奪標 料中港企業聯手成趨勢 - RFI",
-            "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPRnkxY05kSWpNOHFPaUNJejA2WFdaQXNBeXZWUk9MLThhckVBdThzTjVRZ0FzVVVSNFQ0cFlvR2Q0U25OZmYtRU1OVUJGN2didEhFMDBQN1hXLUx6bnVCYnlmOGUyWGdLWVZOQWZkN0ZWbGNhZVhkcjFCOHlIWGVpN01OdUZpSkFfRXVtVVFJMU94NjYwMVhyRUpfOTVMSl82eVRraHhmMzk2MjVNLTltZXA0ejc5NXdJOUw5REw5MjhlMGNaY2thTFVOTzVYNHpSWGJuUENlRXZxWkpGMTFQRGlDOVVXa3hpMjBxa2hrU0Y0RzI4bFRZWG92RGtDa0oyLWk3QnMwLXdxcUtCUWZnd21pTkNNWXVRRUVmS096Wm4zUGtuSVc3SWNyWklLQm5fTHJzSE9RRk5xZ3ZmcnM3YUowMDRIWW54eGZYXzlwaXlQSTF6UnEtNlZnRHRmd2FuYzc2aXJIYW10LUNhdDVnWUJqWnFqQ2V1U29NTDlDSTE0NlNIejBDRC1EMXl3X1ZyRXJGT003dXY5MDBKN2lxS1lXMS1TTG5FTHg5N2VZcHNNMVpsUFFWMzZ0anQ3X2F5bEVjMEg4T3JnMFBDX2hnZ2diZmVJWjVNeXY0S2FuRnFXQkM1blU4UWpfRGNKZjlOell4Ymg4aS04N3BZ?oc=5",
-            "published_at": "2026-12-18T08:21:33+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "7a86646057e68efc",
-        "title": "愉景灣有食水管爆裂 全區食水供應受影響 - on.cc東網",
-        "summary": "愉景灣有食水管爆裂 全區食水供應受影響 &nbsp;&nbsp; on.cc東網",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1Z2a19hUlJOUy01VVpwNThsajI0bDFaX3dNdFNKb2ljMDF1RlpEQzdkTmFsWWFCcDVwTjk1S293WEJKNDVBMkpWdTBneWJVT0VybXVzYXctU2tna2JEUnVVdGxtSzVYWVRRRG9QN3NaVDFobUVrRHFEZ1h2aURuMWRtcllLSGZrX0Zr?oc=5",
-        "published_at": "2026-12-18T07:17:34+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "愉景灣有食水管爆裂 全區食水供應受影響 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1Z2a19hUlJOUy01VVpwNThsajI0bDFaX3dNdFNKb2ljMDF1RlpEQzdkTmFsWWFCcDVwTjk1S293WEJKNDVBMkpWdTBneWJVT0VybXVzYXctU2tna2JEUnVVdGxtSzVYWVRRRG9QN3NaVDFobUVrRHFEZ1h2aURuMWRtcllLSGZrX0Zr?oc=5",
-            "published_at": "2026-12-18T07:17:34+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.19539,
-          22.43082
-        ]
-      },
-      "properties": {
-        "id": "2674fa15b0b6ef3c",
-        "title": "大埔私家車行駛期間起火 女司機及時逃生",
-        "summary": "大埔私家車行駛期間起火 女司機及時逃生",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "大埔",
-        "has_location": true,
-        "hk80_northing": 832382,
-        "hk80_easting": 838174,
-        "nearest_lamppost": "",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218125837322-1218_00822_001.html",
-        "published_at": "2026-12-18T06:43:33.889114+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "大埔私家車行駛期間起火 女司機及時逃生",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218125837322-1218_00822_001.html",
-            "published_at": "2026-12-18T06:43:33.889114+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "17bd1846b9d0b989",
-        "title": "愉景灣有食水管爆裂　多戶受影響　水務署派水車供水",
-        "summary": "愉景灣道有食水管爆裂，導致愉景灣北一帶暫停食水供應。水務署正進行維修，並安排水車及水缸供應食水。《香港01》讀者梁先生是愉景灣居民，他表示 在Google 追蹤《香港01》 港聞 突發 愉景灣有食水管",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60423371/愉景灣有食水管爆裂-多戶受影響-水務署派水車供水",
-        "published_at": "2026-12-18T06:33:14+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "愉景灣有食水管爆裂　多戶受影響　水務署派水車供水",
-            "url": "https://www.hk01.com/突發/60423371/愉景灣有食水管爆裂-多戶受影響-水務署派水車供水",
-            "published_at": "2026-12-18T06:33:14+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.18736,
-          22.38219
-        ]
-      },
-      "properties": {
-        "id": "9fc010f391658bfc",
-        "title": "洪水橋綠色集體運輸系統招標 洪水橋近田心路用地獲批作財務資助",
-        "summary": "政府公布，行政長官會同行政會議已批准洪水橋/厦村新發展區智慧綠色集體運輸系統、洪水橋西線項目的財務安排，今日就項目公開招標。營運商會負責融資、設計、建造、營運和維修系統。由於項目在扣除預計總開支後的預",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "洪水橋西線的專屬車道走廊及車站",
-        "has_location": true,
-        "hk80_northing": 826997,
-        "hk80_easting": 837348,
-        "nearest_lamppost": "",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882027-20261218.htm",
-        "published_at": "2026-12-18T05:05:58+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "洪水橋綠色集體運輸系統招標 洪水橋近田心路用地獲批作財務資助",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882027-20261218.htm",
-            "published_at": "2026-12-18T05:05:58+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "on.cc 東網",
-            "title": "洪水橋綠色運輸系統招標 近田心路用地獲批作財務資助 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSks4bjdWeTR5TWpVTEZISTRvNThuMFpIMFg0YW1XYUdtTm9kNHQ3ajhPamdiMEQ4cnY1dDg2WEJ2eS0zaEQtRFc4dkhGeWJwSWd5ZVZmdnZYRDlTajVhUkdRYUpZdVRBV0ZLaVZpMkhOamV0NTZvQTAtTk1WMVVKeHZRR3VPc0ZfRURr?oc=5",
-            "published_at": "2026-12-18T05:35:03+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "RTHK 本地新聞",
-          "on.cc 東網"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1999,
-          22.3313
-        ]
-      },
-      "properties": {
-        "id": "60032455181546ec",
-        "title": "政府展開洪水橋西線（第一階段）採購及營運合約公開招標",
-        "summary": "運輸及物流局局長陳美寶宣布，政府今日展開洪水橋/厦村新發展區內的智慧綠色集體運輸系統，即洪水橋西線（第一階段）的採購和營運合約公開招標，涉及融資、設計、建造和營運，招標期至明年6月18日。 局方提交立",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "洪水橋",
-        "has_location": true,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882021-20261218.htm",
-        "published_at": "2026-12-18T04:34:18+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "政府展開洪水橋西線（第一階段）採購及營運合約公開招標",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882021-20261218.htm",
-            "published_at": "2026-12-18T04:34:18+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.99572,
-          22.43545
-        ]
-      },
-      "properties": {
-        "id": "69eb6c91e2de5795",
-        "title": "​洪水橋／厦村新發展區智慧綠色集體運輸系統洪水橋西線公開招標",
-        "summary": "政府今日（十二月十八日）公布，行政長官會同行政會議已批准洪水橋／厦村新發展區智慧綠色集體運輸系統洪水橋西線項目的財務安排，並於今日就項目公開招標（招標編號：WD/06/2026），招標期於二○二七年六",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "洪水橋站和未來的港深西部鐵路",
-        "has_location": true,
-        "hk80_northing": 832906,
-        "hk80_easting": 817619,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800391.htm",
-        "published_at": "2026-12-18T04:32:00+00:00",
-        "report_count": 7,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "​洪水橋／厦村新發展區智慧綠色集體運輸系統洪水橋西線公開招標",
-            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800391.htm",
-            "published_at": "2026-12-18T04:32:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "星島頭條",
-            "title": "洪水橋智慧綠色集體運輸系統分三期推展 政府即日起就第一期工程招標 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxPdEVHM0wyZmE5VE1BRE1kUUkxS0xiLVBFbUVLcFhiMjA1OFV6MGgtZmRaWU1oRllQbjNYVkU0d3lVUTIzbWNva29aQUFPNHJZWHVYZUJfVVQtVkgyLXdkOVFyblBsNnhEaHo4UUtsS3d5cnRpUl8wYmRkQ29VTmZxck5jZEUxb05WRGF4UnJiMngzMEFyRW9QSm92dGhmSW5zVnZnSnR4ckpKdTFLR2VsZVE2Nm04bl8zUVVEdHptMWpEVXJpQUExeXNkcGxMWGh6M2NIdF9wSTVmdVhwUFhreTJPQWZBWVlhSUtIN3JIQ05CVG9HMnN0RFBaeHJ2T0cxZjdIcTlDcl9TOXIxUkJ6ZWVzclMwMThMbjdvS29LNjM0THhMT3RCUng2by15LVVPXzJFV3N4NnAyZjUycUZOcGFLU3pDOS13SHcxY1dsZkdFMGR3SnlWdUhrZkNDOHFadnlxQ0NEc3dObXJaNVlnUWY3d3JScU5KeWQ3OEtlaVphRDNFRFR5YWt4emVRQTg2R3ctU1JaM3VwYXFURURqNHgtUFJJSVZxaGdnODR0RTh5RDh2ZW5TN2RKaVlDMlJ2ZVVOT1g1clVhNmpM?oc=5",
-            "published_at": "2026-12-18T04:31:53+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "on.cc 東網",
-            "title": "洪水橋綠色運輸系統招標 近田心路用地獲批作財務資助",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218132000336-1218_00822_001.html",
-            "published_at": "2026-12-18T06:43:33.889019+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "TVB 無綫新聞",
-            "title": "洪水橋/厦村新發展區智慧綠色集體運輸系統 洪水橋西線項目即日起公開招標 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNMTRtSDMwbTBiVTFhMXNwSm4ySUtPV1U3RkZ5ZHVnZGtPbHJTVmJSanZZNWl1T2o0R1p4NGotcjZBY3lhSU40d3FHc2hGeW03TkVmdTJQUEEzMElyenMxdFFjOVY0UlAteW1jaGswcEtRdDBHSUc3RXVjLXJNQnJDVFIwdkMtWWJya3hPZnZOVjNLSV9sa1NjWTE1SkYzeDZzdnBpLWEyMU9aYnR4a280MnFQTmVOd3AwU08xVXpLeWtIOXZWT0wxcnpqSl9NQXBobV9aM0JXMkctaHdVVS1uaDFnMDNxdGRTdld0M0RXcmlXVUZfRG8yNGhXT1F5SlF3aTFUaklId0lzOG16WlNkd3kyNjVQZU1telJxTmc0Uk0tUDFGVWZHRzBfUURQX1V3YkczdHB3Q290RDE1SUoydHVZUU1BanJFaS1zZzRRS3pIeWFFQnNQeDNvdE1IMXI1NWlFMElHd3hTLVlsQ1lKX0RWdHJpb25QazNlRTRDenBqdEU0Mk1iSjlxbnNWX2JkOFlEQjdHX1JNOFZPRDJxaE05UWN6YmJuMDVjcWphZE1kMVoyVHluWmR1QWZqN3BxaU9KM1dEVWt2UHhKUkhpN0Zucw?oc=5",
-            "published_at": "2026-12-18T06:31:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "洪水橋綠色智運系統西線展開招標　撥一住宅地補貼　料2031年通車",
-            "url": "https://www.hk01.com/社會新聞/60423351/洪水橋綠色智運系統西線展開招標-撥一住宅地補貼-料2031年通車",
-            "published_at": "2026-12-18T06:19:55+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "香港基建工程新聞",
-            "title": "香港政府新聞網- 洪水橋西線綠色運輸系統招標 - 香港政府新聞網",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KZFduOW9JaXVfdnQxZnhLX3JHU3g1OTBMc1dJSmNwOWVpdWF0UXRxQS1fSVhoU3lDU1drTXpWSURYZHlJeVB0RUpjbHpZYklOZFQ3Q21ZX3BEeHRzekpfZUkxeTVuSjJ0OXJ0em1xRnkwZHEyc2hiTQ?oc=5",
-            "published_at": "2026-12-18T07:52:03+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "RTHK 本地新聞",
-            "title": "洪水橋／厦村智慧綠色集運系統招標",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882078-20261218.htm",
-            "published_at": "2026-12-18T11:49:16+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "政府新聞公報",
-          "星島頭條",
-          "on.cc 東網",
-          "TVB 無綫新聞",
-          "HK01 香港01",
-          "香港基建工程新聞",
-          "RTHK 本地新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.12779,
-          22.50149
-        ]
-      },
-      "properties": {
-        "id": "677a8ed7c3500ddb",
-        "title": "古洞北公共運輸交匯處十二月二十日啓用 便利跨區往返",
-        "summary": "運輸署今日（十二月十八日）表示，位於古洞北第25區鄉梓路29號的古洞北公共運輸交匯處將於十二月二十日（星期日）啓用，以配合古洞北新發展區的房屋發展項目帶來的交通需求。 運輸署發言人說：「政府正全力推進",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "上水站",
-        "has_location": true,
-        "hk80_northing": 840209,
-        "hk80_easting": 831217,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800223.htm",
-        "published_at": "2026-12-18T03:09:02+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "古洞北公共運輸交匯處十二月二十日啓用 便利跨區往返",
-            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800223.htm",
-            "published_at": "2026-12-18T03:09:02+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.20919,
-          22.33585
-        ]
-      },
-      "properties": {
-        "id": "9913d92e52d61843",
-        "title": "位於油麻地的公眾停車場發展的道路工程建議刊憲",
-        "summary": "​政府今日（十二月十八日）刊憲，建議進行道路工程，以配合位於甘肅街與上海街交界的公眾停車場發展。 建議工程的詳情載於附件，公眾可於辦公時間在下列政府辦事處查閱有關工程的圖則和計劃︰ 香港中環統一碼頭道",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "油麻地的公眾停車場發展的道路",
-        "has_location": true,
-        "hk80_northing": 821866,
-        "hk80_easting": 839597,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800294.htm",
-        "published_at": "2026-12-18T03:02:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "位於油麻地的公眾停車場發展的道路工程建議刊憲",
-            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800294.htm",
-            "published_at": "2026-12-18T03:02:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1722,
-          22.29742
-        ]
-      },
-      "properties": {
-        "id": "d7d46b61ed2f103a",
-        "title": "勞工處舉辦職業健康公開講座",
-        "summary": "​勞工處一月四日（星期一）舉辦「預防上肢勞損」講座，講解上肢勞損的成因和預防措施，並示範和練習工作間運動，以加強僱主及僱員對上肢勞損的認識。 講座於下午三時三十分在尖沙咀梳士巴利道十號香港太空館演講廳",
-        "category": "industrial",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "尖沙咀梳士巴利道",
-        "has_location": true,
-        "hk80_northing": 817609,
-        "hk80_easting": 835786,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121700240.htm",
-        "published_at": "2026-12-18T03:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "勞工處舉辦職業健康公開講座",
-            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121700240.htm",
-            "published_at": "2026-12-18T03:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.9461,
-          22.2614
-        ]
-      },
-      "properties": {
-        "id": "01de7c7dd41dd3c1",
-        "title": "路政署招標承投「十一號幹線─北大嶼山交匯處」工程",
-        "summary": "路政署今日（十二月十八日）招標承投「十一號幹線─北大嶼山交匯處」工程（合約編號：HY/2027/02）。 工程預計於二○二七年中展開，需時約六十八個月完成。工程主要包括以下的設計及建造： 北大嶼山交匯",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "大嶼山巴士轉乘站",
-        "has_location": true,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800290.htm",
-        "published_at": "2026-12-18T03:00:00+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "路政署招標承投「十一號幹線─北大嶼山交匯處」工程",
-            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800290.htm",
-            "published_at": "2026-12-18T03:00:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "香港基建工程新聞",
-            "title": "路政署招標十一號幹線北大嶼山交匯處工程 - metrohk.com.hk",
-            "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPLXRUTUdVT19TdG52MGtpUEhKSnVwM1Y1cDlxWTIzbDRxMWlxWUxWSDdoWU9UVktiRkczSHhSMWpTRHBHTU91SnZXUW9MMjZBZVhENnRncUgyREtJcl94cDFENGNELWFNSTU5Zy1wZDdqM3Bjbzc2cDFEZnJ6SnJiZlpjRW5qUjQ0WExtNHd0LVlZV2FCOFI2MkxWN1dOeHFsNVU5a0ZrcWZWamEtaThZbC13UEl2RGhYT1M5VXdoVlF0S19YRzZ4QWxQZC1LeXdrdW5JS0g1ZldYQnRUTWxUZlY3T3hqVUJ6ZWQ2RDJJZl9qQUt2S2RndTVabk55LU9jUWdrNWEwczdEaDNrVlg4SHFtOHpMZHkxeHNVemtFMTA5TW8ycDJHcm96Z091S0oxbDROSWNUMHUwLXZROC1vOFpR?oc=5",
-            "published_at": "2026-12-18T03:00:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "政府新聞公報",
-          "香港基建工程新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.18814,
-          22.3764
-        ]
-      },
-      "properties": {
-        "id": "ead2f13356976c79",
-        "title": "沙田石門住宅地暫收最少3份標書",
-        "summary": "沙田石門大涌橋路住宅地將在中午截標。在遞交標書現場所見，暫收3份標書，當中華懋獨資入標。 項目是今季賣地表內唯一地皮，市場估值分歧，預計介乎約24.1億元至42.8億元，相當於每平方呎樓面地價4500",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "沙田石門大涌橋路",
-        "has_location": true,
-        "hk80_northing": 826356,
-        "hk80_easting": 837428,
-        "nearest_lamppost": "",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882007-20261218.htm",
-        "published_at": "2026-12-18T02:59:34+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "沙田石門住宅地暫收最少3份標書",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882007-20261218.htm",
-            "published_at": "2026-12-18T02:59:34+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "RTHK 本地新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1722,
-          22.29742
-        ]
-      },
-      "properties": {
-        "id": "0d4f88c6ee0f1585",
-        "title": "尖沙咀單位煙灰焫着雜物起火 11居民疏散有人帶同寵物犬",
-        "summary": "尖沙咀單位煙灰焫着雜物起火 11居民疏散有人帶同寵物犬",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "尖沙咀",
-        "has_location": true,
-        "hk80_northing": 817609,
-        "hk80_easting": 835786,
-        "nearest_lamppost": "",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218090257109-1218_00822_001.html",
-        "published_at": "2026-12-18T02:38:35.296076+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "尖沙咀單位煙灰焫着雜物起火 11居民疏散有人帶同寵物犬",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218090257109-1218_00822_001.html",
-            "published_at": "2026-12-18T02:38:35.296076+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "d14845f4fa7f8553",
-        "title": "鄧炳強：修訂消防條例涵蓋六大範疇 強化消防裝置規管及責任人制",
-        "summary": "立法會審議消防修訂條例草案及定額罰款消防條例草案，保安局局長鄧炳強表示，政府非常重視消防安全，而自宏福苑大火後，成立由他領導的「強化消防安全治理工作組」，從制度層面改革，避免同類事件再發生，又說今次是",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882001-20261218.htm",
-        "published_at": "2026-12-18T02:07:32+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "鄧炳強：修訂消防條例涵蓋六大範疇 強化消防裝置規管及責任人制",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882001-20261218.htm",
-            "published_at": "2026-12-18T02:07:32+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "00f8a3d435c779e7",
-        "title": "發放破產欠薪保障基金特惠款項個案刊憲",
-        "summary": "​勞工處處長今日（十二月十八日）根據《破產欠薪保障條例》（第380章）第16（1A）條及／或第18（2）條的規定，就僱員獲發破產欠薪保障基金特惠款項的個案於憲報刊登公告。 有關公告的詳情，請參閱 政府",
-        "category": "industrial",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800247.htm",
-        "published_at": "2026-12-18T01:30:45+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "發放破產欠薪保障基金特惠款項個案刊憲",
-            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800247.htm",
-            "published_at": "2026-12-18T01:30:45+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "24ab27cc18cc3297",
-        "title": "政府委任勞工顧問委員會委員",
-        "summary": "政府今日（十二月十八日）宣布委任新一屆勞工顧問委員會（勞顧會）十二位委員，任期由二○二七年一月一日起，為期兩年。 獲委任的委員包括以下五位由已登記的僱員工會選出的僱員代表： ＊ 譚金蓮 ＊ 勵娜 ＊ ",
-        "category": "industrial",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121700377.htm",
-        "published_at": "2026-12-18T01:30:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "政府委任勞工顧問委員會委員",
-            "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121700377.htm",
-            "published_at": "2026-12-18T01:30:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.21482,
-          22.32628
-        ]
-      },
-      "properties": {
-        "id": "e37048bcd1fbe032",
-        "title": "珍惜生命︱牛頭角嘉和園女子墮樓　當場身亡",
-        "summary": "今日（18日）上午8時許，警方接報牛頭角嘉和園嘉禮大廈一名女子疑從高處墮下，昏迷倒臥平台。救援人員到場經檢驗證實女事主已告身亡，稍後召仵工將 在Google 追蹤《香港01》 港聞 突發 珍惜生命︱牛",
-        "category": "industrial",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "牛頭角嘉和園嘉禮大廈",
-        "has_location": true,
-        "hk80_northing": 820806,
-        "hk80_easting": 840177,
-        "nearest_lamppost": "",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60423215/珍惜生命-牛頭角嘉和園女子墮樓-當場身亡",
-        "published_at": "2026-12-18T00:57:15+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "珍惜生命︱牛頭角嘉和園女子墮樓　當場身亡",
-            "url": "https://www.hk01.com/突發/60423215/珍惜生命-牛頭角嘉和園女子墮樓-當場身亡",
-            "published_at": "2026-12-18T00:57:15+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.23862,
-          22.29879
-        ]
-      },
-      "properties": {
-        "id": "da0912cafdfe6b1d",
-        "title": "油美苑梯間紙皮起火 暫列縱火跟進",
-        "summary": "油美苑梯間紙皮起火 暫列縱火跟進",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "油塘油美苑",
-        "has_location": true,
-        "hk80_northing": 817763,
-        "hk80_easting": 842631,
-        "nearest_lamppost": "",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218025405435-1218_00822_001.html",
-        "published_at": "2026-12-17T20:29:56.816576+00:00",
-        "report_count": 3,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "油美苑梯間紙皮起火 暫列縱火跟進",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218025405435-1218_00822_001.html",
-            "published_at": "2026-12-17T20:29:56.816576+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "油塘油美苑梯間紙皮起火　消防認為有可疑　案件暫列縱火",
-            "url": "https://www.hk01.com/突發/60423195/油塘油美苑梯間紙皮起火-消防認為有可疑-案件暫列縱火",
-            "published_at": "2026-12-17T19:00:13+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "星島頭條",
-            "title": "油塘油美苑梯間紙皮起火 警列縱火調查 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPLVF5LW1CdzllMmVVcjlxc0s4eVhNckF2S1JYVExtNnhJOFpXSnNGdGs3WlVJcG50S3o4Q0kxajZxVGtmRjFIODR3Q3FjeEUzcFlTa3dNdEpOdHhjeXNYOF9Rdlk0VXBhRFJCWXJoY0V6RVE4OHlqNENmM2YxLUl5TEZqQkxtSjFyU2wwa3FxQkx2dFgyTGpZVTZObm9MTW8xc0s4VjBVZ1RQajdBdnpTUGZReWhDbnRjamtUMVJ1UHpSdnQzS1pIMkdQWHdrdHE4M0JRbTNiQVVyNC1LYy1iemEtMVNoa2VoV1VWY3VEZ2xTRm4wYmdzRktpaHM4YzJvVkdjeXctRVY2WnRFb1pJM2xoeFBZZTRuc1dYYi1yLU1INkZSR0tWYktmOA?oc=5",
-            "published_at": "2026-12-18T00:17:30+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "HK01 香港01",
-          "星島頭條"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "f1f93b0acbad804f",
-        "title": "香港交通消息實時更新 | 隧道實時路面情況+主要幹道估計行車時間 - ezone.hk",
-        "summary": "香港交通消息實時更新 | 隧道實時路面情況+主要幹道估計行車時間 &nbsp;&nbsp; ezone.hk",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "香港基建工程新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPdkI1X1JrcVREcTJ1b0w3bWloeXFiV0FnUk4tY3Q2cGtKdzV3Z1hpZlpodXF3ZkhDYnpzMXgxQmhsZEJLVXB2MWV6dEJRTEdLUWJzSXg3MDNOZHBCaXZCYWZmeGlBNkYtSDBhbkRCNWQ3eVNrZ2E5bmVDTWI0Mk00OVFDUVk3cXZ6UHJhb0tHMk81OWpMdlZFd1dfampkb2I0MDViMVBEcE9BTDVCYXd2MmRoa21kTFA0YndfeFhacmZGdVE4SWFiRDVkeElqcF9LdnYyandEcWFyMXRqbWkxQ1A1bXRhX2ZlbW1XX2hIWUVIb1RuWG91VVNjUnU2Y3o2ZFh1dUh4SmR3blVXSlZ2UkNvOEJYcDdWMjJ3NE9LQmRNUXVmcVF5UGtVTWs5Z09VUUhicF9fQS12RTJCQTV3M1picm54OVJVcXRHdkFhb1A0VV9rSWhFVnZIM05FWU94Y0xqZWpoTkJ0UTlwNGFqTVlZd2pYRW42R3BfQVZvRUJJNmJa?oc=5",
-        "published_at": "2026-12-17T17:55:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "香港基建工程新聞",
-            "title": "香港交通消息實時更新 | 隧道實時路面情況+主要幹道估計行車時間 - ezone.hk",
-            "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPdkI1X1JrcVREcTJ1b0w3bWloeXFiV0FnUk4tY3Q2cGtKdzV3Z1hpZlpodXF3ZkhDYnpzMXgxQmhsZEJLVXB2MWV6dEJRTEdLUWJzSXg3MDNOZHBCaXZCYWZmeGlBNkYtSDBhbkRCNWQ3eVNrZ2E5bmVDTWI0Mk00OVFDUVk3cXZ6UHJhb0tHMk81OWpMdlZFd1dfampkb2I0MDViMVBEcE9BTDVCYXd2MmRoa21kTFA0YndfeFhacmZGdVE4SWFiRDVkeElqcF9LdnYyandEcWFyMXRqbWkxQ1A1bXRhX2ZlbW1XX2hIWUVIb1RuWG91VVNjUnU2Y3o2ZFh1dUh4SmR3blVXSlZ2UkNvOEJYcDdWMjJ3NE9LQmRNUXVmcVF5UGtVTWs5Z09VUUhicF9fQS12RTJCQTV3M1picm54OVJVcXRHdkFhb1A0VV9rSWhFVnZIM05FWU94Y0xqZWpoTkJ0UTlwNGFqTVlZd2pYRW42R3BfQVZvRUJJNmJa?oc=5",
-            "published_at": "2026-12-17T17:55:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.97068,
-          22.38159
-        ]
-      },
-      "properties": {
-        "id": "d464320d7beca85d",
-        "title": "今日新聞8分鐘｜七人車逆線迎頭撼停10秒逃｜上水街頭怒斬兩漢",
-        "summary": "黃大仙港鐵站冒煙　現場瀰漫臭膠味　初步疑涉「尿袋」 港鐵黃大仙站發生冒煙事件。今日（16日）晚上9時許，黃大仙站月台位置據報有煙冒出。《香港0 在Google 追蹤《香港01》 港聞 社會新聞 今日新",
-        "category": "traffic",
-        "department": "運輸署 (TD)",
-        "location_name": "屯門海珠路右轉海皇路",
-        "has_location": true,
-        "hk80_northing": 826945,
-        "hk80_easting": 815033,
-        "nearest_lamppost": "",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/社會新聞/60423075/今日新聞8分鐘-七人車逆線迎頭撼停10秒逃-上水街頭怒斬兩漢",
-        "published_at": "2026-12-17T13:00:21+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "今日新聞8分鐘｜七人車逆線迎頭撼停10秒逃｜上水街頭怒斬兩漢",
-            "url": "https://www.hk01.com/社會新聞/60423075/今日新聞8分鐘-七人車逆線迎頭撼停10秒逃-上水街頭怒斬兩漢",
-            "published_at": "2026-12-17T13:00:21+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "22e0f3996c3cd2f0",
-        "title": "發展局局長完成廣州和深圳訪問行程（附圖）",
-        "summary": "​發展局局長甯漢豪今日（十二月十七日）結束廣州和深圳兩天訪問行程，其間進行了一系列交流及考察活動。 &nbsp; 今日上午，甯漢豪在發展局常任秘書長（工務）劉俊傑陪同下，拜訪深圳市前海深港現代服務業合",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700611.htm",
-        "published_at": "2026-12-17T13:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "發展局局長完成廣州和深圳訪問行程（附圖）",
-            "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700611.htm",
-            "published_at": "2026-12-17T13:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "f2ba7224daa8cd40",
-        "title": "甯漢豪：香港與廣東省可進一步深化工程管理等領域協作",
-        "summary": "發展局局長甯漢豪結束廣州及深圳兩天訪問行程，甯漢豪總結行程時表示，隨著北都全速推進及產業園公司相繼成立所帶來的龐大機遇，香港與廣東省可進一步發揮優勢互補，深化在工程管理、科技研發、標準制定及人才交流等",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1881942-20261217.htm",
-        "published_at": "2026-12-17T12:59:24+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "甯漢豪：香港與廣東省可進一步深化工程管理等領域協作",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881942-20261217.htm",
-            "published_at": "2026-12-17T12:59:24+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.15578,
-          22.28429
-        ]
-      },
-      "properties": {
-        "id": "145f6fea24db9e45",
-        "title": "中環警察鐵馬與的士相撞　警員手傷　干諾道中往上環一度擠塞",
-        "summary": "中環發生涉及警車的交通意外。今日（17日）晚上7時46分，據報一輛警察電單車及一輛的士，駛至干諾道中近香港大會堂對開時發生相撞。意外中，一名男 在Google 追蹤《香港01》 港聞 突發 中環警察鐵",
-        "category": "traffic",
-        "department": "運輸署 (TD)",
-        "location_name": "中環",
-        "has_location": true,
-        "hk80_northing": 816156,
-        "hk80_easting": 834094,
-        "nearest_lamppost": "",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60423151/中環警察鐵馬與的士相撞-警員手傷-干諾道中往上環一度擠塞",
-        "published_at": "2026-12-17T12:53:51+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "中環警察鐵馬與的士相撞　警員手傷　干諾道中往上環一度擠塞",
-            "url": "https://www.hk01.com/突發/60423151/中環警察鐵馬與的士相撞-警員手傷-干諾道中往上環一度擠塞",
-            "published_at": "2026-12-17T12:53:51+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "41553e7a5dfb05ca",
-        "title": "銀行公會：密切留意利率變化 現時信貸風險可控",
-        "summary": "銀行公會署理主席陳文表示，近期能源價格稍為回落，但仍處於高位，美國最新通脹數據亦高於目標區間。利率期貨顯示，市場預計聯儲局明年仍有加息空間。 他說，美國調整利率的時機和幅度，取決於通脹走勢、就業市場及",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1881938-20261217.htm",
-        "published_at": "2026-12-17T12:43:36+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "銀行公會：密切留意利率變化 現時信貸風險可控",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881938-20261217.htm",
-            "published_at": "2026-12-17T12:43:36+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "be161b37fb9c4b84",
-        "title": "銀行公會：提醒市民妥善保管個人資料 業界以AI對抗AI",
-        "summary": "金管局早前表示，渣打因為系統偵測到異常活動，決定實施額外保安措施，一度暫停網上及流動理財服務。 銀行公會署理主席陳文不評論個別事件，但指出網絡安全是全球金融體系共同面對的挑戰，業界一向重視客戶個人資料",
-        "category": "flooding",
-        "department": "渠務署 (DSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1881935-20261217.htm",
-        "published_at": "2026-12-17T12:34:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "銀行公會：提醒市民妥善保管個人資料 業界以AI對抗AI",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881935-20261217.htm",
-            "published_at": "2026-12-17T12:34:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "787b1caa4b88c9d9",
-        "title": "3款無線充電器存過熱風險 海關發禁售令籲停用",
-        "summary": "香港近期接連發生多宗涉及俗稱「尿袋」外置充電器過熱及起火意外，尿袋安全不容忽視。海關提醒市民，3款具無線充電功能的外置充電器，有過熱及引致燒傷的潛在危險，呼籲市民立即停用。海關早前巡查並試購20款外置",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Yahoo 香港新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.news.yahoo.com/3%E6%AC%BE%E7%84%A1%E7%B7%9A%E5%85%85%E9%9B%BB%E5%99%A8%E5%AD%98%E9%81%8E%E7%86%B1%E9%A2%A8%E9%9A%AA-%E6%B5%B7%E9%97%9C%E7%99%BC%E7%A6%81%E5%94%AE%E4%BB%A4%E7%B1%B2%E5%81%9C%E7%94%A8-200000958.html",
-        "published_at": "2026-12-17T12:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Yahoo 香港新聞",
-            "title": "3款無線充電器存過熱風險 海關發禁售令籲停用",
-            "url": "https://hk.news.yahoo.com/3%E6%AC%BE%E7%84%A1%E7%B7%9A%E5%85%85%E9%9B%BB%E5%99%A8%E5%AD%98%E9%81%8E%E7%86%B1%E9%A2%A8%E9%9A%AA-%E6%B5%B7%E9%97%9C%E7%99%BC%E7%A6%81%E5%94%AE%E4%BB%A4%E7%B1%B2%E5%81%9C%E7%94%A8-200000958.html",
-            "published_at": "2026-12-17T12:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.22059,
-          22.28413
-        ]
-      },
-      "properties": {
-        "id": "53ef657291564de8",
-        "title": "筲箕灣爆鹹水管一度影響愛東邨三座大廈供水 下午5時半起陸續恢復正常 - TVB",
-        "summary": "筲箕灣爆鹹水管一度影響愛東邨三座大廈供水 下午5時半起陸續恢復正常 &nbsp;&nbsp; TVB",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "筲箕灣爆鹹水管一度影響愛東邨",
-        "has_location": true,
-        "hk80_northing": 816139,
-        "hk80_easting": 840773,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPS1JTMWFqTlQ5T3pGOWFMQ0U2LUk4UlVCQUFiTlVtMXNaRDdFSkhoMFozNDVlR3B6OUlZdi1LYWpqYmFuOWdpZG5CWkg4cnctay1HTWVGUzNTdHRIOUx6eGZqSzlVbThubF83QktlN1ZXcUxKTkZjbWNvZEdfdUZZemlwS1l3elFWRFREWEFPcDhXNWU2bUJZa3drWWJMNGV5bE95Y2VDWldGZFNrSDFlQ2hJT2NUWXJja3BfQTB3ZEVacDZ6TlI2Z2V1Rjd2bWVRb1ZnZWEtSU1PMENlZlJ4T1pqclh0TWk0ZVhqMHRLSTlkWkNGc2lCT1JPQkZEYWJaeHVyQmk3dHZsbmNOWUFNdjJlSGF4c1JYWVZDbUFIZVNEeUNxTjZ6ODBmSUJsdkV6U3hkVVBZWVdITGppTnRGQzlMV1RENTZDazRkeTlCN1ZjMlpwV0NDZFVZMk1BWHBaWjZNUDNUaGphUmd2UXpSTWVWS1Bfa19xcFpXVXJhRUxLSzZkZG4xWTZ3NDR3YTJhRkpfREw3SlRYcmZRMmxSRGdXRGxGZ0dsWnVkaTlDdTNvbk1zVEhKakVrNUk?oc=5",
-        "published_at": "2026-12-17T11:45:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "筲箕灣爆鹹水管一度影響愛東邨三座大廈供水 下午5時半起陸續恢復正常 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPS1JTMWFqTlQ5T3pGOWFMQ0U2LUk4UlVCQUFiTlVtMXNaRDdFSkhoMFozNDVlR3B6OUlZdi1LYWpqYmFuOWdpZG5CWkg4cnctay1HTWVGUzNTdHRIOUx6eGZqSzlVbThubF83QktlN1ZXcUxKTkZjbWNvZEdfdUZZemlwS1l3elFWRFREWEFPcDhXNWU2bUJZa3drWWJMNGV5bE95Y2VDWldGZFNrSDFlQ2hJT2NUWXJja3BfQTB3ZEVacDZ6TlI2Z2V1Rjd2bWVRb1ZnZWEtSU1PMENlZlJ4T1pqclh0TWk0ZVhqMHRLSTlkWkNGc2lCT1JPQkZEYWJaeHVyQmk3dHZsbmNOWUFNdjJlSGF4c1JYWVZDbUFIZVNEeUNxTjZ6ODBmSUJsdkV6U3hkVVBZWVdITGppTnRGQzlMV1RENTZDazRkeTlCN1ZjMlpwV0NDZFVZMk1BWHBaWjZNUDNUaGphUmd2UXpSTWVWS1Bfa19xcFpXVXJhRUxLSzZkZG4xWTZ3NDR3YTJhRkpfREw3SlRYcmZRMmxSRGdXRGxGZ0dsWnVkaTlDdTNvbk1zVEhKakVrNUk?oc=5",
-            "published_at": "2026-12-17T11:45:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.19674,
-          22.32536
-        ]
-      },
-      "properties": {
-        "id": "81c7e6be86748ec1",
-        "title": "土拓署：啟德智慧綠色集運系統造價較單軌低",
-        "summary": "土木工程拓展署表示，啟德智慧綠色集體運輸系統較之前曾提出的單軌系統，設計較輕巧，造價較低，維護成本亦較低。 土木工程拓展署東拓展處處長梁中立接受本台節目訪問時表示，中標公司提出會善用預製組件及機電合成",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "啟德",
-        "has_location": true,
-        "hk80_northing": 820704,
-        "hk80_easting": 838315,
-        "nearest_lamppost": "",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": true,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1881922-20261217.htm",
-        "published_at": "2026-12-17T11:33:15+00:00",
-        "report_count": 5,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "土拓署：啟德智慧綠色集運系統造價較單軌低",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881922-20261217.htm",
-            "published_at": "2026-12-17T11:33:15+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "香港基建工程新聞",
-            "title": "點觀香港｜房協啟德觀塘新盤7折發售 最平26萬上車 啟德綠色集運料2031年通車 - dotdotnews",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zeG5qTlZmUTB6b0d1QWdZQ2IwMXBwT3NKZW9WNGJkWGczRDZYS1lIUVBrbnhXLUl3Sm44ZXlwa0xrQXJsZ0g3M0dfYUx5VEtZbGI0Y3YtMC01SFQtTWQzeV9vTWNhQ29OclMwY2l1cmdTQmtSSU9Pd01R?oc=5",
-            "published_at": "2026-12-17T11:15:01+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "LIHKG 連登",
-            "title": "新地與載通33億元中標啟德智慧綠色集體運輸系統項目 - LIHKG 討論區",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UWmVGNmMxZ1BZdEZhc0N6dGNyMlNlaUxNWUcya1JrRFpJZG9DWkpRLVFYcmN6Q3pTdURNWHF2RE9wZ2VjVDFkODhsdVo2bjVU?oc=5",
-            "published_at": "2026-12-17T01:30:21+00:00",
-            "tier": "social"
-          },
-          {
-            "source": "Facebook 公開貼文",
-            "title": "經民聯BPA: 【🚆 啟德智慧綠色集體運輸系統批出👏👏——「三大創新」推動基建提速提效】 16.12.2026 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85WW9VcWZRbWZPNTZwZHp0X0lKbG9oZkF1ZE9BNnVWVVhLTnM1LW9GZXlEX004RTNJcVBDOTVzNFBkenk3TlhuOEFCZkxveFFwYUE4LVlQb25UTEU4MVg3Z0E2dU9WUkNBbmc?oc=5",
-            "published_at": "2026-12-17T06:18:51+00:00",
-            "tier": "social"
-          },
-          {
-            "source": "Instagram 公開貼文",
-            "title": "【33 億港元落定！香港首條「智軌」來了，全程約 6 元直通啟德體育園與郵輪碼頭】 困擾啟德居民、遊客及大型賽事觀眾已久的「最後一公里」交通難題，終於迎來歷史性突破。12 月 16 日，香港特區政府運輸及物流局正式公布啟德智慧綠色集體運輸系統項目的評標結果， - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZTjVXTzVleHZsc2JTMmZmNGdnTnBHMlFJRDBzSi1vQVpEVWg3WThBM0g1TVdWVVlpY1NNWU5XTGd5Ni1VeDkxUExNYjA3QlE0ZVE?oc=5",
-            "published_at": "2026-12-17T11:00:07+00:00",
-            "tier": "social"
-          }
-        ],
-        "sources_list": [
-          "RTHK 本地新聞",
-          "香港基建工程新聞",
-          "LIHKG 連登",
-          "Facebook 公開貼文",
-          "Instagram 公開貼文"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.22856,
-          22.28238
-        ]
-      },
-      "properties": {
-        "id": "54b9c99a7764aaad",
-        "title": "筲箕灣愛蝶灣爆鹹水管　維修後恢復沖廁水",
-        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "筲箕灣愛禮街及愛賢街",
-        "has_location": true,
-        "hk80_northing": 815945,
-        "hk80_easting": 841595,
-        "nearest_lamppost": "",
-        "source": "Now 新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.now.com/home/local/player?newsId=673674",
-        "published_at": "2026-12-17T11:25:33+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "Now 新聞",
-            "title": "筲箕灣愛蝶灣爆鹹水管　維修後恢復沖廁水",
-            "url": "https://news.now.com/home/local/player?newsId=673674",
-            "published_at": "2026-12-17T11:25:33+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "筲箕灣爆水管｜水務署： 水管使用25年現鏽蝕　沖廁水供應已恢復",
-            "url": "https://www.hk01.com/突發/60422998/筲箕灣爆水管-水務署-水管使用25年現鏽蝕-沖廁水供應已恢復",
-            "published_at": "2026-12-17T08:15:56+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "Now 新聞",
-          "HK01 香港01"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "0e0786f4655d7a7d",
-        "title": "銀行公會：明年推金融基建升級支持實體經濟市場料明年存加息空間- 香港 - 大公文匯網",
-        "summary": "銀行公會：明年推金融基建升級支持實體經濟市場料明年存加息空間- 香港 &nbsp;&nbsp; 大公文匯網",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "香港基建工程新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fWXg1Vl90X2h6Yzl3bUpRaFhJa3ZERm9GbFFJNXgxSUNINlhrX0hrRF9IYXJWaXVHY2gzZ2kzQjNBTFk4OE1JNlpvYjdZbkhMaEZDdFZ3Q050UWw1akpxNzduNVhFN3FwVTZkQnYxcWY?oc=5",
-        "published_at": "2026-12-17T11:16:58+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "香港基建工程新聞",
-            "title": "銀行公會：明年推金融基建升級支持實體經濟市場料明年存加息空間- 香港 - 大公文匯網",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fWXg1Vl90X2h6Yzl3bUpRaFhJa3ZERm9GbFFJNXgxSUNINlhrX0hrRF9IYXJWaXVHY2gzZ2kzQjNBTFk4OE1JNlpvYjdZbkhMaEZDdFZ3Q050UWw1akpxNzduNVhFN3FwVTZkQnYxcWY?oc=5",
-            "published_at": "2026-12-17T11:16:58+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.22932,
-          22.27698
-        ]
-      },
-      "properties": {
-        "id": "1505840e44ccdd55",
-        "title": "筲箕灣有鹹水管因鏽蝕爆裂 水務署指爭取明早6時前恢復 - TVB",
-        "summary": "筲箕灣有鹹水管因鏽蝕爆裂 水務署指爭取明早6時前恢復 &nbsp;&nbsp; TVB",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "筲箕灣",
-        "has_location": true,
-        "hk80_northing": 815348,
-        "hk80_easting": 841673,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQX3ZDVExRUlkzLXVYSUh3bThRTUx2Z3pzeTNYc0hFOC1TQWxSMWUzTHRvT3RyWnk0eDAwbUdPUXN2MUh0eEVRcWpnRXQ2Zlp2d1hZRGg0NjdSVjFvQm03R2tPUmc5cDBFeF8wQUdZaE9KM3dwZHhmNWV0WFl5ZmhQYUNiMktEdjJ1YjV0a2txYXdiYXcwMjJWdHplbm1jQXZFb016T2RRdFBUcmtfb3NjUmhUM3pXbUJoUTVuX1dqdW5pTVJ1QnJpMkdHTFVCRkZrVnVqRXZpMFpGZFVCRVNDUEF5Qkx2UG5Pbk10UEF6dWFGd2FDZ2tRQi1zR3hXT3NsUXZSbmd0bWpMZXdYeVpqaFg2RXF0c19qRnpOLW5qd2ZoSUJ0ZEN4cEZQQ1JOMVF3U3NUNWQ2c01xZ3dKUXE4NW5ZNTQtWTRJU3R5OGVFR1ZZMXlsczFBT1VVa2s3Zkhjb1JIRHNLUzg?oc=5",
-        "published_at": "2026-12-17T11:02:00+00:00",
-        "report_count": 4,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "筲箕灣有鹹水管因鏽蝕爆裂 水務署指爭取明早6時前恢復 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQX3ZDVExRUlkzLXVYSUh3bThRTUx2Z3pzeTNYc0hFOC1TQWxSMWUzTHRvT3RyWnk0eDAwbUdPUXN2MUh0eEVRcWpnRXQ2Zlp2d1hZRGg0NjdSVjFvQm03R2tPUmc5cDBFeF8wQUdZaE9KM3dwZHhmNWV0WFl5ZmhQYUNiMktEdjJ1YjV0a2txYXdiYXcwMjJWdHplbm1jQXZFb016T2RRdFBUcmtfb3NjUmhUM3pXbUJoUTVuX1dqdW5pTVJ1QnJpMkdHTFVCRkZrVnVqRXZpMFpGZFVCRVNDUEF5Qkx2UG5Pbk10UEF6dWFGd2FDZ2tRQi1zR3hXT3NsUXZSbmd0bWpMZXdYeVpqaFg2RXF0c19qRnpOLW5qd2ZoSUJ0ZEN4cEZQQ1JOMVF3U3NUNWQ2c01xZ3dKUXE4NW5ZNTQtWTRJU3R5OGVFR1ZZMXlsczFBT1VVa2s3Zkhjb1JIRHNLUzg?oc=5",
-            "published_at": "2026-12-17T11:02:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "on.cc 東網",
-            "title": "筲箕灣地底水管爆裂 10米水柱橫越4行車線 途經車輛遭激噴 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVRHNzY4YmdXLVBzbzBQdVg1amFxUkJlbE1vRVRnRWlYMlJ0QmFWZklPWGxVRlB4d25fdU9aRnNwYVo1VklQNzUxN0QxTm83Q19WN0FoX1FYbklsZVpicjkzZFhJaS1PRGlTZVktbDJFOUR2MWRzbnJmUHRqZUtyZWczZ1VieWRHM2Rv?oc=5",
-            "published_at": "2026-12-17T05:46:25+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "有片｜筲箕灣又爆水管　鹹水勁射3條行車線　小巴遭側擊掉頭走",
-            "url": "https://www.hk01.com/突發/60422897/有片-筲箕灣又爆水管-鹹水勁射3條行車線-小巴遭側擊掉頭走",
-            "published_at": "2026-12-17T05:38:10+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Facebook 公開貼文",
-            "title": "震撼 【緊貼 @01新聞 】全文： https://www.hk01.com/sns/article/60422897?utm_medium=Social&utm_source=fbpost&utm_campaign=mama #筲箕灣 #爆水管 #01突發 #01新聞 #香港01 -------------------------------------------------- 下載《香港01》App，瀏覽更多中外政經時事、廣集評論、深入偵查！ 立即下載 →https://hk01.app.link/App_FBHK01 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMi-AVBVV95cUxNcmN2MHk5TUpKekFPMUZIYTIwdDhSUDVqcUZvdEZ0VGdOQmhSd01rTXE4YWVTUWxVaUxnOUxmcjFZTE56eW5FY2hRaUJNcXl5QWhJZUJaX1Q3SmR6TDhQemNwWkN3ZkhSMEVrVkFnRTdrWUdFNHlubjZ3UUJoeFFmbzF0VTRVTEtnQmZfamFPNktYY1RwSDhpUmhMb2U2NTZHbHViSVJKbERHbkFYcS1mY0Nsc3JsUkFBSTZYSnIxVG5nWldGSnI5cnpMZmlCSkpVZFA5TDhJS0R2eW1VUVV6MHhXZzVKWGdmR2dMQ1BXV0w5NGF0ZkNGcENBRF84RGtmNUY5aHI0alVkS1hYREJnN0xsSUpLR1ZudGQ4SzM5R0NzWHZidFRrcjZHbUtPdzVtU1FUenFEZjlDcmlMeXBocHpMUUl3Q09pSkZydGtvSVdQM0xuYko0MjgzSEQxcGtKOHZWanZQZTY2V19PR0VxUm1uNV93SFUxOE5DZUNRZTZqYlRYRWg5Q3B6U2YzbldtM2E4S21sUDRqUnAzQUZGWGtOOUh3WXF6bi1JUWVlcmtyWXJQeXpIMlR2eGJ2NldFaDdqOXBKc0xjeFNHN1JBSmtJaWt5TkZvUUw4N00zVlZ2UlRKWXNhUXA0dVpvZ1BnSzRlUk16OGVNQmxNa2xsa1JQUExCWm85U2RBQXRvT01UWWRnSm42T1hUS1JlQUZOa3lzNm5ib3RUS2pqQnlEWU1ySlhnTzFMTU1fRkphVFFDbmQwbGJJazcyOVM5SnQwbzRPWWRSX0JfUmdOTV9PMDNYUnZHbGxNczBiMjZYaUZqQjB3UEgxZzBpSUhlVU9HbjhXaU5wSlg5eDZLbVMwbUtMamEtYlpJTC1pRVR5X3pvMndmZ0NVaU1GamhFY1RKWkxMZVNrQllIN2s4N25MOEt0RDRZUEVzNG9fdHY3RnVyU19QYVNLYU8tREpGNHdUQnJhaFI0U25kbk9NN29pRHJJZUNra3ZJ?oc=5",
-            "published_at": "2026-12-17T13:00:06+00:00",
-            "tier": "social"
-          }
-        ],
-        "sources_list": [
-          "TVB 無綫新聞",
-          "on.cc 東網",
-          "HK01 香港01",
-          "Facebook 公開貼文"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.14021,
-          22.28817
-        ]
-      },
-      "properties": {
-        "id": "7366baec351fee40",
-        "title": "中間人行賄法團秘書圖奪7000萬元大維修合約 被判監7個月",
-        "summary": "廉政公署早前起訴一名曾任職物業顧問的中間人，行賄一名私人住宅大廈時任業主立案法團秘書，以圖協助一間工程承建商取得大廈逾7000萬元的大維修合約，賄款為工程利潤的3成，即約210萬元。被告在區域法院被判",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "西營盤均益大廈",
-        "has_location": true,
-        "hk80_northing": 816586,
-        "hk80_easting": 832490,
-        "nearest_lamppost": "",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1881915-20261217.htm",
-        "published_at": "2026-12-17T10:25:45+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "中間人行賄法團秘書圖奪7000萬元大維修合約 被判監7個月",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881915-20261217.htm",
-            "published_at": "2026-12-17T10:25:45+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "383d805bf63b4ab2",
-        "title": "【李澤湘：北部都會區宜「小步快跑」試點先行 打造創科產業集聚高地】香港科技大學教授、香港智能建造研發中心主任李澤湘15日接受人民網採訪時表示，北部都會區建設可採取「小步快跑」思路，以先行試點快速試錯，探索教育、人才、創科、產業一體化發展路徑，依託新工科教育與硬科技創業，構建特色鮮明的北都創科體系。 閲讀原文：http://gba.people.cn/n1/2026/1216/c42272-40852669.html - Facebook",
-        "summary": "【李澤湘：北部都會區宜「小步快跑」試點先行 打造創科產業集聚高地】香港科技大學教授、香港智能建造研發中心主任李澤湘15日接受人民網採訪時表示，北部都會區建設可採取「小步快跑」思路，以先行試點快速試錯，",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMihghBVV95cUxQeDVzeDZjMV9GeExhZkc3emtlLUhHMklSbk8wVUhkX0F5OEJyOTRmaUlhXzBaOWhVWjY3Q05GTUpGQWhudnBCcFAwdXAxLUxqQzNSOTBaMWlmdTVHMUdXNmpOOHJWTUFlbFhsTmVkOXlMZ0tpY0k2T0ViQThSTWJwWnZ4RnFrNkV3RXUxUGFxSUZwTnNDeUZlQnl2NGsxbmIzbmREd3g0QWtldk9GakNwalhqUjRCOGlhOWNhMmRjdW9XcGc5NXNCQWl6OUpzeHFLWmg1aXhNa1VWSjk5d21iaG1ZeFRRTnlQVFVvSFJYYTBDcGx2dGpPSDNkaUlwaUNHdjB1dk1LV1NuYmI0R3hZYWQ5WTk3MUJoYTMyaWRHTXZxMGVEb1NFYmhBVUpab19zNlJuN29ON1BkSWNHb00yOXVHMGtIakxUc01LNkhqdHZWWEp0cVZtRkhfaG8tamg3QWxyUWRnZzU3azRvNHN5eFEwLVVlQ1o4bDNMd19oMGQ5NVhkeGR5Y25hNUduck1ZaTgtaTNPeTlqTURYbU5YOHB3NVMwbTBJS2Jja0pFOWI1VWltTVJHQy1fUnY2aEx5VmFWVnNiaUE2NGc3eDdpazl0UlNqcWRkZXNLbjJLNHRIYVhpX2I0c0xmNS1FMllqTVpqRmRTX0ZzUTFkcDhLWWRTM1d4ei1wUzJzVFhkT3cyamlLMERDck1QVmhJTzczYW5taGtFTlQwQjI3RFRocWhhRHdZT0pVNFNZY2JGWDlGMUc1MjczX0FET3c2ejlnVjJORnFEeHBibjQ1SUZQajJWZjBtaG5vclBOSnJfZFVqOHZ0VE9VTEUzMjd2QmQ3aGptV0Q2OGIxWk84aWxhY3U4V1hncks1T21iajVXRDJQMEZmdDcwTkZPRWk1bTRKVWJHSEFtVUpUMGdQYVRRd19vcnY0b1hwV25KeTV5dGh2V1ctSy1QSlZpdzdfanVwQVpnd1M4dFdzNUgteWJRc2Job1FFMFV4a3ZscHk4QWZOSGZpbk91OTlKOGRKeGNrTi1MTFBZZWoxejdoR1VRUEc4RWIyNkt6eTZwTDV4VW1VOEZKVWJLaDFCSUJGYS1YZjlyeExjLWlSTDlrWVZTRjhIcmE2dHJnMy1Sb1llRFdZR2ZyZnFpVlRDZndncVNvOFhmaGVqbkFBRFY1aXM0WjRRamtXRUQ0SHlUYzVQNWc2SnpLNml3R3hjWThmQWF1SjBhck5SWDNFS0UzVzZFck1KUFJLOXFvRFZEdW9VWHcydWZpMWJkTzV2WGMzOEw2NWN6TnYwa1F5MjdWUkEzd2xocUhjT0c0ckdySmFGWnQ2T3V3clNFVndfNU8tanJnN2xtbUZn?oc=5",
-        "published_at": "2026-12-17T10:00:39+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "【李澤湘：北部都會區宜「小步快跑」試點先行 打造創科產業集聚高地】香港科技大學教授、香港智能建造研發中心主任李澤湘15日接受人民網採訪時表示，北部都會區建設可採取「小步快跑」思路，以先行試點快速試錯，探索教育、人才、創科、產業一體化發展路徑，依託新工科教育與硬科技創業，構建特色鮮明的北都創科體系。 閲讀原文：http://gba.people.cn/n1/2026/1216/c42272-40852669.html - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMihghBVV95cUxQeDVzeDZjMV9GeExhZkc3emtlLUhHMklSbk8wVUhkX0F5OEJyOTRmaUlhXzBaOWhVWjY3Q05GTUpGQWhudnBCcFAwdXAxLUxqQzNSOTBaMWlmdTVHMUdXNmpOOHJWTUFlbFhsTmVkOXlMZ0tpY0k2T0ViQThSTWJwWnZ4RnFrNkV3RXUxUGFxSUZwTnNDeUZlQnl2NGsxbmIzbmREd3g0QWtldk9GakNwalhqUjRCOGlhOWNhMmRjdW9XcGc5NXNCQWl6OUpzeHFLWmg1aXhNa1VWSjk5d21iaG1ZeFRRTnlQVFVvSFJYYTBDcGx2dGpPSDNkaUlwaUNHdjB1dk1LV1NuYmI0R3hZYWQ5WTk3MUJoYTMyaWRHTXZxMGVEb1NFYmhBVUpab19zNlJuN29ON1BkSWNHb00yOXVHMGtIakxUc01LNkhqdHZWWEp0cVZtRkhfaG8tamg3QWxyUWRnZzU3azRvNHN5eFEwLVVlQ1o4bDNMd19oMGQ5NVhkeGR5Y25hNUduck1ZaTgtaTNPeTlqTURYbU5YOHB3NVMwbTBJS2Jja0pFOWI1VWltTVJHQy1fUnY2aEx5VmFWVnNiaUE2NGc3eDdpazl0UlNqcWRkZXNLbjJLNHRIYVhpX2I0c0xmNS1FMllqTVpqRmRTX0ZzUTFkcDhLWWRTM1d4ei1wUzJzVFhkT3cyamlLMERDck1QVmhJTzczYW5taGtFTlQwQjI3RFRocWhhRHdZT0pVNFNZY2JGWDlGMUc1MjczX0FET3c2ejlnVjJORnFEeHBibjQ1SUZQajJWZjBtaG5vclBOSnJfZFVqOHZ0VE9VTEUzMjd2QmQ3aGptV0Q2OGIxWk84aWxhY3U4V1hncks1T21iajVXRDJQMEZmdDcwTkZPRWk1bTRKVWJHSEFtVUpUMGdQYVRRd19vcnY0b1hwV25KeTV5dGh2V1ctSy1QSlZpdzdfanVwQVpnd1M4dFdzNUgteWJRc2Job1FFMFV4a3ZscHk4QWZOSGZpbk91OTlKOGRKeGNrTi1MTFBZZWoxejdoR1VRUEc4RWIyNkt6eTZwTDV4VW1VOEZKVWJLaDFCSUJGYS1YZjlyeExjLWlSTDlrWVZTRjhIcmE2dHJnMy1Sb1llRFdZR2ZyZnFpVlRDZndncVNvOFhmaGVqbkFBRFY1aXM0WjRRamtXRUQ0SHlUYzVQNWc2SnpLNml3R3hjWThmQWF1SjBhck5SWDNFS0UzVzZFck1KUFJLOXFvRFZEdW9VWHcydWZpMWJkTzV2WGMzOEw2NWN6TnYwa1F5MjdWUkEzd2xocUhjT0c0ckdySmFGWnQ2T3V3clNFVndfNU8tanJnN2xtbUZn?oc=5",
-            "published_at": "2026-12-17T10:00:39+00:00",
-            "tier": "social"
-          }
-        ],
-        "sources_list": [
-          "Facebook 公開貼文"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "6b924b901e64b458",
-        "title": "東京有大廈吊船高處墮下 三名男工人死亡 - TVB",
-        "summary": "東京有大廈吊船高處墮下 三名男工人死亡 &nbsp;&nbsp; TVB",
-        "category": "industrial",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUmV2QXFfWm5ZeFc3WmxscE9XMmxxZDFodXBfQW0zdXBNSHNIaGxmWUJ0cVJLbUNJTDJoYUFubkpqU1FlRVlyM2xyTkl1a0xuQ2lCclBmLU5fU0s5WnFpdFdTeDhyWWIwallxSk1WU2d5R2ZIS19WV0lkWlFMRnZYRGVVODg0VnppNmJQUFhBVm1FWW1Ua2lHeXF2bVZCdFdtNXo1U1hWYncwaERQZklDcEtyamZGMGpjelFIeS14REY3X0JWSjgzV0JQLWhVZmtqeF9laUNWbm9PZDdTU0VLamV3WVdtdEFBcmtKbWtzb0piUkVvQ2QzR0dDQnRBblFXMUR1bFY2RS1nLU1hX3A2TEh3TzJpcXAzUXVjYkhDTQ?oc=5",
-        "published_at": "2026-12-17T09:37:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "東京有大廈吊船高處墮下 三名男工人死亡 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUmV2QXFfWm5ZeFc3WmxscE9XMmxxZDFodXBfQW0zdXBNSHNIaGxmWUJ0cVJLbUNJTDJoYUFubkpqU1FlRVlyM2xyTkl1a0xuQ2lCclBmLU5fU0s5WnFpdFdTeDhyWWIwallxSk1WU2d5R2ZIS19WV0lkWlFMRnZYRGVVODg0VnppNmJQUFhBVm1FWW1Ua2lHeXF2bVZCdFdtNXo1U1hWYncwaERQZklDcEtyamZGMGpjelFIeS14REY3X0JWSjgzV0JQLWhVZmtqeF9laUNWbm9PZDdTU0VLamV3WVdtdEFBcmtKbWtzb0piUkVvQ2QzR0dDQnRBblFXMUR1bFY2RS1nLU1hX3A2TEh3TzJpcXAzUXVjYkhDTQ?oc=5",
-            "published_at": "2026-12-17T09:37:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.97482,
-          22.39848
-        ]
-      },
-      "properties": {
-        "id": "1d9d89d20a984bb4",
-        "title": "鐵鈎疑為船公司燒焊自製，用作拉動躉船 【緊貼 01新聞 】全文：https://www.hk01.com/sns/article/60422687?utm_medium=Social&utm_source=fbpost&utm_campaign=mama #屯門船工 #工業意外 #海事處 #01突發 #01新聞 #香港01 -------------------------------------------------- 下載《香港01》App，瀏覽更多中外政經時事、廣集評論、深入偵查！ 立即下載 →https://hk01.app.link/App_FBHK01 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-        "summary": "鐵鈎疑為船公司燒焊自製，用作拉動躉船 【緊貼 01新聞 】全文：https://www.hk01.com/sns/article/60422687?utm_medium=Social&utm_sour",
-        "category": "industrial",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "屯門",
-        "has_location": true,
-        "hk80_northing": 828815,
-        "hk80_easting": 815462,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiuAZBVV95cUxOSkx1TnFpN0Iwc3RjUVZuRTRfYXROeW9ZcjJPVGFZSUtZdkhBM1hILWI4VW13Q2xKN2xKY1dJcUQ1SzFPVkRIUWZMU3FLV1ZUVm56akJwVmdISTJRaG8yRHpDNlR0cVVDLUlhQjBFV0ZCeVlsTG9TTlp1SjZ4bjZEOUx5dkxsOVM2Y1JaWTZkMW9FZzlCdmpMZU1HckJUM0xaUmxPS0M4Y0x3UDVGczFiaUo3X21MR3B2eWNFUVpMbTVpMkNndTlpSWlJczhGSmhzS2lib3R1QmcwNE1kcjZHckxiUmlyOUNyZTZSeF92MUhteWVhbXNydWJPMHpUWFBiSlZuYWtiU09sMTQ2VVBUQkpwWFNZRG1HbXBidWQ2RkQ4c1oxSTNpeDU1NV92ZWprRUlpZEF2ak5INVJWMTQ5Z1BSZ0ZZbnRuQXlsWWZFMG9FOTZldjJTQnZBSlR5UDEtSWxtYmdxNk1BbUhaY3JfUXdFMEIzWDFfUE1SVFJzSVZmbE5UcDFvUG9EUEVvLVozY2tfR0ZIVEFTTXlsZTdJa21kNEpmMFlLa2dRYTN2Y3JLZTN3c09MTG1IVUFJMkEwUUo0aFV0YlJmOGYzT0xjTkkwUFgwclZEdlBLYmJGRHN2MFZHZ0RfY041R1dINy1saHpWS1Jxc0ZkbF92RlVJSV9kZGJWWUtEOExKRTQzNGxjNmREUHBFcVp5eWZhYVdVNDF6cTV0VG1RYXM0ekptSGlZMG9WeFJONlF4bU5yNXVCM05uYTJDRmw2T1lVQWtOTmgtWUNTNWYyXy0wX3hsbkdwQW0ySW5ibm00TldYVWFtT09JU3p2V2N3QTR5TEV4UDIzTnJqRV9OeFBJc2trV0RFblFTRC05VzNKWlV4WnZRWGM0dURmOW5NMEg0c2hOMG5HZ25lTndoemRyTF9RUjd4dnhpQndhMTB0VWU5RDM0YnZrUm1XdHdUN0VoZXIyd1RTRmFmTnVTR0dmWF9NTWNKRjd6NjVmZktuUEJxVjR5TzZkQTRCVUdWSmdSakUwZmNKLU0xSHd5N0xpUXlqekpWNEVxcGdlUjJyQ0VrVDlZNGZXRjR2Vw?oc=5",
-        "published_at": "2026-12-17T09:21:42+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "鐵鈎疑為船公司燒焊自製，用作拉動躉船 【緊貼 01新聞 】全文：https://www.hk01.com/sns/article/60422687?utm_medium=Social&utm_source=fbpost&utm_campaign=mama #屯門船工 #工業意外 #海事處 #01突發 #01新聞 #香港01 -------------------------------------------------- 下載《香港01》App，瀏覽更多中外政經時事、廣集評論、深入偵查！ 立即下載 →https://hk01.app.link/App_FBHK01 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMiuAZBVV95cUxOSkx1TnFpN0Iwc3RjUVZuRTRfYXROeW9ZcjJPVGFZSUtZdkhBM1hILWI4VW13Q2xKN2xKY1dJcUQ1SzFPVkRIUWZMU3FLV1ZUVm56akJwVmdISTJRaG8yRHpDNlR0cVVDLUlhQjBFV0ZCeVlsTG9TTlp1SjZ4bjZEOUx5dkxsOVM2Y1JaWTZkMW9FZzlCdmpMZU1HckJUM0xaUmxPS0M4Y0x3UDVGczFiaUo3X21MR3B2eWNFUVpMbTVpMkNndTlpSWlJczhGSmhzS2lib3R1QmcwNE1kcjZHckxiUmlyOUNyZTZSeF92MUhteWVhbXNydWJPMHpUWFBiSlZuYWtiU09sMTQ2VVBUQkpwWFNZRG1HbXBidWQ2RkQ4c1oxSTNpeDU1NV92ZWprRUlpZEF2ak5INVJWMTQ5Z1BSZ0ZZbnRuQXlsWWZFMG9FOTZldjJTQnZBSlR5UDEtSWxtYmdxNk1BbUhaY3JfUXdFMEIzWDFfUE1SVFJzSVZmbE5UcDFvUG9EUEVvLVozY2tfR0ZIVEFTTXlsZTdJa21kNEpmMFlLa2dRYTN2Y3JLZTN3c09MTG1IVUFJMkEwUUo0aFV0YlJmOGYzT0xjTkkwUFgwclZEdlBLYmJGRHN2MFZHZ0RfY041R1dINy1saHpWS1Jxc0ZkbF92RlVJSV9kZGJWWUtEOExKRTQzNGxjNmREUHBFcVp5eWZhYVdVNDF6cTV0VG1RYXM0ekptSGlZMG9WeFJONlF4bU5yNXVCM05uYTJDRmw2T1lVQWtOTmgtWUNTNWYyXy0wX3hsbkdwQW0ySW5ibm00TldYVWFtT09JU3p2V2N3QTR5TEV4UDIzTnJqRV9OeFBJc2trV0RFblFTRC05VzNKWlV4WnZRWGM0dURmOW5NMEg0c2hOMG5HZ25lTndoemRyTF9RUjd4dnhpQndhMTB0VWU5RDM0YnZrUm1XdHdUN0VoZXIyd1RTRmFmTnVTR0dmWF9NTWNKRjd6NjVmZktuUEJxVjR5TzZkQTRCVUdWSmdSakUwZmNKLU0xSHd5N0xpUXlqekpWNEVxcGdlUjJyQ0VrVDlZNGZXRjR2Vw?oc=5",
-            "published_at": "2026-12-17T09:21:42+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "6d5e2cce12c9577b",
-        "title": "【香港政產學研齊聚 共謀北部都會區科創生態建設】「共育科創生態 賦能北都智造」2026北都科創生態體系建設研討會15日在港舉行。業界代表圍繞北部都會區建設現實需求，聚焦智能建造技術應用、科創人才培育、區域科創生態構建等議題深入研討，推動政產學研協同聯動，賦能北都高質量發展。 閲讀原文：http://app.people.cn/h5/detail/normal/7137785463538688 - Facebook",
-        "summary": "【香港政產學研齊聚 共謀北部都會區科創生態建設】「共育科創生態 賦能北都智造」2026北都科創生態體系建設研討會15日在港舉行。業界代表圍繞北部都會區建設現實需求，聚焦智能建造技術應用、科創人才培育、",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMi0AdBVV95cUxQVjhOV3VkbzhKXy0zekRNaU40a0kwbEFOVTdWQnRqd1hxLWlNQ3JWSTRDVVdFRUxkWmZadVVZUG9YSVJ6RjBiX1hOZGRMZXFCdHNVcDBtN09ENGdhczcza0p4M3E0UWdHcVNjd3JqZlRpWjZ1b2QtY09sWTc3d3JWakE3cVBFcFhwQjRZbnlrcWMtMlRfRWpQUVltRzFLSE91ZzRJVUZKbkI5SlRuX0pBZWcyT0JhSktOUUF3bW5TVVNfVXR4c3V4UXVENE5WanJ3VDNPdmVvcTFnOGpGZnlaRkVKS2VlR1FxbHlRdW5lOUt1czYtNjZFOC1qRFN0S0pyRlB6SmktLTU3X0dEZHZNMUFrNm1kdXhFQVZLaDdhSUpsU0htR3NIcl9KZE5yV1cwS20ydFdPTnZSM1JxNGVsblJacEFLMEw2NUhoOGx6bFk4Uk1QZUF0NGo0b2k2UlNGTGFwdmxHUnhJZXZhWUlRQ185WFZyTGk2Q29hd0k2YXdtM2N3NF91eldaSnMxMkRHbXo1TlhBSjhiZU90eXZXY3lkdk92NHJQRmZlVk1lbUM0WlBDaWpmQWZJVXg4QkF5YWUwSkZqblhJV3llTmdlZkhUTDZXakJDenM4UjhWR3BYWHVJeWxaSmdCTmpHYXZ1V2daWW5DbERSQjlZOHBIWlZJVWpVOEc2UnVpdDZrY2xrVGdnSmU0WTRuOGttR1VWQWhRYlZ4X1VxQ1dnd2E1emlPelhuRzd4Uy10aEhqWlpPT1pTWHJFSUJtZjd4UlNlQU5TOGFDQ21EZG9lOXBEdmlINmFNb216UWlreDlwRk5xa0ZhQlZrQW02WTUzd1FLSmJfeTlmbVBvdnFMY0Y4TmlvaU5YR2Q3Sk1xUzZmaV9zVmNsSWVtdGdIZklUUF9XNXBjVmtHYnN2c0wyYkhyYy00QXhEdHA4RkNGakxDdVFUOEpKcmVjdXF6MTRQOUFfLVdza3NUdEdSZGJHWmxpbm5rUDduTE00UW9SNTFFUFlQbTlsbjB4VERjaURxdmhTc3hycGR2SEJYd1pweS1uNElhZUx3ekxlZ0RWRTdiVzBsWEpzX3VxUXZIa09ZaFN5ZEVtTTl1M1lyQTBCaklNZzR3LVlEeWNoTTVDSWh0Y3RHSXpYelFHZXlrM2ZFXzFWVl9pbWJvc0s3UGVteXdKdEx4YUVoUGtBdW9lVnY2UUNuREVabUk3Tm1INTVCdTZpeDFpZS0wcTVVNkZSRnZFcGNPNVZLT09wUGY3b2k4bzA3cWZ5OG5yNk4tamtoUGJl?oc=5",
-        "published_at": "2026-12-17T08:57:48+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "【香港政產學研齊聚 共謀北部都會區科創生態建設】「共育科創生態 賦能北都智造」2026北都科創生態體系建設研討會15日在港舉行。業界代表圍繞北部都會區建設現實需求，聚焦智能建造技術應用、科創人才培育、區域科創生態構建等議題深入研討，推動政產學研協同聯動，賦能北都高質量發展。 閲讀原文：http://app.people.cn/h5/detail/normal/7137785463538688 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMi0AdBVV95cUxQVjhOV3VkbzhKXy0zekRNaU40a0kwbEFOVTdWQnRqd1hxLWlNQ3JWSTRDVVdFRUxkWmZadVVZUG9YSVJ6RjBiX1hOZGRMZXFCdHNVcDBtN09ENGdhczcza0p4M3E0UWdHcVNjd3JqZlRpWjZ1b2QtY09sWTc3d3JWakE3cVBFcFhwQjRZbnlrcWMtMlRfRWpQUVltRzFLSE91ZzRJVUZKbkI5SlRuX0pBZWcyT0JhSktOUUF3bW5TVVNfVXR4c3V4UXVENE5WanJ3VDNPdmVvcTFnOGpGZnlaRkVKS2VlR1FxbHlRdW5lOUt1czYtNjZFOC1qRFN0S0pyRlB6SmktLTU3X0dEZHZNMUFrNm1kdXhFQVZLaDdhSUpsU0htR3NIcl9KZE5yV1cwS20ydFdPTnZSM1JxNGVsblJacEFLMEw2NUhoOGx6bFk4Uk1QZUF0NGo0b2k2UlNGTGFwdmxHUnhJZXZhWUlRQ185WFZyTGk2Q29hd0k2YXdtM2N3NF91eldaSnMxMkRHbXo1TlhBSjhiZU90eXZXY3lkdk92NHJQRmZlVk1lbUM0WlBDaWpmQWZJVXg4QkF5YWUwSkZqblhJV3llTmdlZkhUTDZXakJDenM4UjhWR3BYWHVJeWxaSmdCTmpHYXZ1V2daWW5DbERSQjlZOHBIWlZJVWpVOEc2UnVpdDZrY2xrVGdnSmU0WTRuOGttR1VWQWhRYlZ4X1VxQ1dnd2E1emlPelhuRzd4Uy10aEhqWlpPT1pTWHJFSUJtZjd4UlNlQU5TOGFDQ21EZG9lOXBEdmlINmFNb216UWlreDlwRk5xa0ZhQlZrQW02WTUzd1FLSmJfeTlmbVBvdnFMY0Y4TmlvaU5YR2Q3Sk1xUzZmaV9zVmNsSWVtdGdIZklUUF9XNXBjVmtHYnN2c0wyYkhyYy00QXhEdHA4RkNGakxDdVFUOEpKcmVjdXF6MTRQOUFfLVdza3NUdEdSZGJHWmxpbm5rUDduTE00UW9SNTFFUFlQbTlsbjB4VERjaURxdmhTc3hycGR2SEJYd1pweS1uNElhZUx3ekxlZ0RWRTdiVzBsWEpzX3VxUXZIa09ZaFN5ZEVtTTl1M1lyQTBCaklNZzR3LVlEeWNoTTVDSWh0Y3RHSXpYelFHZXlrM2ZFXzFWVl9pbWJvc0s3UGVteXdKdEx4YUVoUGtBdW9lVnY2UUNuREVabUk3Tm1INTVCdTZpeDFpZS0wcTVVNkZSRnZFcGNPNVZLT09wUGY3b2k4bzA3cWZ5OG5yNk4tamtoUGJl?oc=5",
-            "published_at": "2026-12-17T08:57:48+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "43db53cc0393f58f",
-        "title": "立法會工商及創新科技事務委員會考察香港貿易發展局「出海全球通」（附圖）",
-        "summary": "下稿代立法會秘書處發出： 立法會工商及創新科技事務委員會今日（十二月十七日）考察香港貿易發展局（貿發局），了解其「出海全球通」跨界別專業服務平台如何協助內地企業透過香港拓展海外市場。 議員到達貿發局中",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700432.htm",
-        "published_at": "2026-12-17T08:20:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "立法會工商及創新科技事務委員會考察香港貿易發展局「出海全球通」（附圖）",
-            "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700432.htm",
-            "published_at": "2026-12-17T08:20:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.941,
-          22.2891
-        ]
-      },
-      "properties": {
-        "id": "e54b43bda2c4fd2b",
-        "title": "政府張貼設定暫時佔用土地權利公告以進行東涌新市鎮擴展道路工程",
-        "summary": "地政總署今日（十二月十七日）根據《道路（工程、使用及補償）條例》（第370章）第16條張貼設定暫時佔用土地權利的公告，以進行東涌新市鎮擴展的道路工程。 地政總署曾於二○二四年十二月十九日根據上述條例第",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "東涌新市鎮擴展的道路",
-        "has_location": true,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700206.htm",
-        "published_at": "2026-12-17T07:25:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "政府張貼設定暫時佔用土地權利公告以進行東涌新市鎮擴展道路工程",
-            "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700206.htm",
-            "published_at": "2026-12-17T07:25:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1722,
-          22.29742
-        ]
-      },
-      "properties": {
-        "id": "c9853b53e165d67b",
-        "title": "車CAM直擊︱佐敦道城巴與單車相撞　單車漢倒地險捲入車底",
-        "summary": "佐敦發生驚險車禍。今日（17日）下午1時，佐敦道往尖沙咀方向，一輛路線A22城巴駛近偉晴街時與一部單車碰撞，騎單車男子登時倒地受傷，城巴車長報 在Google 追蹤《香港01》 港聞 突發 車CAM直",
-        "category": "traffic",
-        "department": "運輸署 (TD)",
-        "location_name": "佐敦道",
-        "has_location": true,
-        "hk80_northing": 817609,
-        "hk80_easting": 835786,
-        "nearest_lamppost": "",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60422910/車cam直擊-佐敦道城巴與單車相撞-單車漢倒地險捲入車底",
-        "published_at": "2026-12-17T05:59:03+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "車CAM直擊︱佐敦道城巴與單車相撞　單車漢倒地險捲入車底",
-            "url": "https://www.hk01.com/突發/60422910/車cam直擊-佐敦道城巴與單車相撞-單車漢倒地險捲入車底",
-            "published_at": "2026-12-17T05:59:03+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "a57bed0da32d0c30",
-        "title": "【劉國勳｜陪同內地汽車及機械工業協會代表考察北都 探索產業發展機遇】 新能源汽車日漸普及，香港除了積極推動綠色運輸，亦應把握產業轉型帶來的新機遇，在科研創新、技術應用、人才培訓等方面開拓更大發展空間。國勳陪同中國汽車工業協會常務副會長兼秘書長 - Instagram",
-        "summary": "【劉國勳｜陪同內地汽車及機械工業協會代表考察北都 探索產業發展機遇】 新能源汽車日漸普及，香港除了積極推動綠色運輸，亦應把握產業轉型帶來的新機遇，在科研創新、技術應用、人才培訓等方面開拓更大發展空間。",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MR2RlR0l3OFdRa2VibEFnaHUwU3dpSnBuSGNXVjkzSzI5N1Y3RDhVcFB5Z2NnazFOLWRtcTJYNnBvUjJHZU4yNmkyRkhMR256eEE?oc=5",
-        "published_at": "2026-12-17T05:55:46+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "【劉國勳｜陪同內地汽車及機械工業協會代表考察北都 探索產業發展機遇】 新能源汽車日漸普及，香港除了積極推動綠色運輸，亦應把握產業轉型帶來的新機遇，在科研創新、技術應用、人才培訓等方面開拓更大發展空間。國勳陪同中國汽車工業協會常務副會長兼秘書長 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MR2RlR0l3OFdRa2VibEFnaHUwU3dpSnBuSGNXVjkzSzI5N1Y3RDhVcFB5Z2NnazFOLWRtcTJYNnBvUjJHZU4yNmkyRkhMR256eEE?oc=5",
-            "published_at": "2026-12-17T05:55:46+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "1d1369567ae8c0fb",
-        "title": "香港2026之交通基建篇| 兩路一口岸開啟新格局港深聯繫更緊密- 香港 - 香港文匯報",
-        "summary": "香港2026之交通基建篇| 兩路一口岸開啟新格局港深聯繫更緊密- 香港 &nbsp;&nbsp; 香港文匯報",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "香港基建工程新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZT05WcjZCaFRuQjZuNDFjUGwweTZ3YVROR3JWSk9OMkFNcUl0VnBsX0ttZTU5SGF6X2VZM1JxNVdncWRBZDhNVGJ5MnZ5MmJVWUd4MzNhdXFZb1htMHl5VHZfdGx1MzhJblBabFVoaVVaYmhldlQ4?oc=5",
-        "published_at": "2026-12-17T02:52:30+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "香港基建工程新聞",
-            "title": "香港2026之交通基建篇| 兩路一口岸開啟新格局港深聯繫更緊密- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZT05WcjZCaFRuQjZuNDFjUGwweTZ3YVROR3JWSk9OMkFNcUl0VnBsX0ttZTU5SGF6X2VZM1JxNVdncWRBZDhNVGJ5MnZ5MmJVWUd4MzNhdXFZb1htMHl5VHZfdGx1MzhJblBabFVoaVVaYmhldlQ4?oc=5",
-            "published_at": "2026-12-17T02:52:30+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "香港基建工程新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.14765,
-          22.33323
-        ]
-      },
-      "properties": {
-        "id": "64c459c5511024dc",
-        "title": "深水埗貨車失控撞塌樹木燈柱 剷對行線撼私家車幸無人傷 - on.cc東網",
-        "summary": "深水埗貨車失控撞塌樹木燈柱 剷對行線撼私家車幸無人傷 &nbsp;&nbsp; on.cc東網",
-        "category": "tree",
-        "department": "康文署 / 路政署",
-        "location_name": "深水埗",
-        "has_location": true,
-        "hk80_northing": 821576,
-        "hk80_easting": 833257,
-        "nearest_lamppost": "",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0ZkMHgzOHJiWXNtenhrUXFCOURSRUxYWDloeWVsb2w3QmlLZ1RHRnlTejQ5VFdFN0RQZGp3Y3FMaTI5dHNBUnM1UXBHWUlMdFdqVThnQU9rSHR1RzZhcV9iTjlZeUV6WU1rUkxvdjBEb3QyU0tjNVlRa1RmbHB1VWpwaDJXZS1YbXp3?oc=5",
-        "published_at": "2026-12-17T02:43:13+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "深水埗貨車失控撞塌樹木燈柱 剷對行線撼私家車幸無人傷 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0ZkMHgzOHJiWXNtenhrUXFCOURSRUxYWDloeWVsb2w3QmlLZ1RHRnlTejQ5VFdFN0RQZGp3Y3FMaTI5dHNBUnM1UXBHWUlMdFdqVThnQU9rSHR1RzZhcV9iTjlZeUV6WU1rUkxvdjBEb3QyU0tjNVlRa1RmbHB1VWpwaDJXZS1YbXp3?oc=5",
-            "published_at": "2026-12-17T02:43:13+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.16741,
-          22.33177
-        ]
-      },
-      "properties": {
-        "id": "38d6ad6293d791bf",
-        "title": "深水埗大埔道泥頭車撞欄越過逆線　MINI私家車遭塌下燈柱打中車頂",
-        "summary": "今日（17日）早上8時11分，深水埗大埔道往沙田方向、近新輝大廈對開發生驚險交通意外。一輛泥頭車沿路南行，疑切線期間失事壓毀欄杆及撞斷燈柱，越 在Google 追蹤《香港01》 港聞 突發 深水埗大埔",
-        "category": "traffic",
-        "department": "運輸署 (TD)",
-        "location_name": "石硤尾街與欽州街",
-        "has_location": true,
-        "hk80_northing": 821414,
-        "hk80_easting": 835293,
-        "nearest_lamppost": "",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60422771/深水埗大埔道泥頭車撞欄越過逆線-mini私家車遭塌下燈柱打中車頂",
-        "published_at": "2026-12-17T02:04:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "深水埗大埔道泥頭車撞欄越過逆線　MINI私家車遭塌下燈柱打中車頂",
-            "url": "https://www.hk01.com/突發/60422771/深水埗大埔道泥頭車撞欄越過逆線-mini私家車遭塌下燈柱打中車頂",
-            "published_at": "2026-12-17T02:04:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "9522ca4d93a50daf",
-        "title": "雙方都唔服 【緊貼 @01新聞 】全文：https://www.hk01.com/sns/article/60414507?utm_medium=Social&utm_source=fbpost&utm_campaign=mama #四川 #綠燈 #交通意外 #01中國 #01新聞 #香港01 ---------------------------------------------------- 下載《香港01》App，瀏覽更多中外政經時事、廣集評論、深入偵查！ 立即下載 →https://hk01.app.link/App_FBHK01 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-        "summary": "雙方都唔服 【緊貼 @01新聞 】全文：https://www.hk01.com/sns/article/60414507?utm_medium=Social&utm_source=fbpost&ut",
-        "category": "traffic",
-        "department": "運輸署 (TD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiowZBVV95cUxNZnNPSWdYZXU0S0dlQUVUcjJod3RuZnVKSDZ3SU53dWIzNDdIMHZNSUR5cGJNQlI4UTRJMnkzUkJHMG9idjJFUk9VYm5HNklkOFBXSGlraGxYc2Q2Mmxod0daUndZZ0cxQ09UVGpFNEt0NUYyNm9PYjk2enI5bG55NGhXcU1KdTN2SGcxeUViVV9vLTZEWENUZF9qVENtWlZkbFZraXNJc2xVTGJncE8wclFZTW4wNmQ1MlFMYWEyNllzM19zeDZ1QTZvakM4VjMzLXFBWnF5V1RpUkJlOGdfMmhzSm1vVXFzb0hJbEVBeUZ3QkFCRVZXTVFDd1V2M2dNVk03ZmZkd1BiMHk4eVdyQ0pGODJsV3RNbVhoaW5jekxRRDJWcUp1UnFXMzZtTjRneGx5TDZ0RUlDbUtmLUJ5Zmc5U21oRzRtM1l3b1FLanVNMlotWmktUHVwOXVXUEJ6UlFyTDBrVG9MM2p1XzdzWjJjWnVpTTBkNlI1ZlJKUF9PcVZrcDJZaGFHYWdHT1B4c0FKb1Q4MmxSZ2ZoOV9PbElZdEpFUXY2TUdzMmJlVExvMHg2QklPUU9PZjVjdFJhWkZSSFZUSkI5VTdCUVRHdkdoTDdsSlA2Y2J2ZXlmd0d0SVBmb2hPOHMwb0dLWW5JQnJvajBkcEpOcU1yLS05VUp4azczOHZEdlVyOV9veDZBbUs4UEJQZy1XTXNRZFRuZzl4OURVZk5oV3VDOEx1Um1sYk42bTVETWlsQXg4eEk2eE0wYkRJWUNiT0FsYV9QSGRyb2I0Y0gxbXBldnY1azhpd3M2RGdYSnBTTnhra1pyTDdjaWN2VTBGR051QWhWZHZKQjRHYXc1T1dYbzl4ZklzOGIzSU9zb1RiRmc4T2NZTG1FUXNHUEx1bE1YWVZqU3Z0VWtvNTBuZzZWQmZDQnlTMTZIUy1fQWZCVGdmNzU5aTZLQlBWNC1BU3NMcW9sbWFUZV81NUdNOC05b25kT0hfemVFeXhyR0VCMnRJU0t0LTdETFgxY0NDb0xYcmJQNFdzOFBocFZZWkpGU041SjM3TQ?oc=5",
-        "published_at": "2026-12-17T01:31:02+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "雙方都唔服 【緊貼 @01新聞 】全文：https://www.hk01.com/sns/article/60414507?utm_medium=Social&utm_source=fbpost&utm_campaign=mama #四川 #綠燈 #交通意外 #01中國 #01新聞 #香港01 ---------------------------------------------------- 下載《香港01》App，瀏覽更多中外政經時事、廣集評論、深入偵查！ 立即下載 →https://hk01.app.link/App_FBHK01 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMiowZBVV95cUxNZnNPSWdYZXU0S0dlQUVUcjJod3RuZnVKSDZ3SU53dWIzNDdIMHZNSUR5cGJNQlI4UTRJMnkzUkJHMG9idjJFUk9VYm5HNklkOFBXSGlraGxYc2Q2Mmxod0daUndZZ0cxQ09UVGpFNEt0NUYyNm9PYjk2enI5bG55NGhXcU1KdTN2SGcxeUViVV9vLTZEWENUZF9qVENtWlZkbFZraXNJc2xVTGJncE8wclFZTW4wNmQ1MlFMYWEyNllzM19zeDZ1QTZvakM4VjMzLXFBWnF5V1RpUkJlOGdfMmhzSm1vVXFzb0hJbEVBeUZ3QkFCRVZXTVFDd1V2M2dNVk03ZmZkd1BiMHk4eVdyQ0pGODJsV3RNbVhoaW5jekxRRDJWcUp1UnFXMzZtTjRneGx5TDZ0RUlDbUtmLUJ5Zmc5U21oRzRtM1l3b1FLanVNMlotWmktUHVwOXVXUEJ6UlFyTDBrVG9MM2p1XzdzWjJjWnVpTTBkNlI1ZlJKUF9PcVZrcDJZaGFHYWdHT1B4c0FKb1Q4MmxSZ2ZoOV9PbElZdEpFUXY2TUdzMmJlVExvMHg2QklPUU9PZjVjdFJhWkZSSFZUSkI5VTdCUVRHdkdoTDdsSlA2Y2J2ZXlmd0d0SVBmb2hPOHMwb0dLWW5JQnJvajBkcEpOcU1yLS05VUp4azczOHZEdlVyOV9veDZBbUs4UEJQZy1XTXNRZFRuZzl4OURVZk5oV3VDOEx1Um1sYk42bTVETWlsQXg4eEk2eE0wYkRJWUNiT0FsYV9QSGRyb2I0Y0gxbXBldnY1azhpd3M2RGdYSnBTTnhra1pyTDdjaWN2VTBGR051QWhWZHZKQjRHYXc1T1dYbzl4ZklzOGIzSU9zb1RiRmc4T2NZTG1FUXNHUEx1bE1YWVZqU3Z0VWtvNTBuZzZWQmZDQnlTMTZIUy1fQWZCVGdmNzU5aTZLQlBWNC1BU3NMcW9sbWFUZV81NUdNOC05b25kT0hfemVFeXhyR0VCMnRJU0t0LTdETFgxY0NDb0xYcmJQNFdzOFBocFZZWkpGU041SjM3TQ?oc=5",
-            "published_at": "2026-12-17T01:31:02+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.03064,
-          22.44577
-        ]
-      },
-      "properties": {
-        "id": "be1274e9444ab3ce",
-        "title": "元朗泰祥街茶餐廳廚房起火　煙霧籠罩店內　疏散15人",
-        "summary": "今日（17日）早上8時40分，元朗泰祥街14號一間茶餐廳疑廚房起火。消防接報到場時火勢已被撲熄；事件中無人受傷，疏散15人。人員正調查意外起因，初 在Google 追蹤《香港01》 港聞 突發 元朗泰",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "元朗泰祥街",
-        "has_location": true,
-        "hk80_northing": 834045,
-        "hk80_easting": 821215,
-        "nearest_lamppost": "",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60422759/元朗泰祥街茶餐廳廚房起火-煙霧籠罩店內-疏散15人",
-        "published_at": "2026-12-17T01:14:09+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "元朗泰祥街茶餐廳廚房起火　煙霧籠罩店內　疏散15人",
-            "url": "https://www.hk01.com/突發/60422759/元朗泰祥街茶餐廳廚房起火-煙霧籠罩店內-疏散15人",
-            "published_at": "2026-12-17T01:14:09+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.19086,
-          22.34248
-        ]
-      },
-      "properties": {
-        "id": "8aa12ad7d5636dfd",
-        "title": "（突發）黃大仙港鐵站月台冒煙 現場傳臭膠味 大批乘客疏散 - LIHKG 討論區",
-        "summary": "（突發）黃大仙港鐵站月台冒煙 現場傳臭膠味 大批乘客疏散 &nbsp;&nbsp; LIHKG 討論區",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "黃大仙港鐵站",
-        "has_location": true,
-        "hk80_northing": 822600,
-        "hk80_easting": 837709,
-        "nearest_lamppost": "",
-        "source": "LIHKG 連登",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xZ1dzNHlQTmJEb3BvY3RveHZmcDU0bFpINkpIV0NfYnkwbmhibGl5Z1FwTnBsLTF2VTBJeGxoc0xWMU1LLTRsN0g3Z0hUZzlS?oc=5",
-        "published_at": "2026-12-17T00:40:45+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "LIHKG 連登",
-            "title": "（突發）黃大仙港鐵站月台冒煙 現場傳臭膠味 大批乘客疏散 - LIHKG 討論區",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xZ1dzNHlQTmJEb3BvY3RveHZmcDU0bFpINkpIV0NfYnkwbmhibGl5Z1FwTnBsLTF2VTBJeGxoc0xWMU1LLTRsN0g3Z0hUZzlS?oc=5",
-            "published_at": "2026-12-17T00:40:45+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "c3756c6eb20dea63",
-        "title": "醫務衞生局局長視察瑪麗醫院新臨床大樓（附圖）",
-        "summary": "醫務衞生局局長盧寵茂教授今日（十二月十六日）視察瑪麗醫院臨床大樓1（新大樓）的臨床設施準備工作及臨床服務遷入計劃，並與前線醫護人員交流，了解籌備新大樓啓用最新情況。 盧寵茂教授在醫院管理局（醫管局）香",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600649.htm",
-        "published_at": "2026-12-16T13:59:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "醫務衞生局局長視察瑪麗醫院新臨床大樓（附圖）",
-            "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600649.htm",
-            "published_at": "2026-12-16T13:59:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "啟德站",
-        "category": "construction",
-        "report_count": 4,
-        "published_at": "2026-12-16T12:44:32Z",
-        "hk80_easting": 838640,
-        "summary": "在Google 追蹤《香港01》 港聞 社會新聞 啟德綠色集運｜引入中車智軌 全程劃一收$6 繁忙時間2分鐘一班 撰文： 林彥汛 出版： 2026-12-16 20:44 更新： 2026-12-16 21:10 在Go...",
-        "hk80_northing": 821366,
-        "nearest_lamppost": "",
-        "url": "https://www.hk01.com/社會新聞/60422682/啟德綠色集運-引入中車智軌-全程劃一收-6-繁忙時間2分鐘一班",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "啟德綠色集運｜引入中車智軌 全程劃一收$6 繁忙時間2分鐘一班",
-            "url": "https://www.hk01.com/社會新聞/60422682/啟德綠色集運-引入中車智軌-全程劃一收-6-繁忙時間2分鐘一班",
-            "source": "HK01 香港01",
-            "tier": "media",
-            "published_at": "2026-12-16T12:44:32Z"
-          },
-          {
-            "title": "新地與載通33億元中標啟德智慧綠色集體運輸系統項目",
-            "url": "https://news.now.com/home/local/player?newsId=673505",
-            "source": "Now 新聞",
-            "tier": "media",
-            "published_at": "2026-12-16T09:08:29Z"
-          },
-          {
-            "source": "香港基建工程新聞",
-            "title": "啟德綠色集運｜引入中車智軌 全程劃一收$6 繁忙時間2分鐘一班 - 香港01",
-            "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxObnlOeE9RVWtBb0VvTVBFeWh1Y2JYdHVOX2UwMTJkc3JBeUUtTzl3WVA3dzlKM01YZ1NVSW9kS21kQjhFWDNITUtHMWJ4M1BVeExObEN1bU5FMHJPV2owVGpRVXZqOG56bDVmQnNlbjEycEdBMUVKMWF3eTJrcS1pSUtIZkxobXptUVZlSWJ5dUZRdkxCZGNhaXYwVmo2QkxhbGdIdlFtNFctQ0gtMk5saEJYdUUwWVdqS3RuMUUzbnIyX2NBMXNMdkRJZFVmTGlwNHp4OWV0NnA2U1g0Mzk1MkNEYTc2N3Frcjh4SE5PZGd5WWpFSHRMQnliUTBUcldtRjM1czlpOHpDVmc1cHBFRzdoemdGRjhBRlk3Zmc0eFQxbHBKVmItNVV2WHg5dlF6Y3BZbmlMQkhGZGFxbnFFTkpncGM0bU51MFJ5YUhCeHVRQUhUbWxVc2IzZXRPcGw3bWNub1JLQUl3OHdjelRmcDV6TXNZSThJWDA5dW8wWFdZODhndk9JbERXZm05QzIzLXNZMWt3R2M0dkkwWlVlaXZUSXBWb2hOUVE?oc=5",
-            "published_at": "2026-12-16T12:44:32+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Facebook 公開貼文",
-            "title": "香港01. . 🏢【直擊啟德智慧基建！6號幹線通車 油麻地去將軍澳只需12分鐘⏱️】 啟德近年逐步發展成為集住宅、交通、體育及綠化於一身的全新社區，打造完善的「15分鐘生活圈」！🌱 配合節能逾35%的區域供冷系統，以及憑BIM技術一日完成6,000噸天幕鋼結構吊運及安裝的啟德主場館，展現智慧城市的創新魅力！✨ 貫穿區內地底的中九龍繞道（九龍灣段）於12月6日正式通車，連接將軍澳—藍田隧道組成6號幹線🚗，繁忙時段往來油麻地與將軍澳 的車程，更會由約65分鐘大幅縮短至約12分鐘⚡，有效紓緩九龍東交通壓力！ 在最新的第五集《基建遊一萱》中，宣萱聯同「農夫」陸永與C君，帶大家實地走訪啟德車站廣場、啟德主場館、區域供冷系統及海濱公園，更率先深入新隧道視察AI與LiDAR自動檢測等頂尖工程技術！🎬 即刻收看第五集，了解更多香港「基建世一」工程背後的巧思！👉 #建造業議會 #基建遊一萱 #啟德發展區 #6號幹線 #中九龍繞道 #15分鐘生活圈 #智慧城市 #基建世一 #feed - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMixAdBVV95cUxOaUZ5WTVsdEpDRF9ZM0tXMEZSVXNOVXMzaW1VT0tiVHNhMW1uMDNGd29JTXAxMmVUVk5xdHZVS0RVZl8tTlhwMkFBNjdMRlVCWFQxaVZ2MVBYa0pRc2U1ZGdGTkM1T3JSRDFmamVaeHdwTEtuS2lnaGdxT01qOGRZM09qY1JXN3l2OWRtME9CcnlOeVZDYWQ0XzhMMjcwMEl5QndGR01fNlZIWFVCeWo2NUc2em9JUmFBc211THVTZnBMUXRxVVNNdjhmazVVQjNQZnRUTTJUZ3pBazVLR25jS2xWX1JuSmxlNXRHRUhkOTNLMzBldnUtVU4zcWpDSDVCekVDc1cxd3QxV0ZINl84UWNYMU9GZEVUbkFEMUxBTUt2MWt1MGRXOF9Ob2pBbXpaMkRhVDAtblp2WDNtczVLV0ZDOUtGTXJDMldUZmR5ZU9tME4tWDRDQnhkd05EM05IRmdxa2ExUEhvbHVWNXpBbnlOQTZ0QmJ5UEstMGQ2YjMzbzFjOWFNTk9VU1NtT042SUlBZGRxcW1zWDc0R0JSUUpvczhpODY3Tkt5UzVXUVBvNVdNXzFKLUM1S1d0RWhEa2hMYlRjNnlFckN4cGNrUEV2TlQtMmZpbkM3MlZmMUtxWVBjSHdxVGJZaVM2bGdhSzF6bHctSmJlS28tb042T3RtWHp5NGdyZ3JEZWhDaUVRNUJfU0gteklpU2c0WUNHM2s1V1VxRFA3MDBtY3JFNWd1RGlYaHAxVmF4LXpMSEQyUHlFWUlad3owdDZRN0ViR0hZcWpacThDQmlka1pRcEJIYUh3eU9qQU1sWDVndDg1SFRVSVMzTTFiU2dWS1BJaFFXcmFNeWhReFpoUE1oSklTaFRZdHdMbUVZR2ZjRlZTUTlNa2hWT1ZCU2p4V1diYUpSdVB3MFpWckVVSmlRMllRbTkzQXNfRDZhel9ZUTNoMFQyaERjRGVmcVhtaVo3RDg1WFAxc3EyZHIzd01nZXZzTWg5YkNadXYwUVFoWTYyRE1EcFN6TjZaN1o3QW1TNjNQR05IQUltT2NTYy1RMUtwV2VMLW5uRjJWX0Z6d2EtclZEZGtKeDV4MkRWUUdzbGQxUTF1SU9XSDdmZnk5ZVlwSUFGRkdvUzlTdWYtTHdwZU02MlRYWGliNi1LQzZBMjlKbDRxaGJKWFFkNFlHblh6a3FCWTItdmJFNUZ1UFNjTmMxT1V4SGlMamxZUW9iTXZyc3JLeHNTSUhIWG5lVnhmQW1yMGVEWlJreFBKRmY4UkxQ?oc=5",
-            "published_at": "2026-12-16T11:54:53+00:00",
-            "tier": "social"
-          }
-        ],
-        "source": "HK01 香港01",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "啟德綠色集運｜引入中車智軌 全程劃一收$6 繁忙時間2分鐘一班",
-        "id": "60d48c006061",
-        "sources_list": [
-          "HK01 香港01",
-          "Now 新聞",
-          "香港基建工程新聞",
-          "Facebook 公開貼文"
-        ]
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.1999,
-          22.33134
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "5ed0fbf67cb65b18",
-        "title": "中國日報亞太. . 「北部都會區不只是香港的北部都會區，可能也是大灣區、中國、世界的北部都會區」，被譽為「大疆教父」的李澤湘如是說。他表示，有許多內地和國際的高校和企業都希望加入北都，借力香港和大灣區的平臺優勢出海。李澤湘是香港科技大學電子與計算機工程學系教授、香港智能建造研發中心主任，也是大疆創新（DJI）的早期投資人及前董事長，近年一直深耕科創人才培育與初創孵化。在12月15日舉行的北都科創生態體系建設研討會上，他向China Daily闡述了北部都會區立足香港、聯動大灣區、輻射全國乃至全球的重要角色。#香港 #北部都會區 #科技 #大灣區 #大疆 - Facebook",
-        "summary": "中國日報亞太. . 「北部都會區不只是香港的北部都會區，可能也是大灣區、中國、世界的北部都會區」，被譽為「大疆教父」的李澤湘如是說。他表示，有許多內地和國際的高校和企業都希望加入北都，借力香港和大灣區",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMitghBVV95cUxNQ1A5ZTVIWmZvQ05HRWYwd000RkxyZkFMS21nZUhQMXhIZ3NNWU9FOXpvNTJRamVRbzZNRDRqbWNlVU1Db25Qbjk3a09jTk9UYlE5RmlLWVg0OXltd0NwSVg0aGd6LXFLYXFGTnN3bmVua2dROUVjV0pERVNkRHp2aklVUzQ4MGhHTVQ5ZkR1ZTlWX2dOVkFkWHczelRGRHhSd3dDR1M0UFA2UC1BVmNCMkNocmE2NzZJdWt6dkF3eEVvcDlmUi1Wc1NfaXVUQjVubW8wQzJjZWNlX25RX2JIS0NwT09TaXVEaEpzcmhZZXczMER4RnppNktqLUVGbWliVkpBbEpDSDhkMElnUU9aZFZtQ3lhTFZWMnNDR2RXdVNfX2RSTzFuaThWR0FlNk9OTG82eDlVWC1kMmtTejhVRWR2Y0ZDeWZwemF3YWdXaUpWNDFfSEpnTzdyZXB1VEJ1QzdUM3FzZzlueV8zeEZWbzZqVzJxQ1BiWHRfRG9LZHdLZU03RDNVZ0xsWHRPMmQ2SFprRjBGUFp5WkM4NURpcHBIck5lNTllM1g5VTY0UDN2dmdMX25ZU2trQmV5djV3RXBQV1FhMnVrZWc1TEdXeURJYTA1UmNfdzFYRkc3N01wRE5LZFJnRGIzUlFBQl9uTkpLYTZyMllxRnhuNUl4Sk4xaTZ2VUNBMjZuWXI4UzVnX21UZnY3NlpMM2dfY0xOZ2xsN0h4dnZjOFBvUHNSNHJ5UlRxcTdXQU1YSjNBemg1UTY4TVlXY2NJRzNtMXg2TWRrRlJkVzNfS29mLW5WcThwVXRnbXN3ZlFNN2FnVUdlM1loc2dkUVIyOG1KWGc4R0RNVmxGX19xT0dfak1hVXdQMHlYdm9DbS14MTRoYjVqSm91MjFrbTd4MURyUVJQWGxycU5hS2szaElfckhyRWk0NkljVmZ2TUFmR0h6NWRlVVFSRURteWlQcFpGd3pNOHlwdGhqWV9XeTk2YUN1eHdYNE5rdDRCdWh4MWJ2RG0ySGUtVi1Rb1VUdV9INmdFVGZxdzNGckNXRzdHN3lvc0lHeHM5TXVRQm1DNjBVWHFJSURYSk1LTnFUSllRY21WTlNiRFFFMWg3YXc5VzlmbUZEd2QzS01IU2J2aXZaNXdEN1paV3g3bzJYMFN6THdzQ1hDdWdXMERNZkdLMW1nZ3FmOENqbFVqYU02QUx2REJYbFNDY2Jqb0lLd2Q2SXJERXJyc3FGS0VuSlNqOV9oNmpQbVZubW1WdHQ5RU1KLTlOTEZBWUdLTjNUckp5ZExvSmJfa3MyWmFScXJVV3R3aE13OFdfV3FCTUF0OFZNT2ZLSjF2LTR4aFBuTWNhV3NYS0VNeUpHUkNCMmxFNjhvMkdYY0pLbExmNEpoOGwzNDRYVkhzdnBEdTRvY3dNQUoyYjlSUG1B?oc=5",
-        "published_at": "2026-12-16T11:11:52+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "中國日報亞太. . 「北部都會區不只是香港的北部都會區，可能也是大灣區、中國、世界的北部都會區」，被譽為「大疆教父」的李澤湘如是說。他表示，有許多內地和國際的高校和企業都希望加入北都，借力香港和大灣區的平臺優勢出海。李澤湘是香港科技大學電子與計算機工程學系教授、香港智能建造研發中心主任，也是大疆創新（DJI）的早期投資人及前董事長，近年一直深耕科創人才培育與初創孵化。在12月15日舉行的北都科創生態體系建設研討會上，他向China Daily闡述了北部都會區立足香港、聯動大灣區、輻射全國乃至全球的重要角色。#香港 #北部都會區 #科技 #大灣區 #大疆 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMitghBVV95cUxNQ1A5ZTVIWmZvQ05HRWYwd000RkxyZkFMS21nZUhQMXhIZ3NNWU9FOXpvNTJRamVRbzZNRDRqbWNlVU1Db25Qbjk3a09jTk9UYlE5RmlLWVg0OXltd0NwSVg0aGd6LXFLYXFGTnN3bmVua2dROUVjV0pERVNkRHp2aklVUzQ4MGhHTVQ5ZkR1ZTlWX2dOVkFkWHczelRGRHhSd3dDR1M0UFA2UC1BVmNCMkNocmE2NzZJdWt6dkF3eEVvcDlmUi1Wc1NfaXVUQjVubW8wQzJjZWNlX25RX2JIS0NwT09TaXVEaEpzcmhZZXczMER4RnppNktqLUVGbWliVkpBbEpDSDhkMElnUU9aZFZtQ3lhTFZWMnNDR2RXdVNfX2RSTzFuaThWR0FlNk9OTG82eDlVWC1kMmtTejhVRWR2Y0ZDeWZwemF3YWdXaUpWNDFfSEpnTzdyZXB1VEJ1QzdUM3FzZzlueV8zeEZWbzZqVzJxQ1BiWHRfRG9LZHdLZU03RDNVZ0xsWHRPMmQ2SFprRjBGUFp5WkM4NURpcHBIck5lNTllM1g5VTY0UDN2dmdMX25ZU2trQmV5djV3RXBQV1FhMnVrZWc1TEdXeURJYTA1UmNfdzFYRkc3N01wRE5LZFJnRGIzUlFBQl9uTkpLYTZyMllxRnhuNUl4Sk4xaTZ2VUNBMjZuWXI4UzVnX21UZnY3NlpMM2dfY0xOZ2xsN0h4dnZjOFBvUHNSNHJ5UlRxcTdXQU1YSjNBemg1UTY4TVlXY2NJRzNtMXg2TWRrRlJkVzNfS29mLW5WcThwVXRnbXN3ZlFNN2FnVUdlM1loc2dkUVIyOG1KWGc4R0RNVmxGX19xT0dfak1hVXdQMHlYdm9DbS14MTRoYjVqSm91MjFrbTd4MURyUVJQWGxycU5hS2szaElfckhyRWk0NkljVmZ2TUFmR0h6NWRlVVFSRURteWlQcFpGd3pNOHlwdGhqWV9XeTk2YUN1eHdYNE5rdDRCdWh4MWJ2RG0ySGUtVi1Rb1VUdV9INmdFVGZxdzNGckNXRzdHN3lvc0lHeHM5TXVRQm1DNjBVWHFJSURYSk1LTnFUSllRY21WTlNiRFFFMWg3YXc5VzlmbUZEd2QzS01IU2J2aXZaNXdEN1paV3g3bzJYMFN6THdzQ1hDdWdXMERNZkdLMW1nZ3FmOENqbFVqYU02QUx2REJYbFNDY2Jqb0lLd2Q2SXJERXJyc3FGS0VuSlNqOV9oNmpQbVZubW1WdHQ5RU1KLTlOTEZBWUdLTjNUckp5ZExvSmJfa3MyWmFScXJVV3R3aE13OFdfV3FCTUF0OFZNT2ZLSjF2LTR4aFBuTWNhV3NYS0VNeUpHUkNCMmxFNjhvMkdYY0pLbExmNEpoOGwzNDRYVkhzdnBEdTRvY3dNQUoyYjlSUG1B?oc=5",
-            "published_at": "2026-12-16T11:11:52+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "將軍澳30屋苑",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-16T10:11:00Z",
-        "hk80_easting": 843790,
-        "summary": "香港置業：今年將軍澳30屋苑二手註冊創4年新高 受惠交通基建料明年破2千宗 |香港經濟日報 地產站",
-        "hk80_northing": 820952,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPZ3E2SnhwTjZLOUYyQUtlQ2FsckJ6S2RvUFA1TVNPeTlqQlFwSHdKcTY2UVR5aG9Jb0wyRWUtdWNMcURPRGcyaUkxSHBHaUUwS3VSUFNjSmJ4Nk1ORlppeUdEQmlUMTdMYVl1VnJhb2UxLVFaX0x0WktrS0lIVTZhTnR3ZjBUejlhQ2NGX1RTbW9qQ09DUGx6TlRSc1hNMVpnaWZJcm85ZnhlWGNuZ0FWd1NIeDRjUWhhS05xTjhEQXpvV3FOWUxvZmFMVWU1alpxUmItMURCd0tPYUU1aUJfWVY5aHEyYXh2ai0wQ3p3MEhPaDMyLURNSkl1Y0YxMmhIOXZ4OTM1WkF6Y2o0SFhVUmxOcWJjc0hSQUg1a1dVdV9uckNFVS0zaHRCbWE4Z3hDckRja3hWYjlENTJ4TmZZUGRQSWtOdWtsNVJ6cnJXdk5MaUZzclNjQmxYSGFDcnhxMVZRRDgwM3JybVJUX3A0Q0lXQTE0S0pNSE5aWUYtbDNodnVxZXpQM0NrcUJ6V2FOM1dNanVMbGpLcTYyUEp5Y3g5SU1KZHlsODNOU1dvbGEzdnJtR3J4MHpLcEdyRXJuSnZLSjRlSGYxNERrU1EtM2E3U3RlLXlOM3dHTE9XZy16d29Eckh3?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "香港置業：今年將軍澳30屋苑二手註冊創4年新高 受惠交通基建料明年破2千宗 |香港經濟日報 - 地產站",
-            "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPZ3E2SnhwTjZLOUYyQUtlQ2FsckJ6S2RvUFA1TVNPeTlqQlFwSHdKcTY2UVR5aG9Jb0wyRWUtdWNMcURPRGcyaUkxSHBHaUUwS3VSUFNjSmJ4Nk1ORlppeUdEQmlUMTdMYVl1VnJhb2UxLVFaX0x0WktrS0lIVTZhTnR3ZjBUejlhQ2NGX1RTbW9qQ09DUGx6TlRSc1hNMVpnaWZJcm85ZnhlWGNuZ0FWd1NIeDRjUWhhS05xTjhEQXpvV3FOWUxvZmFMVWU1alpxUmItMURCd0tPYUU1aUJfWVY5aHEyYXh2ai0wQ3p3MEhPaDMyLURNSkl1Y0YxMmhIOXZ4OTM1WkF6Y2o0SFhVUmxOcWJjc0hSQUg1a1dVdV9uckNFVS0zaHRCbWE4Z3hDckRja3hWYjlENTJ4TmZZUGRQSWtOdWtsNVJ6cnJXdk5MaUZzclNjQmxYSGFDcnhxMVZRRDgwM3JybVJUX3A0Q0lXQTE0S0pNSE5aWUYtbDNodnVxZXpQM0NrcUJ6V2FOM1dNanVMbGpLcTYyUEp5Y3g5SU1KZHlsODNOU1dvbGEzdnJtR3J4MHpLcEdyRXJuSnZLSjRlSGYxNERrU1EtM2E3U3RlLXlOM3dHTE9XZy16d29Eckh3?oc=5",
-            "source": "香港基建工程新聞",
-            "tier": "media",
-            "published_at": "2026-12-16T10:11:00Z"
-          }
-        ],
-        "source": "香港基建工程新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "香港置業：今年將軍澳30屋苑二手註冊創4年新高 受惠交通基建料明年破2千宗 |香港經濟日報 - 地產站",
-        "id": "bfbed7fb8175",
-        "sources_list": [
-          "香港基建工程新聞"
-        ]
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.24989,
-          22.32758
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.19197,
-          22.32993
-        ]
-      },
-      "properties": {
-        "id": "766a374ccba52c27",
-        "title": "啟德跑道區業主同成日去啟德體育園睇騷睇波嘅朋友有好消息！香港首個智慧綠色集體運輸系統正式定案，由 新地（00016.HK） 同九巴母企 載通國際（00062.HK） 旗下嘅「綠色智軌」以 33 億元 中標價奪得 當中設 6 個高架站： 路線全長約 3.5 公里，設 6 個高架車站，直 - Instagram",
-        "summary": "啟德跑道區業主同成日去啟德體育園睇騷睇波嘅朋友有好消息！香港首個智慧綠色集體運輸系統正式定案，由 新地（00016.HK） 同九巴母企 載通國際（00062.HK） 旗下嘅「綠色智軌」以 33 億元 ",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "啟德跑道",
-        "has_location": true,
-        "hk80_northing": 821210,
-        "hk80_easting": 837823,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xNlg4MDZydk0xTjM1eEF1a0FtSjBRTUw3MTgxUDY4Q3d3SjUzRVEwQ20tTFhCbktDNF9YaG1nWldmN1JDbVFma0llbkx2endHaWc?oc=5",
-        "published_at": "2026-12-16T10:03:43+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "啟德跑道區業主同成日去啟德體育園睇騷睇波嘅朋友有好消息！香港首個智慧綠色集體運輸系統正式定案，由 新地（00016.HK） 同九巴母企 載通國際（00062.HK） 旗下嘅「綠色智軌」以 33 億元 中標價奪得 當中設 6 個高架站： 路線全長約 3.5 公里，設 6 個高架車站，直 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xNlg4MDZydk0xTjM1eEF1a0FtSjBRTUw3MTgxUDY4Q3d3SjUzRVEwQ20tTFhCbktDNF9YaG1nWldmN1JDbVFma0llbkx2endHaWc?oc=5",
-            "published_at": "2026-12-16T10:03:43+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "4626d7eef15375e6",
-        "title": "點解可以唔記得咗薯圈㗎？😝 BB 22/12 前嚟香港站，可以同「基建遊一萱」海報打卡啊！ 記住重溫埋《基建遊一萱》全集數🈶：https://bit.ly/3T3BulT （薯圈我喺EP2~） #基建遊一萱 #基建世一 - Instagram",
-        "summary": "點解可以唔記得咗薯圈㗎？😝 BB 22/12 前嚟香港站，可以同「基建遊一萱」海報打卡啊！ 記住重溫埋《基建遊一萱》全集數🈶：https://bit.ly/3T3BulT （薯圈我喺EP2~） #基建",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2MmRleVFaZGx2bXVKVmJvem1zckpZTlcxSEFHYVRuLXpJam1TQno1a0pLZndKUGZSRzN0U1N1dEpwckdzUGt0X2M3UHN4c0UzbzRDNWpB?oc=5",
-        "published_at": "2026-12-16T09:57:42+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "點解可以唔記得咗薯圈㗎？😝 BB 22/12 前嚟香港站，可以同「基建遊一萱」海報打卡啊！ 記住重溫埋《基建遊一萱》全集數🈶：https://bit.ly/3T3BulT （薯圈我喺EP2~） #基建遊一萱 #基建世一 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2MmRleVFaZGx2bXVKVmJvem1zckpZTlcxSEFHYVRuLXpJam1TQno1a0pLZndKUGZSRzN0U1N1dEpwckdzUGt0X2M3UHN4c0UzbzRDNWpB?oc=5",
-            "published_at": "2026-12-16T09:57:42+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "dfabe85b65366473",
-        "title": "鄧家彪（Bill Tang）. . 鄧家彪正在回應香港首個智慧綠色集體運輸系統 項目批出 - Facebook",
-        "summary": "鄧家彪（Bill Tang）. . 鄧家彪正在回應香港首個智慧綠色集體運輸系統 項目批出 &nbsp;&nbsp; Facebook",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNSjMwSHpmaUxKVXo0aEY0S0pSWjdnODlHVFVSQWZmNFl5NC12NHgxN2pNbXBFWThoU09rcE83VGNWUFVfd3l2QktwWG9pVDlBcnk2QWlWTkY0cDVmczlRTGRrT3ZBdldKVGYtdVZVZ2JfVVJZdlIzNndEdElzdkhqV1kybDBMaGxEbmlvb2F3dTROZVRNZEp4U1VPTmxOMjBIaHBNcVdDekxQSDdkYldsdFhfZ1o1WUkyaWJkM044eDQ0V1R5NV9rNWhBYU5Ob3pOc1F2SUNJSlVJNXpLZVVoN2V6eWl4cFBESl9BTVFPS3JjRjByTGhnano4NG05NmRrRXNZYW80cS1ZOHN1bVhjdVRId3NpdnBFRkREVFdYZ20tVmhGVDZiR2d3RjJ0cldYb2pMQXdNdnVjcGp3aUcwTXpYbzhVRzVIMTRGRGhaTzFEaWxhcld3V3MxNThqUGdscUFNSFVVeU5hcV9fb2pTMnhLSE9GdzNBYjJYamdwd0F2S1h6ajItR1ZqLWhKcFRkWmNtbUhRamg?oc=5",
-        "published_at": "2026-12-16T09:50:13+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "鄧家彪（Bill Tang）. . 鄧家彪正在回應香港首個智慧綠色集體運輸系統 項目批出 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNSjMwSHpmaUxKVXo0aEY0S0pSWjdnODlHVFVSQWZmNFl5NC12NHgxN2pNbXBFWThoU09rcE83VGNWUFVfd3l2QktwWG9pVDlBcnk2QWlWTkY0cDVmczlRTGRrT3ZBdldKVGYtdVZVZ2JfVVJZdlIzNndEdElzdkhqV1kybDBMaGxEbmlvb2F3dTROZVRNZEp4U1VPTmxOMjBIaHBNcVdDekxQSDdkYldsdFhfZ1o1WUkyaWJkM044eDQ0V1R5NV9rNWhBYU5Ob3pOc1F2SUNJSlVJNXpLZVVoN2V6eWl4cFBESl9BTVFPS3JjRjByTGhnano4NG05NmRrRXNZYW80cS1ZOHN1bVhjdVRId3NpdnBFRkREVFdYZ20tVmhGVDZiR2d3RjJ0cldYb2pMQXdNdnVjcGp3aUcwTXpYbzhVRzVIMTRGRGhaTzFEaWxhcld3V3MxNThqUGdscUFNSFVVeU5hcV9fb2pTMnhLSE9GdzNBYjJYamdwd0F2S1h6ajItR1ZqLWhKcFRkWmNtbUhRamg?oc=5",
-            "published_at": "2026-12-16T09:50:13+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-16T09:32:59Z",
-        "hk80_easting": null,
-        "summary": "瑜一‧天海兩房戶1808.7萬招標售出 on.cc東網",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0l2NGZjRjRqTm9sTmNQOVE0Y1J6S2N2NG5xRFk3TnlsR1QyVWQ4Yk9FV3ltV0MtTGRCMG1PcDh6OEQ0ckZjQkpENXJZSWVsSUtfUXVXRzRZT3JhSFhoSjNXM1FWamRKaE0tRlN4dzdyTEpuNUtXbWdQTWp1Vm1yLXdBM2FXT19oXzJDb3pBNA?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "瑜一‧天海兩房戶1808.7萬招標售出 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0l2NGZjRjRqTm9sTmNQOVE0Y1J6S2N2NG5xRFk3TnlsR1QyVWQ4Yk9FV3ltV0MtTGRCMG1PcDh6OEQ0ckZjQkpENXJZSWVsSUtfUXVXRzRZT3JhSFhoSjNXM1FWamRKaE0tRlN4dzdyTEpuNUtXbWdQTWp1Vm1yLXdBM2FXT19oXzJDb3pBNA?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-16T09:32:59Z"
-          }
-        ],
-        "source": "on.cc 東網",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "瑜一‧天海兩房戶1808.7萬招標售出 - on.cc東網",
-        "id": "1b42ad724ede"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "銅鑼灣百德新街",
-        "category": "traffic",
-        "report_count": 1,
-        "published_at": "2026-12-16T09:19:40Z",
-        "hk80_easting": 837133,
-        "summary": "在Google 追蹤《香港01》 港聞 突發 百德新街的士站三車串燒 疑尾車收掣不及相撞 網民笑言：中三T 撰文： 凌逸德 出版： 2026-12-16 17:19 更新： 2026-12-16 17:27 在Googl...",
-        "hk80_northing": 815730,
-        "nearest_lamppost": "",
-        "url": "https://www.hk01.com/突發/60422586/百德新街的士站三車串燒-疑尾車收掣不及相撞-網民笑言-中三t",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "百德新街的士站三車串燒 疑尾車收掣不及相撞 網民笑言：中三T",
-            "url": "https://www.hk01.com/突發/60422586/百德新街的士站三車串燒-疑尾車收掣不及相撞-網民笑言-中三t",
-            "source": "HK01 香港01",
-            "tier": "media",
-            "published_at": "2026-12-16T09:19:40Z"
-          }
-        ],
-        "source": "HK01 香港01",
-        "department": "運輸署 (TD)",
-        "title": "百德新街的士站三車串燒 疑尾車收掣不及相撞 網民笑言：中三T",
-        "id": "a8cb728d1cdd"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.18525,
-          22.28045
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "啟德",
-        "category": "construction",
-        "report_count": 6,
-        "published_at": "2026-12-16T09:01:28Z",
-        "hk80_easting": 838315,
-        "summary": "在Google 追蹤《香港01》 港聞 社會新聞 啟德綠色集運｜新地伙載通33億投得 採中國中車智軌料2031年通車 撰文： 歐陽德浩 出版： 2026-12-16 17:01 更新： 2026-12-16 20:16 ...",
-        "hk80_northing": 820704,
-        "nearest_lamppost": "",
-        "url": "https://www.hk01.com/社會新聞/60422595/啟德綠色集運-新地伙載通33億投得-採中國中車智軌料2031年通車",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "啟德綠色集運｜新地伙載通33億投得 採中國中車智軌料2031年通車",
-            "url": "https://www.hk01.com/社會新聞/60422595/啟德綠色集運-新地伙載通33億投得-採中國中車智軌料2031年通車",
-            "source": "HK01 香港01",
-            "tier": "media",
-            "published_at": "2026-12-16T09:01:28Z"
-          },
-          {
-            "title": "鄧家彪期望啟德綠色集體運輸系統票價訂於合理水平 提供轉乘優惠",
-            "url": "https://news.now.com/home/local/player?newsId=673520",
-            "source": "Now 新聞",
-            "tier": "media",
-            "published_at": "2026-12-16T11:06:25Z"
-          },
-          {
-            "title": "啟德智慧綠色集運系統由新地及九巴母公司載通以33億元中標 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPdXRVSkM0S3BYS3lzVVNObmJFMXhzREdMMXZndXpZNHdCbzY3cV9zeFNmMFZsMHpFa3VUNVFwTGVXWnBuaWZpUnl4RHpCbUtsT3NhYk9SWXdxUXZKU3dTU19zdE82LU50VHNxblpZa2pxZEhXczJzWDJlOEZOUGRiMHdad3RxeFJyRkF2WkliSUlEMjFrMExoWHNleldWaWRzUHg4ejYwak51d3RBeEs2NWQxS2tXT2ZsVW16OE11V3VkN3hQTXB0TG54ZktYbEM1VnYyR0Z3ekVHNHUtT0o3YkxtX1owOWxncGUzejVrWEQ1NVhBZ0ZweVd5NmtfY2RYOXF0aGZyOVZaWjA0czA5NVh3c3dudXF2a1Q4UFpXZDQyMjA5eTZyWXY2YXpYWG85YU14dTBHQXQzcG1lNXVpZUJma0Z5YlJHZE1TdHp2SW1QZGJIN0oyYUdObGFBc2h0Rmh2cDR3QzJHb2ZvMVEzX3Y2V04yMnFMM21tYmNhUjNHdw?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-16T08:37:00Z"
-          },
-          {
-            "title": "啟德智慧綠色集運系統完成招標 料2031年投入服務 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWw4dlVZcXdQVmN1YmR3WEhVLUVIVV9Zakkwck11YVNMeDU0Rk5xR0xIcEh5VDZPMnQycjVzNmhGbzhRUkxONFBUV20zRTVfT0xTTHdrWEhGR1hFR1ozc1JjaG1fZmVfUzNRYkd3ai1GOFNrOTYweFp1OWd6X1N3a2Vyc1pveHJ0R1Jr?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-16T09:20:19Z"
-          },
-          {
-            "title": "香港政府新聞網- 啟德綠色運輸系統招標結果公布 - 香港政府新聞網",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LVWFieVJyOXQ1bHd1alliRkF6c1JDeEpBM3FwTXdFOXdZMjhfTFY2ZmFoVVVOcllDWm15eDh3ZG9zeTM5dmE4d2wzdUc0cGcwbmVqNzRURkoxTmxMSU1oeXcyNnMxRlF3dnJwSGIxMnF4WlBiY1RkMA?oc=5",
-            "source": "香港基建工程新聞",
-            "tier": "media",
-            "published_at": "2026-12-16T13:04:25Z"
-          },
-          {
-            "source": "Instagram 公開貼文",
-            "title": "【 啟德綠色運輸項目批予綠色智軌 中標價33億料明年內正式動工 系統長3.5公里設6個高架車站 】 運輸及物流局今日（12月16日）公布，啟德智慧綠色集體運輸系統項目的評標工作已完成，由新鴻基地產發展有限公司及載通國際控股有限公司為母公司的綠色智軌集團有 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jazlMbkVuX2N3MmcxMHNiWG1BUy1wYUNTNmFvYmZ6SnRoemlDMkhaM294T0J1eFY5dkN2a05lci05bHFZbl9SQTRLd3RFLUxnSEE?oc=5",
-            "published_at": "2026-12-16T11:05:28+00:00",
-            "tier": "social"
-          }
-        ],
-        "source": "HK01 香港01",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "啟德綠色集運｜新地伙載通33億投得 採中國中車智軌料2031年通車",
-        "id": "b7a8fe7739eb",
-        "sources_list": [
-          "HK01 香港01",
-          "Now 新聞",
-          "TVB 無綫新聞",
-          "on.cc 東網",
-          "香港基建工程新聞",
-          "Instagram 公開貼文"
-        ]
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.19674,
-          22.32536
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "上水文錦渡路",
-        "category": "traffic",
-        "report_count": 1,
-        "published_at": "2026-12-16T08:17:01Z",
-        "hk80_easting": 830910,
-        "summary": "在Google 追蹤《香港01》 港聞 突發 上水文錦渡路48歲男途人捱私家車撞 多處受傷 留醫近1日不治 撰文： 凌逸德 出版： 2026-12-16 16:17 更新： 2026-12-16 18:56 在Googl...",
-        "hk80_northing": 842357,
-        "nearest_lamppost": "",
-        "url": "https://www.hk01.com/突發/60422553/上水文錦渡路48歲男途人捱私家車撞-多處受傷-留醫近1日不治",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "上水文錦渡路48歲男途人捱私家車撞 多處受傷 留醫近1日不治",
-            "url": "https://www.hk01.com/突發/60422553/上水文錦渡路48歲男途人捱私家車撞-多處受傷-留醫近1日不治",
-            "source": "HK01 香港01",
-            "tier": "media",
-            "published_at": "2026-12-16T08:17:01Z"
-          }
-        ],
-        "source": "HK01 香港01",
-        "department": "運輸署 (TD)",
-        "title": "上水文錦渡路48歲男途人捱私家車撞 多處受傷 留醫近1日不治",
-        "id": "18cf2fde0147"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.12479,
-          22.52089
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-16T07:45:57Z",
-        "hk80_easting": null,
-        "summary": "立法會小組委員會審議北部都會區社區配套規劃- 香港 香港文匯報",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JX0k5VjdxcGlZVUZySFRTNk5ISk9sakcxZmJpa2hIZExtTGFCeEVVLWFON1ZxWWpYX04teEdIb25HQVoyOGhpUnBnblhCQ20zZ3czRzdPem1fS2dvQkRhZHhtcXQtNF82MS1XZzJCMUdySFVwNHpV?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "立法會小組委員會審議北部都會區社區配套規劃- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JX0k5VjdxcGlZVUZySFRTNk5ISk9sakcxZmJpa2hIZExtTGFCeEVVLWFON1ZxWWpYX04teEdIb25HQVoyOGhpUnBnblhCQ20zZ3czRzdPem1fS2dvQkRhZHhtcXQtNF82MS1XZzJCMUdySFVwNHpV?oc=5",
-            "source": "香港基建工程新聞",
-            "tier": "media",
-            "published_at": "2026-12-16T07:45:57Z"
-          }
-        ],
-        "source": "香港基建工程新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "立法會小組委員會審議北部都會區社區配套規劃- 香港 - 香港文匯報",
-        "id": "1e39f58f63af",
-        "sources_list": [
-          "香港基建工程新聞"
-        ]
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.18612,
-          22.30735
-        ]
-      },
-      "properties": {
-        "id": "6f8eccffbaa03313",
-        "title": "【物聯網火警偵測系統專題講座｜九龍城碼頭】 為加深市民對大廈物聯網火警偵測系統的認識，民建聯九龍城團隊將於12月舉辦《物聯網火警偵測系統專題講座》。屆時由消防處代表講解相關申請程序、安裝費用及其他注意事項，設問答環節解答疑難，詳情如下： 日期：2026年12月20日（星期日） 時間：下午3時至4時30分 地點：紅磡社區會堂 #龍城之友 #紅磡區大廈聯會 #土瓜灣居民服務協會 #香港樓宇問題關注組 #紅磡居民服務協會 #偉恆昌之友 #潘國華 #林荣鎮 #楊浩城 #馬坑涌 - Facebook",
-        "summary": "【物聯網火警偵測系統專題講座｜九龍城碼頭】 為加深市民對大廈物聯網火警偵測系統的認識，民建聯九龍城團隊將於12月舉辦《物聯網火警偵測系統專題講座》。屆時由消防處代表講解相關申請程序、安裝費用及其他注意",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "紅磡區大廈",
-        "has_location": true,
-        "hk80_northing": 818710,
-        "hk80_easting": 837221,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiiAhBVV95cUxNb1FXV0d6SEZKSFJ4OVlDNDRLdldrMDJ1V1JUa2Zaemk5WThMdWRZZ2dFeERxazUzNWtzdHlwQkJ5OTJaWHl4SGJsOC12RWg3di1lNjlQVEVzNVA0Ym9JRzFpOVVHVlF4YXNwcWZyRE5TV2pPalUwaVdWRmJOX3hMSG5xekpKOGp5Z1pQTkJBNWFQSEVWZjBCMkVnTTR3YmhSYVU5bkhGYUVZVlJyVHkzV3Jkdm9tbGd1Q1BOemp2RTlZY2dvX3RnbmV1c1BJenkzMF9NQUNfdzdTZzEzZ3hHTV9jRWk2aXdNbFVKeVhsRnZsbzVuQ0tSa2JkaUM2SjR4X3JkQy1pR1l4UjF0RUZiajdZVlAwb3dibF9YbXNwVzJGTmdoZ2JTSjdaNkJCd05HT3M3SnhmTXFkeW1wWFh0SHIxX1UybnNxbHY4Y0FaUFA4N1FENDViOExJX0Z6WTRHTGNaVFZQeDFtSXQwTDZIbWdSMVRUdDFqdTVCQy1lRk9aNlZhakl1UHlUemZLdmFROTN2V0lZSWlCZzQxV3VEQ3hucGMzb2E4MVhpWWlYQzlUUEdBOXZuSllmaTlxQXl6MENfMWFULTl3OV9PMURaWEpQVTR0dGNXaFhSLW1kLW85VmV4bVozSjU3Q3R3b2xwNmtVcC10ZWJMRGJ4SkVMZlNxQk5QNHZobU5ZZVBKb0NtTWVpZEw0UWR4NzJxbDJFU0Zxa2tvSlFwRDl1MmdqZ1dQeDhtcnVTcXF0TngwQy1TT3otb1pKMFZSQm43dnhxN3hMTzkzY2wtaWZFYzJBZmpFQ2NmZVhGaXhkbmRVcGJiaUpCd1VHeDVRMnlBSXhVYXlGSE0tVjZfRTJVZ3Y2WFpXZDZhWlFiNWF1Y3pyeGZ4eDZYWnFjUU9jeEZOMWhFcUN1VGRwdWl4ckNrNFBlSmhPcmx6WE8tRDl0WlAtVVNnelRfV1ZhSFo1czhtZzZhWlJ4Vlp6ZXFhdWtNOW5WeG05SkZfSFJVN2kxSTZvb2tuLTJOVk1WbXpTalFObGFMV1k1VTBvRnJYams5Qk1BRDR5WFFvclJNcHMwRTJSYWdqRkVUbS1FSmtPRXEtd1VCbEpaMzl4d1V3SlYxaTRGdloyY1lWMzN2QndzZ0NKUlE1TVJrc0oyZ2pzaHp4Njl6czV5SVdQVFhOWTRyT2hPTXl1SFZGd2F4dnB0dnd1TmVhdl83TXo2QzVDa2htTzRic0tQQ191dk1SMFNJOFprbHp1d3YyclRlaE1XS3VsajdKNERwQm1OcnUyVVVoZmpXdklxVkc3ZWZsbkNkZVBqS2F6dHJfNktUWFJGT0N2c1dLeGdjakM0MV92ejd2U0VtOWRhQ3RHbFU?oc=5",
-        "published_at": "2026-12-16T05:37:46+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "【物聯網火警偵測系統專題講座｜九龍城碼頭】 為加深市民對大廈物聯網火警偵測系統的認識，民建聯九龍城團隊將於12月舉辦《物聯網火警偵測系統專題講座》。屆時由消防處代表講解相關申請程序、安裝費用及其他注意事項，設問答環節解答疑難，詳情如下： 日期：2026年12月20日（星期日） 時間：下午3時至4時30分 地點：紅磡社區會堂 #龍城之友 #紅磡區大廈聯會 #土瓜灣居民服務協會 #香港樓宇問題關注組 #紅磡居民服務協會 #偉恆昌之友 #潘國華 #林荣鎮 #楊浩城 #馬坑涌 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMiiAhBVV95cUxNb1FXV0d6SEZKSFJ4OVlDNDRLdldrMDJ1V1JUa2Zaemk5WThMdWRZZ2dFeERxazUzNWtzdHlwQkJ5OTJaWHl4SGJsOC12RWg3di1lNjlQVEVzNVA0Ym9JRzFpOVVHVlF4YXNwcWZyRE5TV2pPalUwaVdWRmJOX3hMSG5xekpKOGp5Z1pQTkJBNWFQSEVWZjBCMkVnTTR3YmhSYVU5bkhGYUVZVlJyVHkzV3Jkdm9tbGd1Q1BOemp2RTlZY2dvX3RnbmV1c1BJenkzMF9NQUNfdzdTZzEzZ3hHTV9jRWk2aXdNbFVKeVhsRnZsbzVuQ0tSa2JkaUM2SjR4X3JkQy1pR1l4UjF0RUZiajdZVlAwb3dibF9YbXNwVzJGTmdoZ2JTSjdaNkJCd05HT3M3SnhmTXFkeW1wWFh0SHIxX1UybnNxbHY4Y0FaUFA4N1FENDViOExJX0Z6WTRHTGNaVFZQeDFtSXQwTDZIbWdSMVRUdDFqdTVCQy1lRk9aNlZhakl1UHlUemZLdmFROTN2V0lZSWlCZzQxV3VEQ3hucGMzb2E4MVhpWWlYQzlUUEdBOXZuSllmaTlxQXl6MENfMWFULTl3OV9PMURaWEpQVTR0dGNXaFhSLW1kLW85VmV4bVozSjU3Q3R3b2xwNmtVcC10ZWJMRGJ4SkVMZlNxQk5QNHZobU5ZZVBKb0NtTWVpZEw0UWR4NzJxbDJFU0Zxa2tvSlFwRDl1MmdqZ1dQeDhtcnVTcXF0TngwQy1TT3otb1pKMFZSQm43dnhxN3hMTzkzY2wtaWZFYzJBZmpFQ2NmZVhGaXhkbmRVcGJiaUpCd1VHeDVRMnlBSXhVYXlGSE0tVjZfRTJVZ3Y2WFpXZDZhWlFiNWF1Y3pyeGZ4eDZYWnFjUU9jeEZOMWhFcUN1VGRwdWl4ckNrNFBlSmhPcmx6WE8tRDl0WlAtVVNnelRfV1ZhSFo1czhtZzZhWlJ4Vlp6ZXFhdWtNOW5WeG05SkZfSFJVN2kxSTZvb2tuLTJOVk1WbXpTalFObGFMV1k1VTBvRnJYams5Qk1BRDR5WFFvclJNcHMwRTJSYWdqRkVUbS1FSmtPRXEtd1VCbEpaMzl4d1V3SlYxaTRGdloyY1lWMzN2QndzZ0NKUlE1TVJrc0oyZ2pzaHp4Njl6czV5SVdQVFhOWTRyT2hPTXl1SFZGd2F4dnB0dnd1TmVhdl83TXo2QzVDa2htTzRic0tQQ191dk1SMFNJOFprbHp1d3YyclRlaE1XS3VsajdKNERwQm1OcnUyVVVoZmpXdklxVkc3ZWZsbkNkZVBqS2F6dHJfNktUWFJGT0N2c1dLeGdjakM0MV92ejd2U0VtOWRhQ3RHbFU?oc=5",
-            "published_at": "2026-12-16T05:37:46+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "d713cd500eba23cd",
-        "title": "【香港各界代表共議北部都會區創科生態建設】以「共育科創生態 賦能北都製造」為主題的2026北都科創生態體系建設研討會15日在港舉行。業界代表圍繞北部都會區建設的場景需求與挑戰、人才培育及科創生態建設等議題展開探討，推動創科力量賦能北都發展。 香港特區立法會主席李慧瓊致辭表示，北都已從藍圖進入全速建設階段。香港應發揮國際化科研與法治優勢，結合大灣區完整產業鏈，以智能建造提升施工安全與效率，把北都打造為國際高端人才集聚高地，建設「世界的北都、粵港澳大灣區的北都、國家的北都」。 香港科技大學副校長（研究及發展）鄭光廷表示，北都是香港未來發展的新引擎。香港的長遠競爭力離不開高水平人才支撐，必須推動科研成果走出實驗室、走向市場，建構「研究驅動創新、創新回饋研究」的產學研循環體系，將創新走廊延伸至北都，形成聯通大灣區、面向全球的創新網絡。 深圳大學土木與交通工程學院教授孫曉輝指出，發展北都可聚焦多域空間智能開發、跨境空地協同運輸與AI監管等治理方向，推動港深兩地高校及企業共建產學研聯合平台，打通「香港研發、河套中試、灣區落地」的成果轉化鏈條，打造超大城市AI治理的河套樣板。 香港科技大學教授、香港智能建造研發中心主任李澤湘圍繞「智能建造與北部都會區」發表演講。他表示，香港可通過新工科教育及硬科技創業構建北都科創體系，並建議依託「一地、多校、一平台、一園區」協同機制，立足工地真實需求，推動建築機器人等智能建造技術從研發走向現場應用，形成產學研協同的科創生態。 活動主辦方香港智能建造研發中心表示，未來將繼續聯動粵港澳大灣區人才及科技資源，支持北都建設與香港智能建造產業長遠發展，助力香港建設國際創新科技中心。（謝妞） #新華社 #新華香港 #香港 #北部都會區 #創科 - Facebook",
-        "summary": "【香港各界代表共議北部都會區創科生態建設】以「共育科創生態 賦能北都製造」為主題的2026北都科創生態體系建設研討會15日在港舉行。業界代表圍繞北部都會區建設的場景需求與挑戰、人才培育及科創生態建設等",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMi4AdBVV95cUxOV1Q1MFlWLXQ4RlFfTkhmbC1HYThHUXRUcTVhb25qS19lMDNfdHhtQTJKRjJPMVAwelZBNmZaS3N6ZV85UFFQQzIwdEc1UEF3RWVlWlpRV08yMGpTYWE2bThlLW5RVlJWX0NWZ01wbnc3Q2VJbDBweURSZnlzN09pZkliWGs1dkQtVHg4b2tiV1h5a1U2bm1TM0d3UkV2MHQzY08xUkE0TF9VVTBiVkN1VTM4MFF1WU5BY1FzMlhPQjYzRWEwRXhaN3J0Z2JieW5PNmh3UEJqTjU4WFFMZURycWNTSDh2WmtyQmoxUE04NndPVmtnaGQ5LURMRF9XSmNlMVlCZ3Y5djZrS0xNU1JWTTVzNXBDTWwwck1GcEtwUkNxNExNYTVkUkpSM2Z1RGhRN3lJalprbTZfcnhNV2R5Q2l2dFhsdWdlUFlsTDlfdEdRODk4V0tTbDlJR2xGMXhBZHBZRUc5TXJMYlZzd1ZsY3ZhOGhDQmRKOWdITTRKTnoybGpMeGhTNFJQdExCeUtLS3JrN3dXQTRmeFZaMndvSzVHdW81ZHZzZUJxcUQxLVZGSmgtSFdhR2VaWElPRVRaRXJQdEppcS1FWGtpdTNBZHg5RHdQeHk2RGtoM0k2Zmd6aTdPOEhGSjU5dFFseEFTaUtvbmJoZGNTZDZsRGtXbDl6aUFIampvbzVIcEFGQlpURHNfZzFxNFJZcUw5emVIWTFaQmp5LU5kRzY5RUJhNUFMeDN1aXB5dG1MenRJbUN3dXNyMGhiWjdSbkUtZElrZUQ3NHg2Uy15R0c1YzVHczFVb0N2U0VwZEt0V1E5SXlEdEFNVHdXbmZmTmY4Zk5mM1U3cHFCNFRmaElRRVoybnlKeHcwM0RQYzg2RnVZaERlSDlqTHM5djVlS1ZQa0t0Q3VQUjZ0VllxX0lBaTZsOUNQUlRhMWgxcS1kYmF1SjNjRl85TVdsN2VTVkgyQ3FJenltV1UwSVJuaHpudUh1aEFIM0NtWFBzcHBkSG1NbHByUnRKckdSMi1vaGdrb1R0Q3plUTZhN0tLeVdyX09MMTV6VklUdEh6a18tejExdjIzN0xOa1pBcHUycjdKNk1OaklvSjBSMnBVLXJETHN4WW5oVnNnQXdEQzJ6azlDQUFEY2Q0QmJndmx5RElUUEYtaWx0dTluNkpRQkhIbVE0Z1ItRVQ3bDFPa3N5YVFwTC13YUR4ZFRUM25NbzJCUnV4Z0JqRWhXWUNTU2NGZmRzczZYNWpkVUtzVV9VTGtCVGI3ZHlFOTRHWmVlb1RZenFsUTFZTEs5a2JuY21oMDV5SQ?oc=5",
-        "published_at": "2026-12-16T05:30:10+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "【香港各界代表共議北部都會區創科生態建設】以「共育科創生態 賦能北都製造」為主題的2026北都科創生態體系建設研討會15日在港舉行。業界代表圍繞北部都會區建設的場景需求與挑戰、人才培育及科創生態建設等議題展開探討，推動創科力量賦能北都發展。 香港特區立法會主席李慧瓊致辭表示，北都已從藍圖進入全速建設階段。香港應發揮國際化科研與法治優勢，結合大灣區完整產業鏈，以智能建造提升施工安全與效率，把北都打造為國際高端人才集聚高地，建設「世界的北都、粵港澳大灣區的北都、國家的北都」。 香港科技大學副校長（研究及發展）鄭光廷表示，北都是香港未來發展的新引擎。香港的長遠競爭力離不開高水平人才支撐，必須推動科研成果走出實驗室、走向市場，建構「研究驅動創新、創新回饋研究」的產學研循環體系，將創新走廊延伸至北都，形成聯通大灣區、面向全球的創新網絡。 深圳大學土木與交通工程學院教授孫曉輝指出，發展北都可聚焦多域空間智能開發、跨境空地協同運輸與AI監管等治理方向，推動港深兩地高校及企業共建產學研聯合平台，打通「香港研發、河套中試、灣區落地」的成果轉化鏈條，打造超大城市AI治理的河套樣板。 香港科技大學教授、香港智能建造研發中心主任李澤湘圍繞「智能建造與北部都會區」發表演講。他表示，香港可通過新工科教育及硬科技創業構建北都科創體系，並建議依託「一地、多校、一平台、一園區」協同機制，立足工地真實需求，推動建築機器人等智能建造技術從研發走向現場應用，形成產學研協同的科創生態。 活動主辦方香港智能建造研發中心表示，未來將繼續聯動粵港澳大灣區人才及科技資源，支持北都建設與香港智能建造產業長遠發展，助力香港建設國際創新科技中心。（謝妞） #新華社 #新華香港 #香港 #北部都會區 #創科 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMi4AdBVV95cUxOV1Q1MFlWLXQ4RlFfTkhmbC1HYThHUXRUcTVhb25qS19lMDNfdHhtQTJKRjJPMVAwelZBNmZaS3N6ZV85UFFQQzIwdEc1UEF3RWVlWlpRV08yMGpTYWE2bThlLW5RVlJWX0NWZ01wbnc3Q2VJbDBweURSZnlzN09pZkliWGs1dkQtVHg4b2tiV1h5a1U2bm1TM0d3UkV2MHQzY08xUkE0TF9VVTBiVkN1VTM4MFF1WU5BY1FzMlhPQjYzRWEwRXhaN3J0Z2JieW5PNmh3UEJqTjU4WFFMZURycWNTSDh2WmtyQmoxUE04NndPVmtnaGQ5LURMRF9XSmNlMVlCZ3Y5djZrS0xNU1JWTTVzNXBDTWwwck1GcEtwUkNxNExNYTVkUkpSM2Z1RGhRN3lJalprbTZfcnhNV2R5Q2l2dFhsdWdlUFlsTDlfdEdRODk4V0tTbDlJR2xGMXhBZHBZRUc5TXJMYlZzd1ZsY3ZhOGhDQmRKOWdITTRKTnoybGpMeGhTNFJQdExCeUtLS3JrN3dXQTRmeFZaMndvSzVHdW81ZHZzZUJxcUQxLVZGSmgtSFdhR2VaWElPRVRaRXJQdEppcS1FWGtpdTNBZHg5RHdQeHk2RGtoM0k2Zmd6aTdPOEhGSjU5dFFseEFTaUtvbmJoZGNTZDZsRGtXbDl6aUFIampvbzVIcEFGQlpURHNfZzFxNFJZcUw5emVIWTFaQmp5LU5kRzY5RUJhNUFMeDN1aXB5dG1MenRJbUN3dXNyMGhiWjdSbkUtZElrZUQ3NHg2Uy15R0c1YzVHczFVb0N2U0VwZEt0V1E5SXlEdEFNVHdXbmZmTmY4Zk5mM1U3cHFCNFRmaElRRVoybnlKeHcwM0RQYzg2RnVZaERlSDlqTHM5djVlS1ZQa0t0Q3VQUjZ0VllxX0lBaTZsOUNQUlRhMWgxcS1kYmF1SjNjRl85TVdsN2VTVkgyQ3FJenltV1UwSVJuaHpudUh1aEFIM0NtWFBzcHBkSG1NbHByUnRKckdSMi1vaGdrb1R0Q3plUTZhN0tLeVdyX09MMTV6VklUdEh6a18tejExdjIzN0xOa1pBcHUycjdKNk1OaklvSjBSMnBVLXJETHN4WW5oVnNnQXdEQzJ6azlDQUFEY2Q0QmJndmx5RElUUEYtaWx0dTluNkpRQkhIbVE0Z1ItRVQ3bDFPa3N5YVFwTC13YUR4ZFRUM25NbzJCUnV4Z0JqRWhXWUNTU2NGZmRzczZYNWpkVUtzVV9VTGtCVGI3ZHlFOTRHWmVlb1RZenFsUTFZTEs5a2JuY21oMDV5SQ?oc=5",
-            "published_at": "2026-12-16T05:30:10+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "social",
-        "location_name": "黃大仙慈雲山慈正邨",
-        "category": "fire",
-        "report_count": 1,
-        "published_at": "2026-12-16T05:23:47Z",
-        "hk80_easting": 838838,
-        "summary": "慈正邨單位裝修工人誤毀煤氣喉管起火 約50名居民疏散無人傷 煤氣公司：無發生爆炸 黃大仙慈雲山慈正邨發生住宅單位氣體洩漏及火警事故，事件中無人受傷，約50名居民自行疏散至安全位置。 事發於昨日（15日）下午約4時半，當局...",
-        "hk80_northing": 823452,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKZUpOaEtUTkh4TC0tTTlPNkQ2bE5iRENzM3k5X0NDVkVscFd0WmRNR19PazJIbzNuV1V5TUcwb1BMeEpkaHAyRTNoNmNzZTJNVHc?oc=5",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "慈正邨單位裝修工人誤毀煤氣喉管起火 約50名居民疏散無人傷 煤氣公司：無發生爆炸 黃大仙慈雲山慈正邨發生住宅單位氣體洩漏及火警事故，事件中無人受傷，約50名居民自行疏散至安全位置。 事發於昨日（15日）下午約4時半，當局接獲報案，指慈正邨正遠樓一住宅 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKZUpOaEtUTkh4TC0tTTlPNkQ2bE5iRENzM3k5X0NDVkVscFd0WmRNR19PazJIbzNuV1V5TUcwb1BMeEpkaHAyRTNoNmNzZTJNVHc?oc=5",
-            "source": "Instagram 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-16T05:23:47Z"
-          }
-        ],
-        "source": "Instagram 公開貼文",
-        "department": "消防處 (FSD)",
-        "title": "慈正邨單位裝修工人誤毀煤氣喉管起火 約50名居民疏散無人傷 煤氣公司：無發生爆炸 黃大仙慈雲山慈正邨發生住宅單位氣體洩漏及火警事故，事件中無人受傷，約50名居民自行疏散至安全位置。 事發於昨日（15日）下午約4時半，當局接獲報案，指慈正邨正遠樓一住宅 - Instagram",
-        "id": "10a48ba5fa1d"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.20182,
-          22.35017
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "旺角山東街與上海街",
-        "category": "traffic",
-        "report_count": 1,
-        "published_at": "2026-12-16T05:20:01Z",
-        "hk80_easting": 835422,
-        "summary": "在Google 追蹤《香港01》 港聞 突發 旺角朗豪坊外四驅車與電單車相撞 鐵騎士受傷送院 撰文： 凌逸德 出版： 2026-12-16 13:20 更新： 2026-12-16 13:41 在Google 追蹤《香港...",
-        "hk80_northing": 819914,
-        "nearest_lamppost": "",
-        "url": "https://www.hk01.com/突發/60422450/旺角朗豪坊外四驅車與電單車相撞-鐵騎士受傷送院",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "旺角朗豪坊外四驅車與電單車相撞 鐵騎士受傷送院",
-            "url": "https://www.hk01.com/突發/60422450/旺角朗豪坊外四驅車與電單車相撞-鐵騎士受傷送院",
-            "source": "HK01 香港01",
-            "tier": "media",
-            "published_at": "2026-12-16T05:20:01Z"
-          }
-        ],
-        "source": "HK01 香港01",
-        "department": "運輸署 (TD)",
-        "title": "旺角朗豪坊外四驅車與電單車相撞 鐵騎士受傷送院",
-        "id": "81019f9792a0"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.16866,
-          22.31823
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "屯門海珠路右轉海皇路",
-        "category": "traffic",
-        "report_count": 1,
-        "published_at": "2026-12-16T04:17:17Z",
-        "hk80_easting": 815033,
-        "summary": "在Google 追蹤《香港01》 港聞 突發 有片︱屯門電單車收掣不及撞前車 女鐵騎驚呼 網民譏：聲控剎車 撰文： 凌逸德 出版： 2026-12-16 12:17 更新： 2026-12-16 12:26 在Googl...",
-        "hk80_northing": 826945,
-        "nearest_lamppost": "",
-        "url": "https://www.hk01.com/突發/60422410/有片-屯門電單車收掣不及撞前車-女鐵騎驚呼-網民譏-聲控剎車",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "有片︱屯門電單車收掣不及撞前車 女鐵騎驚呼 網民譏：聲控剎車",
-            "url": "https://www.hk01.com/突發/60422410/有片-屯門電單車收掣不及撞前車-女鐵騎驚呼-網民譏-聲控剎車",
-            "source": "HK01 香港01",
-            "tier": "media",
-            "published_at": "2026-12-16T04:17:17Z"
-          }
-        ],
-        "source": "HK01 香港01",
-        "department": "運輸署 (TD)",
-        "title": "有片︱屯門電單車收掣不及撞前車 女鐵騎驚呼 網民譏：聲控剎車",
-        "id": "5fb8c8189c61"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          113.97068,
-          22.38159
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "556a58b79fa7378f",
-        "title": "北部都會區作為香港未來發展新引擎，集優質生活、創科產業與休閒於一身。隨着多項新發展區陸續入伙，大批具高消費力的年輕家庭及創科專才正加速湧入！ 九巴北都龐大巴士網絡，全面覆蓋區內核心幹線與跨區通勤熱點。 透過高曝光戶外巴士廣告，助品牌精準觸達 - Instagram",
-        "summary": "北部都會區作為香港未來發展新引擎，集優質生活、創科產業與休閒於一身。隨着多項新發展區陸續入伙，大批具高消費力的年輕家庭及創科專才正加速湧入！ 九巴北都龐大巴士網絡，全面覆蓋區內核心幹線與跨區通勤熱點。",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xakdpYy1KdUo2U20zZmVOejhESXIxYi1UZWE5endKS1N3ak9MMUtVOFBONEdlVnpJSEtuOFJzajBPdzRVMldBbXFaNUtJS3hUSmc?oc=5",
-        "published_at": "2026-12-16T04:00:29+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "北部都會區作為香港未來發展新引擎，集優質生活、創科產業與休閒於一身。隨着多項新發展區陸續入伙，大批具高消費力的年輕家庭及創科專才正加速湧入！ 九巴北都龐大巴士網絡，全面覆蓋區內核心幹線與跨區通勤熱點。 透過高曝光戶外巴士廣告，助品牌精準觸達 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xakdpYy1KdUo2U20zZmVOejhESXIxYi1UZWE5endKS1N3ak9MMUtVOFBONEdlVnpJSEtuOFJzajBPdzRVMldBbXFaNUtJS3hUSmc?oc=5",
-            "published_at": "2026-12-16T04:00:29+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "60be89c6f0b7ebee",
-        "title": "海珠路對開 發生 四個轆隊電單車交通意外 - LIHKG 討論區",
-        "summary": "海珠路對開 發生 四個轆隊電單車交通意外 &nbsp;&nbsp; LIHKG 討論區",
-        "category": "traffic",
-        "department": "運輸署 (TD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "LIHKG 連登",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZRnBXYWljZkZzZF9rX3RxUGpDc0NGb2FIV0tuMEtNZ0FfbFZURnNyQUNFWDlHYTFGVk1lUWJrNVItNzFKLTBzMlJFZ0xfd1Jx?oc=5",
-        "published_at": "2026-12-16T03:10:42+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "LIHKG 連登",
-            "title": "海珠路對開 發生 四個轆隊電單車交通意外 - LIHKG 討論區",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZRnBXYWljZkZzZF9rX3RxUGpDc0NGb2FIV0tuMEtNZ0FfbFZURnNyQUNFWDlHYTFGVk1lUWJrNVItNzFKLTBzMlJFZ0xfd1Jx?oc=5",
-            "published_at": "2026-12-16T03:10:42+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "dc5afacc1a229457",
-        "title": "12月14日，很榮幸獲德勤邀請，出席 Deloitte INED Club 活動，與逾100位企業非執行董事交流，分享前海聯動北部都會區的深港合作機遇。嘉賓包括香港投資推廣署助理署長劉智元Arnold、團結香港基金副總裁兼公共政策研究院執行總監葉文琪Ryan、德勤合夥人江偉 - Instagram",
-        "summary": "12月14日，很榮幸獲德勤邀請，出席 Deloitte INED Club 活動，與逾100位企業非執行董事交流，分享前海聯動北部都會區的深港合作機遇。嘉賓包括香港投資推廣署助理署長劉智元Arnold",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VeGRrLXV3TVVMSnk5cTREMVJSMWxNMVBNY3lUMnptZ29JV0c3LS1hNE1sRkhSX1dSM3hoS1RWb0pwckR0MUI5SHd0YUpWMENwMUE?oc=5",
-        "published_at": "2026-12-16T02:56:04+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "12月14日，很榮幸獲德勤邀請，出席 Deloitte INED Club 活動，與逾100位企業非執行董事交流，分享前海聯動北部都會區的深港合作機遇。嘉賓包括香港投資推廣署助理署長劉智元Arnold、團結香港基金副總裁兼公共政策研究院執行總監葉文琪Ryan、德勤合夥人江偉 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VeGRrLXV3TVVMSnk5cTREMVJSMWxNMVBNY3lUMnptZ29JV0c3LS1hNE1sRkhSX1dSM3hoS1RWb0pwckR0MUI5SHd0YUpWMENwMUE?oc=5",
-            "published_at": "2026-12-16T02:56:04+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "尖沙咀站",
-        "category": "fire",
-        "report_count": 1,
-        "published_at": "2026-12-16T02:32:22Z",
-        "hk80_easting": 835786,
-        "summary": "在Google 追蹤《香港01》 港聞 突發 港鐵荃灣綫列車制動問題冒煙 半小時後管道疑仍有燶味 車長上報 撰文： 馬耀文 出版： 2026-12-16 10:32 更新： 2026-12-16 14:26 在Googl...",
-        "hk80_northing": 817609,
-        "nearest_lamppost": "",
-        "url": "https://www.hk01.com/突發/60422354/港鐵荃灣綫列車制動問題冒煙-半小時後管道疑仍有燶味-車長上報",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "港鐵荃灣綫列車制動問題冒煙 半小時後管道疑仍有燶味 車長上報",
-            "url": "https://www.hk01.com/突發/60422354/港鐵荃灣綫列車制動問題冒煙-半小時後管道疑仍有燶味-車長上報",
-            "source": "HK01 香港01",
-            "tier": "media",
-            "published_at": "2026-12-16T02:32:22Z"
-          }
-        ],
-        "source": "HK01 香港01",
-        "department": "消防處 (FSD)",
-        "title": "港鐵荃灣綫列車制動問題冒煙 半小時後管道疑仍有燶味 車長上報",
-        "id": "ea7484c50ac7"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.1722,
-          22.29742
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "social",
-        "location_name": "",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2026-12-16T02:13:12Z",
-        "hk80_easting": null,
-        "summary": "水務署：已確認錦綉花園沒有可疑分支水管 換水管須由居民負責 LIHKG 討論區",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zWnFDcTBpVjZvLTNSbWs0YUhkZ0VrUENIMmVrY1I0b1hZTkNKRE1zbkU1VDdKSThzaHc1a2pZMFpTcmY3eG51VVE1cE9EaXZE?oc=5",
-        "has_location": false,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "水務署：已確認錦綉花園沒有可疑分支水管 換水管須由居民負責 - LIHKG 討論區",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zWnFDcTBpVjZvLTNSbWs0YUhkZ0VrUENIMmVrY1I0b1hZTkNKRE1zbkU1VDdKSThzaHc1a2pZMFpTcmY3eG51VVE1cE9EaXZE?oc=5",
-            "source": "LIHKG 連登",
-            "tier": "social",
-            "published_at": "2026-12-16T02:13:12Z"
-          }
-        ],
-        "source": "LIHKG 連登",
-        "department": "水務署 (WSD)",
-        "title": "水務署：已確認錦綉花園沒有可疑分支水管 換水管須由居民負責 - LIHKG 討論區",
-        "id": "7fe58fcb7467"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-16T00:23:53Z",
-        "hk80_easting": null,
-        "summary": "北都科創生態研討會聚焦沙嶺數據園區中標後26天正式動工- 香港 香港文匯報",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2clJ0Y0RWT0xVTXg0eTZJREp2OERoVDZ6S3E3M0hpeWFwYkp5Vll5RFhpQ0FXSzhPcVJDTzlqUlZsQUFVNkV6MG1oV3cwNlhMOW5rTkQtNS1LQmZnSnBESmZXMmtGU2VuZGUzLXBqeU42U1hlaXR3?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "北都科創生態研討會聚焦沙嶺數據園區中標後26天正式動工- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2clJ0Y0RWT0xVTXg0eTZJREp2OERoVDZ6S3E3M0hpeWFwYkp5Vll5RFhpQ0FXSzhPcVJDTzlqUlZsQUFVNkV6MG1oV3cwNlhMOW5rTkQtNS1LQmZnSnBESmZXMmtGU2VuZGUzLXBqeU42U1hlaXR3?oc=5",
-            "source": "香港基建工程新聞",
-            "tier": "media",
-            "published_at": "2026-12-16T00:23:53Z"
-          }
-        ],
-        "source": "香港基建工程新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "北都科創生態研討會聚焦沙嶺數據園區中標後26天正式動工- 香港 - 香港文匯報",
-        "id": "78ea83870394"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-15T22:34:26Z",
-        "hk80_easting": null,
-        "summary": "交通消息即時更新 | 隧道實時路面情況+主要幹道估計行車時間 UHK 港生活",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPelh3RUh5WHg0TkpLY3RMdHhzUkFBTWY3SFNSaXhLU0JRRHRVcjdyNWJ1bG41Qi1OUUt3UkcxdGh3US1lRWRfVVp5TDNvSzZHRlk1SVRYY2RQQkdlRVdXNUVMMnlLT3VSSUNvTDIwaXphLTZVOFlGUDg3V2xCM2VwNkc4QWE4RU9WYUU4Mmo2ajVKSldkT3d1ekNRTVg4Q1JFYTBhOXV3VTBjU1ZHMFhMSkNBd3I3bGZVWGtrQzRnTGdYNkFXb2t6VW1zZVRlYnBUVkFfU1NybjhHeGxXWFVteDVmRkRudDAxZjNJekF3SHFJc09iNnZGVzZmeERGYkdNNDhxRk5xTDRpV1MzeDVFZXRMdDl0dGN0RmFYOWlFY1ZTaHRzRGFHQ2pkOERlclVaTnF2aUd0SVJfb0RmRFp0TTkzd0t5cDJnUXF3ZHdsV29HZExlaTNrWi1KdUdDcVdoRHlxeUJkalFwenRNc0MyT0NLYWJqdlFxLU4zS29qeHU0REp4YjZ5ZFMyTWN6UG9Yb0NCSlFmNVp5SDA?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "交通消息即時更新 | 隧道實時路面情況+主要幹道估計行車時間 - UHK 港生活",
-            "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPelh3RUh5WHg0TkpLY3RMdHhzUkFBTWY3SFNSaXhLU0JRRHRVcjdyNWJ1bG41Qi1OUUt3UkcxdGh3US1lRWRfVVp5TDNvSzZHRlk1SVRYY2RQQkdlRVdXNUVMMnlLT3VSSUNvTDIwaXphLTZVOFlGUDg3V2xCM2VwNkc4QWE4RU9WYUU4Mmo2ajVKSldkT3d1ekNRTVg4Q1JFYTBhOXV3VTBjU1ZHMFhMSkNBd3I3bGZVWGtrQzRnTGdYNkFXb2t6VW1zZVRlYnBUVkFfU1NybjhHeGxXWFVteDVmRkRudDAxZjNJekF3SHFJc09iNnZGVzZmeERGYkdNNDhxRk5xTDRpV1MzeDVFZXRMdDl0dGN0RmFYOWlFY1ZTaHRzRGFHQ2pkOERlclVaTnF2aUd0SVJfb0RmRFp0TTkzd0t5cDJnUXF3ZHdsV29HZExlaTNrWi1KdUdDcVdoRHlxeUJkalFwenRNc0MyT0NLYWJqdlFxLU4zS29qeHU0REp4YjZ5ZFMyTWN6UG9Yb0NCSlFmNVp5SDA?oc=5",
-            "source": "香港基建工程新聞",
-            "tier": "media",
-            "published_at": "2026-12-15T22:34:26Z"
-          }
-        ],
-        "source": "香港基建工程新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "交通消息即時更新 | 隧道實時路面情況+主要幹道估計行車時間 - UHK 港生活",
-        "id": "c942acebf516"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "b20203b7ae701822",
-        "title": "東方日報A1：炮彈式猛撞 爆炸乘客亡 跑車司機落網 - on.cc東網",
-        "summary": "東方日報A1：炮彈式猛撞 爆炸乘客亡 跑車司機落網 &nbsp;&nbsp; on.cc東網",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTnZzV2JrSWNKcXJ6ZXNjNEZlUUMyVkZQc21Pc0dHa3YyenVLb2lBZzhVU01BOF9HNkltdlI2cEJRbnZqRVY5N2VlcVMyNVFxUFkxekFUY3QxZ0kzd1Zid3hmcGstNXdEUUhNazFnaWFpTU5JN1cyZDZQaGhTb25LU09OS2dsOWYwWE9V?oc=5",
-        "published_at": "2026-12-15T19:40:34+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "東方日報A1：炮彈式猛撞 爆炸乘客亡 跑車司機落網 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTnZzV2JrSWNKcXJ6ZXNjNEZlUUMyVkZQc21Pc0dHa3YyenVLb2lBZzhVU01BOF9HNkltdlI2cEJRbnZqRVY5N2VlcVMyNVFxUFkxekFUY3QxZ0kzd1Zid3hmcGstNXdEUUhNazFnaWFpTU5JN1cyZDZQaGhTb25LU09OS2dsOWYwWE9V?oc=5",
-            "published_at": "2026-12-15T19:40:34+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-15T19:00:00Z",
-        "hk80_easting": null,
-        "summary": "進度付款與KPI掛鈎 扣分制治工程弊病 星島頭條",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOVjVRRzdBdkw0eVoweEdqbTJFaHFLVW5DdndzU3pBTGw4QUdfeHZlc0I0YlFZVHphWWNDSVpNaXZlM2FmeHRGWVJ3eDhYeWhCWmpFNTN6eU01bHFEU21ZUXE3bWJJRnJnOE9XYVUzN3QtdGYxMHRWc2VxajFiSEw5cndMekpNaGxpeE1qRFJVdHRobFBOa3d0TmVRS1dIdFJpM1R1YmZFaXBLQ05lLUM5XzBtcXRINDB0amlmWG1rczNNR09JTkF4OWstV3VzdHNpODh4T2hQQkRZY1g5SV9JLUE3U1R4UWpLNW93OGhLVldfb3BPX2l5eFJNVFBmdDhOM0JrUkhVTXFaWTFLWVVaTUVVREI1TXlv?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "進度付款與KPI掛鈎 扣分制治工程弊病 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOVjVRRzdBdkw0eVoweEdqbTJFaHFLVW5DdndzU3pBTGw4QUdfeHZlc0I0YlFZVHphWWNDSVpNaXZlM2FmeHRGWVJ3eDhYeWhCWmpFNTN6eU01bHFEU21ZUXE3bWJJRnJnOE9XYVUzN3QtdGYxMHRWc2VxajFiSEw5cndMekpNaGxpeE1qRFJVdHRobFBOa3d0TmVRS1dIdFJpM1R1YmZFaXBLQ05lLUM5XzBtcXRINDB0amlmWG1rczNNR09JTkF4OWstV3VzdHNpODh4T2hQQkRZY1g5SV9JLUE3U1R4UWpLNW93OGhLVldfb3BPX2l5eFJNVFBmdDhOM0JrUkhVTXFaWTFLWVVaTUVVREI1TXlv?oc=5",
-            "source": "星島頭條",
-            "tier": "media",
-            "published_at": "2026-12-15T19:00:00Z"
-          }
-        ],
-        "source": "星島頭條",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "進度付款與KPI掛鈎 扣分制治工程弊病 - 星島頭條",
-        "id": "a9e8b56ce4d8"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.19112,
-          22.37555
-        ]
-      },
-      "properties": {
-        "id": "0320f8efc9c05e99",
-        "title": "珍惜生命｜沙田乙明邨財困男墮樓 當場不治",
-        "summary": "今日（16日）凌晨近4時半，警方接獲沙田乙明邨保安報案，指發現一名男子倒臥在明耀樓對開，懷疑男子從高處墮下。人員接報到場，61歲發現姓何男事主已當場死亡，經初步調查相信他是住戶，從大廈梯間墮下。警方檢",
-        "category": "industrial",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "沙田乙明邨",
-        "has_location": true,
-        "hk80_northing": 826262,
-        "hk80_easting": 837735,
-        "nearest_lamppost": "",
-        "source": "Yahoo 香港新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.news.yahoo.com/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E6%B2%99%E7%94%B0%E4%B9%99%E6%98%8E%E9%82%A8%E8%B2%A1%E5%9B%B0%E7%94%B7%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB-023346098.html",
-        "published_at": "2026-12-15T18:33:46+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Yahoo 香港新聞",
-            "title": "珍惜生命｜沙田乙明邨財困男墮樓 當場不治",
-            "url": "https://hk.news.yahoo.com/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E6%B2%99%E7%94%B0%E4%B9%99%E6%98%8E%E9%82%A8%E8%B2%A1%E5%9B%B0%E7%94%B7%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB-023346098.html",
-            "published_at": "2026-12-15T18:33:46+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.15192,
-          22.46177
-        ]
-      },
-      "properties": {
-        "id": "f2e4e7c245e12df5",
-        "title": "大埔公路保時捷越雙白線撼工程車男乘客燒死 20歲司機涉危駕被捕 - on.cc東網",
-        "summary": "大埔公路保時捷越雙白線撼工程車男乘客燒死 20歲司機涉危駕被捕 &nbsp;&nbsp; on.cc東網",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "大埔公路",
-        "has_location": true,
-        "hk80_northing": 835810,
-        "hk80_easting": 833700,
-        "nearest_lamppost": "",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTNBa2V5cnpOYXNVc3Z3THoyejR1LW5lckVPOXB6RDJKNHBGZDJIMndYSkhtVnZsVzF6WFQwT0pMMnhPNGpsdUVJcnBBa2owZTBiaVo0cGVocE1fbGlFRUN2RVJYaGdMaVVZTmxOOWpmSnliUVFWeTNBVDhjQlVRMEt1NWRSZndwbTFN?oc=5",
-        "published_at": "2026-12-15T16:23:35+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "大埔公路保時捷越雙白線撼工程車男乘客燒死 20歲司機涉危駕被捕 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTNBa2V5cnpOYXNVc3Z3THoyejR1LW5lckVPOXB6RDJKNHBGZDJIMndYSkhtVnZsVzF6WFQwT0pMMnhPNGpsdUVJcnBBa2owZTBiaVo0cGVocE1fbGlFRUN2RVJYaGdMaVVZTmxOOWpmSnliUVFWeTNBVDhjQlVRMEt1NWRSZndwbTFN?oc=5",
-            "published_at": "2026-12-15T16:23:35+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "21f41c080af4f587",
-        "title": "【李慧琼：呼籲企業落戶北都 年輕人有龐大機遇 】 由香港智能建造研發中心（HKCRC）主辦的「共育科創生態 賦能北都智造」2026北都科創生態體系建設研討會今日舉行。立法會主席李慧琼接受香港商報訪問時表示，呼籲企業可落戶北部都會區，又指年輕人在北都亦會有 - Instagram",
-        "summary": "【李慧琼：呼籲企業落戶北都 年輕人有龐大機遇 】 由香港智能建造研發中心（HKCRC）主辦的「共育科創生態 賦能北都智造」2026北都科創生態體系建設研討會今日舉行。立法會主席李慧琼接受香港商報訪問時",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wcGhkSnRpNzhDaFozRDJMZ293VjR5eFhaY1E2RW9mOUxEZUE3VDhWdkpKejljUElORG5pSjVUZmI4Z04wOVlZM1RGSlVzSk0xT054ZzhR?oc=5",
-        "published_at": "2026-12-15T15:26:54+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "【李慧琼：呼籲企業落戶北都 年輕人有龐大機遇 】 由香港智能建造研發中心（HKCRC）主辦的「共育科創生態 賦能北都智造」2026北都科創生態體系建設研討會今日舉行。立法會主席李慧琼接受香港商報訪問時表示，呼籲企業可落戶北部都會區，又指年輕人在北都亦會有 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wcGhkSnRpNzhDaFozRDJMZ293VjR5eFhaY1E2RW9mOUxEZUE3VDhWdkpKejljUElORG5pSjVUZmI4Z04wOVlZM1RGSlVzSk0xT054ZzhR?oc=5",
-            "published_at": "2026-12-15T15:26:54+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-15T13:53:00Z",
-        "hk80_easting": null,
-        "summary": "未來5年擬更換或修復約350公里水管 首階段工程預留承擔額逾547億 TVB",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOLVBXSXIybVBKWm9hVmFVbDhjcFNUXzdYRmx1T2dtQm1zTnk1Wjl4dXlHYU5fNHVwenhRNFZXMm1ScDVKMHN4M0h3UTF0b212Zko5OWhJT0lIc2JNXzhyRjY0QnJSdWs4dW5tcldocnBDTVVEeW1wXzJhNnR5cElVam4zanRXbVJJMVJyZUdYOUw1elhiamtZLXd1UjQtdTkzV3RrQ0QwbkI5VkMyV3FCVmx5WXJQXzZPbDd2OFZtLW80aGFGWkMyUFUwRHZzU2pGTm92R3JLLW5fczJ0bUcxYm9NQXhfUVBCWHVpR056aEJFT1hGa3pLQlRGVzRPM0w0RUhMVnlUdlMxZEwtQVQtMGFqZ1VuLU95cmxfSVRQNWNlbTlERFNOZEFNeEhJbFd6TVFrTmJYWmFzTVprb3MzbG0zakVUSjNKdEhjay1ENEp2cDRUbExwOGVud2pYS25qSXNRaXJtZnJrZ2pxelM2eUZka3FRMFhES3JFbzVTSzRwa2NUMlQtWQ?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "未來5年擬更換或修復約350公里水管 首階段工程預留承擔額逾547億 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOLVBXSXIybVBKWm9hVmFVbDhjcFNUXzdYRmx1T2dtQm1zTnk1Wjl4dXlHYU5fNHVwenhRNFZXMm1ScDVKMHN4M0h3UTF0b212Zko5OWhJT0lIc2JNXzhyRjY0QnJSdWs4dW5tcldocnBDTVVEeW1wXzJhNnR5cElVam4zanRXbVJJMVJyZUdYOUw1elhiamtZLXd1UjQtdTkzV3RrQ0QwbkI5VkMyV3FCVmx5WXJQXzZPbDd2OFZtLW80aGFGWkMyUFUwRHZzU2pGTm92R3JLLW5fczJ0bUcxYm9NQXhfUVBCWHVpR056aEJFT1hGa3pLQlRGVzRPM0w0RUhMVnlUdlMxZEwtQVQtMGFqZ1VuLU95cmxfSVRQNWNlbTlERFNOZEFNeEhJbFd6TVFrTmJYWmFzTVprb3MzbG0zakVUSjNKdEhjay1ENEp2cDRUbExwOGVud2pYS25qSXNRaXJtZnJrZ2pxelM2eUZka3FRMFhES3JFbzVTSzRwa2NUMlQtWQ?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-15T13:53:00Z"
-          }
-        ],
-        "source": "TVB 無綫新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "未來5年擬更換或修復約350公里水管 首階段工程預留承擔額逾547億 - TVB",
-        "id": "8a14fe0b686c"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "尖沙咀",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-15T13:32:56Z",
-        "hk80_easting": 835786,
-        "summary": "新盤年底照推售 北角及尖沙咀項目招標開賣 on.cc東網",
-        "hk80_northing": 817609,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZUIyYmlZc3cxRi1EeWxkQmtmUHRGQUtsYkZ5MFBzVUpxYkY0dUs4V215VHJQQ0EyaTR5NjNzWHVEZ1ZLaFRnYml0ZkJ6Y0ZUZFVOb1VXblBNeERKVE8xSjNYazJ5WXQxU2Y0TDNMeGFuU0FWamswS2hnZUFjOVZaMnpGMHRWUFpXQVBzTi1Hcw?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "新盤年底照推售 北角及尖沙咀項目招標開賣 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZUIyYmlZc3cxRi1EeWxkQmtmUHRGQUtsYkZ5MFBzVUpxYkY0dUs4V215VHJQQ0EyaTR5NjNzWHVEZ1ZLaFRnYml0ZkJ6Y0ZUZFVOb1VXblBNeERKVE8xSjNYazJ5WXQxU2Y0TDNMeGFuU0FWamswS2hnZUFjOVZaMnpGMHRWUFpXQVBzTi1Hcw?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-15T13:32:56Z"
-          }
-        ],
-        "source": "on.cc 東網",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "新盤年底照推售 北角及尖沙咀項目招標開賣 - on.cc東網",
-        "id": "5a749583abb6"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.1722,
-          22.29742
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.14163,
-          22.33614
-        ]
-      },
-      "properties": {
-        "id": "18986b3499cc99ef",
-        "title": "美孚新邨單位漏石油氣爆炸 女戶主仍情況危殆 - on.cc東網",
-        "summary": "美孚新邨單位漏石油氣爆炸 女戶主仍情況危殆 &nbsp;&nbsp; on.cc東網",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "美孚新邨",
-        "has_location": true,
-        "hk80_northing": 821898,
-        "hk80_easting": 832637,
-        "nearest_lamppost": "",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXk5WUgzMGRHd2NWNnFPc2xyQlMwOWYzcHYwTU5uNTlzLTRwREhzUkN1RGNBR1ZPQkozUEgwMGdqejRTR2JqdjdtRURXX1FwTEswcnJhTFdsTHNYbVY1YlRpeFAzd09JOE1HWnVZcmlGZzB6c3R0SE9rWXVRZ3hwbHhHNE0xRVNocURJ?oc=5",
-        "published_at": "2026-12-15T13:31:23+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "美孚新邨單位漏石油氣爆炸 女戶主仍情況危殆 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXk5WUgzMGRHd2NWNnFPc2xyQlMwOWYzcHYwTU5uNTlzLTRwREhzUkN1RGNBR1ZPQkozUEgwMGdqejRTR2JqdjdtRURXX1FwTEswcnJhTFdsTHNYbVY1YlRpeFAzd09JOE1HWnVZcmlGZzB6c3R0SE9rWXVRZ3hwbHhHNE0xRVNocURJ?oc=5",
-            "published_at": "2026-12-15T13:31:23+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2026-12-15T10:45:32Z",
-        "hk80_easting": null,
-        "summary": "供水網升級計劃︱政府申547億10年換水管 議員關注造價 水務署：非開挖技術令價錢上升 星島頭條",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQQ3ZIcENjMVNObk15bnEyNHBuLTF5TTM5OEhzSVVPUmlncFp2QWlGRFJNdkxHeGhoN1FXWnVNaDNtdkZ0RFF4Q0w4X1FKWHgwNVFlVjJ5RTVzUHBKcjViSm1JRmtlYXk2clVkUHJTYTlMSHc5VzE2WU1vT01hM0lCNUN5UHdMakdKMXJYYUphanh6M3o1RnBzTG1EQXE0TDhONTRaN3JXck04Y05MUlNVN2xaTDZIQmctTVRLeHpkeDFhNWZKLTgxbUxWR2dXRnBfODMxUXU2d3FBckx6anozME9RRzd6MXdfVE9kRDVrX3RienRiT2JoZnZHdzJYdWJnQWxWRWdfWVd5QThYdG1ZdmdhR29JOHFXdk5Za3V2SUVwa0RJTEFZSTMwdEFfQVI1bmxsZzhYanN4N201Nm1wS2ttbVhLLUtJeTIyX3BBcWlxZlRnQkNTTmxLV1hNbEFkQ0g2LVhwaFdRRGJVWkptU193cFkyVUJxM3VvRHYyMGxidXpLV3kzZ1E1V2tETWFDLUQ0bTdzSzItOUczY1Z5U2RBWkpNb0VyOVdKTTlzQmRzSVlJVmZaRkpUbnpCWVRDcV9qak93TmU0TVl1SXBVRmlEVy1ObHJPRy13V0xpNW1rdXZqSnFaNHpXTlFWWHd1czN4Vk9La2s?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "供水網升級計劃︱政府申547億10年換水管 議員關注造價 水務署：非開挖技術令價錢上升 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQQ3ZIcENjMVNObk15bnEyNHBuLTF5TTM5OEhzSVVPUmlncFp2QWlGRFJNdkxHeGhoN1FXWnVNaDNtdkZ0RFF4Q0w4X1FKWHgwNVFlVjJ5RTVzUHBKcjViSm1JRmtlYXk2clVkUHJTYTlMSHc5VzE2WU1vT01hM0lCNUN5UHdMakdKMXJYYUphanh6M3o1RnBzTG1EQXE0TDhONTRaN3JXck04Y05MUlNVN2xaTDZIQmctTVRLeHpkeDFhNWZKLTgxbUxWR2dXRnBfODMxUXU2d3FBckx6anozME9RRzd6MXdfVE9kRDVrX3RienRiT2JoZnZHdzJYdWJnQWxWRWdfWVd5QThYdG1ZdmdhR29JOHFXdk5Za3V2SUVwa0RJTEFZSTMwdEFfQVI1bmxsZzhYanN4N201Nm1wS2ttbVhLLUtJeTIyX3BBcWlxZlRnQkNTTmxLV1hNbEFkQ0g2LVhwaFdRRGJVWkptU193cFkyVUJxM3VvRHYyMGxidXpLV3kzZ1E1V2tETWFDLUQ0bTdzSzItOUczY1Z5U2RBWkpNb0VyOVdKTTlzQmRzSVlJVmZaRkpUbnpCWVRDcV9qak93TmU0TVl1SXBVRmlEVy1ObHJPRy13V0xpNW1rdXZqSnFaNHpXTlFWWHd1czN4Vk9La2s?oc=5",
-            "source": "星島頭條",
-            "tier": "media",
-            "published_at": "2026-12-15T10:45:32Z"
-          }
-        ],
-        "source": "星島頭條",
-        "department": "水務署 (WSD)",
-        "title": "供水網升級計劃︱政府申547億10年換水管 議員關注造價 水務署：非開挖技術令價錢上升 - 星島頭條",
-        "id": "da421de2a792",
-        "sources_list": [
-          "星島頭條"
-        ]
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "筲箕灣",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2026-12-15T10:33:00Z",
-        "hk80_easting": 841673,
-        "summary": "水務署擬未來5年完成更換或修復共約350公里水管 聚焦筲箕灣等地 TVB",
-        "hk80_northing": 815348,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxObUYtRlBMQkJDYlVqME03QVhPb1BXdTRabTlOaE1MdXl2SkJGeEs3R2lFVG94dDFzcVJHZ25TWFhRNUtaR3NveUtGaWhFenlDTVVSdU84bmhHUVRMY0NiOHFuQU05RmYzMldQaUw4TVhxelNNWnp2WXpVTjN4Z3hKalcxWXl5d0JlWHg2a2VZZmw2d21maXZhd09zclJPdi1nV0tjUGpNR2hiYnd0Vy02VnRHYnNQbGhtdlhYRHdzOUNhMWk5cUdiWHBxeXVWT0JPX1pUZlE1dVZ2YnhaV0xPYkNkU1lpb1RCUHFsNUQ4VHJOa3NSWVZiQmFLLThSUkJVNXd6ekYzaDVfNWNHdmt2bWZIeWNhbVNsM3VXY283ZXRNeUdrMjlnY0RjVFVFOTVqOTJWWDhFTTN5TUQ0SWNuVTloSUdHUWVFazB6R0djbW9Cb0FOMlVxTWtHNXdNdjF6QWhHMG93Wko2YVhCcE4wa1RnMU9melI3Q2NXZXA5a1hmQ01oNFBKR2lxcUJjOFBa?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "水務署擬未來5年完成更換或修復共約350公里水管 聚焦筲箕灣等地 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxObUYtRlBMQkJDYlVqME03QVhPb1BXdTRabTlOaE1MdXl2SkJGeEs3R2lFVG94dDFzcVJHZ25TWFhRNUtaR3NveUtGaWhFenlDTVVSdU84bmhHUVRMY0NiOHFuQU05RmYzMldQaUw4TVhxelNNWnp2WXpVTjN4Z3hKalcxWXl5d0JlWHg2a2VZZmw2d21maXZhd09zclJPdi1nV0tjUGpNR2hiYnd0Vy02VnRHYnNQbGhtdlhYRHdzOUNhMWk5cUdiWHBxeXVWT0JPX1pUZlE1dVZ2YnhaV0xPYkNkU1lpb1RCUHFsNUQ4VHJOa3NSWVZiQmFLLThSUkJVNXd6ekYzaDVfNWNHdmt2bWZIeWNhbVNsM3VXY283ZXRNeUdrMjlnY0RjVFVFOTVqOTJWWDhFTTN5TUQ0SWNuVTloSUdHUWVFazB6R0djbW9Cb0FOMlVxTWtHNXdNdjF6QWhHMG93Wko2YVhCcE4wa1RnMU9melI3Q2NXZXA5a1hmQ01oNFBKR2lxcUJjOFBa?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-15T10:33:00Z"
-          }
-        ],
-        "source": "TVB 無綫新聞",
-        "department": "水務署 (WSD)",
-        "title": "水務署擬未來5年完成更換或修復共約350公里水管 聚焦筲箕灣等地 - TVB",
-        "id": "4dc70af3c4d9",
-        "sources_list": [
-          "TVB 無綫新聞"
-        ]
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.22932,
-          22.27698
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-15T09:34:08Z",
-        "hk80_easting": null,
-        "summary": "亞洲聯合基建控股(00711.HK)12月15日耗資22.11萬港元回購51萬股 TradingView",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wS2piNGtJa3ZRSDhvcHBQVmRlZWt2WWcwS3pxcXBaVjZ6TmVjR2otVmNES1hzSUx5c1FuQXQ4S3VvUWhOai0ydHg3R0RhQWx5T0dkNG9ud1VXUlBLZC10eWg1SjNJMXZLSWc?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "亞洲聯合基建控股(00711.HK)12月15日耗資22.11萬港元回購51萬股 - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wS2piNGtJa3ZRSDhvcHBQVmRlZWt2WWcwS3pxcXBaVjZ6TmVjR2otVmNES1hzSUx5c1FuQXQ4S3VvUWhOai0ydHg3R0RhQWx5T0dkNG9ud1VXUlBLZC10eWg1SjNJMXZLSWc?oc=5",
-            "source": "香港基建工程新聞",
-            "tier": "media",
-            "published_at": "2026-12-15T09:34:08Z"
-          }
-        ],
-        "source": "香港基建工程新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "亞洲聯合基建控股(00711.HK)12月15日耗資22.11萬港元回購51萬股 - TradingView",
-        "id": "065140cc3af7"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-15T08:11:15Z",
-        "hk80_easting": null,
-        "summary": "政府申452億基本工程儲備基金撥款 按年增約16% 土地徵用佔239億 星島頭條",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNNlVXaEhXbWM3bTZpM1FhUHJzSXVIbzZKRFJfU1EtNkpGT21hMnMxcjJ2SUVjVUw2LVoxYUluMi1xWm9LT0F6SUt3dkxSUG0zRnpuRVlmMTgteXFhN3FRVTFjRkV6UG4wMk5vTDU4cVNxU2plZTJac2x0TFJ0UVVmMVlCQ3Z5b1Z1U2k4Y01pQ29NdFV6UjhpUW0xRFRCdzNvZ1Y2dG5iR2NNWFBtOFhwdHN0azAxcHlyRmZPNWhOTzU5Tmd0dUZEc0QzU2NGR3JMXzBNeEFuVjBacEt5SnJFdEtzUDg0S0duVS1YMVBsSGp0WVZ5UXBlektlYzRaMXZhRXZGUUh2aG00YWZJSE9PTlJOSWZyVmZKSXBlcFZ4ZFJqbEQyRWNnYkNKZ1VnZTV6VlZISkpnRXNhNkZMcHhkUThBZ1FPVEZvcERrRGdkMVNZbVBBc3oyckdvWGNxbFkzR2ZyaXVqQW1VbWFFRHVQM1VzTGFPOXB0Ml9hT1pWWGxSSEdG?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "政府申452億基本工程儲備基金撥款 按年增約16% 土地徵用佔239億 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNNlVXaEhXbWM3bTZpM1FhUHJzSXVIbzZKRFJfU1EtNkpGT21hMnMxcjJ2SUVjVUw2LVoxYUluMi1xWm9LT0F6SUt3dkxSUG0zRnpuRVlmMTgteXFhN3FRVTFjRkV6UG4wMk5vTDU4cVNxU2plZTJac2x0TFJ0UVVmMVlCQ3Z5b1Z1U2k4Y01pQ29NdFV6UjhpUW0xRFRCdzNvZ1Y2dG5iR2NNWFBtOFhwdHN0azAxcHlyRmZPNWhOTzU5Tmd0dUZEc0QzU2NGR3JMXzBNeEFuVjBacEt5SnJFdEtzUDg0S0duVS1YMVBsSGp0WVZ5UXBlektlYzRaMXZhRXZGUUh2aG00YWZJSE9PTlJOSWZyVmZKSXBlcFZ4ZFJqbEQyRWNnYkNKZ1VnZTV6VlZISkpnRXNhNkZMcHhkUThBZ1FPVEZvcERrRGdkMVNZbVBBc3oyckdvWGNxbFkzR2ZyaXVqQW1VbWFFRHVQM1VzTGFPOXB0Ml9hT1pWWGxSSEdG?oc=5",
-            "source": "星島頭條",
-            "tier": "media",
-            "published_at": "2026-12-15T08:11:15Z"
-          }
-        ],
-        "source": "星島頭條",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "政府申452億基本工程儲備基金撥款 按年增約16% 土地徵用佔239億 - 星島頭條",
-        "id": "f33d36aa501c"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-15T08:10:25Z",
-        "hk80_easting": null,
-        "summary": "未招標已經傾分錢！香港大維修有幾多油水？ 香港新聞連線",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPRVEyOE5CT2ZFdTQya0pVcjg4OWc1cmVLM2Npb3ZxYVVCc2RJUVgtbFRGT0VCR09VOXJsbXlZeVZjX3lFUHR4dENkZklOTzAySDg5RHNfeUEtNERKQndyR2czbjhhVk95TjBtVUFsNHRVVnVmMnR1ZllIRXRGN1ZMQThuTF81ejQyVkx3VnFQTmlMMEhuTDZHOEU1NFBnb1AtdWV3MUhyOC1ERnFfb1JFZDVWaFM2V3U1bE5yREhVT3FUbnRLeU5EM1otMjFNeVFmZUhuLXkwUC1PMEFBVmphYW1lTHpIZGhPOWluTG1JT0hKZjB2V1BqVktFVEVhZzg2V29jR3hRX1BXNlAyOThKRVVvNFRMRDdPd2lZSGRBQ04tck94WmswR01MTEp5ZmY0WEN0dVlSOFUwUTFBSmh3?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "未招標已經傾分錢！香港大維修有幾多油水？ - 香港新聞連線",
-            "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPRVEyOE5CT2ZFdTQya0pVcjg4OWc1cmVLM2Npb3ZxYVVCc2RJUVgtbFRGT0VCR09VOXJsbXlZeVZjX3lFUHR4dENkZklOTzAySDg5RHNfeUEtNERKQndyR2czbjhhVk95TjBtVUFsNHRVVnVmMnR1ZllIRXRGN1ZMQThuTF81ejQyVkx3VnFQTmlMMEhuTDZHOEU1NFBnb1AtdWV3MUhyOC1ERnFfb1JFZDVWaFM2V3U1bE5yREhVT3FUbnRLeU5EM1otMjFNeVFmZUhuLXkwUC1PMEFBVmphYW1lTHpIZGhPOWluTG1JT0hKZjB2V1BqVktFVEVhZzg2V29jR3hRX1BXNlAyOThKRVVvNFRMRDdPd2lZSGRBQ04tck94WmswR01MTEp5ZmY0WEN0dVlSOFUwUTFBSmh3?oc=5",
-            "source": "香港基建工程新聞",
-            "tier": "media",
-            "published_at": "2026-12-15T08:10:25Z"
-          }
-        ],
-        "source": "香港基建工程新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "未招標已經傾分錢！香港大維修有幾多油水？ - 香港新聞連線",
-        "id": "32b0190264db"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "10f3698b474a00b1",
-        "title": "台灣桃園新屋民宅發生火警 一家三口送醫不治 - hkcna.hk",
-        "summary": "台灣桃園新屋民宅發生火警 一家三口送醫不治 &nbsp;&nbsp; hkcna.hk",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41UG1PbXdYWDZnMFZjRWhWUlVPaERGWWZ4WHVyeWk5a0oyNTdEVkRxWlhobXlNd19nRDZlZnVhUHpyUGlvRC1ZUUtneUkydVpnMXBnbFRmSG1od3ZRQVJ4YmwtZWhRTS1FOHNfUnZhNA?oc=5",
-        "published_at": "2026-12-15T07:31:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "台灣桃園新屋民宅發生火警 一家三口送醫不治 - hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41UG1PbXdYWDZnMFZjRWhWUlVPaERGWWZ4WHVyeWk5a0oyNTdEVkRxWlhobXlNd19nRDZlZnVhUHpyUGlvRC1ZUUtneUkydVpnMXBnbFRmSG1od3ZRQVJ4YmwtZWhRTS1FOHNfUnZhNA?oc=5",
-            "published_at": "2026-12-15T07:31:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "social",
-        "location_name": "大埔公路",
-        "category": "traffic",
-        "report_count": 1,
-        "published_at": "2026-12-15T07:29:33Z",
-        "hk80_easting": 835105,
-        "summary": "昨日（14日）晚上大埔公路發生致命車禍，一輛 #保時捷 跑車在大埔公路沙田嶺段近九龍水塘對開，逆線與一輛工程車迎頭相撞，兩車隨即起火，20歲蘇姓男乘客當場不治。死者家住大埔區一個公屋單位，家屬難掩傷感嚎啕大哭，喊聲貫穿樓...",
-        "hk80_northing": 824295,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GOU1UOGgteDZySHFSZ3NleFBQalRELVpnR09BSkRWWUdMZWhZMl96WWZJeWVZLXMzdW9qRXh5MmJnRjV2UFRlTTNsdGFLUzhuQXc?oc=5",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "昨日（14日）晚上大埔公路發生致命車禍，一輛 #保時捷 跑車在大埔公路沙田嶺段近九龍水塘對開，逆線與一輛工程車迎頭相撞，兩車隨即起火，20歲蘇姓男乘客當場不治。死者家住大埔區一個公屋單位，家屬難掩傷感嚎啕大哭，喊聲貫穿樓層走廊，聽着叫人心酸。 全文按 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GOU1UOGgteDZySHFSZ3NleFBQalRELVpnR09BSkRWWUdMZWhZMl96WWZJeWVZLXMzdW9qRXh5MmJnRjV2UFRlTTNsdGFLUzhuQXc?oc=5",
-            "source": "Instagram 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-15T07:29:33Z"
-          }
-        ],
-        "source": "Instagram 公開貼文",
-        "department": "運輸署 (TD)",
-        "title": "昨日（14日）晚上大埔公路發生致命車禍，一輛 #保時捷 跑車在大埔公路沙田嶺段近九龍水塘對開，逆線與一輛工程車迎頭相撞，兩車隨即起火，20歲蘇姓男乘客當場不治。死者家住大埔區一個公屋單位，家屬難掩傷感嚎啕大哭，喊聲貫穿樓層走廊，聽着叫人心酸。 全文按 - Instagram",
-        "id": "5844c473fb8c"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.1656,
-          22.3578
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.13381,
-          22.34338
-        ]
-      },
-      "properties": {
-        "id": "1ddc80cf1ba4c05b",
-        "title": "葵涌工廈食品工場爆炸現場未解封 部分租戶停電損失慘重 - on.cc東網",
-        "summary": "葵涌工廈食品工場爆炸現場未解封 部分租戶停電損失慘重 &nbsp;&nbsp; on.cc東網",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "葵涌",
-        "has_location": true,
-        "hk80_northing": 822700,
-        "hk80_easting": 831832,
-        "nearest_lamppost": "",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU0FIcUVaVEF6Z2FYWE8yOTBDbF9id2RXeFZvQ2xuc2FaMV9rZHRkNE11M2w1Slk3STZuY19WX1IzRS1yS3lZR2J3OHgzemhxcFI3UTJBUE1hcHEwcFp5VWhhbEVHeFFqZzltZWtpX3ZwTTZiSzE2NG5YcTZDa0RGanRIMkZTTjZWeXlj?oc=5",
-        "published_at": "2026-12-15T04:59:57+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "葵涌工廈食品工場爆炸現場未解封 部分租戶停電損失慘重 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU0FIcUVaVEF6Z2FYWE8yOTBDbF9id2RXeFZvQ2xuc2FaMV9rZHRkNE11M2w1Slk3STZuY19WX1IzRS1yS3lZR2J3OHgzemhxcFI3UTJBUE1hcHEwcFp5VWhhbEVHeFFqZzltZWtpX3ZwTTZiSzE2NG5YcTZDa0RGanRIMkZTTjZWeXlj?oc=5",
-            "published_at": "2026-12-15T04:59:57+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "大埔道",
-        "category": "fire",
-        "report_count": 1,
-        "published_at": "2026-12-15T03:36:08Z",
-        "hk80_easting": null,
-        "summary": "大埔道保時捷撞工程車起火 20歲乘客困車燒死 (有片) 東周刊",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPMENUdnYxQWZIRmVBd0JrS0ZQUzJxX1lVTTVCNzJRQTA5Vm9kZy1fRDRJT2xDVk5ObHF6bzhJR193Q2JXTUt1TTBwc2FxeWNRTEdDVTliY1hfRnZpRDdKcjhFZVNzcFNfdFFVdXlZbXhpb1hLSWZFYlBuZXZGOVpnb2JqdnVMbFo5clpfOWNPdFBBSjFNU0pJTVEyRDR1Tk9yZVI1QnhfQnVRcUVEMFZsSmpRWHYzYVI2WS1ldWg4RGZZcElpU09keFYwZUJrX2lYaTd5ZUlydUM1UlpqS1p4aDdaaDhxUFNNbURIWFRIbG14YzR1anVBSk52dERfUXJELUtvd0paY0YtNFRBSnJHbDhPcG5KT0VRTzlGcEpZSlJrRS1XblZZcnF1VURmZmZvTkJsaV9vQTNzRGJ4Rm5xUEFvUHBOUnVsRjM1TWlLZ0pmUTRCRmkxbWlBcm0?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "大埔道保時捷撞工程車起火 20歲乘客困車燒死 (有片) - 東周刊",
-            "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPMENUdnYxQWZIRmVBd0JrS0ZQUzJxX1lVTTVCNzJRQTA5Vm9kZy1fRDRJT2xDVk5ObHF6bzhJR193Q2JXTUt1TTBwc2FxeWNRTEdDVTliY1hfRnZpRDdKcjhFZVNzcFNfdFFVdXlZbXhpb1hLSWZFYlBuZXZGOVpnb2JqdnVMbFo5clpfOWNPdFBBSjFNU0pJTVEyRDR1Tk9yZVI1QnhfQnVRcUVEMFZsSmpRWHYzYVI2WS1ldWg4RGZZcElpU09keFYwZUJrX2lYaTd5ZUlydUM1UlpqS1p4aDdaaDhxUFNNbURIWFRIbG14YzR1anVBSk52dERfUXJELUtvd0paY0YtNFRBSnJHbDhPcG5KT0VRTzlGcEpZSlJrRS1XblZZcnF1VURmZmZvTkJsaV9vQTNzRGJ4Rm5xUEFvUHBOUnVsRjM1TWlLZ0pmUTRCRmkxbWlBcm0?oc=5",
-            "source": "星島頭條",
-            "tier": "media",
-            "published_at": "2026-12-15T03:36:08Z"
-          }
-        ],
-        "source": "星島頭條",
-        "department": "消防處 (FSD)",
-        "title": "大埔道保時捷撞工程車起火 20歲乘客困車燒死 (有片) - 東周刊",
-        "id": "2be9c98d826d"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.1642,
-          22.4508
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "東涌",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-15T03:13:00Z",
-        "hk80_easting": 812233,
-        "summary": "十年海堤生態研究走進公共基建城大參與東涌東生態海岸線的工程獲卓越成本管理獎| 香港城市大學 City University of Hong Kong",
-        "hk80_northing": 817249,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOGgtdW13UGlKUFJpSHdyTUJTT0hUajFpajFIUGFCTkRmdnBMc1pkUG05Vjl0RVEzblcteG01Mmcta0FESklJTC1fcGJxcElBUnRyUmZQTXIwNl91c09HX014RFJjRXI3RlowWW15emdOaTNtTFdVb0I2bGFYa3AySkF6dXRoZzNSVGxxc2RXQmV0WVREUWhFVTBKNFdvbWJjS0pfemMtZ2VVdnBBY21oQjY3akhIeXlvTVE?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "十年海堤生態研究走進公共基建城大參與東涌東生態海岸線的工程獲卓越成本管理獎| 香港城市大學 - City University of Hong Kong",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOGgtdW13UGlKUFJpSHdyTUJTT0hUajFpajFIUGFCTkRmdnBMc1pkUG05Vjl0RVEzblcteG01Mmcta0FESklJTC1fcGJxcElBUnRyUmZQTXIwNl91c09HX014RFJjRXI3RlowWW15emdOaTNtTFdVb0I2bGFYa3AySkF6dXRoZzNSVGxxc2RXQmV0WVREUWhFVTBKNFdvbWJjS0pfemMtZ2VVdnBBY21oQjY3akhIeXlvTVE?oc=5",
-            "source": "香港基建工程新聞",
-            "tier": "media",
-            "published_at": "2026-12-15T03:13:00Z"
-          }
-        ],
-        "source": "香港基建工程新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "十年海堤生態研究走進公共基建城大參與東涌東生態海岸線的工程獲卓越成本管理獎| 香港城市大學 - City University of Hong Kong",
-        "id": "a042b1c70ddb"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          113.94363,
-          22.29399
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-14T21:58:00Z",
-        "hk80_easting": null,
-        "summary": "香港樓市｜10月私宅「零動工」相隔16個月再現：首十月僅4343伙16年同期新低 香港財經時報HKBT",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNd1AyZmNqWGYtN0xSY09Zbm9Ud1VKejZHcXc4YWlLMC1ZQ3dfV2d1cUZtNzVBbmF1V3BKUS1BYXBmb0VkaXpGZm51VUcwXzdwd0pnbXJNYWhwZlZJSVdRLVd2a0JUNElwOXhlN1ZSMUFQTFZvTzBvanRCRWZ2SklOdEs2V1l0aG4wRUJYT25qQ3QtRWVkRjhhUUhMY1JBS0tfbmM5TEptbWVTTGxpMFY0cEIydm1mVThGWl9EbWI5dGlCVFgwRHJBNjhvWUtLVlIzOEFDMl80RjdXMlZGVDZaV0FOMXBkOWwtdUN6Ni11Zlc4T29nTmVCVFdrNFZ5cUNlQmlMZE1HWDdhcThkTEdmUnVJMG9QaEJuQkZER1FudXVhWXFkaEE?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "香港樓市｜10月私宅「零動工」相隔16個月再現：首十月僅4343伙16年同期新低 - 香港財經時報HKBT",
-            "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNd1AyZmNqWGYtN0xSY09Zbm9Ud1VKejZHcXc4YWlLMC1ZQ3dfV2d1cUZtNzVBbmF1V3BKUS1BYXBmb0VkaXpGZm51VUcwXzdwd0pnbXJNYWhwZlZJSVdRLVd2a0JUNElwOXhlN1ZSMUFQTFZvTzBvanRCRWZ2SklOdEs2V1l0aG4wRUJYT25qQ3QtRWVkRjhhUUhMY1JBS0tfbmM5TEptbWVTTGxpMFY0cEIydm1mVThGWl9EbWI5dGlCVFgwRHJBNjhvWUtLVlIzOEFDMl80RjdXMlZGVDZaV0FOMXBkOWwtdUN6Ni11Zlc4T29nTmVCVFdrNFZ5cUNlQmlMZE1HWDdhcThkTEdmUnVJMG9QaEJuQkZER1FudXVhWXFkaEE?oc=5",
-            "source": "香港基建工程新聞",
-            "tier": "media",
-            "published_at": "2026-12-14T21:58:00Z"
-          }
-        ],
-        "source": "香港基建工程新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "香港樓市｜10月私宅「零動工」相隔16個月再現：首十月僅4343伙16年同期新低 - 香港財經時報HKBT",
-        "id": "7570f50859fc"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-14T20:30:00Z",
-        "hk80_easting": null,
-        "summary": "港深西部鐵路上周刊憲 目標2035年通車 - 20261215 - 經濟 明報新聞網",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQZEVKUFFnOWlhcHF6cTFtc3hYa3R5X0JqRkoxZTJpdWNuSnhYRHp4ZUZUREtPMkxWUzB0WXNiTDBFR0FmNk12bWQ0bmN5UmhIVGtJQXRwaGo5SDhEWU1nTDNSX091aV94YlJEYVJGSWhTTUVES1pzZmhTTlZrSmtBY0owZ0taNmRkMDJMakVjeFdQVWk0cXpER09TSXlwc3BFYVBNZFoyV1dyNlN0TXJMcEZ4Uzg0X0dVa1QwYUF6azNnM184QUc1YjJTT0dGR3dxQjBEQmxBZzcwNkVFR2E3OUYycS1DVVpsbC0zQjN1TWNSRklkUFB1QWdPcmVFOTBiQTFKWXpFcXBDYVoyQXVIZ1RFTjkyVnF0TkR3akJnRnZoZklod0V2RnlYbk5PUWhGckY1cm52TEw3dlEzc2JNY1NIT0tvV3FsWmc?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "港深西部鐵路上周刊憲 目標2035年通車 - 20261215 - 經濟 - 明報新聞網",
-            "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQZEVKUFFnOWlhcHF6cTFtc3hYa3R5X0JqRkoxZTJpdWNuSnhYRHp4ZUZUREtPMkxWUzB0WXNiTDBFR0FmNk12bWQ0bmN5UmhIVGtJQXRwaGo5SDhEWU1nTDNSX091aV94YlJEYVJGSWhTTUVES1pzZmhTTlZrSmtBY0owZ0taNmRkMDJMakVjeFdQVWk0cXpER09TSXlwc3BFYVBNZFoyV1dyNlN0TXJMcEZ4Uzg0X0dVa1QwYUF6azNnM184QUc1YjJTT0dGR3dxQjBEQmxBZzcwNkVFR2E3OUYycS1DVVpsbC0zQjN1TWNSRklkUFB1QWdPcmVFOTBiQTFKWXpFcXBDYVoyQXVIZ1RFTjkyVnF0TkR3akJnRnZoZklod0V2RnlYbk5PUWhGckY1cm52TEw3dlEzc2JNY1NIT0tvV3FsWmc?oc=5",
-            "source": "香港基建工程新聞",
-            "tier": "media",
-            "published_at": "2026-12-14T20:30:00Z"
-          }
-        ],
-        "source": "香港基建工程新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "港深西部鐵路上周刊憲 目標2035年通車 - 20261215 - 經濟 - 明報新聞網",
-        "id": "730e988bd5a2"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "fire",
-        "report_count": 1,
-        "published_at": "2026-12-14T19:00:00Z",
-        "hk80_easting": null,
-        "summary": "疑逆線行駛撼工程車 保時捷起火燒死乘客 星島頭條",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQQXdZendQRGNMcmlIdVdZWGVfSE5QVVlnNGxvY2VTcW80Q2hnYmd3OW9GdUItaXhhVzlFWnZUUHdzWE5pSXlEcmdvVC1pMjlnc3I1ZkpmYklvZWxZa2h0NF8wUXpZdXMtU3hJM25scmhUZU80Nkk4ZFR0MkI0ekZIS1ZwU3NySG9nSDBaaHRzOEdMNS0tM3ZKcXpHZnVHYWlvbW9BQjN3Q0FBcE9WcFpHWVdETWdjQ2cybXF4XzZ0SkItMmpxcWVQV1VvUWVtN21TWTM2cFR4N1lnRTdGSk94Q01GRW9xdktUSlI3LUhNMlhPZExNNk8zWklLVXJuaXpiX0NiTUlXYmFkLVhudVA2dDhBaXYtbnVPN1dtdUJJbU9NdERzYVB6WjNybHVDVWlzUnJ5TDBTZVc?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "疑逆線行駛撼工程車 保時捷起火燒死乘客 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQQXdZendQRGNMcmlIdVdZWGVfSE5QVVlnNGxvY2VTcW80Q2hnYmd3OW9GdUItaXhhVzlFWnZUUHdzWE5pSXlEcmdvVC1pMjlnc3I1ZkpmYklvZWxZa2h0NF8wUXpZdXMtU3hJM25scmhUZU80Nkk4ZFR0MkI0ekZIS1ZwU3NySG9nSDBaaHRzOEdMNS0tM3ZKcXpHZnVHYWlvbW9BQjN3Q0FBcE9WcFpHWVdETWdjQ2cybXF4XzZ0SkItMmpxcWVQV1VvUWVtN21TWTM2cFR4N1lnRTdGSk94Q01GRW9xdktUSlI3LUhNMlhPZExNNk8zWklLVXJuaXpiX0NiTUlXYmFkLVhudVA2dDhBaXYtbnVPN1dtdUJJbU9NdERzYVB6WjNybHVDVWlzUnJ5TDBTZVc?oc=5",
-            "source": "星島頭條",
-            "tier": "media",
-            "published_at": "2026-12-14T19:00:00Z"
-          }
-        ],
-        "source": "星島頭條",
-        "department": "消防處 (FSD)",
-        "title": "疑逆線行駛撼工程車 保時捷起火燒死乘客 - 星島頭條",
-        "id": "57860c6ea3b1"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2026-12-14T15:21:48Z",
-        "hk80_easting": null,
-        "summary": "錦綉花園小業主聯會質疑報告欠準確 冀水務署跟進維修工程 on.cc東網",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS09PYUNyUzFNak9SYWF6Q3JteThsd21OUGZLWm9qc0Vfd0pVWk5DZ0F2T1BwQjhLc2RRSDQwOHY5dUlPUlRGV1ZjN3dDRHlfQ2FIMER5TFFVTWFIVG1jZnJfVTVCcE9Gd3JDQ18wS0hUaHc4RGIwTnlQNW5pZWppcDk5cmZPS19Ub3pJ?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "錦綉花園小業主聯會質疑報告欠準確 冀水務署跟進維修工程 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS09PYUNyUzFNak9SYWF6Q3JteThsd21OUGZLWm9qc0Vfd0pVWk5DZ0F2T1BwQjhLc2RRSDQwOHY5dUlPUlRGV1ZjN3dDRHlfQ2FIMER5TFFVTWFIVG1jZnJfVTVCcE9Gd3JDQ18wS0hUaHc4RGIwTnlQNW5pZWppcDk5cmZPS19Ub3pJ?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-14T15:21:48Z"
-          }
-        ],
-        "source": "on.cc 東網",
-        "department": "水務署 (WSD)",
-        "title": "錦綉花園小業主聯會質疑報告欠準確 冀水務署跟進維修工程 - on.cc東網",
-        "id": "4f00d7198292"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.15192,
-          22.46177
-        ]
-      },
-      "properties": {
-        "id": "23a4e5fcc94a1e0a",
-        "title": "大埔公路兩車迎頭撼撞起火燃燒 保時捷男乘客活活燒死 - on.cc東網",
-        "summary": "大埔公路兩車迎頭撼撞起火燃燒 保時捷男乘客活活燒死 &nbsp;&nbsp; on.cc東網",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "大埔公路",
-        "has_location": true,
-        "hk80_northing": 835810,
-        "hk80_easting": 833700,
-        "nearest_lamppost": "",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWU9vSUt1WTFPUjNjSUJuVzhiX0VsSllMallPUWxERHBWQVFVR0kxQmtvVmxvNG9QOWpubU9jNFp2ams0ZnJKcDRuOHpITkVWajNCdGZHLURpUGF4M3V6bjRfZmV5d0ROTTQ4NXlXM2lKVUg2ME1FY3BVeHhPRHpxTGE0c0lYbUZGUlNr?oc=5",
-        "published_at": "2026-12-14T14:58:40+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "大埔公路兩車迎頭撼撞起火燃燒 保時捷男乘客活活燒死 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWU9vSUt1WTFPUjNjSUJuVzhiX0VsSllMallPUWxERHBWQVFVR0kxQmtvVmxvNG9QOWpubU9jNFp2ams0ZnJKcDRuOHpITkVWajNCdGZHLURpUGF4M3V6bjRfZmV5d0ROTTQ4NXlXM2lKVUg2ME1FY3BVeHhPRHpxTGE0c0lYbUZGUlNr?oc=5",
-            "published_at": "2026-12-14T14:58:40+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "LIHKG 連登",
-            "title": "大埔公路保時捷逆線撞工程車起火 兩人獲救一乘客當場死亡 | 香港 - LIHKG 討論區",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xbURnOVFZQzdkR2V3bG80NThITHo5QU9RWXhRVnJNUnEyYWg1ekFUeXNMTHZCeko5VUVhY0VWZ1ZqcGRydTRSdXBqR2R3UU9l?oc=5",
-            "published_at": "2026-12-15T02:15:53+00:00",
-            "tier": "social"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "LIHKG 連登"
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "大埔道",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-14T14:42:55Z",
-        "hk80_easting": null,
-        "summary": "車cam直擊｜大埔道保時捷逆線撼工程車 全車陷火海乘客監生燒死 星島頭條",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQTEdTQlhXamQ1Qy0wX2doZTc3RXZKSGhVWG5EU3ZhZ05PTUdCd0JwWDBITV9OUDhfYnl0LTI2aEg5MlVrd1ZjckdiTjEzTUthWW9IMjhjelVyMGdlWHM1clRzMWdXcGlIOWdvMHZPVTRvaDNLU1l0NkI2SXk5RHl1NkI3VWY5R3YyeDJoN3NpdmNkV1FVeWxJdVJHeDhTSzI3N2RENnE1bVRYN1dtNENISEE3SFZtc0owRGxjR0xfZ3ZOT1hMSTZQV0JPMFBzeFJvNUZHalU0cGdxOW5XdmdkOEVjYmRfRXZyQ0FGRUltSlpDOVMtX1JNb1FCQURfcXMydVFHeDBsR185MEd0LTVfUFdSdW1PcEJLeFJXdW9CSERRVXZjREt4clNhdjZFLThLNGpqVS16d2wtTE9lbVNJUmFGMW8wbmtHckFnSTN3T1plcmhiQWhVS1Nfdkh4dUNBcElfdG1JSFY4dkl3WlNYd0tROEdENkYxN2dyNi1lenZoSk9fcEhEeUNHLTczWkctd1NqcWZOcw?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "車cam直擊｜大埔道保時捷逆線撼工程車 全車陷火海乘客監生燒死 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQTEdTQlhXamQ1Qy0wX2doZTc3RXZKSGhVWG5EU3ZhZ05PTUdCd0JwWDBITV9OUDhfYnl0LTI2aEg5MlVrd1ZjckdiTjEzTUthWW9IMjhjelVyMGdlWHM1clRzMWdXcGlIOWdvMHZPVTRvaDNLU1l0NkI2SXk5RHl1NkI3VWY5R3YyeDJoN3NpdmNkV1FVeWxJdVJHeDhTSzI3N2RENnE1bVRYN1dtNENISEE3SFZtc0owRGxjR0xfZ3ZOT1hMSTZQV0JPMFBzeFJvNUZHalU0cGdxOW5XdmdkOEVjYmRfRXZyQ0FGRUltSlpDOVMtX1JNb1FCQURfcXMydVFHeDBsR185MEd0LTVfUFdSdW1PcEJLeFJXdW9CSERRVXZjREt4clNhdjZFLThLNGpqVS16d2wtTE9lbVNJUmFGMW8wbmtHckFnSTN3T1plcmhiQWhVS1Nfdkh4dUNBcElfdG1JSFY4dkl3WlNYd0tROEdENkYxN2dyNi1lenZoSk9fcEhEeUNHLTczWkctd1NqcWZOcw?oc=5",
-            "source": "星島頭條",
-            "tier": "media",
-            "published_at": "2026-12-14T14:42:55Z"
-          }
-        ],
-        "source": "星島頭條",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "車cam直擊｜大埔道保時捷逆線撼工程車 全車陷火海乘客監生燒死 - 星島頭條",
-        "id": "89038058c04d",
-        "sources_list": [
-          "星島頭條"
-        ]
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.1642,
-          22.4508
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "1db8fc835fad8296",
-        "title": "香港對研發開支引入「加計扣減（超級扣稅）」制度，降低了企業創新的稅後成本，讓更多公司願意考慮把具技術潛力的項目在香港進行投資。事實上，香港若想要吸引企業特別是尖端科企落戶北部都會區，除了土地和基建，企業能否持續負擔研發投入，同樣會影響投資決定。立法會議員陳曉峰認為，若能善用及推廣「超級扣稅」這項政策，可以為企業增長及香港科研發展提供更長遠的支持，釋放技術潛力項目，絕對有助推動香港的科研發展。 陳曉峰 Nick Chan - Facebook",
-        "summary": "香港對研發開支引入「加計扣減（超級扣稅）」制度，降低了企業創新的稅後成本，讓更多公司願意考慮把具技術潛力的項目在香港進行投資。事實上，香港若想要吸引企業特別是尖端科企落戶北部都會區，除了土地和基建，企",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMitAhBVV95cUxNRVJYaDBXODNHd0dJS2ZsbWtrenJMZ0EtaTZ3Zm9LVTJCVC1VX25DMHg0LU9LcFozTmlUc29ORlFNbzdra2s1cHJKZDJ6MTl3MWxrQW1WTlRnek5Hd2dBd1FsRXhfQjVyT0Z0NGhycGwyOU5BYnVuTHkwTVBKTmVvWjVXRWJlSkxBTElvaFlZNzhqaHBqOUhTdmJsbkZWRTk4bEdzWTg1YkxrYzZhemZ3bnRLMlp0VmZObzFBZHlXSFZ6Yl8xa0xJUkdldjFucVFQcjRWTDFPTmFJX0x2NXdkeV9ZeFYyNXdyZ0R1RUpFNmlwWk82eGFYbGdKdHZKZGlBZkFLS05SUUNFYVBzbVB0bnVDS0FKek1IVWRXSDhmUTFZNWJrVU9NV3JaZnZRLU5TOXN2Z0xBVFJabWtpd1JGcFZQSHd0ZFVJV2NUaXI5a1JWdERFYjhaN2pScVNzY3A2eHE1OUVoR0dYTG9JX0dkRnA3N0dlNGphVEtxeUdFcXFOU3ZuT2NDSjdDNWo1UzlIRGdnLU5pUHRVVUN2T0NLQ1REckJ3OEhucnJtQWVPYVFqNnJxeDlqd0lwaUhxWlVNQ3NhSF9XZ3VvaldnVVMtZy1RN2tJZDRUMDgyQTJUOVNNUkFmTTlvbHJxV3dzZmk5MktaRDFGOTVIWS1TQkVTQUdQNGFldjN0bXRBdGZxdldCdGE4X3hWcVhiczZadzk0TUVIT24yckxaN2x2cENpbmYzY0hqY0cxNmdDUVlEMldQMjZzTDBSUWVhZEZGWDQyNEh0TmI1bFBoOW92ZHBpcjFPOHZRdzM0ZURJMUhOX3NUTUxqdEFRckhVbU5WOUdZbTRZYkQxd3pnd3FhMG9mcXFzc08zY3J0RWpGZHdkWkZzRTZidWpUQk5uWFFoQzA0a2NqTmlpSjRJdUl6aWdQUnJFVklRUUFrdzd2c3QyY2YxbV9SNUMtQThQaGphNjVxdjRETjVPUlFWeWktYTczRVdwMUp5UjFSdGNPVXZqNlVkMXh5VURBb09NZDJLYjF5U3VVR3JhdE5rR3pkczNzZk1jMmZHa0V1SVd6akF4RHhHUk1WNUktVkZtTm9IMVJwclFaNDZLa21GbGlEM3ZSOWxjZ3NsWVQ5ejliRG5pTi1DVTBPMk9xQWR1S2w5OEZZTm9IbDgtWTdXb1R5MGVJMG05WWF1c2RuQWV6R2FvZUVPU2RNX2NwVmF5UTJvNFlVeFQzZjFiQjhhWEp0NWtVWVExYTVnUnE5ME1aaERYekFMZzktMFN3azVTY2xsVmctQktvV1dSYXlTaHNqa3FwUGVIbERLbVlvTEFMQzVLb3l6SzNwNHJyNVdjZTYwVmw3VC1acnRwSktqN1JuRGZEWlRlUE1icVdMUVhONVFocjlfSUJndmF6d1IydDEyTFBrY0k4Zw?oc=5",
-        "published_at": "2026-12-14T14:30:01+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "香港對研發開支引入「加計扣減（超級扣稅）」制度，降低了企業創新的稅後成本，讓更多公司願意考慮把具技術潛力的項目在香港進行投資。事實上，香港若想要吸引企業特別是尖端科企落戶北部都會區，除了土地和基建，企業能否持續負擔研發投入，同樣會影響投資決定。立法會議員陳曉峰認為，若能善用及推廣「超級扣稅」這項政策，可以為企業增長及香港科研發展提供更長遠的支持，釋放技術潛力項目，絕對有助推動香港的科研發展。 陳曉峰 Nick Chan - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMitAhBVV95cUxNRVJYaDBXODNHd0dJS2ZsbWtrenJMZ0EtaTZ3Zm9LVTJCVC1VX25DMHg0LU9LcFozTmlUc29ORlFNbzdra2s1cHJKZDJ6MTl3MWxrQW1WTlRnek5Hd2dBd1FsRXhfQjVyT0Z0NGhycGwyOU5BYnVuTHkwTVBKTmVvWjVXRWJlSkxBTElvaFlZNzhqaHBqOUhTdmJsbkZWRTk4bEdzWTg1YkxrYzZhemZ3bnRLMlp0VmZObzFBZHlXSFZ6Yl8xa0xJUkdldjFucVFQcjRWTDFPTmFJX0x2NXdkeV9ZeFYyNXdyZ0R1RUpFNmlwWk82eGFYbGdKdHZKZGlBZkFLS05SUUNFYVBzbVB0bnVDS0FKek1IVWRXSDhmUTFZNWJrVU9NV3JaZnZRLU5TOXN2Z0xBVFJabWtpd1JGcFZQSHd0ZFVJV2NUaXI5a1JWdERFYjhaN2pScVNzY3A2eHE1OUVoR0dYTG9JX0dkRnA3N0dlNGphVEtxeUdFcXFOU3ZuT2NDSjdDNWo1UzlIRGdnLU5pUHRVVUN2T0NLQ1REckJ3OEhucnJtQWVPYVFqNnJxeDlqd0lwaUhxWlVNQ3NhSF9XZ3VvaldnVVMtZy1RN2tJZDRUMDgyQTJUOVNNUkFmTTlvbHJxV3dzZmk5MktaRDFGOTVIWS1TQkVTQUdQNGFldjN0bXRBdGZxdldCdGE4X3hWcVhiczZadzk0TUVIT24yckxaN2x2cENpbmYzY0hqY0cxNmdDUVlEMldQMjZzTDBSUWVhZEZGWDQyNEh0TmI1bFBoOW92ZHBpcjFPOHZRdzM0ZURJMUhOX3NUTUxqdEFRckhVbU5WOUdZbTRZYkQxd3pnd3FhMG9mcXFzc08zY3J0RWpGZHdkWkZzRTZidWpUQk5uWFFoQzA0a2NqTmlpSjRJdUl6aWdQUnJFVklRUUFrdzd2c3QyY2YxbV9SNUMtQThQaGphNjVxdjRETjVPUlFWeWktYTczRVdwMUp5UjFSdGNPVXZqNlVkMXh5VURBb09NZDJLYjF5U3VVR3JhdE5rR3pkczNzZk1jMmZHa0V1SVd6akF4RHhHUk1WNUktVkZtTm9IMVJwclFaNDZLa21GbGlEM3ZSOWxjZ3NsWVQ5ejliRG5pTi1DVTBPMk9xQWR1S2w5OEZZTm9IbDgtWTdXb1R5MGVJMG05WWF1c2RuQWV6R2FvZUVPU2RNX2NwVmF5UTJvNFlVeFQzZjFiQjhhWEp0NWtVWVExYTVnUnE5ME1aaERYekFMZzktMFN3azVTY2xsVmctQktvV1dSYXlTaHNqa3FwUGVIbERLbVlvTEFMQzVLb3l6SzNwNHJyNVdjZTYwVmw3VC1acnRwSktqN1JuRGZEWlRlUE1icVdMUVhONVFocjlfSUJndmF6d1IydDEyTFBrY0k4Zw?oc=5",
-            "published_at": "2026-12-14T14:30:01+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "75a3e954747bd123",
-        "title": "【林琳｜新華集團週年酒會｜企業典範】 晚上榮幸出席新華集團週年酒會。新華自1957年植根香港，由海產業起步，拓展金融、科技、基建、文化等多元業務，堅持立足香港、背靠祖國、面向世界。蔡博士與蔡關穎琴女士攜手多年，不僅帶領集團穩步發展，亦積極推動經貿文化交流、熱心公益、扶持青年、推廣藝術文化，是香港極具擔當的企業伉儷典範。 香港正邁向由治及興，把握「十五五」、北部都會區等戰略機遇，期盼新華繼續發揮橋樑角色。 恭賀新華集團週年大吉，業務長虹；祝蔡冠深博士、蔡關穎琴女士、各位嘉賓身體康健、萬事順遂！ - Facebook",
-        "summary": "【林琳｜新華集團週年酒會｜企業典範】 晚上榮幸出席新華集團週年酒會。新華自1957年植根香港，由海產業起步，拓展金融、科技、基建、文化等多元業務，堅持立足香港、背靠祖國、面向世界。蔡博士與蔡關穎琴女士",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMigwhBVV95cUxPUW9jMXo5WV96dnJFaGFwNGdENE9IUFB0ZkxVUEx2SlBYc2kxX0N1TklpQmIzMUIzLTN5M1BUU0gtbWx1YjFMNmdKYkpJNURTQzFFOXpTRGN5akZINzBvQng1YnI0V0ROTmJFYXRUd2VDMW82NVNhRU42LWNZaTZDbmVDYUhtUEVtLVBSQjNBOHN0ZzA4SWFFU2xqU21TUkliU0dJbU8tbVluZTljQWVKbWN4NW5tZGFZTFhkaG1Gem1EQldQVGpPcG9RX3VUTGN6aVY0Q3lKX2FGelBvNmVfUEFMWUdqQjgtZGJCVElrcTZfVV9oVUhWY3dfbEtiVk52OHFjVG1ERTMzX3kxUEhVaVZfLXZmNkxHZHEwS0RWOWlsY01lTVRwU0hKRXcwU2ZlcEVIeDVOd3FvUmc3U1pNRVJoUGlPelJDSXFxYWNIV2ZmbTJLY2xTdVQyU041M2hxOVFvTDBCaW1CV0o3bWVnaXFOd2FJZDAxenFxOU4yejJRelNzRWZsM3JwRENwcVhEc2RoY0tITXB4LXZ1UGhxLXN1OUdHdmM5QzFBcjREVmFvR0VoYmlpYW90cjBYYXVEd19zaGhaTGVKRlM4XzA0b3pmcGJ1QTR5ZzhkWXhUZGxIVmhfMll2Wkc4ZjQwam91OVdJa0Rxc2lBTHdJb0czSkI2TzB6MzdndjRQeDlFZWRxbTZ5cGI2Z2RXNmVsNld4NkNBQXEzV1UycG9Tck5BRVlNemdkVnNqUzhoZnRrUkEtNTJ5NTA2RzBmOHJqUUljWTczMlpub1ZjVXFNR1pZQ3V1UnA0cGRONF9wVW5GX0dma2s1RDUycXBhOHRySnE5ZFMtZkZHOU43TzFYYXdjZzh4TExHdUcyVUZwZWRaVkp5aEVDalhYbk1jOXJVVV9Pa0pxYnFGZUdlYlNqMmlTSlA2UGs2LUg4cVpQNXVnTGlxZ1h4andzWndRWlRSbDA2UE5KWXAwMGlNRHRCR1JsX1l5QjFnZTlfRUswdWVGeHRMMVBXYzQtWnJRQjVOeHMzSVFwbGI3T1IyQWk0ckpid19lZl8yeXFaR1VFUzk5dDVfcWhkc1VwQUlJY2xOVGQzWXF0cWhGckQ0RGU3MUxYNU1SS24wT3FpN1ZqVkVYejhCN1V4dlJJQkNxTXM1REV1LVI2bFg1UDc0OGlJQldWVC1oTWFjUkQ2RjZ0a3RPQkFjNk95aEI4QkRCSVVWYnJiNmVtUEItY0xyd01jV0NRRzRGd01tQm1jeGhUZkt6Y3NJSEdtZVNqSHVOdzJQZ2VocHQwMVd6RjZMbkZqVUxOQVAwU0ZrRFdQLUZ3eVp1Wmw1cWYyYUpiN3VOS1ZQcXhlcFhz?oc=5",
-        "published_at": "2026-12-14T14:19:49+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "【林琳｜新華集團週年酒會｜企業典範】 晚上榮幸出席新華集團週年酒會。新華自1957年植根香港，由海產業起步，拓展金融、科技、基建、文化等多元業務，堅持立足香港、背靠祖國、面向世界。蔡博士與蔡關穎琴女士攜手多年，不僅帶領集團穩步發展，亦積極推動經貿文化交流、熱心公益、扶持青年、推廣藝術文化，是香港極具擔當的企業伉儷典範。 香港正邁向由治及興，把握「十五五」、北部都會區等戰略機遇，期盼新華繼續發揮橋樑角色。 恭賀新華集團週年大吉，業務長虹；祝蔡冠深博士、蔡關穎琴女士、各位嘉賓身體康健、萬事順遂！ - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMigwhBVV95cUxPUW9jMXo5WV96dnJFaGFwNGdENE9IUFB0ZkxVUEx2SlBYc2kxX0N1TklpQmIzMUIzLTN5M1BUU0gtbWx1YjFMNmdKYkpJNURTQzFFOXpTRGN5akZINzBvQng1YnI0V0ROTmJFYXRUd2VDMW82NVNhRU42LWNZaTZDbmVDYUhtUEVtLVBSQjNBOHN0ZzA4SWFFU2xqU21TUkliU0dJbU8tbVluZTljQWVKbWN4NW5tZGFZTFhkaG1Gem1EQldQVGpPcG9RX3VUTGN6aVY0Q3lKX2FGelBvNmVfUEFMWUdqQjgtZGJCVElrcTZfVV9oVUhWY3dfbEtiVk52OHFjVG1ERTMzX3kxUEhVaVZfLXZmNkxHZHEwS0RWOWlsY01lTVRwU0hKRXcwU2ZlcEVIeDVOd3FvUmc3U1pNRVJoUGlPelJDSXFxYWNIV2ZmbTJLY2xTdVQyU041M2hxOVFvTDBCaW1CV0o3bWVnaXFOd2FJZDAxenFxOU4yejJRelNzRWZsM3JwRENwcVhEc2RoY0tITXB4LXZ1UGhxLXN1OUdHdmM5QzFBcjREVmFvR0VoYmlpYW90cjBYYXVEd19zaGhaTGVKRlM4XzA0b3pmcGJ1QTR5ZzhkWXhUZGxIVmhfMll2Wkc4ZjQwam91OVdJa0Rxc2lBTHdJb0czSkI2TzB6MzdndjRQeDlFZWRxbTZ5cGI2Z2RXNmVsNld4NkNBQXEzV1UycG9Tck5BRVlNemdkVnNqUzhoZnRrUkEtNTJ5NTA2RzBmOHJqUUljWTczMlpub1ZjVXFNR1pZQ3V1UnA0cGRONF9wVW5GX0dma2s1RDUycXBhOHRySnE5ZFMtZkZHOU43TzFYYXdjZzh4TExHdUcyVUZwZWRaVkp5aEVDalhYbk1jOXJVVV9Pa0pxYnFGZUdlYlNqMmlTSlA2UGs2LUg4cVpQNXVnTGlxZ1h4andzWndRWlRSbDA2UE5KWXAwMGlNRHRCR1JsX1l5QjFnZTlfRUswdWVGeHRMMVBXYzQtWnJRQjVOeHMzSVFwbGI3T1IyQWk0ckpid19lZl8yeXFaR1VFUzk5dDVfcWhkc1VwQUlJY2xOVGQzWXF0cWhGckQ0RGU3MUxYNU1SS24wT3FpN1ZqVkVYejhCN1V4dlJJQkNxTXM1REV1LVI2bFg1UDc0OGlJQldWVC1oTWFjUkQ2RjZ0a3RPQkFjNk95aEI4QkRCSVVWYnJiNmVtUEItY0xyd01jV0NRRzRGd01tQm1jeGhUZkt6Y3NJSEdtZVNqSHVOdzJQZ2VocHQwMVd6RjZMbkZqVUxOQVAwU0ZrRFdQLUZ3eVp1Wmw1cWYyYUpiN3VOS1ZQcXhlcFhz?oc=5",
-            "published_at": "2026-12-14T14:19:49+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "4c8ec654d6c9c58d",
-        "title": "12月14日，香港特區政府舉辦中共二十屆五中全會精神宣講會。香港立法會議員邱達根在接受《中國日報》採訪時表示，以北部都會區為例，香港可依託這一重大政策打造一個科技先進的城市，但當務之急是打破部門壁壘、提升政府與社會整體效率，並將這一思路延伸至香港其他治理領域，契合全會「提升治理效能」的精神。他提到，明年將迎來香港回歸祖國30週年，正是推進相關建設、破除治理障礙的良好契機。#香港 #五中全會 - Facebook",
-        "summary": "12月14日，香港特區政府舉辦中共二十屆五中全會精神宣講會。香港立法會議員邱達根在接受《中國日報》採訪時表示，以北部都會區為例，香港可依託這一重大政策打造一個科技先進的城市，但當務之急是打破部門壁壘、",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiighBVV95cUxOMTVCS3cxWVJ1ZnlqV3ZGNG1VV0Zfd2MzR2RxUkhxdGhlVDY4UjdDZlhTNW9jd2NrbUV4ZmFmQWZDclFsMzVqY1ZabGhiamM4ME83N2hfQ196by1JekZGV0J5SmVWRmpSYXYxLWwwTFVaWjY1dzdhRmhXc09FVko5UHR1ZEd2QTBwR2RmTnI0aTU1ek5KUHFCRGktQkFaWTVWMFp3b2J5MHB5MUVIMFZZMGlDZXlwNHV4ZEpPSXBELUNmLUtYOTRXQ2Z3VllydkpaR2F0SDdZRERxT2JGMWpIU2xFckRMTmctYXZURlZrWHRid095ajFpaW0waXl4angzVWh2WWpkY2ozMkZtXzQ1OGRrRmY5N2JvSndUb3pPUnZGZVJWSDk3WmlKbmp0MF9VeWtZMGEtZXFieUotcm5CLVJJTDJLazFDMTFObWVRTVhlTnJXZFJhb01nOWxOazM2Z0hCR0FBSTItVU5OMWp1dk1YcFVnZ2VsRFdzTEtUaWd0QmpHa3hTQURJNUU3czJ2WjJNLW5ZUGF6R3g1czdvcjJ4Mm9Lbkc4b05DWE1SaC0temVReWM3enMtRHNSeWpfSDdDSXpPRkMyN1o4dDZiTkR2Xy1uNjFKNEs5ZUszQ29pX1FlQ2IwMnZhbi03N0JCVFZQZ2hEeEtYWXdxcS03djJUYmFkSjZOVFRmZVdKaGVOV19KRE5nNU05aEJHT2JBdm00VENyeFBMVUFtTmhzOTJiMEJTM042VU9JTjRicHMyeFpoeEtHenlpZVlzUlF6cTZfNWRTTERjSnhiQ25EOXNNU0NFaGlKMXJGUzduaTY2dHhybi1teXU4dVpXOXo0aVVmOHFXUXFteWU1M0RWakk5WHhmeHVmNmt3MFgwU3pIT1V2Z1hfc3FLYkZFT216a3MtckdtOHVXd09tSWRiNnBsb0xXa1d6YWtqUm9DdEtlZERwV1d4cHU2RDB0NHgxcURJYkpwU1Nha0lPVkRiUWR4dmEwby1lVHNNQ1NrcU5waHlNbGtmTGZBYjY5UkNuX0JxeVBUejRZbXhDaVJVaDVlbFhlMERuWk9hRG9qd0JsQjhzN1NzUWl4a2JGZkdWYXdrOTZWdlpkUGl1RWNBY21OWGRCcGU2RXBHTFVsRFRreEJINzhwdVBHY3NrLUFnSkwzcGdvZDVXZW94bkN2NWt3UFFTaG5CT3BZQjlyV1kzY1I4TGFyLWxiSmc3aTBwRzdTU0gtdGlJT1U1ZktSWXJCYXRqZV9PNkpkVkpjS1hrQ0FGeEgxYXhCeXFCZF9NTlVXOE8xT0Q5UTJPSVpFM3B3d2xvQy1vR3QyMndKNExiSkVuQi1CWDlpUjBaX3hfOEhrVXAxdGxXZw?oc=5",
-        "published_at": "2026-12-14T11:22:42+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "12月14日，香港特區政府舉辦中共二十屆五中全會精神宣講會。香港立法會議員邱達根在接受《中國日報》採訪時表示，以北部都會區為例，香港可依託這一重大政策打造一個科技先進的城市，但當務之急是打破部門壁壘、提升政府與社會整體效率，並將這一思路延伸至香港其他治理領域，契合全會「提升治理效能」的精神。他提到，明年將迎來香港回歸祖國30週年，正是推進相關建設、破除治理障礙的良好契機。#香港 #五中全會 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMiighBVV95cUxOMTVCS3cxWVJ1ZnlqV3ZGNG1VV0Zfd2MzR2RxUkhxdGhlVDY4UjdDZlhTNW9jd2NrbUV4ZmFmQWZDclFsMzVqY1ZabGhiamM4ME83N2hfQ196by1JekZGV0J5SmVWRmpSYXYxLWwwTFVaWjY1dzdhRmhXc09FVko5UHR1ZEd2QTBwR2RmTnI0aTU1ek5KUHFCRGktQkFaWTVWMFp3b2J5MHB5MUVIMFZZMGlDZXlwNHV4ZEpPSXBELUNmLUtYOTRXQ2Z3VllydkpaR2F0SDdZRERxT2JGMWpIU2xFckRMTmctYXZURlZrWHRid095ajFpaW0waXl4angzVWh2WWpkY2ozMkZtXzQ1OGRrRmY5N2JvSndUb3pPUnZGZVJWSDk3WmlKbmp0MF9VeWtZMGEtZXFieUotcm5CLVJJTDJLazFDMTFObWVRTVhlTnJXZFJhb01nOWxOazM2Z0hCR0FBSTItVU5OMWp1dk1YcFVnZ2VsRFdzTEtUaWd0QmpHa3hTQURJNUU3czJ2WjJNLW5ZUGF6R3g1czdvcjJ4Mm9Lbkc4b05DWE1SaC0temVReWM3enMtRHNSeWpfSDdDSXpPRkMyN1o4dDZiTkR2Xy1uNjFKNEs5ZUszQ29pX1FlQ2IwMnZhbi03N0JCVFZQZ2hEeEtYWXdxcS03djJUYmFkSjZOVFRmZVdKaGVOV19KRE5nNU05aEJHT2JBdm00VENyeFBMVUFtTmhzOTJiMEJTM042VU9JTjRicHMyeFpoeEtHenlpZVlzUlF6cTZfNWRTTERjSnhiQ25EOXNNU0NFaGlKMXJGUzduaTY2dHhybi1teXU4dVpXOXo0aVVmOHFXUXFteWU1M0RWakk5WHhmeHVmNmt3MFgwU3pIT1V2Z1hfc3FLYkZFT216a3MtckdtOHVXd09tSWRiNnBsb0xXa1d6YWtqUm9DdEtlZERwV1d4cHU2RDB0NHgxcURJYkpwU1Nha0lPVkRiUWR4dmEwby1lVHNNQ1NrcU5waHlNbGtmTGZBYjY5UkNuX0JxeVBUejRZbXhDaVJVaDVlbFhlMERuWk9hRG9qd0JsQjhzN1NzUWl4a2JGZkdWYXdrOTZWdlpkUGl1RWNBY21OWGRCcGU2RXBHTFVsRFRreEJINzhwdVBHY3NrLUFnSkwzcGdvZDVXZW94bkN2NWt3UFFTaG5CT3BZQjlyV1kzY1I4TGFyLWxiSmc3aTBwRzdTU0gtdGlJT1U1ZktSWXJCYXRqZV9PNkpkVkpjS1hrQ0FGeEgxYXhCeXFCZF9NTlVXOE8xT0Q5UTJPSVpFM3B3d2xvQy1vR3QyMndKNExiSkVuQi1CWDlpUjBaX3hfOEhrVXAxdGxXZw?oc=5",
-            "published_at": "2026-12-14T11:22:42+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "social",
-        "location_name": "葵涌國瑞路88號新豐中心",
-        "category": "fire",
-        "report_count": 2,
-        "published_at": "2026-12-14T10:21:48Z",
-        "hk80_easting": 831762,
-        "summary": "葵涌國瑞路88號新豐中心下午發生火警，三人受傷，其中兩人昏迷送院。 警方表示，火警發生下午約三時許，現場一度傳出爆炸聲，初步懷疑是電磁爐爆炸導致火警，有冷氣機從大廈墮下。三名在大廈工作的女子受傷，其中兩人昏迷送往瑪嘉烈醫...",
-        "hk80_northing": 825734,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMijAhBVV95cUxObERLQXVuX1FhMWEyb2FYZWhXY01reXNybnpWMl9tb1FRU2dmQmRuWTk4WXVfNnNZMGJVOFFVc2kyQm9jc08zSkpkR0FDUzZyTmVJT0RSUWVFdTNxS3lJT19mSFdlWnEzdzZGMm9aY1hNX0w2cUlmVEI1VHhXWEZ4OVNxaEc1TjN2aVQ0YjFLZk83Q1ppdUtGbXBqZ3pKSWxxbXduWHJ3SjhEblY3cEt4QzY2RE1ha3dFclZuakw5ZXJWMGdQVVh5anoxT2xVS1BXNTVsZnIzQ1c5TzhncUJfNV9SYVpxYm4tcktDZkwwYjdKMjZpWHFSR29DWWJjaDBfQVdNdzZnak9TVzM3S2NKVDB5d3YtYkhmTVk2Rk5HbG1FbG9DWnc3S0d6OG9QeW1NZmJBRTJtMVZ4NC1YaHpRb3VfeWQ0ZDRzZWtWbHJic1Nlb0RVRXJHS1BnWGcxQzh5aE96Y3dMYVlnU0FtYzFOY1g4UlFBbDlBVDl2U0NBWE50cVZYcV8xUk5aeGl4UUl4dEhUXzhLNklyc1ZPM0s0Wk1HdFFkdzU1ZUZqZmRndEJ3cUZHMW13T19ETVR3T3J6MGxXYkdlcjB3SnFOdGxickxRMjVpS2tncTBtYy1aMjJRaEhrNzdXSENxRTd6aV9pWGNCaEhSZ0p3anBaWXR2TG9ZX3RnY2FFczcxZ1hmMC03VEViTXpQMVdGZGN3WF8xWWpGaFA5STBORFZQZ3lsTF9sd0tLVWNVRHFIVEFydm5OekgyQ3VaS0NaZlpkTG8ybUItT2RhbThEZTA0SDAxUFJOajU3Q3pZTEpEa1EwcEFWandFampXNzZyQjcteTVzUUdha19qc0cyei1tVVlManl6aWx4Z0JnT0d1X2ZMeEZQWnpKbUNWZm9NLWRaLWFLQmJudEVIaXJPT2tIeDUtVDRJanl3RTdLanlnSzhRRkcwYTlSZ1NEUF9fUzdWd3JZdXZkRjJvSVdZckxBUWVjbVNselFJWXUtdER6cjQxVGZIQzh5SXJNQzJvZVN3SWFCZjJqMVRJbWFBRzVYeFROX3UzblBOdzhIYmYyQzczcWs2M0ZqWWxYTzlvTW8xaFRRQVc1S05ucWJmRkJQdFNMZVJyUElIM2dKTS1SQU5NUEtZUExIcmV0cUliR1FITENlODY4WHBDUFRSQWJDVklJNUhaWkFxMUxodmhLVWdvUHcxLVVMdFRfaE1qM0FidkFVYWRER1JKdFVoNFlrNGIwV3BsTzBNMzF6S3d0elREakRHcnViUmltZXd4TWh5eHgzdjZhMEFQQ0hpX0RtX1VPeWR3YTE3UDZvaG5FakRGU0FuaHBCLVF2UjJrUzVIWERaS1F3SmdzbXRiYU9z?oc=5",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "葵涌國瑞路88號新豐中心下午發生火警，三人受傷，其中兩人昏迷送院。 警方表示，火警發生下午約三時許，現場一度傳出爆炸聲，初步懷疑是電磁爐爆炸導致火警，有冷氣機從大廈墮下。三名在大廈工作的女子受傷，其中兩人昏迷送往瑪嘉烈醫院，其餘一人清醒送院。 編輯：汪溟曦 #香港電台 #RTHK #火警 #新豐中心 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMijAhBVV95cUxObERLQXVuX1FhMWEyb2FYZWhXY01reXNybnpWMl9tb1FRU2dmQmRuWTk4WXVfNnNZMGJVOFFVc2kyQm9jc08zSkpkR0FDUzZyTmVJT0RSUWVFdTNxS3lJT19mSFdlWnEzdzZGMm9aY1hNX0w2cUlmVEI1VHhXWEZ4OVNxaEc1TjN2aVQ0YjFLZk83Q1ppdUtGbXBqZ3pKSWxxbXduWHJ3SjhEblY3cEt4QzY2RE1ha3dFclZuakw5ZXJWMGdQVVh5anoxT2xVS1BXNTVsZnIzQ1c5TzhncUJfNV9SYVpxYm4tcktDZkwwYjdKMjZpWHFSR29DWWJjaDBfQVdNdzZnak9TVzM3S2NKVDB5d3YtYkhmTVk2Rk5HbG1FbG9DWnc3S0d6OG9QeW1NZmJBRTJtMVZ4NC1YaHpRb3VfeWQ0ZDRzZWtWbHJic1Nlb0RVRXJHS1BnWGcxQzh5aE96Y3dMYVlnU0FtYzFOY1g4UlFBbDlBVDl2U0NBWE50cVZYcV8xUk5aeGl4UUl4dEhUXzhLNklyc1ZPM0s0Wk1HdFFkdzU1ZUZqZmRndEJ3cUZHMW13T19ETVR3T3J6MGxXYkdlcjB3SnFOdGxickxRMjVpS2tncTBtYy1aMjJRaEhrNzdXSENxRTd6aV9pWGNCaEhSZ0p3anBaWXR2TG9ZX3RnY2FFczcxZ1hmMC03VEViTXpQMVdGZGN3WF8xWWpGaFA5STBORFZQZ3lsTF9sd0tLVWNVRHFIVEFydm5OekgyQ3VaS0NaZlpkTG8ybUItT2RhbThEZTA0SDAxUFJOajU3Q3pZTEpEa1EwcEFWandFampXNzZyQjcteTVzUUdha19qc0cyei1tVVlManl6aWx4Z0JnT0d1X2ZMeEZQWnpKbUNWZm9NLWRaLWFLQmJudEVIaXJPT2tIeDUtVDRJanl3RTdLanlnSzhRRkcwYTlSZ1NEUF9fUzdWd3JZdXZkRjJvSVdZckxBUWVjbVNselFJWXUtdER6cjQxVGZIQzh5SXJNQzJvZVN3SWFCZjJqMVRJbWFBRzVYeFROX3UzblBOdzhIYmYyQzczcWs2M0ZqWWxYTzlvTW8xaFRRQVc1S05ucWJmRkJQdFNMZVJyUElIM2dKTS1SQU5NUEtZUExIcmV0cUliR1FITENlODY4WHBDUFRSQWJDVklJNUhaWkFxMUxodmhLVWdvUHcxLVVMdFRfaE1qM0FidkFVYWRER1JKdFVoNFlrNGIwV3BsTzBNMzF6S3d0elREakRHcnViUmltZXd4TWh5eHgzdjZhMEFQQ0hpX0RtX1VPeWR3YTE3UDZvaG5FakRGU0FuaHBCLVF2UjJrUzVIWERaS1F3SmdzbXRiYU9z?oc=5",
-            "source": "Facebook 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-14T10:21:48Z"
-          },
-          {
-            "title": "葵涌國瑞路88號新豐中心下午發生火警，三人受傷，其中兩人昏迷送院。 警方表示，火警發生下午約三時許，現場一度傳出爆炸聲，初步懷疑是電磁爐爆炸導致火警，有冷氣機從大廈墮下。三名在大廈工作的女子受傷，其中兩人昏迷送往瑪嘉烈醫院，其餘一人清醒送院。 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDMVNaSG0tVzV4OEVpdWYxMkxqRm9ZTEM1VlBVVGVON2dQVWJiR1ZCWmFHU3k0X0FTNlF4RTE3STBJQ0RXSHkySDcweXltUGZlSHJsVF9B?oc=5",
-            "source": "Instagram 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-14T10:24:51Z"
-          }
-        ],
-        "source": "Facebook 公開貼文",
-        "department": "消防處 (FSD)",
-        "title": "葵涌國瑞路88號新豐中心下午發生火警，三人受傷，其中兩人昏迷送院。 警方表示，火警發生下午約三時許，現場一度傳出爆炸聲，初步懷疑是電磁爐爆炸導致火警，有冷氣機從大廈墮下。三名在大廈工作的女子受傷，其中兩人昏迷送往瑪嘉烈醫院，其餘一人清醒送院。 編輯：汪溟曦 #香港電台 #RTHK #火警 #新豐中心 - Facebook",
-        "id": "9f175d09513d",
-        "sources_list": [
-          "Facebook 公開貼文",
-          "Instagram 公開貼文"
-        ]
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.13312,
-          22.37078
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "荃灣",
-        "category": "fire",
-        "report_count": 1,
-        "published_at": "2026-12-14T10:17:00Z",
-        "hk80_easting": 830273,
-        "summary": "荃灣食物製作工場起火傳出爆炸聲波及其他單位 有傷者近九成皮膚燒傷 TVB",
-        "hk80_northing": 825790,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOdnU5T0hEQS1SdWxDQjJURVA1bVZzQXBXTDV5d2xIMjdEOTdxd1dyU2pqX0dNMDh3SFRKVmNQbmMwcDRjSUJZb2Zzcm90enlxVFpVYjdaVGdQM3RKNE0tcU01X0JNMXVQNEJaQUMwTVd0UkFqV3pNQjV1ZE11OFlWWDlGdnhtbXp6b3NQLU14ZS1oQUR1SlZVaTlPZ2NuOXlDYzF2SmdOY0F0cm9oMFdPRGptS2h5QXphZXJRaHdhU0U0NUt0eXVYSjZmM2w4QzZJWndXOU1uMlp6ZHBvZDZlaktUamNXZlh2OWpjeF95bnFpQWdjcWg4OHRFUVhyVlVmVlEySGNfTzZDa3JxVnl1d0dxOUJIZTc4ZzZ3b2gxQUd2TGVkRzJCeGpFWlplMV9wZWtiOGRhUVlPOWRqVzdWTWczbFN3WXZGS2Z5NGd3ZDlUUVJ1bEtERmxTU3hqQjNtX0lsVjQweEU5RXdsckpMUkhjU3ZLcFFHV21fZHRzbnlQbnRGWkc1R1RodGZ1ZUVad1NLZmpTV3A5aUxyS0lXZG1TMkVkdjNOcXB1WmkwZmUwSWx3TVVjbG41WQ?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "荃灣食物製作工場起火傳出爆炸聲波及其他單位 有傷者近九成皮膚燒傷 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOdnU5T0hEQS1SdWxDQjJURVA1bVZzQXBXTDV5d2xIMjdEOTdxd1dyU2pqX0dNMDh3SFRKVmNQbmMwcDRjSUJZb2Zzcm90enlxVFpVYjdaVGdQM3RKNE0tcU01X0JNMXVQNEJaQUMwTVd0UkFqV3pNQjV1ZE11OFlWWDlGdnhtbXp6b3NQLU14ZS1oQUR1SlZVaTlPZ2NuOXlDYzF2SmdOY0F0cm9oMFdPRGptS2h5QXphZXJRaHdhU0U0NUt0eXVYSjZmM2w4QzZJWndXOU1uMlp6ZHBvZDZlaktUamNXZlh2OWpjeF95bnFpQWdjcWg4OHRFUVhyVlVmVlEySGNfTzZDa3JxVnl1d0dxOUJIZTc4ZzZ3b2gxQUd2TGVkRzJCeGpFWlplMV9wZWtiOGRhUVlPOWRqVzdWTWczbFN3WXZGS2Z5NGd3ZDlUUVJ1bEtERmxTU3hqQjNtX0lsVjQweEU5RXdsckpMUkhjU3ZLcFFHV21fZHRzbnlQbnRGWkc1R1RodGZ1ZUVad1NLZmpTV3A5aUxyS0lXZG1TMkVkdjNOcXB1WmkwZmUwSWx3TVVjbG41WQ?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-14T10:17:00Z"
-          }
-        ],
-        "source": "TVB 無綫新聞",
-        "department": "消防處 (FSD)",
-        "title": "荃灣食物製作工場起火傳出爆炸聲波及其他單位 有傷者近九成皮膚燒傷 - TVB",
-        "id": "10ffdc98e504"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.11867,
-          22.37128
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "葵涌",
-        "category": "fire",
-        "report_count": 3,
-        "published_at": "2026-12-14T09:45:03Z",
-        "hk80_easting": 831832,
-        "summary": "初步懷疑員工煮醬汁時電磁爐爆炸 葵涌有工廈傳出爆炸聲。今日（14日）下午約3時14分，國瑞路88號新豐中心傳出爆炸聲，多人報案，頂層單位3扇窗爆裂，有冷氣機受爆炸衝擊鬆脫懸吊半空，3名女工人受傷，其中2人昏迷被送往搶救，...",
-        "hk80_northing": 822700,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNnJLS2tJYTlnV1h6cFpibUxnNk1IcTIyaE1ldlRFTjJBUmhLRTAzb3FVQWNfZEZ3VlBHSlRwa1RKQ1dRUHVaVG9PODAtLVJtNFE?oc=5",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "初步懷疑員工煮醬汁時電磁爐爆炸 葵涌有工廈傳出爆炸聲。今日（14日）下午約3時14分，國瑞路88號新豐中心傳出爆炸聲，多人報案，頂層單位3扇窗爆裂，有冷氣機受爆炸衝擊鬆脫懸吊半空，3名女工人受傷，其中2人昏迷被送往搶救，消防到場前火勢已被救熄。 兩名昏 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNnJLS2tJYTlnV1h6cFpibUxnNk1IcTIyaE1ldlRFTjJBUmhLRTAzb3FVQWNfZEZ3VlBHSlRwa1RKQ1dRUHVaVG9PODAtLVJtNFE?oc=5",
-            "source": "Instagram 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-14T09:45:03Z"
-          },
-          {
-            "source": "on.cc 東網",
-            "title": "葵涌住宅單位煮燶食物釀火警 100人疏散3女子送院救治 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGd1ZFE3RnpCV2JEV1NaaHlKdzVFRHRlQ2xkUDBJc3ZVckpXZ0lTSmlLdTRFRjNsZ1VLZWFSdWpSbHg0aEQwb2o2aEVjMFU5dlFzdFBia0NFelBHUHpFYXg0YkxhaVRsMEprajEwa0FnNHlEaGpaWnpUVWJGOHFvc2tFOEVmTC1GQ3RJ?oc=5",
-            "published_at": "2026-12-14T07:10:22+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Yahoo 香港新聞",
-            "title": "葵涌工廈疑電磁爐爆炸 3女受傷2人昏迷 有人88%皮膚燒傷",
-            "url": "https://hk.news.yahoo.com/%E8%91%B5%E6%B6%8C%E5%B7%A5%E5%BB%88%E7%96%91%E9%9B%BB%E7%A3%81%E7%88%90%E7%88%86%E7%82%B8-3%E5%A5%B3%E5%8F%97%E5%82%B72%E4%BA%BA%E6%98%8F%E8%BF%B7-%E6%9C%89%E4%BA%BA88%E7%9A%AE%E8%86%9A%E7%87%92%E5%82%B7-113043044.html",
-            "published_at": "2026-12-14T00:19:33+00:00",
-            "tier": "media"
-          }
-        ],
-        "source": "Instagram 公開貼文",
-        "department": "消防處 (FSD)",
-        "title": "初步懷疑員工煮醬汁時電磁爐爆炸 葵涌有工廈傳出爆炸聲。今日（14日）下午約3時14分，國瑞路88號新豐中心傳出爆炸聲，多人報案，頂層單位3扇窗爆裂，有冷氣機受爆炸衝擊鬆脫懸吊半空，3名女工人受傷，其中2人昏迷被送往搶救，消防到場前火勢已被救熄。 兩名昏 - Instagram",
-        "id": "feb7a27957af",
-        "sources_list": [
-          "Instagram 公開貼文",
-          "on.cc 東網",
-          "Yahoo 香港新聞"
-        ]
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.13381,
-          22.34338
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2026-12-14T09:21:00Z",
-        "hk80_easting": null,
-        "summary": "錦綉花園業主團體促請水務署帶頭維修水管再收費 議員指代辦為「最後一步」 TVB",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQQUhIZF92MlNLV1VvZW9pQVNzT1FPWXJaUEVkWjhkQkNBbTI5WWgxWVV3cUZMQ25mcl8yaEkyTlpXZnNEejZpeHZaMEJHUjBhZVY0dTU2NkxvcEYyOVpNVEF1WFp5ckw4MmFyZ0JBTGpZd0FxRzdLdmFycFJ1SUF3SlZIT29yNVJoMnJHVldyZUhSMGNVeXZMZHJZV3pDeV90ZndONzg1WDlnT01sR3dkWjR3dkJuRTlZUDRvanBTdVJtNXJ5ZFpZcHBneHlRZkM4cHdJSkxJa19xaXlaempsbjR5NXJqQnVnWWtiR0tBSVBoU0hxbWR1RXlCNHRxcUc1eDVheXFQS3Z0cHNoWEk4LU5iaDg4SV9yOHd6MUt6aXNYVFNEXzcwR1ZMN2szc21uN1NJWFdPaXl2bXJ5UzBWUnhhMFAtSmdfWXRUWmZZNjJhVGRlaHd6Zm4tUkpsNHREOHZBUkNXYm9EZ0hJdUFjZHB6MjJtWUc4VVAtdi1ZdU9IN0l2cHh1cFl2QnhVVmJJREUtYlJQUUtRZFkwSTc2UDE5QTlab3ByTl9LeklzOHc0el9VQVp0Y1NGN2FOZ3JISEJLSlI0bw?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "錦綉花園業主團體促請水務署帶頭維修水管再收費 議員指代辦為「最後一步」 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQQUhIZF92MlNLV1VvZW9pQVNzT1FPWXJaUEVkWjhkQkNBbTI5WWgxWVV3cUZMQ25mcl8yaEkyTlpXZnNEejZpeHZaMEJHUjBhZVY0dTU2NkxvcEYyOVpNVEF1WFp5ckw4MmFyZ0JBTGpZd0FxRzdLdmFycFJ1SUF3SlZIT29yNVJoMnJHVldyZUhSMGNVeXZMZHJZV3pDeV90ZndONzg1WDlnT01sR3dkWjR3dkJuRTlZUDRvanBTdVJtNXJ5ZFpZcHBneHlRZkM4cHdJSkxJa19xaXlaempsbjR5NXJqQnVnWWtiR0tBSVBoU0hxbWR1RXlCNHRxcUc1eDVheXFQS3Z0cHNoWEk4LU5iaDg4SV9yOHd6MUt6aXNYVFNEXzcwR1ZMN2szc21uN1NJWFdPaXl2bXJ5UzBWUnhhMFAtSmdfWXRUWmZZNjJhVGRlaHd6Zm4tUkpsNHREOHZBUkNXYm9EZ0hJdUFjZHB6MjJtWUc4VVAtdi1ZdU9IN0l2cHh1cFl2QnhVVmJJREUtYlJQUUtRZFkwSTc2UDE5QTlab3ByTl9LeklzOHc0el9VQVp0Y1NGN2FOZ3JISEJLSlI0bw?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-14T09:21:00Z"
-          }
-        ],
-        "source": "TVB 無綫新聞",
-        "department": "水務署 (WSD)",
-        "title": "錦綉花園業主團體促請水務署帶頭維修水管再收費 議員指代辦為「最後一步」 - TVB",
-        "id": "c7c82dc7b1ec",
-        "sources_list": [
-          "TVB 無綫新聞"
-        ]
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-14T09:13:18Z",
-        "hk80_easting": null,
-        "summary": "大廈翻新工程3成利潤賄法團秘書 高級物業顧問罪成12‧17判刑 on.cc東網",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE1ZWS1ZaHU2bHRiZFAzYmhXSjJmd2oyZGZoblF0OF9aV05XRllVc2dON0lYZks0QUIwaUF6cml4VHNUbG5DUE5pQWgzQWV3UTBRd0VyQThtc0FGNDFmQ1hLeTlCdU9lODJFbW92Ri0zYVdtOEx2clFJcDlwWmJuVktmRUdaODFsNGJZ?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "大廈翻新工程3成利潤賄法團秘書 高級物業顧問罪成12‧17判刑 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE1ZWS1ZaHU2bHRiZFAzYmhXSjJmd2oyZGZoblF0OF9aV05XRllVc2dON0lYZks0QUIwaUF6cml4VHNUbG5DUE5pQWgzQWV3UTBRd0VyQThtc0FGNDFmQ1hLeTlCdU9lODJFbW92Ri0zYVdtOEx2clFJcDlwWmJuVktmRUdaODFsNGJZ?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-14T09:13:18Z"
-          }
-        ],
-        "source": "on.cc 東網",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "大廈翻新工程3成利潤賄法團秘書 高級物業顧問罪成12‧17判刑 - on.cc東網",
-        "id": "d6eba1485904"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.2071,
-          22.32863
-        ]
-      },
-      "properties": {
-        "id": "acb336af9c18080b",
-        "title": "【創新科技貫穿隧道工程✨】 中九龍繞道（九龍灣段）喺12月6日正式通車啦🚗 作為六號幹線最後一塊拼圖，進一步貫通將軍澳、九龍東同九龍西，以後大家出行就更加方便快捷！ 一條道路由規劃、設計到落成通車，處處展現香港工程實力💡，全長約3.4公里嘅九龍灣段，當 - Instagram",
-        "summary": "【創新科技貫穿隧道工程✨】 中九龍繞道（九龍灣段）喺12月6日正式通車啦🚗 作為六號幹線最後一塊拼圖，進一步貫通將軍澳、九龍東同九龍西，以後大家出行就更加方便快捷！ 一條道路由規劃、設計到落成通車，處",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "九龍灣",
-        "has_location": true,
-        "hk80_northing": 821066,
-        "hk80_easting": 839382,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjRTQzVUQwUHlHdTV0cVJOUmJRYmFZanFPaXV5aWlyNkhPTjNEa1k5STNxTWtsenpVbU5oM1FKU0NubkJQNmZDaE4wSGloZ2VMMHc?oc=5",
-        "published_at": "2026-12-14T09:00:08+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "【創新科技貫穿隧道工程✨】 中九龍繞道（九龍灣段）喺12月6日正式通車啦🚗 作為六號幹線最後一塊拼圖，進一步貫通將軍澳、九龍東同九龍西，以後大家出行就更加方便快捷！ 一條道路由規劃、設計到落成通車，處處展現香港工程實力💡，全長約3.4公里嘅九龍灣段，當 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjRTQzVUQwUHlHdTV0cVJOUmJRYmFZanFPaXV5aWlyNkhPTjNEa1k5STNxTWtsenpVbU5oM1FKU0NubkJQNmZDaE4wSGloZ2VMMHc?oc=5",
-            "published_at": "2026-12-14T09:00:08+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 2,
-        "published_at": "2026-12-14T08:52:30Z",
-        "hk80_easting": null,
-        "summary": "民政總署工程督察與承建商等6人涉收賄及非法借貸77萬元 准保釋至明年2月訊 星島頭條",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPdkVYX2M3NHpwc1hXaXNfUHY5YS1wYWhJOUplVUZNT25URldpTVVWaERIUjZ1U2lJWTJUeERpNHR4TVhNYmFXMXZ5ZHJPTlpaa1FPV2ZZa1EzTTcwODhxTlZFMzRBZFdqWm9waGFLb1A3OUo5Z29pSmhIcng0OVFsYlhodUJJNU5jVXpqUGNPT2dlR3RfQmtScXpkb3ZZZG10S3dLYVRValRnWWZFTlJuMklVQ0ItQkhPbXhiVGt2RENXUU9NM3lxN0JrZTFXME1WLWRjSmhlT3F2ZFlIQXBUMURRZzgwMnNoWHpSdXc2eU00RVRCcklDWE4yZTdsamZOa3BzazFDYk5HWHBaV2tlalc5QnJISkZscTg3NHdIaXlpMGNuMmZuZmZNWVN3d1BxUWNKNWVpTXBORzVZMGRhcVdnTjVsb3hlMDdIaTllT01HeEhjYllXYk9KVEJxbjQ0MzVLZmMyVnZYaEdrZWlzNWZXR1l3TkpoM29lbmFKVFA1Yl9Hd05XTWhRRlppTkZHdTQ3WDF4SVBNTVVRbDQzZHBKc1FDZmtnUWdQS09CT1JPWm5fRXVWZzlTR21OZGN3R3ItREFDbXdGcS1ZR1FlSXo4cy13Y0RkN1Ffcg?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "民政總署工程督察與承建商等6人涉收賄及非法借貸77萬元 准保釋至明年2月訊 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPdkVYX2M3NHpwc1hXaXNfUHY5YS1wYWhJOUplVUZNT25URldpTVVWaERIUjZ1U2lJWTJUeERpNHR4TVhNYmFXMXZ5ZHJPTlpaa1FPV2ZZa1EzTTcwODhxTlZFMzRBZFdqWm9waGFLb1A3OUo5Z29pSmhIcng0OVFsYlhodUJJNU5jVXpqUGNPT2dlR3RfQmtScXpkb3ZZZG10S3dLYVRValRnWWZFTlJuMklVQ0ItQkhPbXhiVGt2RENXUU9NM3lxN0JrZTFXME1WLWRjSmhlT3F2ZFlIQXBUMURRZzgwMnNoWHpSdXc2eU00RVRCcklDWE4yZTdsamZOa3BzazFDYk5HWHBaV2tlalc5QnJISkZscTg3NHdIaXlpMGNuMmZuZmZNWVN3d1BxUWNKNWVpTXBORzVZMGRhcVdnTjVsb3hlMDdIaTllT01HeEhjYllXYk9KVEJxbjQ0MzVLZmMyVnZYaEdrZWlzNWZXR1l3TkpoM29lbmFKVFA1Yl9Hd05XTWhRRlppTkZHdTQ3WDF4SVBNTVVRbDQzZHBKc1FDZmtnUWdQS09CT1JPWm5fRXVWZzlTR21OZGN3R3ItREFDbXdGcS1ZR1FlSXo4cy13Y0RkN1Ffcg?oc=5",
-            "source": "星島頭條",
-            "tier": "media",
-            "published_at": "2026-12-14T08:52:30Z"
-          },
-          {
-            "title": "民政總署工程督察與承建商等6人 涉收賄及非法借貸77萬元 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbXV4N1FJMW52dU1aRUR1S1MyN1VYZFA4NFNjdVV3UDNXRmttVlZ0S0o4VkoyUllxT3NNVFJGODJPNzRvR0xITm1xRkFKOE12cjI5LTlsMDNyYmxGbmxTc0ptOXVIcXlWUzNpRzlCS0c0LVNiVEZVN0x1Q2c3RFM1SXdTZWlKSWxyeldJ?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-10T10:37:29Z"
-          }
-        ],
-        "source": "星島頭條",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "民政總署工程督察與承建商等6人涉收賄及非法借貸77萬元 准保釋至明年2月訊 - 星島頭條",
-        "id": "52fdac078b16"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-14T08:35:38Z",
-        "hk80_easting": null,
-        "summary": "七旬物業顧問行賄法團秘書 三成利潤換7000萬工程合約 罪成准保釋候懲 星島頭條",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOa1J2Y0h2VFlRd3VCdldsY0NYVDhaSUVkNkw0eFh4Sy1FZ2xseXVvUWIxLU1RODBYb1dtaXZWU0ZBbDRTYUM5S1ZPTWdXU3NLSThsR1YxX3hMLUlNQTZuRjMxd19LN3Q1QUdSbjRRUTdnODFYa0xvT2dxX0ROMmoyNzJLeDlna2UzMUZxREtNQjJuVWczclVfZzZCR3pUdmR3b0VCZ2dXb1RZM3A5NjM1dWR6UHRyVmk0LWpvVXpydTBWTl9MVkpXMzJjWEIzOXprTmlHWXV3UURWTDZqaFdfcjR0N0gwZTZRcXJ6WHpMbkdDZWNmODZaUThXT0JabFVFT3JTeE1vMTZ2V05zakJMTjBnUHRiSmhtRE1aYnBYblRZeFpMdkwzalA0T1BtZWhoV3J2dXZBZGNaMDN0WDgwdkhiSlZsUUlPaXJyTE96VWV1RHFBN1FRUkFYNkxkUkhyUEUzb0p1TkU2Tmc4NHhHTy10c1dNMFExQUZIT25wakpWajZ3WERyYkZRMllrVTVKOVdvRkUwMC1nbXh4ZUlKUHJraE1FdmNXSllIOU02a3JwYTU3dFcyY3BB?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "七旬物業顧問行賄法團秘書 三成利潤換7000萬工程合約 罪成准保釋候懲 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOa1J2Y0h2VFlRd3VCdldsY0NYVDhaSUVkNkw0eFh4Sy1FZ2xseXVvUWIxLU1RODBYb1dtaXZWU0ZBbDRTYUM5S1ZPTWdXU3NLSThsR1YxX3hMLUlNQTZuRjMxd19LN3Q1QUdSbjRRUTdnODFYa0xvT2dxX0ROMmoyNzJLeDlna2UzMUZxREtNQjJuVWczclVfZzZCR3pUdmR3b0VCZ2dXb1RZM3A5NjM1dWR6UHRyVmk0LWpvVXpydTBWTl9MVkpXMzJjWEIzOXprTmlHWXV3UURWTDZqaFdfcjR0N0gwZTZRcXJ6WHpMbkdDZWNmODZaUThXT0JabFVFT3JTeE1vMTZ2V05zakJMTjBnUHRiSmhtRE1aYnBYblRZeFpMdkwzalA0T1BtZWhoV3J2dXZBZGNaMDN0WDgwdkhiSlZsUUlPaXJyTE96VWV1RHFBN1FRUkFYNkxkUkhyUEUzb0p1TkU2Tmc4NHhHTy10c1dNMFExQUZIT25wakpWajZ3WERyYkZRMllrVTVKOVdvRkUwMC1nbXh4ZUlKUHJraE1FdmNXSllIOU02a3JwYTU3dFcyY3BB?oc=5",
-            "source": "星島頭條",
-            "tier": "media",
-            "published_at": "2026-12-14T08:35:38Z"
-          }
-        ],
-        "source": "星島頭條",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "七旬物業顧問行賄法團秘書 三成利潤換7000萬工程合約 罪成准保釋候懲 - 星島頭條",
-        "id": "5baa9aeb5d9b"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-14T08:28:15Z",
-        "hk80_easting": null,
-        "summary": "未審預算先招標 台暗斥巨款新建駐伯利茲使館 on.cc東網",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcUwyU2EzQU5EbTluOExhWFpUWElWRmtpTzJBa1lrVVFUanA1TXJSNmEzb1RHMVVKU2M3UXNGQTFPTkFEbzJ0VFBHX0FjUWJWdThiMDJ6eFdnSWVKVkQ1OHRkNFpCS2NJUzhsMjhrZm1qYzFCTXA2UjFvR2Y2VGVMdUxuM01DSkxBWGlB?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "未審預算先招標 台暗斥巨款新建駐伯利茲使館 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcUwyU2EzQU5EbTluOExhWFpUWElWRmtpTzJBa1lrVVFUanA1TXJSNmEzb1RHMVVKU2M3UXNGQTFPTkFEbzJ0VFBHX0FjUWJWdThiMDJ6eFdnSWVKVkQ1OHRkNFpCS2NJUzhsMjhrZm1qYzFCTXA2UjFvR2Y2VGVMdUxuM01DSkxBWGlB?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-14T08:28:15Z"
-          }
-        ],
-        "source": "on.cc 東網",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "未審預算先招標 台暗斥巨款新建駐伯利茲使館 - on.cc東網",
-        "id": "d13374500104"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.13879,
-          22.36179
-        ]
-      },
-      "properties": {
-        "id": "8c8d12bb20381de9",
-        "title": "（有片）葵涌怡峰苑單位廚房火警3人受傷送院- 香港 - 香港文匯報",
-        "summary": "（有片）葵涌怡峰苑單位廚房火警3人受傷送院- 香港 &nbsp;&nbsp; 香港文匯報",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "葵涌怡峰苑",
-        "has_location": true,
-        "hk80_northing": 824739,
-        "hk80_easting": 832345,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVzBhYkRubTFKY1B4ZUcwQ3d5dFd5cFhfMzdsSTNfY1NzRVRVZzQ4ZFl4Y1VfSFN4dTZuU0dfck41WHNaSlZfSFZPRGpYaUlxRnpvNkNJOU9rc2lLdjVGSzFhZzQ1elVJdU9tUk95dnBCTFNSQk5R?oc=5",
-        "published_at": "2026-12-14T07:59:15+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "（有片）葵涌怡峰苑單位廚房火警3人受傷送院- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVzBhYkRubTFKY1B4ZUcwQ3d5dFd5cFhfMzdsSTNfY1NzRVRVZzQ4ZFl4Y1VfSFN4dTZuU0dfck41WHNaSlZfSFZPRGpYaUlxRnpvNkNJOU9rc2lLdjVGSzFhZzQ1elVJdU9tUk95dnBCTFNSQk5R?oc=5",
-            "published_at": "2026-12-14T07:59:15+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.24943,
-          22.32685
-        ]
-      },
-      "properties": {
-        "id": "9ddabfecb749af42",
-        "title": "【6號幹線全線貫通🚗｜將軍澳往來油麻地僅需約12分鐘！】 隨著中九龍繞道（九龍灣段）於2026年12月6日正式通車，標誌住整條6號幹線全線貫通，成功串聯東西九龍嘅重要交通命脈。依家市民來往將軍澳及油麻地車程只需要大約12分鐘，大大縮短出行時間，共享「時間 - Instagram",
-        "summary": "【6號幹線全線貫通🚗｜將軍澳往來油麻地僅需約12分鐘！】 隨著中九龍繞道（九龍灣段）於2026年12月6日正式通車，標誌住整條6號幹線全線貫通，成功串聯東西九龍嘅重要交通命脈。依家市民來往將軍澳及油麻",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "將軍澳",
-        "has_location": true,
-        "hk80_northing": 820871,
-        "hk80_easting": 843743,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02aGhUVUE4S3g1a2N1SEtidDdkWGVDSl9mdVBxRGFQc1NSeXk0YnFMSEFYSVJyZS1mSHNOS1IwbzRvQmJXOGlJS3VqMlJNTFBpc3RvOTRn?oc=5",
-        "published_at": "2026-12-14T07:24:06+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "【6號幹線全線貫通🚗｜將軍澳往來油麻地僅需約12分鐘！】 隨著中九龍繞道（九龍灣段）於2026年12月6日正式通車，標誌住整條6號幹線全線貫通，成功串聯東西九龍嘅重要交通命脈。依家市民來往將軍澳及油麻地車程只需要大約12分鐘，大大縮短出行時間，共享「時間 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02aGhUVUE4S3g1a2N1SEtidDdkWGVDSl9mdVBxRGFQc1NSeXk0YnFMSEFYSVJyZS1mSHNOS1IwbzRvQmJXOGlJS3VqMlJNTFBpc3RvOTRn?oc=5",
-            "published_at": "2026-12-14T07:24:06+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.15192,
-          22.46177
-        ]
-      },
-      "properties": {
-        "id": "d7e46517fad340a8",
-        "title": "大埔公路保時捷越雙白線撼工程車男乘客燒死 20歲司機涉危駕被捕",
-        "summary": "大埔公路發生奪命車禍。昨日(14日)晚上10時許，一輛保時捷跑車沿路往九龍方向行駛，至近九龍水塘對開時疑因前方交通擠塞，保時捷收掣不及，扭軚越過雙白線，與對行線一輛工程車迎頭相撞後起火焚燒。有熱心途人",
-        "category": "traffic",
-        "department": "運輸署 (TD)",
-        "location_name": "大埔公路",
-        "has_location": true,
-        "hk80_northing": 835810,
-        "hk80_easting": 833700,
-        "nearest_lamppost": "",
-        "source": "Yahoo 香港新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.news.yahoo.com/%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E4%BF%9D%E6%99%82%E6%8D%B7%E8%B6%8A%E9%9B%99%E7%99%BD%E7%B7%9A%E6%92%BC%E5%B7%A5%E7%A8%8B%E8%BB%8A%E7%94%B7%E4%B9%98%E5%AE%A2%E7%87%92%E6%AD%BB-20%E6%AD%B2%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E6%8D%95-005628325.html",
-        "published_at": "2026-12-14T06:50:59+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Yahoo 香港新聞",
-            "title": "大埔公路保時捷越雙白線撼工程車男乘客燒死 20歲司機涉危駕被捕",
-            "url": "https://hk.news.yahoo.com/%E5%A4%A7%E5%9F%94%E5%85%AC%E8%B7%AF%E4%BF%9D%E6%99%82%E6%8D%B7%E8%B6%8A%E9%9B%99%E7%99%BD%E7%B7%9A%E6%92%BC%E5%B7%A5%E7%A8%8B%E8%BB%8A%E7%94%B7%E4%B9%98%E5%AE%A2%E7%87%92%E6%AD%BB-20%E6%AD%B2%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E6%8D%95-005628325.html",
-            "published_at": "2026-12-14T06:50:59+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.03204,
-          22.44517
-        ]
-      },
-      "properties": {
-        "id": "540c7982ae8d7742",
-        "title": "元朗錦綉花園失水｜業主聯會指曾多次自費維修食水管成效不大 望水務署進場處理 - 星島頭條",
-        "summary": "元朗錦綉花園失水｜業主聯會指曾多次自費維修食水管成效不大 望水務署進場處理 &nbsp;&nbsp; 星島頭條",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "元朗",
-        "has_location": true,
-        "hk80_northing": 833978,
-        "hk80_easting": 821359,
-        "nearest_lamppost": "",
-        "source": "星島頭條",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNZGVSOGZqamxFODE0bDc0YVMtT01YVzQ4enJCbXc4eFNsQlRlQWRQdG5nLUlzTWhQNVB3Rkg2UWp0cUxiS290b0pCNmoxYmdELTBqLVNncHVSTzRfMXlDWHBwMWc3bTVZNTlxSGQyNFJtNTFsTmx5cnk0VzlkOG1Zc1kwRzVOVDlUcGdxeXRwS3NTaW5kTGRkQ0dpOUloT1YtNDhUQi1HSXBReEZQblNUUWNGUnFkaFNHZVhkRm5XODNqMXJzLWhXNEI4UGdPdmdxWU84eTA2eDBDNk5nc1BkcGx6WmI2TktDdFhnamNpTWFCNlFWWGNpSlduNXhGdlZxUk9XZ0Fhem9UZEhzSUJrUTh5SnBuRHBMd3ZVM24xMEVOUHRvc3o2SlEyT09EdEs5bmt2MzRXYlVEd3ZKdUxPQmFFWjhRbGV0NTJ5Qms0a0t2X1I4VEJpVVgzZjRfWkQtUmZZMmZXU3A2bW9zNjhxWGFNUDJ2S0FiUGJNUHRoQk5HbFRrTFc4SmhXelI0Q1E1QzU2NVV3X3VDUUdsYXF4ak5CbTFtU3pUaFZjdlFONUNHc2IyYTFVZlNmS1ZOWFVCQ3BmemNvT0ZfNWxlamVTZ21LSnc0QVJtNjRJa1FtNFdGa1ZISm9uZWdyX01kZEgtM1JzTlFTdHl5RTQ?oc=5",
-        "published_at": "2026-12-14T05:40:32+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "星島頭條",
-            "title": "元朗錦綉花園失水｜業主聯會指曾多次自費維修食水管成效不大 望水務署進場處理 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNZGVSOGZqamxFODE0bDc0YVMtT01YVzQ4enJCbXc4eFNsQlRlQWRQdG5nLUlzTWhQNVB3Rkg2UWp0cUxiS290b0pCNmoxYmdELTBqLVNncHVSTzRfMXlDWHBwMWc3bTVZNTlxSGQyNFJtNTFsTmx5cnk0VzlkOG1Zc1kwRzVOVDlUcGdxeXRwS3NTaW5kTGRkQ0dpOUloT1YtNDhUQi1HSXBReEZQblNUUWNGUnFkaFNHZVhkRm5XODNqMXJzLWhXNEI4UGdPdmdxWU84eTA2eDBDNk5nc1BkcGx6WmI2TktDdFhnamNpTWFCNlFWWGNpSlduNXhGdlZxUk9XZ0Fhem9UZEhzSUJrUTh5SnBuRHBMd3ZVM24xMEVOUHRvc3o2SlEyT09EdEs5bmt2MzRXYlVEd3ZKdUxPQmFFWjhRbGV0NTJ5Qms0a0t2X1I4VEJpVVgzZjRfWkQtUmZZMmZXU3A2bW9zNjhxWGFNUDJ2S0FiUGJNUHRoQk5HbFRrTFc4SmhXelI0Q1E1QzU2NVV3X3VDUUdsYXF4ak5CbTFtU3pUaFZjdlFONUNHc2IyYTFVZlNmS1ZOWFVCQ3BmemNvT0ZfNWxlamVTZ21LSnc0QVJtNjRJa1FtNFdGa1ZISm9uZWdyX01kZEgtM1JzTlFTdHl5RTQ?oc=5",
-            "published_at": "2026-12-14T05:40:32+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "329b02a80b91260a",
-        "title": "為拓寬同學的創科與生態視野，中三同學前往位於落馬洲的「河套科創築城館」參觀學習，深入了解香港北部都會區發展及深港創科合作的最新藍圖。同學參觀了展館內的沉浸式展區與工程技術設施，認識無人機巡查、AI安全監測及「組裝合成」建築法（MiC）等智慧工地科 - Instagram",
-        "summary": "為拓寬同學的創科與生態視野，中三同學前往位於落馬洲的「河套科創築城館」參觀學習，深入了解香港北部都會區發展及深港創科合作的最新藍圖。同學參觀了展館內的沉浸式展區與工程技術設施，認識無人機巡查、AI安全",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsT01tNWxOcHIxVnZhV3Buc3RySUh2OUloVDhFbF9DUUQzSF9JZ0podGJ2NlNQUmM3ZGxnQS03TlNZRmRLT1FjVDNoSmd5ZWRUWUE?oc=5",
-        "published_at": "2026-12-14T05:38:35+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "為拓寬同學的創科與生態視野，中三同學前往位於落馬洲的「河套科創築城館」參觀學習，深入了解香港北部都會區發展及深港創科合作的最新藍圖。同學參觀了展館內的沉浸式展區與工程技術設施，認識無人機巡查、AI安全監測及「組裝合成」建築法（MiC）等智慧工地科 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsT01tNWxOcHIxVnZhV3Buc3RySUh2OUloVDhFbF9DUUQzSF9JZ0podGJ2NlNQUmM3ZGxnQS03TlNZRmRLT1FjVDNoSmd5ZWRUWUE?oc=5",
-            "published_at": "2026-12-14T05:38:35+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-14T04:47:00Z",
-        "hk80_easting": null,
-        "summary": "物業顧問行賄業主法團秘書企圖取得大廈維修工程合約 被裁定罪名成立 TVB",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPSW5ob0RZbE9uaE1PaXl6YUtGTW9DTGxoRnRyYWI3b3JSSXJfc05ManJNNDBRSDF3cnk4OHFQRDAyTkpCTkp0U2lRWXlpY09tODBBTFRfTldaRFVJUklDb2VMbmRPbWpxWFg4bDFjLURER1E5U1dfU2V2dXc4anFzYnVJdEJrUUItUDh4T0h5TVg3S2ZmSEN0MkxYcG1kQ3U5X0Z1OVJpXzhUZTk3azJDMmRTUnIzdjdGM1ZoaDNtcFd5Zjc5Ny0xOFZ4VjNTeVFpTHJVbWpuLWF0MU1MMWNEQnN3YzBWQ1RVclNhczRlUUh1RXNsbWY3dDhMRFJuY0NTdlVPODIwZUJzNFN3OTVRVzNjajBoVDBjVDJfMzJDZU9scTVPdG43MGN4YlNJVmVhTkRSbGVYdGxJOVFPTnhQRWNvaExxODNHUG1nU3EzeHlqWjNTQmVRUVlGSW1EbVppSXVneTdyZHVhejUybG56bVQyQ19LeHk2WW5nMkJpQTdDbkplc3lOYnJHdWctaU9Ib1Bxbl9ad1lVYm9xWWJsencxaDZjYjhXLTJVRTFsQ3FxWEFyeWVmYy05SQ?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "物業顧問行賄業主法團秘書企圖取得大廈維修工程合約 被裁定罪名成立 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPSW5ob0RZbE9uaE1PaXl6YUtGTW9DTGxoRnRyYWI3b3JSSXJfc05ManJNNDBRSDF3cnk4OHFQRDAyTkpCTkp0U2lRWXlpY09tODBBTFRfTldaRFVJUklDb2VMbmRPbWpxWFg4bDFjLURER1E5U1dfU2V2dXc4anFzYnVJdEJrUUItUDh4T0h5TVg3S2ZmSEN0MkxYcG1kQ3U5X0Z1OVJpXzhUZTk3azJDMmRTUnIzdjdGM1ZoaDNtcFd5Zjc5Ny0xOFZ4VjNTeVFpTHJVbWpuLWF0MU1MMWNEQnN3YzBWQ1RVclNhczRlUUh1RXNsbWY3dDhMRFJuY0NTdlVPODIwZUJzNFN3OTVRVzNjajBoVDBjVDJfMzJDZU9scTVPdG43MGN4YlNJVmVhTkRSbGVYdGxJOVFPTnhQRWNvaExxODNHUG1nU3EzeHlqWjNTQmVRUVlGSW1EbVppSXVneTdyZHVhejUybG56bVQyQ19LeHk2WW5nMkJpQTdDbkplc3lOYnJHdWctaU9Ib1Bxbl9ad1lVYm9xWWJsencxaDZjYjhXLTJVRTFsQ3FxWEFyeWVmYy05SQ?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-14T04:47:00Z"
-          }
-        ],
-        "source": "TVB 無綫新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "物業顧問行賄業主法團秘書企圖取得大廈維修工程合約 被裁定罪名成立 - TVB",
-        "id": "868b86c9a9a4"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2026-12-14T04:35:00Z",
-        "hk80_easting": null,
-        "summary": "錦綉花園有業主團體促水務署先更換水管 再由業主支付相關費用 TVB",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNS054WmdMXzZPeFBEc0pvSzg2ODJuM3RreHdFOW9oRVZjVUJvTjRvSDVnV0V1c1pfZW5kMnM5TGhtdFlkY3QxQU1aQkxnQUJVOGhvTDBuNEdzY2NDbS00Nlg3V0NQSms4dV8zdjNIRTBxT2VvMjNQTkVNVHNTVDVYTlFNRGFuOXVRbk5xQmdrMU9yNTlHNEVSTWtmRDRxdlVHaHpMY25xanB0QzNKaXZGLTBRSUJySjV0VGFLXzhkYkF6bnlTMl9OcG42WHphNkhjZ0poc3FiTFFmNHhyWm50TGY4d1FNNDNrZC1hUmZ3Skd0UzAxM1JwUDZrcFZPR045TXNXX05aNWJMVVJ2Z3UtOHVTd2FFdkZZTy1kdGpCR21tUHhLWFdIOHlQb1E3aU8wdXZFVU5pU1dLVkVsSkFmNFhtX1RSTUc4SE1Qc0ZPLTRoMEpQekY3N1FSTU9ESlg5VkI1dHZBRHpHSmI2dURJOUFIU0cydWxpLUdXYVRRdlVNQmVDNVFxaTB5bXR3SnZhSllrU1Nwaw?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "錦綉花園有業主團體促水務署先更換水管 再由業主支付相關費用 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNS054WmdMXzZPeFBEc0pvSzg2ODJuM3RreHdFOW9oRVZjVUJvTjRvSDVnV0V1c1pfZW5kMnM5TGhtdFlkY3QxQU1aQkxnQUJVOGhvTDBuNEdzY2NDbS00Nlg3V0NQSms4dV8zdjNIRTBxT2VvMjNQTkVNVHNTVDVYTlFNRGFuOXVRbk5xQmdrMU9yNTlHNEVSTWtmRDRxdlVHaHpMY25xanB0QzNKaXZGLTBRSUJySjV0VGFLXzhkYkF6bnlTMl9OcG42WHphNkhjZ0poc3FiTFFmNHhyWm50TGY4d1FNNDNrZC1hUmZ3Skd0UzAxM1JwUDZrcFZPR045TXNXX05aNWJMVVJ2Z3UtOHVTd2FFdkZZTy1kdGpCR21tUHhLWFdIOHlQb1E3aU8wdXZFVU5pU1dLVkVsSkFmNFhtX1RSTUc4SE1Qc0ZPLTRoMEpQekY3N1FSTU9ESlg5VkI1dHZBRHpHSmI2dURJOUFIU0cydWxpLUdXYVRRdlVNQmVDNVFxaTB5bXR3SnZhSllrU1Nwaw?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-14T04:35:00Z"
-          }
-        ],
-        "source": "TVB 無綫新聞",
-        "department": "水務署 (WSD)",
-        "title": "錦綉花園有業主團體促水務署先更換水管 再由業主支付相關費用 - TVB",
-        "id": "4dd0065d1217",
-        "sources_list": [
-          "TVB 無綫新聞"
-        ]
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "traffic",
-        "report_count": 1,
-        "published_at": "2026-12-14T02:37:35Z",
-        "hk80_easting": null,
-        "summary": "西九龍公路出現路陷 工人圍封行車線搶修 on.cc東網",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ050T3VNR2tsQUVYaUd0clhHOEJSNVNxOEJBSk5hYk1VV2k2alkyVGs0TC1LaThGX2k5Y0duc3h3MXFkWHIxdE14Y2JzOFNfS3lHM0syZHhQakk0b0Q4c0NOeGdSNkk0UF90U0Qwd2RhamZsSnRaQ0NkX2ZjLVIwQnhpcGstdTdrbUdz?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "西九龍公路出現路陷 工人圍封行車線搶修 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ050T3VNR2tsQUVYaUd0clhHOEJSNVNxOEJBSk5hYk1VV2k2alkyVGs0TC1LaThGX2k5Y0duc3h3MXFkWHIxdE14Y2JzOFNfS3lHM0syZHhQakk0b0Q4c0NOeGdSNkk0UF90U0Qwd2RhamZsSnRaQ0NkX2ZjLVIwQnhpcGstdTdrbUdz?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-14T02:37:35Z"
-          }
-        ],
-        "source": "on.cc 東網",
-        "department": "運輸署 (TD)",
-        "title": "西九龍公路出現路陷 工人圍封行車線搶修 - on.cc東網",
-        "id": "45da7d44cf8d"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2026-12-14T02:15:00Z",
-        "hk80_easting": null,
-        "summary": "現場｜錦綉花園業主團體︰一直有出資維修水管 地契列明水務署負責保養維修 TVB",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQYXo5VG8wRnl4TGxld1duSGtoNTUwem5zYXB5NExhSnVwR2doT2xIMTZUM2o1NVYxQldkdnpBbDIwUlZJYXl6ejJsRFdFUlczNlBSNGJ2Y193V09Nc0UybUdmSmdpY2hpNGFQZDRQaTYwRE5CbVNhZlZZSTh5MklfdDdCVE16b3hIenVfSGstUlRPNGhpNjJzZTE3SDloUkxISzhweTVyS3p5R3VrX1JydnVYZF9hOFpuaGdJSGpqUlVmc2VuNzRXT1RJUnV4aS1nUzFvMFBxSEY0NHdQOHBGcW9OYjFwdTZFTnZxbEhDeFdlN28zbmRNeTZaR01DanhHSXFCS1Z2ZUc1OTdNT1VkVlJkUG9aRUlzQ3p6OF9Fb251cHNCd3Y5NFNCb3NfOWNVMXhWd1pCQk1uMEpabTQ0X3hxTW1DV1k3VFgwZWZaN1V0VzBRZnM2R3hnRjBaSU9TMnBDS1Y2RWpydDBCb2RDdVpDNWdEV2o1Q3NueW5PeWFHX3NsWjJ3QXhTaHYxU0x6cVFhN2U5eFlGbnQzaTZwbGZabmxPeFFJaFByX05rUU42Qmc2d3ZYU1R5YlFVYVZnWkhJVExUaw?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "現場｜錦綉花園業主團體︰一直有出資維修水管 地契列明水務署負責保養維修 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQYXo5VG8wRnl4TGxld1duSGtoNTUwem5zYXB5NExhSnVwR2doT2xIMTZUM2o1NVYxQldkdnpBbDIwUlZJYXl6ejJsRFdFUlczNlBSNGJ2Y193V09Nc0UybUdmSmdpY2hpNGFQZDRQaTYwRE5CbVNhZlZZSTh5MklfdDdCVE16b3hIenVfSGstUlRPNGhpNjJzZTE3SDloUkxISzhweTVyS3p5R3VrX1JydnVYZF9hOFpuaGdJSGpqUlVmc2VuNzRXT1RJUnV4aS1nUzFvMFBxSEY0NHdQOHBGcW9OYjFwdTZFTnZxbEhDeFdlN28zbmRNeTZaR01DanhHSXFCS1Z2ZUc1OTdNT1VkVlJkUG9aRUlzQ3p6OF9Fb251cHNCd3Y5NFNCb3NfOWNVMXhWd1pCQk1uMEpabTQ0X3hxTW1DV1k3VFgwZWZaN1V0VzBRZnM2R3hnRjBaSU9TMnBDS1Y2RWpydDBCb2RDdVpDNWdEV2o1Q3NueW5PeWFHX3NsWjJ3QXhTaHYxU0x6cVFhN2U5eFlGbnQzaTZwbGZabmxPeFFJaFByX05rUU42Qmc2d3ZYU1R5YlFVYVZnWkhJVExUaw?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-14T02:15:00Z"
-          }
-        ],
-        "source": "TVB 無綫新聞",
-        "department": "水務署 (WSD)",
-        "title": "現場｜錦綉花園業主團體︰一直有出資維修水管 地契列明水務署負責保養維修 - TVB",
-        "id": "488661c49a6c",
-        "sources_list": [
-          "TVB 無綫新聞"
-        ]
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "social",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-14T01:47:02Z",
-        "hk80_easting": null,
-        "summary": "工人及「判頭」的職業操守及工藝同樣關鍵 全文：https://www.hk01.com/sns/article/60420965?utm_medium=Social&utm_source=fbpost&utm_campa...",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMi6wVBVV95cUxPX1hlMGlGMHNIcXlCM1VGVmlDc3IwSlRlRkN3cnFJNFNUWGdzUG01WldXNDYxZUJOQWZxWWR3MEJoR3Q2WWU3VlQxR3JqdkcxZ2N3VVB2elE0OFVkaFllSlJUX0VDRThfUmZjcmZ0eE1HV0p2MVE3ZUo2cXQtTmlkTU1xZFJhMmtpOV8zVUdTVjhBOHR5RkhQVzUzeUNhZF91LVRjSlBKVU1Db1RxWEZ5ZVdKXzU0SGlETUtXdVdSVU9NdUhfQ3FodE9UOXdpZHJTNU9Tb09zM0JJZ3c0dDVySmxvVVRXZ1FqNHFZaXZUQ1ZtMFNiWm5SZ24yVXhURkJyNUlISG1lNjgtSzBPX2h2LUJ0YUN6c0NCZHlhRXBZdmtxbG1FUFdJbjJtd3pxVEFrYjhRMXkta0xlbXV4OWxrdGxraFprNXpydnJuM2VZWHRISEdsaExEclZIVkFXMS1iQjhpVmJ6cG5wdTR3dHZNVUl2TDNDRUFHczEyRk5wcmY1TG51cjZDTFlmOG9UeG5KRjJsMjBQbDJXMEtsZE9fQ2JBVVhDMm51X3U1TTBNa1c0MWFHZUFIemRvc2ZSb19oeVhSOHBvdk5HRUpoemZmdGlPSnhjanczSVQwXzdNX0ZITVdQaTY5OE1Ld3F3MG1TcUVHSmpoMmUycU1CTFBSd2l1MGQ2emV4MmprTU5hcWsxTzBtWUhadWpBVG9LaWRNdkpkVnhhSFJYS0NxY0RiT1E0Wm12ZWFhZkt4QzVyRk1QUUtCVEM4M0VqN3ZaMzI5N256WVdtTzJ3RFJTdjdjVU90XzZwSVpiclVGd01wNkwycEU1bmEtazBBeENtLTBlNUN5SzMyMDBHelNhR0FGZTdTYjFQYy16eGREb24yMk5ZRG92SkJtTEJ2NkdhUzZHc3d2N213ZExIRkJNVXRFSk5RTGxaaGU2Q3ZyU0pJNUlCdDFLMGJmb2lvM0ptaXVDbFFPQnlvbEtfVWs?oc=5",
-        "has_location": false,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "工人及「判頭」的職業操守及工藝同樣關鍵 全文：https://www.hk01.com/sns/article/60420965?utm_medium=Social&utm_source=fbpost&utm_campaign=news #工程醜聞 #01社會新聞 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMi6wVBVV95cUxPX1hlMGlGMHNIcXlCM1VGVmlDc3IwSlRlRkN3cnFJNFNUWGdzUG01WldXNDYxZUJOQWZxWWR3MEJoR3Q2WWU3VlQxR3JqdkcxZ2N3VVB2elE0OFVkaFllSlJUX0VDRThfUmZjcmZ0eE1HV0p2MVE3ZUo2cXQtTmlkTU1xZFJhMmtpOV8zVUdTVjhBOHR5RkhQVzUzeUNhZF91LVRjSlBKVU1Db1RxWEZ5ZVdKXzU0SGlETUtXdVdSVU9NdUhfQ3FodE9UOXdpZHJTNU9Tb09zM0JJZ3c0dDVySmxvVVRXZ1FqNHFZaXZUQ1ZtMFNiWm5SZ24yVXhURkJyNUlISG1lNjgtSzBPX2h2LUJ0YUN6c0NCZHlhRXBZdmtxbG1FUFdJbjJtd3pxVEFrYjhRMXkta0xlbXV4OWxrdGxraFprNXpydnJuM2VZWHRISEdsaExEclZIVkFXMS1iQjhpVmJ6cG5wdTR3dHZNVUl2TDNDRUFHczEyRk5wcmY1TG51cjZDTFlmOG9UeG5KRjJsMjBQbDJXMEtsZE9fQ2JBVVhDMm51X3U1TTBNa1c0MWFHZUFIemRvc2ZSb19oeVhSOHBvdk5HRUpoemZmdGlPSnhjanczSVQwXzdNX0ZITVdQaTY5OE1Ld3F3MG1TcUVHSmpoMmUycU1CTFBSd2l1MGQ2emV4MmprTU5hcWsxTzBtWUhadWpBVG9LaWRNdkpkVnhhSFJYS0NxY0RiT1E0Wm12ZWFhZkt4QzVyRk1QUUtCVEM4M0VqN3ZaMzI5N256WVdtTzJ3RFJTdjdjVU90XzZwSVpiclVGd01wNkwycEU1bmEtazBBeENtLTBlNUN5SzMyMDBHelNhR0FGZTdTYjFQYy16eGREb24yMk5ZRG92SkJtTEJ2NkdhUzZHc3d2N213ZExIRkJNVXRFSk5RTGxaaGU2Q3ZyU0pJNUlCdDFLMGJmb2lvM0ptaXVDbFFPQnlvbEtfVWs?oc=5",
-            "source": "Facebook 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-14T01:47:02Z"
-          }
-        ],
-        "source": "Facebook 公開貼文",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "工人及「判頭」的職業操守及工藝同樣關鍵 全文：https://www.hk01.com/sns/article/60420965?utm_medium=Social&utm_source=fbpost&utm_campaign=news #工程醜聞 #01社會新聞 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-        "id": "f4082fe4f7c5"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.99559,
-          22.43294
-        ]
-      },
-      "properties": {
-        "id": "8fd095087ac36662",
-        "title": "【洪水橋智慧綠色集體運輸系統分三期推展 西線首階段造價逾14億】 政府向交通事務委員會提交文件，洪水橋西綫首階段道程工程，（第一階段）擬議道路工程預計造價約14億380萬元，擬於2027年年初動工、2030 年完成，目標2031年啟用。為配合洪水橋／厦村新發展 - Instagram",
-        "summary": "【洪水橋智慧綠色集體運輸系統分三期推展 西線首階段造價逾14億】 政府向交通事務委員會提交文件，洪水橋西綫首階段道程工程，（第一階段）擬議道路工程預計造價約14億380萬元，擬於2027年年初動工、2",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "洪水橋西綫首階段道",
-        "has_location": true,
-        "hk80_northing": 832628,
-        "hk80_easting": 817606,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oN1o2eTNDWlZVUVBMSFlWX0RaaTg1TlI2cEI1LXpxV1lRODNhUUdVVW4zTThmTGVNbHVsdzlNaDlET3FXemswMkZRRC1RNm94bGc?oc=5",
-        "published_at": "2026-12-14T00:00:04+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "【洪水橋智慧綠色集體運輸系統分三期推展 西線首階段造價逾14億】 政府向交通事務委員會提交文件，洪水橋西綫首階段道程工程，（第一階段）擬議道路工程預計造價約14億380萬元，擬於2027年年初動工、2030 年完成，目標2031年啟用。為配合洪水橋／厦村新發展 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oN1o2eTNDWlZVUVBMSFlWX0RaaTg1TlI2cEI1LXpxV1lRODNhUUdVVW4zTThmTGVNbHVsdzlNaDlET3FXemswMkZRRC1RNm94bGc?oc=5",
-            "published_at": "2026-12-14T00:00:04+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.19539,
-          22.43082
-        ]
-      },
-      "properties": {
-        "id": "a8039384f9f5b66a",
-        "title": "八鄉蓮花地私家車遭紅Van撞落斜坡 3人被困",
-        "summary": "八鄉蓮花地發生車禍。今日（14日）早上8時45分，一輛私家車於八鄉錦上路、往大埔方向，蓮花地附近被一輛紅色小巴從後追撞，車身被推上行人路，再前衝掉落路邊斜坡。白色私家車車身傾斜被困斜坡上，車上3人被困",
-        "category": "slope",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "大埔",
-        "has_location": true,
-        "hk80_northing": 832382,
-        "hk80_easting": 838174,
-        "nearest_lamppost": "",
-        "source": "Yahoo 香港新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.news.yahoo.com/%E5%85%AB%E9%84%89%E8%93%AE%E8%8A%B1%E5%9C%B0%E7%A7%81%E5%AE%B6%E8%BB%8A%E9%81%AD%E7%B4%85van%E6%92%9E%E8%90%BD%E6%96%9C%E5%9D%A1-3%E4%BA%BA%E8%A2%AB%E5%9B%B0-041322667.html",
-        "published_at": "2026-12-13T20:13:22+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Yahoo 香港新聞",
-            "title": "八鄉蓮花地私家車遭紅Van撞落斜坡 3人被困",
-            "url": "https://hk.news.yahoo.com/%E5%85%AB%E9%84%89%E8%93%AE%E8%8A%B1%E5%9C%B0%E7%A7%81%E5%AE%B6%E8%BB%8A%E9%81%AD%E7%B4%85van%E6%92%9E%E8%90%BD%E6%96%9C%E5%9D%A1-3%E4%BA%BA%E8%A2%AB%E5%9B%B0-041322667.html",
-            "published_at": "2026-12-13T20:13:22+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-13T19:33:18Z",
-        "hk80_easting": null,
-        "summary": "東方日報A1：假日監管欠奉 水缸工程殺地盤工 on.cc東網",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUXJQNE94RDZXVmwzVjVnZ09zY21KX05vclU2dVZXRVE4R1ZQNmJZN2NMc2hxM2xzS3FfaHp3OW9vUGxqT29jdTFYa05mNkZhRTJiZHFidmROZkFTSzhfdzhYdFFlMWU1OWRDN0p2U09rMS1pTS02SzZWNUlGM0NZMjFvZ3RNaUJ3WWc4?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "東方日報A1：假日監管欠奉 水缸工程殺地盤工 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUXJQNE94RDZXVmwzVjVnZ09zY21KX05vclU2dVZXRVE4R1ZQNmJZN2NMc2hxM2xzS3FfaHp3OW9vUGxqT29jdTFYa05mNkZhRTJiZHFidmROZkFTSzhfdzhYdFFlMWU1OWRDN0p2U09rMS1pTS02SzZWNUlGM0NZMjFvZ3RNaUJ3WWc4?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-13T19:33:18Z"
-          }
-        ],
-        "source": "on.cc 東網",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "東方日報A1：假日監管欠奉 水缸工程殺地盤工 - on.cc東網",
-        "id": "5a6f92c7deeb"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "深水埗",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-13T12:59:58Z",
-        "hk80_easting": 833257,
-        "summary": "深水埗水缸安裝工程兩男工死傷 勞工處勒令地盤停工查成因 on.cc東網",
-        "hk80_northing": 821576,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY2lwbHBLZWFMbF9tRDI0ZnpWcllIR3Fwb0dnQlY0eGN3TGdjOFdfRDlsNDMxMkhNdnE5X01wajBtcFhKWXl0REtHTDRFeTN5WmZDdUltRHNHNnMxZXVnMl84WlFSWERaNWpxSERGUGNtaXpkTEJKSWFnSnYxRUFGRWM2SEdndmJlQTh3?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "深水埗水缸安裝工程兩男工死傷 勞工處勒令地盤停工查成因 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY2lwbHBLZWFMbF9tRDI0ZnpWcllIR3Fwb0dnQlY0eGN3TGdjOFdfRDlsNDMxMkhNdnE5X01wajBtcFhKWXl0REtHTDRFeTN5WmZDdUltRHNHNnMxZXVnMl84WlFSWERaNWpxSERGUGNtaXpkTEJKSWFnSnYxRUFGRWM2SEdndmJlQTh3?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-13T12:59:58Z"
-          }
-        ],
-        "source": "on.cc 東網",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "深水埗水缸安裝工程兩男工死傷 勞工處勒令地盤停工查成因 - on.cc東網",
-        "id": "2c53863ebe9e"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.14765,
-          22.33323
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "灣仔駱克道",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2026-12-13T12:57:34Z",
-        "hk80_easting": 835751,
-        "summary": "灣仔駱克道爆食水管維修工程已完成 食水供應回復正常 on.cc東網",
-        "hk80_northing": 815491,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUTBXRmI4LTVCSGc1N0NfaEk1YllsUDhrLS03dnF0eUFVOFNEY1JQT0RwMU5fRVAtSDU5dklCSU52LUx4SDRYRC11TnJMMGF5LXRUdmZKZlkzUTRQR2U0c25uay1PY3pPazlkRk1lZy1mZG1ndTFNR3pJeUlxWlMwYndTUHdFYm9PbmlV?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "灣仔駱克道爆食水管維修工程已完成 食水供應回復正常 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUTBXRmI4LTVCSGc1N0NfaEk1YllsUDhrLS03dnF0eUFVOFNEY1JQT0RwMU5fRVAtSDU5dklCSU52LUx4SDRYRC11TnJMMGF5LXRUdmZKZlkzUTRQR2U0c25uay1PY3pPazlkRk1lZy1mZG1ndTFNR3pJeUlxWlMwYndTUHdFYm9PbmlV?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-13T12:57:34Z"
-          }
-        ],
-        "source": "on.cc 東網",
-        "department": "水務署 (WSD)",
-        "title": "灣仔駱克道爆食水管維修工程已完成 食水供應回復正常 - on.cc東網",
-        "id": "afb6dadda40f"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.17186,
-          22.27828
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "a33c8dfab0d7432c",
-        "title": "【從算力基建到日常終端：AI 浪潮下，香港外貿正悄然切換新引擎】 在人工智慧浪潮席捲全球的當下，科技變革不僅重塑著人們的生活方式，也正在悄然改寫國際貿易的增長版圖。12 月 10 日，香港貿易發展局發布最新預測，在 AI 持續推動貿易顯著增長的帶動下，香港出 - Instagram",
-        "summary": "【從算力基建到日常終端：AI 浪潮下，香港外貿正悄然切換新引擎】 在人工智慧浪潮席捲全球的當下，科技變革不僅重塑著人們的生活方式，也正在悄然改寫國際貿易的增長版圖。12 月 10 日，香港貿易發展局發",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GcGhVWTl4MTllZWJ3WV9CVlU1RDZvbnVpNEJzaXhtbm05ZmhzT0kyRDJPSGFsbTBVOUpvVnlkNjNjVWMyalFGanlDYXMwSFRKZmc?oc=5",
-        "published_at": "2026-12-13T11:00:16+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "【從算力基建到日常終端：AI 浪潮下，香港外貿正悄然切換新引擎】 在人工智慧浪潮席捲全球的當下，科技變革不僅重塑著人們的生活方式，也正在悄然改寫國際貿易的增長版圖。12 月 10 日，香港貿易發展局發布最新預測，在 AI 持續推動貿易顯著增長的帶動下，香港出 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GcGhVWTl4MTllZWJ3WV9CVlU1RDZvbnVpNEJzaXhtbm05ZmhzT0kyRDJPSGFsbTBVOUpvVnlkNjNjVWMyalFGanlDYXMwSFRKZmc?oc=5",
-            "published_at": "2026-12-13T11:00:16+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.15662,
-          22.33483
-        ]
-      },
-      "properties": {
-        "id": "4ec71b6ab9cdf603",
-        "title": "香港長沙灣道地盤工業意外致一死一傷 - www.hkcna.hk",
-        "summary": "香港長沙灣道地盤工業意外致一死一傷 &nbsp;&nbsp; www.hkcna.hk",
-        "category": "industrial",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "長沙灣道",
-        "has_location": true,
-        "hk80_northing": 821753,
-        "hk80_easting": 834181,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4ekpGQzdmcXc4Z0Y5UmQ0UkNVUzFvQVQ1bUhHNXFIWWhYMnkzT0J0d0xlYVpYUDNPN1lZSmJsbzZCTi1SUkNKbHhaQk5Gbk10NVdNM3BDVXFLQkt0V0xEdzN0VVJFTnZ4TU1UT1RMMA?oc=5",
-        "published_at": "2026-12-13T09:27:00+00:00",
-        "report_count": 3,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "香港長沙灣道地盤工業意外致一死一傷 - www.hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4ekpGQzdmcXc4Z0Y5UmQ0UkNVUzFvQVQ1bUhHNXFIWWhYMnkzT0J0d0xlYVpYUDNPN1lZSmJsbzZCTi1SUkNKbHhaQk5Gbk10NVdNM3BDVXFLQkt0V0xEdzN0VVJFTnZ4TU1UT1RMMA?oc=5",
-            "published_at": "2026-12-13T09:27:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Facebook 公開貼文",
-            "title": "長沙灣道一個地盤早上發生工業意外，懷疑墮坑的兩名工人已被救出，一人不治，另一人送院時清醒。 警方表示，早上8時許接報，兩名男工人在長沙灣道280號一個地盤，懷疑墮進約5米深坑。 編輯：詹可揚 #香港電台 #RTHK #長沙灣道 #地盤 #工業意外 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMi6wdBVV95cUxOaG0zRFBPUUZoQjJJVUowWDNFWG1CWmtrTDl4eFJnVkRaODB1cTFwYmF1dlFjXzU3N3RBcWNFaWlzOFNzQ1JjR0xuVFg3TUFvc01pdkxzNS1HUTFSbjdWTVlYcUlXYWpyS1Z2UnRZbV9sNGpVNy1vYzNaWkx2U0pEQXZGLXcyRDdJcm8zZWVZYmdFNTRQbEJQeFFTZGc3azUtN2xhZHgtYlduMnEwNGt6NURsUjNpRHA3dGFtRzVqZVAtRDlmSTZSTi1Jam1oTWZ1SWNmYVMyUzhVdkdBR2NrU25XQm5oS3V5V25SVko3dXFGUDEyWkhRNDFtNkxNdThkd3dkN3VudG00ZndpRzdsM3gwTUEtMm44M3BfWGRuMk5xYlZ2OGtWc2VWa3BVMTNnRVcySDBlOE44dHJZUUF0eUh4SWVBNUNRRmpfR0VGUHJYbjVuekpnN1M2a1ZjY3FNbGhrZFFzNXRpZDdVNk9BQ2M1c0llNHpFX0VtTmVUYkNxZndweXJxZURHenJvbXhVT2V1bzZhZFhlRlZrdUR1THZqSFNnX0hELXI0dUxBaFoxd1lhSmlzX0gySnp6QkVaS2I0Q1E0a2RYWFB1WmtxclZDVG9zQVBrRTZxelY3aGl1WFBiU05teFA1dnl3Vks0Z3RJdVFwMGdRS1B3U2l3MHJaQldDRHl0Mi12LVZ5bENNMF9vTU1JSk4tQ3NUajlodGo2Q1l4bUR2MHVkUnNUSGFIWDlHcU9MaEE4a2hKN01VdWFkSXR2SHhtNDhlSEUxSktyU1owQXdBZ2tPbm1pOEx6VV9Xc1dla28zako0Z0tPdU9Yb25BeXZzcjVKTTNUQU9OankxbWZIazFlbGcxZ3pPMXVZc0VIU0FtS2t0dDNMbzBCNHlnZlJwZXVUbzlWZGxWUC1TVDRZR0txRnBjd2w4UEZfSThGNmVRVXZYS1czRF9SMVZNeTRFZW5PcUhvNXVxWjdvdmdseC1mQjdsMFhjMEdxeU5oTnlsYXhHeHo4aDhmVEJtaVZjYjdJdWF6cERCd3ZOUldtbnpoWWRrMmxfb0ZfbnptRkNhUjFUZkdINFlzcFdPcXBZdmNHRFh6SEszTlJNU3FCcWZqYTJYZC1TalNCdzd5Qk9yUmVUR1BsZVZmbnc3Vkp2QUMwdU9Xc2hNVm5JU1I3YkZLRG5OaTdVaDFLaUZDYnVQbFVmZkNaYmNqdDExd1ZFYlRUWFU3TFZRX0wwWmVwUFNNc205dEFzVTNhQWFXUWVDSjhzbnlSeGxRUkR0bXZPWGFKNW5MN2QxWTBhYWhLeGVjVlAwZVJOQjRZdzZvMEZZ?oc=5",
-            "published_at": "2026-12-13T04:49:17+00:00",
-            "tier": "social"
-          },
-          {
-            "source": "Instagram 公開貼文",
-            "title": "【奪命意外】死者兒子：「在裡面吸煙都可以，不是很嚴格的地盤。」 #icablenews #news #hongkong #local #daily #工業意外 #長沙灣 #地盤 #墮坑 #工人 FB/IG @icable.news 一手掌握有線新聞，走在事實最前線！ - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4ZHJzbkNrM0dvTDFXNkszRlpxWkZiMDRVX2dBbW5NcFFuOWN0M1BlaVhLcVlBYzJmTFlsR255SS1MZXV4YkJzSUxIVGNCRUVWNWc?oc=5",
-            "published_at": "2026-12-13T08:24:47+00:00",
-            "tier": "social"
-          }
-        ],
-        "sources_list": [
-          "Google News HK",
-          "Facebook 公開貼文",
-          "Instagram 公開貼文"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.14765,
-          22.33323
-        ]
-      },
-      "properties": {
-        "id": "60fa1b7cc6380c61",
-        "title": "深水埗地盤男工墮坑亡 勞聯促勞工處檢視工地深坑水缸安全措施 - on.cc東網",
-        "summary": "深水埗地盤男工墮坑亡 勞聯促勞工處檢視工地深坑水缸安全措施 &nbsp;&nbsp; on.cc東網",
-        "category": "industrial",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "深水埗",
-        "has_location": true,
-        "hk80_northing": 821576,
-        "hk80_easting": 833257,
-        "nearest_lamppost": "",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS0dLYzBERGFGbjhWS1VrYVVLSVhZaVFTMnVVcXdUTmVPYVRKNzQxOXd1ZkpJSUFEVjhFR1p0WDcyaGVEMjdaNmMyNlhTVTJlUXBoV01Db2ZrY2F1M0s1WHVZc2o4LXduZ1V3THl5SnRvWjJJaC1iaWY5Z2NRSW9mNk1ad2k0eDNYNkkw?oc=5",
-        "published_at": "2026-12-13T09:20:47+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "深水埗地盤男工墮坑亡 勞聯促勞工處檢視工地深坑水缸安全措施 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS0dLYzBERGFGbjhWS1VrYVVLSVhZaVFTMnVVcXdUTmVPYVRKNzQxOXd1ZkpJSUFEVjhFR1p0WDcyaGVEMjdaNmMyNlhTVTJlUXBoV01Db2ZrY2F1M0s1WHVZc2o4LXduZ1V3THl5SnRvWjJJaC1iaWY5Z2NRSW9mNk1ad2k0eDNYNkkw?oc=5",
-            "published_at": "2026-12-13T09:20:47+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1618,
-          22.33142
-        ]
-      },
-      "properties": {
-        "id": "8918fb66e6a3ca56",
-        "title": "香港01. . 深水埗長沙灣道一個地盤發生工業意外，一人當場不治，另一人清醒送院。《香港01》接獲讀者提供的片段，直擊消防及救護員救起兩名工人的過程，第二名男工人被救出陷入昏迷，救護員剪開其衣物急救。 全文：https://www.hk01.com/sns/article/60421301?utm_medium=Social&utm_source=fbpost&utm_campaign=mama - Facebook",
-        "summary": "香港01. . 深水埗長沙灣道一個地盤發生工業意外，一人當場不治，另一人清醒送院。《香港01》接獲讀者提供的片段，直擊消防及救護員救起兩名工人的過程，第二名男工人被救出陷入昏迷，救護員剪開其衣物急救。",
-        "category": "industrial",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "深水埗長沙灣道",
-        "has_location": true,
-        "hk80_northing": 821375,
-        "hk80_easting": 834715,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMimghBVV95cUxQSU9KSlM4cGxHbXRQM19vRlMybWt6YjdITzV3NUJQbWg1LWdtaEhpRHhKZ0VQMzYwOWw5ZEVHSEZ0cXVXbUNGQzFPTzJSYUZMY01CQm5vODhHMG1reGZ5WjcwdWlSajNYRmtsYjJEVGl1cHRWeUNTTm01bGFENUpyTVBudjc2cnd5ZmFCQmd2WDZOSFlJVGZhZDFjczM2MnB4b0hmMXRqRTQ4Nm1uWXpCc3JfeTFuNUxhNG52bk5WekRKdDNoVkFLakdrTzhEdnFXSVVLM2s0OFh0SHBIWnJ5Um00YnJCVkNGTDlrVEtsTU5fOEpYTkFNWGpEUnF2RVkyZ1pRS2kxbnE1Ni1NUnRFUlVIanQ5N1NQMEdZNGV3ZnFob0pzTHpjQlJPOUxJVkJZUVFkRG1GaFpObEl2TnZVVmRhRDM0LVhwSVowR296NlJ4Z3JneWdLb05TRnNDbDRwQ0dSZGNRRG5zWXdoSENFZXVKU3I3VHhqM1A0V29JSWRjY1N5M3g4bEd4di10dVllam1FOHJnUFNKUFM4V2NzanlpRGxNclllM25aRDFZRU5kNmxDU0hNanZrN0pLLTdXSDlzVTBrNTNtU05nQUhOYjJzT3lCNGw3NnRXT1FqV2cyZ2pvTHllUmFhLVBIMmJYdDJXdzV2NGYwUkxSa19JOWdjUHpXaTBUY2hxOWctMXkwVlpoaVFIVVN5ZEtVelJnTS1Sb0ZnUjhDUlZyWnV2aWNlWC0welZUWlBSSlJrd2VjSWpJNTc0ZlhYWVBiRld5NnVyX1ZBdndGUkpYWGtFZ0RadEc1VTJBRm5iQldLRnMtb0ExZ2QxR2VSUHhrcGpOZHNLN3gtc05IX0dFN2NSdFB3NXRJaFh4YXlrRWlTbmRpU0tiVU9CTGZiWU5hNGZ6ZDhnN2pXOTZYeW9ybld1SEhVQ1I4S1k3XzNnMjVfcWx6ZUk5RHk5ME02RXhJNDVZN2VSU1U3cDJvQTR5d3VFQkV6NE9zbDlPQWViSFN3bEVUT3VSR1JaczdQYjdCaEVDNDJHUS0xamQ0N2dZSlQwX2F2VlVkalFRVFRqeGFLYW5PVm1CSGRDSkF1cnZiUlRvTGxibzlwdDJUa2xaUE5yZ1g5TXdQUnFHSlA1VmZrOGh6V3BuV0tWVkNHQ0wxWHd0bXZDRmZETnFLbGJpSzNobkR2WjVSX2swNWtXV1Z0aTFYelZCREtxcjkxajJhRzZnYl9rYTQzUXg3NTczSDVkQ2E5Wm4ybWxKVmZNekhhWVAzbnFIMk9tYXkyM05XMVhaNlI1Ti1FRVRxWWxDM2d0VzRUb0tZMFlZVWRxRGtLYkRNQlFEaEltd2V0TWxCRFY2ek1taFNoa1ZmNko4VXRaNS1RV2tGWUpFM0E?oc=5",
-        "published_at": "2026-12-13T08:15:34+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "香港01. . 深水埗長沙灣道一個地盤發生工業意外，一人當場不治，另一人清醒送院。《香港01》接獲讀者提供的片段，直擊消防及救護員救起兩名工人的過程，第二名男工人被救出陷入昏迷，救護員剪開其衣物急救。 全文：https://www.hk01.com/sns/article/60421301?utm_medium=Social&utm_source=fbpost&utm_campaign=mama - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMimghBVV95cUxQSU9KSlM4cGxHbXRQM19vRlMybWt6YjdITzV3NUJQbWg1LWdtaEhpRHhKZ0VQMzYwOWw5ZEVHSEZ0cXVXbUNGQzFPTzJSYUZMY01CQm5vODhHMG1reGZ5WjcwdWlSajNYRmtsYjJEVGl1cHRWeUNTTm01bGFENUpyTVBudjc2cnd5ZmFCQmd2WDZOSFlJVGZhZDFjczM2MnB4b0hmMXRqRTQ4Nm1uWXpCc3JfeTFuNUxhNG52bk5WekRKdDNoVkFLakdrTzhEdnFXSVVLM2s0OFh0SHBIWnJ5Um00YnJCVkNGTDlrVEtsTU5fOEpYTkFNWGpEUnF2RVkyZ1pRS2kxbnE1Ni1NUnRFUlVIanQ5N1NQMEdZNGV3ZnFob0pzTHpjQlJPOUxJVkJZUVFkRG1GaFpObEl2TnZVVmRhRDM0LVhwSVowR296NlJ4Z3JneWdLb05TRnNDbDRwQ0dSZGNRRG5zWXdoSENFZXVKU3I3VHhqM1A0V29JSWRjY1N5M3g4bEd4di10dVllam1FOHJnUFNKUFM4V2NzanlpRGxNclllM25aRDFZRU5kNmxDU0hNanZrN0pLLTdXSDlzVTBrNTNtU05nQUhOYjJzT3lCNGw3NnRXT1FqV2cyZ2pvTHllUmFhLVBIMmJYdDJXdzV2NGYwUkxSa19JOWdjUHpXaTBUY2hxOWctMXkwVlpoaVFIVVN5ZEtVelJnTS1Sb0ZnUjhDUlZyWnV2aWNlWC0welZUWlBSSlJrd2VjSWpJNTc0ZlhYWVBiRld5NnVyX1ZBdndGUkpYWGtFZ0RadEc1VTJBRm5iQldLRnMtb0ExZ2QxR2VSUHhrcGpOZHNLN3gtc05IX0dFN2NSdFB3NXRJaFh4YXlrRWlTbmRpU0tiVU9CTGZiWU5hNGZ6ZDhnN2pXOTZYeW9ybld1SEhVQ1I4S1k3XzNnMjVfcWx6ZUk5RHk5ME02RXhJNDVZN2VSU1U3cDJvQTR5d3VFQkV6NE9zbDlPQWViSFN3bEVUT3VSR1JaczdQYjdCaEVDNDJHUS0xamQ0N2dZSlQwX2F2VlVkalFRVFRqeGFLYW5PVm1CSGRDSkF1cnZiUlRvTGxibzlwdDJUa2xaUE5yZ1g5TXdQUnFHSlA1VmZrOGh6V3BuV0tWVkNHQ0wxWHd0bXZDRmZETnFLbGJpSzNobkR2WjVSX2swNWtXV1Z0aTFYelZCREtxcjkxajJhRzZnYl9rYTQzUXg3NTczSDVkQ2E5Wm4ybWxKVmZNekhhWVAzbnFIMk9tYXkyM05XMVhaNlI1Ti1FRVRxWWxDM2d0VzRUb0tZMFlZVWRxRGtLYkRNQlFEaEltd2V0TWxCRFY2ek1taFNoa1ZmNko4VXRaNS1RV2tGWUpFM0E?oc=5",
-            "published_at": "2026-12-13T08:15:34+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-13T03:01:12Z",
-        "hk80_easting": null,
-        "summary": "由中企承建 馬來西亞東海岸鐵路首段工程開通 on.cc東網",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ202U1NEOVFXSWVzQ01lYkFMYURmdGJEWDd5TFNyWlBhemxyNUQ2Z05zRklrSXFKQ0o1UDZTTkF0TWJfZFlIMmtNc1g5Rm1CTE41a3JUVVV5Y0FFMnJGR082LWRnNkpYTDY0UnZldUtaVGlHVU1oUzllRldoeFQ1N2s1MEVqSEZXS21j?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "由中企承建 馬來西亞東海岸鐵路首段工程開通 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ202U1NEOVFXSWVzQ01lYkFMYURmdGJEWDd5TFNyWlBhemxyNUQ2Z05zRklrSXFKQ0o1UDZTTkF0TWJfZFlIMmtNc1g5Rm1CTE41a3JUVVV5Y0FFMnJGR082LWRnNkpYTDY0UnZldUtaVGlHVU1oUzllRldoeFQ1N2s1MEVqSEZXS21j?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-13T03:01:12Z"
-          }
-        ],
-        "source": "on.cc 東網",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "由中企承建 馬來西亞東海岸鐵路首段工程開通 - on.cc東網",
-        "id": "1891279f8a6e"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-12T17:22:00Z",
-        "hk80_easting": null,
-        "summary": "政府爭取最快本周招標 委聘顧問公司負責各區驗樓工作 TVB",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQU3NkVmdGZ2E5dVluclY4a3gzcmRMMjVzZjJHdUZtV2FOQl9EeHdpaXRWTlB1RmtrZU52c3hVbWEzenp5VGI4TkZHSjNVd2MxeGlMcTZyTFRaWEFZc0JtSUNxLVA3Y0lrMFFNRTI2Mmt1cXVJZ2pBQUhKQmYxU0IyamxkZl9ZMXJTd0NiNEFpUWlyMWd5TjF6WTVoODZVR2l6Z3kyWGdVZUhhcjk1b1dnVFIzdGRWMi1UTDFPejdaazZFZUtlSlJGMzVUc1BHOEFVMldtRG8zSVRwQUdnT19vaWNueHlpM2M1dDdxU2U0U1J4VkxDM3FVZjFDMDN1TzdrclVKdGVxQlVIcW9jZm4yczVic1VSaXVFXzdrQnhiVDg1WTJVdzNUeWJON2R5c0FNZnVUMVpuU3Q2Vkp1VGNYazM2c25pdzdmUTdxZ0RnRWJzY2VsOVhNODBXNVR5ZS05akIzXzkyQQ?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "政府爭取最快本周招標 委聘顧問公司負責各區驗樓工作 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQU3NkVmdGZ2E5dVluclY4a3gzcmRMMjVzZjJHdUZtV2FOQl9EeHdpaXRWTlB1RmtrZU52c3hVbWEzenp5VGI4TkZHSjNVd2MxeGlMcTZyTFRaWEFZc0JtSUNxLVA3Y0lrMFFNRTI2Mmt1cXVJZ2pBQUhKQmYxU0IyamxkZl9ZMXJTd0NiNEFpUWlyMWd5TjF6WTVoODZVR2l6Z3kyWGdVZUhhcjk1b1dnVFIzdGRWMi1UTDFPejdaazZFZUtlSlJGMzVUc1BHOEFVMldtRG8zSVRwQUdnT19vaWNueHlpM2M1dDdxU2U0U1J4VkxDM3FVZjFDMDN1TzdrclVKdGVxQlVIcW9jZm4yczVic1VSaXVFXzdrQnhiVDg1WTJVdzNUeWJON2R5c0FNZnVUMVpuU3Q2Vkp1VGNYazM2c25pdzdmUTdxZ0RnRWJzY2VsOVhNODBXNVR5ZS05akIzXzkyQQ?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-12T17:22:00Z"
-          }
-        ],
-        "source": "TVB 無綫新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "政府爭取最快本周招標 委聘顧問公司負責各區驗樓工作 - TVB",
-        "id": "1e3f25bacd07"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "灣仔",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2026-12-12T16:18:00Z",
-        "hk80_easting": 835992,
-        "summary": "灣仔水務署地盤爆水管 水柱一度射上三層樓高 TVB",
-        "hk80_northing": 815219,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQZEtvTkpZcks0cHRvQUFNcldZNVNiS3ZwcXZPYmRBaWFlYWM5NEx2U3Y5NWM1UnpEX19icm4yMHdlNEFWYWh5THlUVGZ0VTktTy1HVUJBckpkalNWZVNNQ0pFUlcwWUlUWk1LUWNVNHBsakllQzY3THpvelA0NVRkVXFrWmZoNjVpeXRuWEc1ZkZjS2ctLVdMQkhNNWdJbXY0R19oajVGWVd0XzUxbzZuUjZPM3RFanlzX1U0ZmVrVTRpYmxOb2lxb0M2SzJfa2N6ZGs4ZWtPY0RobkZkVlhxU0xIQXB5LXM5Z1N6U2I1VDI3LU9nQlN3M3hsRWl2dmtBZ2tnX3o1aEUwckFrYXJWM080SElkUmRkZDA2dlM4NXZPQkczNVFNaDdRY1Y4LXQyelY4djE1QQ?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "灣仔水務署地盤爆水管 水柱一度射上三層樓高 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQZEtvTkpZcks0cHRvQUFNcldZNVNiS3ZwcXZPYmRBaWFlYWM5NEx2U3Y5NWM1UnpEX19icm4yMHdlNEFWYWh5THlUVGZ0VTktTy1HVUJBckpkalNWZVNNQ0pFUlcwWUlUWk1LUWNVNHBsakllQzY3THpvelA0NVRkVXFrWmZoNjVpeXRuWEc1ZkZjS2ctLVdMQkhNNWdJbXY0R19oajVGWVd0XzUxbzZuUjZPM3RFanlzX1U0ZmVrVTRpYmxOb2lxb0M2SzJfa2N6ZGs4ZWtPY0RobkZkVlhxU0xIQXB5LXM5Z1N6U2I1VDI3LU9nQlN3M3hsRWl2dmtBZ2tnX3o1aEUwckFrYXJWM080SElkUmRkZDA2dlM4NXZPQkczNVFNaDdRY1Y4LXQyelY4djE1QQ?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-12T16:18:00Z"
-          }
-        ],
-        "source": "TVB 無綫新聞",
-        "department": "水務署 (WSD)",
-        "title": "灣仔水務署地盤爆水管 水柱一度射上三層樓高 - TVB",
-        "id": "9284e143d7da"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.1742,
-          22.27583
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "social",
-        "location_name": "紅磡",
-        "category": "fire",
-        "report_count": 1,
-        "published_at": "2026-12-12T14:49:20Z",
-        "hk80_easting": 837167,
-        "summary": "好大火 全文：https://www.hk01.com/sns/article/60421225?utm_medium=Social&utm_source=fbpost&utm_campaign=news #紅磡橋底火 ...",
-        "hk80_northing": 818516,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxOWk1sQzRUQUt2bGlvODFMMk5KVi1LcVlsRXFrZWNvMEluY3YzLXNUVnI2anpKX3pqTlhXTHE0LUVxOW1OMXZsUGVfYTFCbkVDOUZxbFVyajVYRWRWUmdLT0N2UEZHSlBIM292dXB0SzlPZjZ2RzdaTnA4Sm1QeDhtWGVma2hvNWJKNHgzNWM3dlpWRFhfeWpkWEpaTnBIb3VXYUN3cWpJV2hLcy1lSHJXLWJEUXhaODlNb193N19WeXE5WDhiSzhRQllWa2xNcWdENDJaUU1zeUZzakhwcUphTlJQelRreFdFcmNWdmFSckU0cWtSNXlTMmF0bkxpdkZkazIxTHYzWnA2WTlhY0tOSkp3U0w1SXFlTnJkdXFKWXNxVHI1Ty1tQWhkZDlpNG03TGpXaURFMndwYnlBQmh3bFNHbWRnamtRRkZNcmhtZWl5WUNjV1VfeVFwS2h6U09IejBrdDRZdmtvZFIxWTRzQzNGSUZaQlVhTWNodTE5b2Z4dlI5V2lQUmlORXFxSjgyb0RXU2pweHgtZEJmQXNFTFRtTEtmRzI3X2hMYU5EM05TaE5yR2hTQmhFanJVWjFQMi1ici1ZT0xheU1uXzF3Mktpanp1M3lLVEdpOVlsZzRva3VLa0FwVUhUZU5VRVpKY2FnaElmMlJWYUdRM2x2dzN5RGtHM1lGUFo1RThtcWd2TmR5Mzc3Vk8zRGFBRWdRaXdVM1lYS2NSYWlrbENrX19jYmZtcmF0ZXhSNXJCbnB6OFNBdHFfcDhLTGhuLXlfZjNfVVpkc2NLSVF3dTVxUmhNVWJ4TGZvZHVrbjNmUER6T3ZUenc?oc=5",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "好大火 全文：https://www.hk01.com/sns/article/60421225?utm_medium=Social&utm_source=fbpost&utm_campaign=news #紅磡橋底火 #雜物起火 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxOWk1sQzRUQUt2bGlvODFMMk5KVi1LcVlsRXFrZWNvMEluY3YzLXNUVnI2anpKX3pqTlhXTHE0LUVxOW1OMXZsUGVfYTFCbkVDOUZxbFVyajVYRWRWUmdLT0N2UEZHSlBIM292dXB0SzlPZjZ2RzdaTnA4Sm1QeDhtWGVma2hvNWJKNHgzNWM3dlpWRFhfeWpkWEpaTnBIb3VXYUN3cWpJV2hLcy1lSHJXLWJEUXhaODlNb193N19WeXE5WDhiSzhRQllWa2xNcWdENDJaUU1zeUZzakhwcUphTlJQelRreFdFcmNWdmFSckU0cWtSNXlTMmF0bkxpdkZkazIxTHYzWnA2WTlhY0tOSkp3U0w1SXFlTnJkdXFKWXNxVHI1Ty1tQWhkZDlpNG03TGpXaURFMndwYnlBQmh3bFNHbWRnamtRRkZNcmhtZWl5WUNjV1VfeVFwS2h6U09IejBrdDRZdmtvZFIxWTRzQzNGSUZaQlVhTWNodTE5b2Z4dlI5V2lQUmlORXFxSjgyb0RXU2pweHgtZEJmQXNFTFRtTEtmRzI3X2hMYU5EM05TaE5yR2hTQmhFanJVWjFQMi1ici1ZT0xheU1uXzF3Mktpanp1M3lLVEdpOVlsZzRva3VLa0FwVUhUZU5VRVpKY2FnaElmMlJWYUdRM2x2dzN5RGtHM1lGUFo1RThtcWd2TmR5Mzc3Vk8zRGFBRWdRaXdVM1lYS2NSYWlrbENrX19jYmZtcmF0ZXhSNXJCbnB6OFNBdHFfcDhLTGhuLXlfZjNfVVpkc2NLSVF3dTVxUmhNVWJ4TGZvZHVrbjNmUER6T3ZUenc?oc=5",
-            "source": "Facebook 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-12T14:49:20Z"
-          }
-        ],
-        "source": "Facebook 公開貼文",
-        "department": "消防處 (FSD)",
-        "title": "好大火 全文：https://www.hk01.com/sns/article/60421225?utm_medium=Social&utm_source=fbpost&utm_campaign=news #紅磡橋底火 #雜物起火 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-        "id": "cb5f3af5c0c0"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.1856,
-          22.3056
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "social",
-        "location_name": "",
-        "category": "flooding",
-        "report_count": 1,
-        "published_at": "2026-12-12T14:16:04Z",
-        "hk80_easting": null,
-        "summary": "【極端天氣啟示】1959 年名古屋伊勢灣風災釀逾 5,000 死，當地將水浸標記與紀念地標結合 AI 檢索及「災難觀光」平台，以科學解說與地圖推動防災教育。面對氣候變化加劇，香港又有多少歷史風災水尺與紀念地標被忽略？「災...",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wQnBJNHp3aWxVLW5uZjhHQVVMN3d6WXVkOTZtejA2cnVuMzhGSkVDVm9abVRqQXUyNG1NUk04eTZfTWFuby1tWnFBbHZINExETlE?oc=5",
-        "has_location": false,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "【極端天氣啟示】1959 年名古屋伊勢灣風災釀逾 5,000 死，當地將水浸標記與紀念地標結合 AI 檢索及「災難觀光」平台，以科學解說與地圖推動防災教育。面對氣候變化加劇，香港又有多少歷史風災水尺與紀念地標被忽略？「災難觀光」又是否值得在香港推行？ 立即閱讀 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wQnBJNHp3aWxVLW5uZjhHQVVMN3d6WXVkOTZtejA2cnVuMzhGSkVDVm9abVRqQXUyNG1NUk04eTZfTWFuby1tWnFBbHZINExETlE?oc=5",
-            "source": "Instagram 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-12T14:16:04Z"
-          }
-        ],
-        "source": "Instagram 公開貼文",
-        "department": "渠務署 (DSD)",
-        "title": "【極端天氣啟示】1959 年名古屋伊勢灣風災釀逾 5,000 死，當地將水浸標記與紀念地標結合 AI 檢索及「災難觀光」平台，以科學解說與地圖推動防災教育。面對氣候變化加劇，香港又有多少歷史風災水尺與紀念地標被忽略？「災難觀光」又是否值得在香港推行？ 立即閱讀 - Instagram",
-        "id": "7adc9ff21809"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-12T13:46:00Z",
-        "hk80_easting": null,
-        "summary": "大馬東海岸鐵路首段工程開通營運 安華冀與中方保持合作實現共同繁榮 TVB",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOUmM4S2ZYR2ttZzNMQWM4UXhfVGZyMVYxQTUwLUxneDk5akxVbXBRWTNZeDZKd252NlNZbHVlbXY1N1FYS1ktamEyRkZvS2dKR29YR0Fwd0E5NFMwUHQzTVRTbzBMdEVoaGVPRmxHQWE2dDFJX0o0aEtERjlhVmlCa3ZwS1lVV0ZoMG13SENsaEhlWm5GVGRLODE5RDlDelJiZGhxTXY3T0lpZm5GVHJ5bldRTkp5Qk54NzBjUTFiMFNQUGE3aDlxRVRBazFLeVhhSFRoU0c5YUJSZ0l2WGEwOEppbUZ2MzFya2FxbkFMdFFlSXE1Nm8yS2p2TlhUTmoyYjFqdEI5NEdXbHlIOGRNeVljVkVrM2J5NlZlYnRpYlNUcFBYN0tSM2ZUdUwwWHpxMHZCT0JFY3RfbGNzRVhVckdvanhGRW42Y3FSMXhCdzFzQmM5WDBKY2lNZjNPQklNbW43M0dZaEhGYlJIcFJnODBDbVNURWZFc2ItOEdZalFGSEVLUHB0TGpaSWktd2VzaFJpUm1YUWV0ZTJUQVZ2Y3Rod2ZGbmI5VURiWGotel9rdkg0cU1kY3hmNA?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "大馬東海岸鐵路首段工程開通營運 安華冀與中方保持合作實現共同繁榮 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOUmM4S2ZYR2ttZzNMQWM4UXhfVGZyMVYxQTUwLUxneDk5akxVbXBRWTNZeDZKd252NlNZbHVlbXY1N1FYS1ktamEyRkZvS2dKR29YR0Fwd0E5NFMwUHQzTVRTbzBMdEVoaGVPRmxHQWE2dDFJX0o0aEtERjlhVmlCa3ZwS1lVV0ZoMG13SENsaEhlWm5GVGRLODE5RDlDelJiZGhxTXY3T0lpZm5GVHJ5bldRTkp5Qk54NzBjUTFiMFNQUGE3aDlxRVRBazFLeVhhSFRoU0c5YUJSZ0l2WGEwOEppbUZ2MzFya2FxbkFMdFFlSXE1Nm8yS2p2TlhUTmoyYjFqdEI5NEdXbHlIOGRNeVljVkVrM2J5NlZlYnRpYlNUcFBYN0tSM2ZUdUwwWHpxMHZCT0JFY3RfbGNzRVhVckdvanhGRW42Y3FSMXhCdzFzQmM5WDBKY2lNZjNPQklNbW43M0dZaEhGYlJIcFJnODBDbVNURWZFc2ItOEdZalFGSEVLUHB0TGpaSWktd2VzaFJpUm1YUWV0ZTJUQVZ2Y3Rod2ZGbmI5VURiWGotel9rdkg0cU1kY3hmNA?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-12T13:46:00Z"
-          }
-        ],
-        "source": "TVB 無綫新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "大馬東海岸鐵路首段工程開通營運 安華冀與中方保持合作實現共同繁榮 - TVB",
-        "id": "bd038acf415b"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "social",
-        "location_name": "長沙灣東京街往李鄭屋邨",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2026-12-12T12:03:06Z",
-        "hk80_easting": 834533,
-        "summary": "［#水管爆裂｜ 長沙灣東京街近保安道爆水管 警員封路巴士改道］ 今日（12日）下午3時許，長沙灣東京街往李鄭屋邨方向近保安道有地下水管爆裂，大量水夾雜沙泥湧出路面，途經途人及車輛均需涉水而行。 警員接報到場，隨即封鎖受影...",
-        "hk80_northing": 822128,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMi8wdBVV95cUxPZUI1OFlteXEwakV5LUt4RlUxcDkzTWFldG1FWVZTbng3UWR6bm9jSC1NSWlBSHRFX2FWZ1NVbVJHdTlCcWJ1RnRCSmNUenZIZ3VXQnFoRnpVaFdwbk1ZOVo0bktoZFlfNXN0N0FKaEJ5enJJZEJCc2s5anZxMWd2amdDZG5SOV9rUW5lMWQzOWJ3cUJFbzVYZ1Bib1BlakdER0lMQlVVa1FUbzFsUnl2RWtsN28wOW1XS1VFbEtQQnBLUjdNMjdaX3lQVGFnNENMNlRmRFUyV3BWRWlqMWdLVjlRek9DRFZJR0dhUmJ0NXNhWmpqOTByVTRrc1dad2djSjBtSnNGUGdXQWQxU1E4YnVCWm1xZWtnTEdSa2pxTUxOZTB3cy1Kc0p0NVVQZUlqWmhIcUZmeHFhN0hBd0hqckdlYnRwMFgwc085NVc3NEdZbDRyMTcwNWIxQTc1a29LRHp1aHA1azNCeFJUYjVwMlF4UlFTSnRXcC1zMUVJbHJtMG80Uldkc0JmLU1PWVMxaGdldzNqa0pEWUV2X0QwRkhpaDF5OTFhY2xmRDZWLTJ5Ym1QUWZmZGh3d19PZ0NSOHF5LXJNVGI2XzJKRFIwSGc5WmNpTWFfeUFUU1JHRklHeHExUDAyU0xvazFKMktQZjR0cjJPR2otWl9RM3YzNGZXclBTaklyQXVqdU4tc3pWZXUtZkdzU0pJTGNqR293R2lDRy1xZVJSOGRuTXpYSGtjeGQ5NHd4aERmRDlndkdVNzZ0RVRTOUF1YTltSFEtT296OXdWLThhOER0TnlSdm9zR3dRd0hlVXgyay1JQncwMHplUWxNVjVMUDhjc3owa0diZ25jUFBSZXBDUjBnaTFTWWpzWWwyTnU4R3FSa09pbFFXcTExdUowbTNWc0hOWlo1VUg3OUQtVGZuQkZSSVA3YnF1SEJXZVBwSUlUaHFxV0VsUVQ4cmxWYngyYVVqaEZhVFN6ak14bzVUN1kwX0R1RXA3c2w1ZF84WG5SVEJYNmNrXzlkUjB3UW4xS3dBU2w3TFF0V0ZFN2d2STFiRzJ3d1p2QjNWcGZYRmxyM1dPa2JzbGZ5bV82Rks2bmlwUy1INkpiYUxhYXhxRnNxcUdmQm53R1lXUlhZVmpvLTlWajR5N1IxQ0FrcHFGb2QwamN3S25xZmVjNExhYXhpVTF3U2hvZTdhcEVJMkQwSHNFT3J1V1hfdktnbW84eFZsSER6RFBOaVNXek94NVdwRWZZcXV1NmFaeENZNlFkelNvaWxkN3hMbURWVHBCMnVNaVRGOEJPWWFVLTlzYUVCdlFydWxkenpGQWRsVkMxaGZGc3M?oc=5",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "［#水管爆裂｜ 長沙灣東京街近保安道爆水管 警員封路巴士改道］ 今日（12日）下午3時許，長沙灣東京街往李鄭屋邨方向近保安道有地下水管爆裂，大量水夾雜沙泥湧出路面，途經途人及車輛均需涉水而行。 警員接報到場，隨即封鎖受影響路段，同時通知水務署派員關掉水掣及搶修。受事故影響，東京街近保安道往李鄭屋邨方向全線封閉，有巴士路線須改道行駛。（記者 蕭景源） 圖片來源：網上片段及記者劉友光 拍攝 #香港警方 #長沙灣 #水務署 #封路 #巴士改道 #文友匯聚 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMi8wdBVV95cUxPZUI1OFlteXEwakV5LUt4RlUxcDkzTWFldG1FWVZTbng3UWR6bm9jSC1NSWlBSHRFX2FWZ1NVbVJHdTlCcWJ1RnRCSmNUenZIZ3VXQnFoRnpVaFdwbk1ZOVo0bktoZFlfNXN0N0FKaEJ5enJJZEJCc2s5anZxMWd2amdDZG5SOV9rUW5lMWQzOWJ3cUJFbzVYZ1Bib1BlakdER0lMQlVVa1FUbzFsUnl2RWtsN28wOW1XS1VFbEtQQnBLUjdNMjdaX3lQVGFnNENMNlRmRFUyV3BWRWlqMWdLVjlRek9DRFZJR0dhUmJ0NXNhWmpqOTByVTRrc1dad2djSjBtSnNGUGdXQWQxU1E4YnVCWm1xZWtnTEdSa2pxTUxOZTB3cy1Kc0p0NVVQZUlqWmhIcUZmeHFhN0hBd0hqckdlYnRwMFgwc085NVc3NEdZbDRyMTcwNWIxQTc1a29LRHp1aHA1azNCeFJUYjVwMlF4UlFTSnRXcC1zMUVJbHJtMG80Uldkc0JmLU1PWVMxaGdldzNqa0pEWUV2X0QwRkhpaDF5OTFhY2xmRDZWLTJ5Ym1QUWZmZGh3d19PZ0NSOHF5LXJNVGI2XzJKRFIwSGc5WmNpTWFfeUFUU1JHRklHeHExUDAyU0xvazFKMktQZjR0cjJPR2otWl9RM3YzNGZXclBTaklyQXVqdU4tc3pWZXUtZkdzU0pJTGNqR293R2lDRy1xZVJSOGRuTXpYSGtjeGQ5NHd4aERmRDlndkdVNzZ0RVRTOUF1YTltSFEtT296OXdWLThhOER0TnlSdm9zR3dRd0hlVXgyay1JQncwMHplUWxNVjVMUDhjc3owa0diZ25jUFBSZXBDUjBnaTFTWWpzWWwyTnU4R3FSa09pbFFXcTExdUowbTNWc0hOWlo1VUg3OUQtVGZuQkZSSVA3YnF1SEJXZVBwSUlUaHFxV0VsUVQ4cmxWYngyYVVqaEZhVFN6ak14bzVUN1kwX0R1RXA3c2w1ZF84WG5SVEJYNmNrXzlkUjB3UW4xS3dBU2w3TFF0V0ZFN2d2STFiRzJ3d1p2QjNWcGZYRmxyM1dPa2JzbGZ5bV82Rks2bmlwUy1INkpiYUxhYXhxRnNxcUdmQm53R1lXUlhZVmpvLTlWajR5N1IxQ0FrcHFGb2QwamN3S25xZmVjNExhYXhpVTF3U2hvZTdhcEVJMkQwSHNFT3J1V1hfdktnbW84eFZsSER6RFBOaVNXek94NVdwRWZZcXV1NmFaeENZNlFkelNvaWxkN3hMbURWVHBCMnVNaVRGOEJPWWFVLTlzYUVCdlFydWxkenpGQWRsVkMxaGZGc3M?oc=5",
-            "source": "Facebook 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-12T12:03:06Z"
-          }
-        ],
-        "source": "Facebook 公開貼文",
-        "department": "水務署 (WSD)",
-        "title": "［#水管爆裂｜ 長沙灣東京街近保安道爆水管 警員封路巴士改道］ 今日（12日）下午3時許，長沙灣東京街往李鄭屋邨方向近保安道有地下水管爆裂，大量水夾雜沙泥湧出路面，途經途人及車輛均需涉水而行。 警員接報到場，隨即封鎖受影響路段，同時通知水務署派員關掉水掣及搶修。受事故影響，東京街近保安道往李鄭屋邨方向全線封閉，有巴士路線須改道行駛。（記者 蕭景源） 圖片來源：網上片段及記者劉友光 拍攝 #香港警方 #長沙灣 #水務署 #封路 #巴士改道 #文友匯聚 - Facebook",
-        "id": "a7b3cccf6af1"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.16003,
-          22.33822
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "長沙灣",
-        "category": "water",
-        "report_count": 2,
-        "published_at": "2026-12-12T09:16:09Z",
-        "hk80_easting": 834181,
-        "summary": "條路爛晒兼浸晒 全文：https://www.hk01.com/sns/article/60421156?utm_medium=Social&utm_source=fbpost&utm_campaign=news #長沙...",
-        "hk80_northing": 821753,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxNWnB6MWN6S2hpNUZiQ2NBRHBXM0w5REh2Z0dtQzZ6X2pGOU5jRnhoWEI0TzhPWjEyM2ZnZmlzdTI3MnJYcC1hNWJRalQ3ZU9wYmFQWWlRLWZKcVI4WkFSU2x0Nm4zTkNBT19iY2J3Y1hhdERPam9SckVKSTh2OXByOWE2LUl5aHhMSDZwYV9HSlMzSlE3akl0eXpvYnNPZHYwQlVKMWJnOVRmZVA1T0xBMEtwX2hsUGdmZHB3aTZJczlKTnBBVjdIaENsMWZOaHlzOXJDZnRIdkxVSC1YR3dmWHRRc25rbEtEWlgxNXF6M2EyMl95a3RXWmRVeVpadEZCVzhYeTlyMlh0emxGLWtaT0Y5bmN1MDZGZ2Z5cTRyemp1d1V0X1llNVZTY1NaN19Za09zeFFOWXpickpNeFNOQklOcS1HYXFFLURvY1dWblRKT1VEclhEQ0kwRFB6RF9NaS03ZkRzeFJLT3J5SkJ1cWI5UHcwQUJMc1RzeExPbmk2S2hQdHo5RTg3ZzAzTzQzN25BaHpsN0hXUmQtRF92alpKWU5wSURUVnlQTmRaSXZ2MUhfVkZNMlFXYWFmZDdycTRBQ2lnMXlFYVpNTWFvNVp5MkpSam16VHZaZHFwQnhpSm0yTlc2dFA3MW1BYnQzcUNwMU1ybzhGWkdjWjRiblNjemV0dVY3SjlwcmVQbW92SjVpZTdVN1dhVmJtM285RzFtVlptQXh3NVRzdnQtUk80R0dZRUx5SFpoTzNueE1GZHNPWXF3c0wwWDlDd292bTQ3amowcVczZ3IxU1pELUF4TUVINkFGYzVTek5wbEtPYTRwVjZMWWhyZ0lJZS1vYTJTUTctX0JnNzlybDhYY0NxeFAxUWF0MDVSaWdfbzZidms1ZzdUeGxETUEzeUpsSmVsQURaNVVyc2d3ZjU5MQ?oc=5",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "條路爛晒兼浸晒 全文：https://www.hk01.com/sns/article/60421156?utm_medium=Social&utm_source=fbpost&utm_campaign=news #長沙灣 #東京街 #保安道 #爆水管 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxNWnB6MWN6S2hpNUZiQ2NBRHBXM0w5REh2Z0dtQzZ6X2pGOU5jRnhoWEI0TzhPWjEyM2ZnZmlzdTI3MnJYcC1hNWJRalQ3ZU9wYmFQWWlRLWZKcVI4WkFSU2x0Nm4zTkNBT19iY2J3Y1hhdERPam9SckVKSTh2OXByOWE2LUl5aHhMSDZwYV9HSlMzSlE3akl0eXpvYnNPZHYwQlVKMWJnOVRmZVA1T0xBMEtwX2hsUGdmZHB3aTZJczlKTnBBVjdIaENsMWZOaHlzOXJDZnRIdkxVSC1YR3dmWHRRc25rbEtEWlgxNXF6M2EyMl95a3RXWmRVeVpadEZCVzhYeTlyMlh0emxGLWtaT0Y5bmN1MDZGZ2Z5cTRyemp1d1V0X1llNVZTY1NaN19Za09zeFFOWXpickpNeFNOQklOcS1HYXFFLURvY1dWblRKT1VEclhEQ0kwRFB6RF9NaS03ZkRzeFJLT3J5SkJ1cWI5UHcwQUJMc1RzeExPbmk2S2hQdHo5RTg3ZzAzTzQzN25BaHpsN0hXUmQtRF92alpKWU5wSURUVnlQTmRaSXZ2MUhfVkZNMlFXYWFmZDdycTRBQ2lnMXlFYVpNTWFvNVp5MkpSam16VHZaZHFwQnhpSm0yTlc2dFA3MW1BYnQzcUNwMU1ybzhGWkdjWjRiblNjemV0dVY3SjlwcmVQbW92SjVpZTdVN1dhVmJtM285RzFtVlptQXh3NVRzdnQtUk80R0dZRUx5SFpoTzNueE1GZHNPWXF3c0wwWDlDd292bTQ3amowcVczZ3IxU1pELUF4TUVINkFGYzVTek5wbEtPYTRwVjZMWWhyZ0lJZS1vYTJTUTctX0JnNzlybDhYY0NxeFAxUWF0MDVSaWdfbzZidms1ZzdUeGxETUEzeUpsSmVsQURaNVVyc2d3ZjU5MQ?oc=5",
-            "source": "Facebook 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-12T09:16:09Z"
-          },
-          {
-            "source": "TVB 無綫新聞",
-            "title": "長沙灣東京街爆鹹水管 大量鹹水夾雜沙泥湧出路面 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNYWw1OWRaX2s3VmVFMTU5V1NUS29CbDlIbTBUOVlMM2hzOGFfYk11bUxoOWJicDJOQU4wcS05REQ0Nm8yV2pSQXhDU0NFWGNoVFlqVXFBT0xFc0NMXzk1Sl9sYmptVmtGNmVNT1dlRnVEaVZubVlZc3hJUTVXNUtQd3hZa1ZzWDVfaGZ3WFc2WldvalV0T0R6SUZNR3pTdFNnbkVYSkNDekp6cTFhVjRkSWw1NmhoeWNJdkpJVjRVelZqSHk3eHRiUUxXVlEwb2NXMWVDVmRTckh4R2FvdER6QTgyMkZRSzRZWVVDTHZhMlU0TEk4b1VOUjdlb1BpVFBQZkpzV19ualNmY29lN2VOaUVoSXZqN09HbVpLRExHS1VQRzNZX05HYk9HMWZpY21hV0pEeHFVMmZrcWdBbENETzJleU03cWR0cGtVVEh4NA?oc=5",
-            "published_at": "2026-12-12T08:43:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "source": "Facebook 公開貼文",
-        "department": "水務署 (WSD)",
-        "title": "條路爛晒兼浸晒 全文：https://www.hk01.com/sns/article/60421156?utm_medium=Social&utm_source=fbpost&utm_campaign=news #長沙灣 #東京街 #保安道 #爆水管 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-        "id": "6743e6c1681d",
-        "sources_list": [
-          "Facebook 公開貼文",
-          "TVB 無綫新聞"
-        ]
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.15662,
-          22.33483
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "social",
-        "location_name": "元朗",
-        "category": "traffic",
-        "report_count": 1,
-        "published_at": "2026-12-12T05:00:34Z",
-        "hk80_easting": 821359,
-        "summary": "事發前男途人見有車準備從停車場駛出，抓緊時間獨過馬路 【緊貼 01新聞 】全文：https://www.hk01.com/sns/article/60421048?utm_medium=Social&utm_source...",
-        "hk80_northing": 833978,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMimAZBVV95cUxPX1BwNGxpQkF4Q1BldlEtaE9YT3ppQnFtY29UUW9WTFZwam53bjgwQXhPYlRYVjhWSzVoUkZ3SW1aUGZjbnFydGdVb2ZLZHUxWEE1aWRGU0pfMlh3VTZwRjNOMWg2SDZtMTFmdDJXblo5eXZRMHloeUdIU05mU2phUEgwem9lQ180dV9IOVlfUnc0YjdUMXB4TC1uR3RBRWpfUjRNbjlNMGxNSEE1Qllyd2NCOWI0cFpsTFRzZElwU2FpaENRRUp3Y2dCY0czakZrQTdyeWhvMk1WcURCazBjYmNoUmFUczJzNGxta2NOUXBfUXE5MXlJWi1fNU1vUnIxTXpINXNsZzZUa2E0bE15V0FDSnlOZjkxUG5VT0NjVEhzT2hibG1laEZjaGlZd2JUX1lQOGRwMUVqSkR6UXlOTUdBb1NpM294S1c3TldSZU9pZngweXFhaXlfT1dHS3hKQXhwc1YtSnJscnRrMXZVWVk0UUotVHVkYklqUEw3dTNhUTMzdjVXUlRmYVZNQnh3RUh0OE1tdDY0WnA1YnVzYlhKd3BKSUlQS01ucmZxQUcyQWJWaGlvZ09FYUsyWHlQMGxHQVotZEVnLUJaWWxxWjhyc3ZZS2lENW4wUUcyOGdIUE9hNXR5dncwYVlzdE5lWm1ueHpTblREdE4tQk9jM2FKVENpOVVlX1NtV042M3BDOG45TG9KUFZnQUhDaFJ1VnlKSnlscGZKNlkwMWlzc2JMZ21mV3BJV0VkWHdkOU5YSDVQbVVZbmE1N3htNUIzVlZfc1N4dGxMbmxXVW9YckxycnpnUzZRVWtOOGVRMnZUR29XdDhuOG00N3dwSWpwRGxybkg0cE5Pa3hQcEFPSkN6RklJUGlMejg1NThxRjg5R2s1YVBnbzBnS0hTRzd0eGFoQ1RQY3UyOWhJWFFUM0dGVmFUUndPUGc0bzRjMms5LURkVVdTTXVidGRRbmQxMkZwZHpPUlRKQWhvYURkenFVM3BLbDMxbGgtUjhqRkZLT3plUDFFcnRrbURoM0lzcjZPWWJndnM?oc=5",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "事發前男途人見有車準備從停車場駛出，抓緊時間獨過馬路 【緊貼 01新聞 】全文：https://www.hk01.com/sns/article/60421048?utm_medium=Social&utm_source=fbpost&utm_campaign=mama #車Cam #元朗 #交通意外 #01突發 #01新聞 #香港01 ---------------------------------------------------- 下載《香港01》App，瀏覽更多中外政經時事、廣集評論、深入偵查！ 立即下載 →https://hk01.app.link/App_FBHK01 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMimAZBVV95cUxPX1BwNGxpQkF4Q1BldlEtaE9YT3ppQnFtY29UUW9WTFZwam53bjgwQXhPYlRYVjhWSzVoUkZ3SW1aUGZjbnFydGdVb2ZLZHUxWEE1aWRGU0pfMlh3VTZwRjNOMWg2SDZtMTFmdDJXblo5eXZRMHloeUdIU05mU2phUEgwem9lQ180dV9IOVlfUnc0YjdUMXB4TC1uR3RBRWpfUjRNbjlNMGxNSEE1Qllyd2NCOWI0cFpsTFRzZElwU2FpaENRRUp3Y2dCY0czakZrQTdyeWhvMk1WcURCazBjYmNoUmFUczJzNGxta2NOUXBfUXE5MXlJWi1fNU1vUnIxTXpINXNsZzZUa2E0bE15V0FDSnlOZjkxUG5VT0NjVEhzT2hibG1laEZjaGlZd2JUX1lQOGRwMUVqSkR6UXlOTUdBb1NpM294S1c3TldSZU9pZngweXFhaXlfT1dHS3hKQXhwc1YtSnJscnRrMXZVWVk0UUotVHVkYklqUEw3dTNhUTMzdjVXUlRmYVZNQnh3RUh0OE1tdDY0WnA1YnVzYlhKd3BKSUlQS01ucmZxQUcyQWJWaGlvZ09FYUsyWHlQMGxHQVotZEVnLUJaWWxxWjhyc3ZZS2lENW4wUUcyOGdIUE9hNXR5dncwYVlzdE5lWm1ueHpTblREdE4tQk9jM2FKVENpOVVlX1NtV042M3BDOG45TG9KUFZnQUhDaFJ1VnlKSnlscGZKNlkwMWlzc2JMZ21mV3BJV0VkWHdkOU5YSDVQbVVZbmE1N3htNUIzVlZfc1N4dGxMbmxXVW9YckxycnpnUzZRVWtOOGVRMnZUR29XdDhuOG00N3dwSWpwRGxybkg0cE5Pa3hQcEFPSkN6RklJUGlMejg1NThxRjg5R2s1YVBnbzBnS0hTRzd0eGFoQ1RQY3UyOWhJWFFUM0dGVmFUUndPUGc0bzRjMms5LURkVVdTTXVidGRRbmQxMkZwZHpPUlRKQWhvYURkenFVM3BLbDMxbGgtUjhqRkZLT3plUDFFcnRrbURoM0lzcjZPWWJndnM?oc=5",
-            "source": "Facebook 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-12T05:00:34Z"
-          }
-        ],
-        "source": "Facebook 公開貼文",
-        "department": "運輸署 (TD)",
-        "title": "事發前男途人見有車準備從停車場駛出，抓緊時間獨過馬路 【緊貼 01新聞 】全文：https://www.hk01.com/sns/article/60421048?utm_medium=Social&utm_source=fbpost&utm_campaign=mama #車Cam #元朗 #交通意外 #01突發 #01新聞 #香港01 ---------------------------------------------------- 下載《香港01》App，瀏覽更多中外政經時事、廣集評論、深入偵查！ 立即下載 →https://hk01.app.link/App_FBHK01 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-        "id": "7e8218a4c2c3"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.03204,
-          22.44517
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "203cfbc3f20e3642",
-        "title": "報章要聞｜星島：水務署10年內淘汰舊水管／東方：港鐵捐退役列車部件 - TVB",
-        "summary": "報章要聞｜星島：水務署10年內淘汰舊水管／東方：港鐵捐退役列車部件 &nbsp;&nbsp; TVB",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNX19FbjM3SXFxUWlPUVBiZGRQT0lrWkFqMW5xV1BQTXZHdEdaZmJKbGhpWHpfTWZXRnRlV3VmcHZKRjNzRXZBaWVEczUweVhyMmUxTUdudG8wVXpUZDRsQWpPVlJRRmRUekU5Rm1QU1FjTGVDdzFQVG05UE9HTXpOVG9Zbi14SGQ0NjNYQW1CZkFyUUs2QUFQVllIVm1RVEY3S0FQUHVQRzUtZVA2UnFlejBnZ1Brcm9ycExXVVZOV1I2OVlUTGFhUHBZOHRfdTd5UTdTSGhPbjkyUDQ4d3lWZ2s5eUVZT05kRFNUMTlGeGtfUnV5bFhSU1JRbzZpbkNlbkl3NHRMakpNQUZOVy1uODgtbUp6ZE1xN0E3U1JQdDVJOFpOb1JvZGJ2M2hUdVpfWU4zVDNmOWloZURSaG5zRTItQy1wMkZRV1FJRERVcEtyV2hUdzBFNUlxYVd6MWcxYlh1ZW9MRkdNNjdBV0RSSC14VUZXWi1SdUh4ZVVZUFRYY0RhNEppOXBzdWVZUQ?oc=5",
-        "published_at": "2026-12-12T00:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "報章要聞｜星島：水務署10年內淘汰舊水管／東方：港鐵捐退役列車部件 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNX19FbjM3SXFxUWlPUVBiZGRQT0lrWkFqMW5xV1BQTXZHdEdaZmJKbGhpWHpfTWZXRnRlV3VmcHZKRjNzRXZBaWVEczUweVhyMmUxTUdudG8wVXpUZDRsQWpPVlJRRmRUekU5Rm1QU1FjTGVDdzFQVG05UE9HTXpOVG9Zbi14SGQ0NjNYQW1CZkFyUUs2QUFQVllIVm1RVEY3S0FQUHVQRzUtZVA2UnFlejBnZ1Brcm9ycExXVVZOV1I2OVlUTGFhUHBZOHRfdTd5UTdTSGhPbjkyUDQ4d3lWZ2s5eUVZT05kRFNUMTlGeGtfUnV5bFhSU1JRbzZpbkNlbkl3NHRMakpNQUZOVy1uODgtbUp6ZE1xN0E3U1JQdDVJOFpOb1JvZGJ2M2hUdVpfWU4zVDNmOWloZURSaG5zRTItQy1wMkZRV1FJRERVcEtyV2hUdzBFNUlxYVd6MWcxYlh1ZW9MRkdNNjdBV0RSSC14VUZXWi1SdUh4ZVVZUFRYY0RhNEppOXBzdWVZUQ?oc=5",
-            "published_at": "2026-12-12T00:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "51e2ac4d525f5268",
-        "title": "水務署10年內淘汰高風險水管涉547億 - 香港文匯報",
-        "summary": "水務署10年內淘汰高風險水管涉547億 &nbsp;&nbsp; 香港文匯報",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRV3FBVVdTdS15bXlVRnBfR2RkT21zRTBraFhvQ09RRFY3cnFiMC1MYjBKaGI4anNZUnpMWTM2Q0U0NTZZOE9JSUJ2WlpsTWVrSi05b1hJcG5YQktSdlp3RExTbmpsQnE0dnNueHdMa0NVZHJhbWM4?oc=5",
-        "published_at": "2026-12-11T20:47:47+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "水務署10年內淘汰高風險水管涉547億 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRV3FBVVdTdS15bXlVRnBfR2RkT21zRTBraFhvQ09RRFY3cnFiMC1MYjBKaGI4anNZUnpMWTM2Q0U0NTZZOE9JSUJ2WlpsTWVrSi05b1hJcG5YQktSdlp3RExTbmpsQnE0dnNueHdMa0NVZHJhbWM4?oc=5",
-            "published_at": "2026-12-11T20:47:47+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.99559,
-          22.43294
-        ]
-      },
-      "properties": {
-        "id": "6cf68e86bd20baa2",
-        "title": "洪水橋智慧綠色集體運輸分三期推展 西線首階段造價逾14億 擬2031年通車 - 星島頭條",
-        "summary": "洪水橋智慧綠色集體運輸分三期推展 西線首階段造價逾14億 擬2031年通車 &nbsp;&nbsp; 星島頭條",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "洪水橋",
-        "has_location": true,
-        "hk80_northing": 832628,
-        "hk80_easting": 817606,
-        "nearest_lamppost": "",
-        "source": "星島頭條",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNMWpJeDNWWTdYSktjXy1TYmkwVm12bVQxVlkwMndZZm9VNkxmbUlFZk9oNktjSzJQQk4wVElvSllkcFpVTmFJOG9PMnE2Z3ZUN2p6THBtZW5XcEZaSFpFVV9CbGNCMkRZb0s5WTVJdjZuY01WaW5OelhieTBFeHVkYzBtNzFuQk8wNnJXMnVaZXA0cXlYaC04WUFFNE16WWs1UHM5a3pyQjV6MTFOZzlhWjk4bnJlTTVZV1VVUkdPSjQ1QmtMUjhxZjUyemJGTW1OaGpDRS1IU0p0M1FJdVJpVVlGVTJIRS01RFNNdFhDSDA5MjY2QVZQbGlJUG9rOEdQLThJTGhxY212NUNkUjVSZUhMNE14Q0h3VmNYZjFGMHU0RGxNUDhrTXBpSldQeGxkRldBV21yUEJ4bmJtT0xnVkVTWW9KMVlUNWVlbDZuTkMzdmhJYlFLLXN6VVFDVVZTUTY4RzB6SkVFX3h2OUF6TGdJekJCd0NsVl96VjN0SkF2dGNjU25wLXFVSTJNSExXeVNfbUJibUpUbEtiSzk2dEl5TmhuZFhLU0hlTFkzaEdMbHJkX1pxRGlYYkg?oc=5",
-        "published_at": "2026-12-11T15:05:01+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "星島頭條",
-            "title": "洪水橋智慧綠色集體運輸分三期推展 西線首階段造價逾14億 擬2031年通車 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNMWpJeDNWWTdYSktjXy1TYmkwVm12bVQxVlkwMndZZm9VNkxmbUlFZk9oNktjSzJQQk4wVElvSllkcFpVTmFJOG9PMnE2Z3ZUN2p6THBtZW5XcEZaSFpFVV9CbGNCMkRZb0s5WTVJdjZuY01WaW5OelhieTBFeHVkYzBtNzFuQk8wNnJXMnVaZXA0cXlYaC04WUFFNE16WWs1UHM5a3pyQjV6MTFOZzlhWjk4bnJlTTVZV1VVUkdPSjQ1QmtMUjhxZjUyemJGTW1OaGpDRS1IU0p0M1FJdVJpVVlGVTJIRS01RFNNdFhDSDA5MjY2QVZQbGlJUG9rOEdQLThJTGhxY212NUNkUjVSZUhMNE14Q0h3VmNYZjFGMHU0RGxNUDhrTXBpSldQeGxkRldBV21yUEJ4bmJtT0xnVkVTWW9KMVlUNWVlbDZuTkMzdmhJYlFLLXN6VVFDVVZTUTY4RzB6SkVFX3h2OUF6TGdJekJCd0NsVl96VjN0SkF2dGNjU25wLXFVSTJNSExXeVNfbUJibUpUbEtiSzk2dEl5TmhuZFhLU0hlTFkzaEdMbHJkX1pxRGlYYkg?oc=5",
-            "published_at": "2026-12-11T15:05:01+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "social",
-        "location_name": "美孚新邨百老匯街",
-        "category": "fire",
-        "report_count": 1,
-        "published_at": "2026-12-11T13:30:04Z",
-        "hk80_easting": 832612,
-        "summary": "【美孚新邨二期單位清晨發生爆炸 男女戶主燒傷送院】 今日（12月11日）清晨近6時，美孚新邨百老匯街50號二期一幢大廈12樓一個單位發生爆炸及火警，消防接報後派員到場處理，火種其後熄滅，事件中約30至50名居民疏散，一名...",
-        "hk80_northing": 821735,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vUllzUzNFcHh3RV9XQy1zaWVNbGNZcVhkNFhlMHNmSEF0S3BFbGhRSk5oWHhwbm1XSFlnQi1aVnhWOGpLODJfNXA3WW9mdWdWQUhHN253?oc=5",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "【美孚新邨二期單位清晨發生爆炸 男女戶主燒傷送院】 今日（12月11日）清晨近6時，美孚新邨百老匯街50號二期一幢大廈12樓一個單位發生爆炸及火警，消防接報後派員到場處理，火種其後熄滅，事件中約30至50名居民疏散，一名48歲姓任女戶主及一名48歲姓何男戶 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vUllzUzNFcHh3RV9XQy1zaWVNbGNZcVhkNFhlMHNmSEF0S3BFbGhRSk5oWHhwbm1XSFlnQi1aVnhWOGpLODJfNXA3WW9mdWdWQUhHN253?oc=5",
-            "source": "Instagram 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-11T13:30:04Z"
-          }
-        ],
-        "source": "Instagram 公開貼文",
-        "department": "消防處 (FSD)",
-        "title": "【美孚新邨二期單位清晨發生爆炸 男女戶主燒傷送院】 今日（12月11日）清晨近6時，美孚新邨百老匯街50號二期一幢大廈12樓一個單位發生爆炸及火警，消防接報後派員到場處理，火種其後熄滅，事件中約30至50名居民疏散，一名48歲姓任女戶主及一名48歲姓何男戶 - Instagram",
-        "id": "152d8ac4ee75"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.14139,
-          22.33467
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "social",
-        "location_name": "大埔汀角路",
-        "category": "traffic",
-        "report_count": 1,
-        "published_at": "2026-12-11T12:30:06Z",
-        "hk80_easting": 835071,
-        "summary": "【大埔塞車乘客獲邀併車】 大埔汀角路早前因交通意外引致嚴重塞車，多名乘客候車半小時仍未能登車。一名排隊男士截獲空載的士後，主動邀請身旁兩名陌生乘客一同合乘前往港鐵大埔墟站。的士司機於車上透露，事故導致大尾篤一帶交通嚴重受...",
-        "hk80_northing": 834767,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTTWpSM25SU2RVUzhBRUpfMFlhWjc1RzVHNHowcTBxdDVUZWcxcDRtNTFPMnRld2J2bmR2STRPOFZURnIwMFlBMXJYQ3JwdEcySXc?oc=5",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "【大埔塞車乘客獲邀併車】 大埔汀角路早前因交通意外引致嚴重塞車，多名乘客候車半小時仍未能登車。一名排隊男士截獲空載的士後，主動邀請身旁兩名陌生乘客一同合乘前往港鐵大埔墟站。的士司機於車上透露，事故導致大尾篤一帶交通嚴重受阻。 【抵站包辦90元車 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTTWpSM25SU2RVUzhBRUpfMFlhWjc1RzVHNHowcTBxdDVUZWcxcDRtNTFPMnRld2J2bmR2STRPOFZURnIwMFlBMXJYQ3JwdEcySXc?oc=5",
-            "source": "Instagram 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-11T12:30:06Z"
-          }
-        ],
-        "source": "Instagram 公開貼文",
-        "department": "運輸署 (TD)",
-        "title": "【大埔塞車乘客獲邀併車】 大埔汀角路早前因交通意外引致嚴重塞車，多名乘客候車半小時仍未能登車。一名排隊男士截獲空載的士後，主動邀請身旁兩名陌生乘客一同合乘前往港鐵大埔墟站。的士司機於車上透露，事故導致大尾篤一帶交通嚴重受阻。 【抵站包辦90元車 - Instagram",
-        "id": "054113a15aec"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.16525,
-          22.45236
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "d060e77d1d7732bf",
-        "title": "水務署未來10年內全面淘汰舊式水管 料須涉款逾547億元 - 星島頭條",
-        "summary": "水務署未來10年內全面淘汰舊式水管 料須涉款逾547億元 &nbsp;&nbsp; 星島頭條",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "星島頭條",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOYkE3OGNZWnh3Nmh2aTExd1NBR255U0xGVWxSYjdRdWlLVVRtcFlRYmxrWjc4bGlobG5laXNORkFTelg3WHhZS1loNU1seXVMR2dlQnlBWDJDSk5wTXQ0YUMySlUzczhFUnJyZzg5RWhkWXJSNDl6ODNpZ1RZVTNkSUZJbWh1T3NiRVFueGUwbGF4RGNfdlpjakZEaDA3djltV0xnbF9HNEVSTGJuUVZYNmQ0WG1RT0NwUEVra3dWb2xuSmVjcHFqMFpFS1FpM0lxY1BRZDZFSXBreGZJQk1EeDRBNE5KZklYbzlWaEZQY2JxYVZDUzM5eThUemRiVkVfRmpZdmxJVDdVZTZxSHBWMU1xeUUxWEl0M3dTVjZVMHNYSTNMTG5ITGU0SGJTc24xWXlQQkdYTlkta3pvaU9GZU5SdDZiZVV1WEhzeVh3eVdkUzN2SjBYLWxDS3lETlVvbG91RC1lNA?oc=5",
-        "published_at": "2026-12-11T12:12:33+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "星島頭條",
-            "title": "水務署未來10年內全面淘汰舊式水管 料須涉款逾547億元 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOYkE3OGNZWnh3Nmh2aTExd1NBR255U0xGVWxSYjdRdWlLVVRtcFlRYmxrWjc4bGlobG5laXNORkFTelg3WHhZS1loNU1seXVMR2dlQnlBWDJDSk5wTXQ0YUMySlUzczhFUnJyZzg5RWhkWXJSNDl6ODNpZ1RZVTNkSUZJbWh1T3NiRVFueGUwbGF4RGNfdlpjakZEaDA3djltV0xnbF9HNEVSTGJuUVZYNmQ0WG1RT0NwUEVra3dWb2xuSmVjcHFqMFpFS1FpM0lxY1BRZDZFSXBreGZJQk1EeDRBNE5KZklYbzlWaEZQY2JxYVZDUzM5eThUemRiVkVfRmpZdmxJVDdVZTZxSHBWMU1xeUUxWEl0M3dTVjZVMHNYSTNMTG5ITGU0SGJTc24xWXlQQkdYTlkta3pvaU9GZU5SdDZiZVV1WEhzeVh3eVdkUzN2SjBYLWxDS3lETlVvbG91RC1lNA?oc=5",
-            "published_at": "2026-12-11T12:12:33+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-11T10:50:15Z",
-        "hk80_easting": null,
-        "summary": "財會通過撥款約255億申請 涉新田科技城三寶樹濕地公園等工程 on.cc東網",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzhva1YwLVRXVkpuSW40TGVLTWZwT1pMQXJld2FPc2pINUdOSF9NVDE3TUVzX195MklJWFE3dms2d24zQVZYY3lBTHBFbkl5VFprQnp6OUlLVG83OFZyVzh6eVhPODNEaGhCUjRtS0FmRTlrdlJFeGsteXAyTWRxdEw4Tmlwdl9hSDg0?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "財會通過撥款約255億申請 涉新田科技城三寶樹濕地公園等工程 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzhva1YwLVRXVkpuSW40TGVLTWZwT1pMQXJld2FPc2pINUdOSF9NVDE3TUVzX195MklJWFE3dms2d24zQVZYY3lBTHBFbkl5VFprQnp6OUlLVG83OFZyVzh6eVhPODNEaGhCUjRtS0FmRTlrdlJFeGsteXAyTWRxdEw4Tmlwdl9hSDg0?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-11T10:50:15Z"
-          }
-        ],
-        "source": "on.cc 東網",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "財會通過撥款約255億申請 涉新田科技城三寶樹濕地公園等工程 - on.cc東網",
-        "id": "ad78324e4926"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.23857,
-          22.26367
-        ]
-      },
-      "properties": {
-        "id": "d272211f929d6080",
-        "title": "【香港電動車充電基建再進一步！🚗⚡⭐】 施耐德電氣攜手 Asgard EV 超級充電站，喺柴灣寶源中心（TCL Centre）旗艦超級充電站，引入全港首套 EVlink Pro DC 720 直流超高速充電方案，結合雙方在充電技術及充電站營運方面的專業優勢，為香港車主帶來更便捷、高效 - Instagram",
-        "summary": "【香港電動車充電基建再進一步！🚗⚡⭐】 施耐德電氣攜手 Asgard EV 超級充電站，喺柴灣寶源中心（TCL Centre）旗艦超級充電站，引入全港首套 EVlink Pro DC 720 直流超高",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "柴灣寶源中心",
-        "has_location": true,
-        "hk80_northing": 813874,
-        "hk80_easting": 842627,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83dm80aldUUWx6QVoyd2ZCSGFGeVBGOWw5YXNicklKYk11elc2WEl0b04weGZUNDdaR0dxQmxKdkFMOC1BNTBRaDYtdFBxZUk0VE1XRk5R?oc=5",
-        "published_at": "2026-12-11T10:00:03+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "【香港電動車充電基建再進一步！🚗⚡⭐】 施耐德電氣攜手 Asgard EV 超級充電站，喺柴灣寶源中心（TCL Centre）旗艦超級充電站，引入全港首套 EVlink Pro DC 720 直流超高速充電方案，結合雙方在充電技術及充電站營運方面的專業優勢，為香港車主帶來更便捷、高效 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83dm80aldUUWx6QVoyd2ZCSGFGeVBGOWw5YXNicklKYk11elc2WEl0b04weGZUNDdaR0dxQmxKdkFMOC1BNTBRaDYtdFBxZUk0VE1XRk5R?oc=5",
-            "published_at": "2026-12-11T10:00:03+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "4beaa981563c00d1",
-        "title": "北部都會區將為香港未來發展帶來重大轉變，創造更多住屋、就業機會、基建配套，以及推動創新發展的新機遇。但香港是否已具備所需的人才、專業知識及充滿活力的社區，以實現這個宏大的發展藍圖？ 在這次 Podcast 中，英國建築環境大學（University of the Built En - Instagram",
-        "summary": "北部都會區將為香港未來發展帶來重大轉變，創造更多住屋、就業機會、基建配套，以及推動創新發展的新機遇。但香港是否已具備所需的人才、專業知識及充滿活力的社區，以實現這個宏大的發展藍圖？ 在這次 Podca",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QVXNIdUw1LVc1SHd6TjhlYkpmR2dJaUdzYnJycjdkTHR1bzk2ZnBlOW5jckdPSnVWM3JLN2lfUFRQRHUydjhEeU5rMVJMTTUxU2c?oc=5",
-        "published_at": "2026-12-11T09:46:15+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "北部都會區將為香港未來發展帶來重大轉變，創造更多住屋、就業機會、基建配套，以及推動創新發展的新機遇。但香港是否已具備所需的人才、專業知識及充滿活力的社區，以實現這個宏大的發展藍圖？ 在這次 Podcast 中，英國建築環境大學（University of the Built En - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QVXNIdUw1LVc1SHd6TjhlYkpmR2dJaUdzYnJycjdkTHR1bzk2ZnBlOW5jckdPSnVWM3JLN2lfUFRQRHUydjhEeU5rMVJMTTUxU2c?oc=5",
-            "published_at": "2026-12-11T09:46:15+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-11T09:39:33Z",
-        "hk80_easting": null,
-        "summary": "財委會通過北都工程項目255億撥款 160億推新田科技城前期工程 星島頭條",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNSWpIdHhZa3hlYnpEaHJuQ1NMTkJGNURKY1NtdkpPa3hyQ2V0TWJjYU1GQkNwYl9NajZFelBoV2pnUENrMWk2SnA0OTdmWnF5ZVJHelJfd25qSldwLUdOaktWOEZtVXIxTmppRGVVY0lMTXhtOWVnQnV4NlM5dmJqUEp5MjdDbmtRZVp5bXIzRFVNZ1luY3EyUk80dmtoSUlTUGdPYkwzX0FqTFduelFQMWo5bzNvTE83clV2SGZBYWI1Q1JBWUViQy1OV2dCUTJVWjBFR1ZrTEphUDBEcTNhQ1VTM0tMSU9EVUo5WTVQdm9aaWM4V0tPUk80TGhCdjQ0X2E5U0dNMkxHbzVxUnRhLWNfV0JmMlBHTnVOT0t5VUpMUko5Y2w3WHA5azNXaE5xci1OZnFkbHl5VWU4cHB4SjBSelpFMi1OVGNTQVhLSkowYXNlTVdMdjVBYWpkOXdfcTB1THotcG5xYjBMelVNaldGTlN6YUdONzdqZzFkRU84cUt6Zk52YkUtNkg?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "財委會通過北都工程項目255億撥款 160億推新田科技城前期工程 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNSWpIdHhZa3hlYnpEaHJuQ1NMTkJGNURKY1NtdkpPa3hyQ2V0TWJjYU1GQkNwYl9NajZFelBoV2pnUENrMWk2SnA0OTdmWnF5ZVJHelJfd25qSldwLUdOaktWOEZtVXIxTmppRGVVY0lMTXhtOWVnQnV4NlM5dmJqUEp5MjdDbmtRZVp5bXIzRFVNZ1luY3EyUk80dmtoSUlTUGdPYkwzX0FqTFduelFQMWo5bzNvTE83clV2SGZBYWI1Q1JBWUViQy1OV2dCUTJVWjBFR1ZrTEphUDBEcTNhQ1VTM0tMSU9EVUo5WTVQdm9aaWM4V0tPUk80TGhCdjQ0X2E5U0dNMkxHbzVxUnRhLWNfV0JmMlBHTnVOT0t5VUpMUko5Y2w3WHA5azNXaE5xci1OZnFkbHl5VWU4cHB4SjBSelpFMi1OVGNTQVhLSkowYXNlTVdMdjVBYWpkOXdfcTB1THotcG5xYjBMelVNaldGTlN6YUdONzdqZzFkRU84cUt6Zk52YkUtNkg?oc=5",
-            "source": "星島頭條",
-            "tier": "media",
-            "published_at": "2026-12-11T09:39:33Z"
-          }
-        ],
-        "source": "星島頭條",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "財委會通過北都工程項目255億撥款 160億推新田科技城前期工程 - 星島頭條",
-        "id": "a8e24cb4f08f"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.17129,
-          22.31288
-        ]
-      },
-      "properties": {
-        "id": "2b4590ae80f9a9e7",
-        "title": "🏆【中九龍繞道（油麻地段）項目再奪兩項工程大獎 】🎉 貫通將軍澳與九龍東西的6號幹線於12月6日全線開通，為香港打通一條重要的交通動脈，提供更便捷的出行選擇🚗🌇。由路政署負責興建、全長約4.7公里的中九龍繞道（油麻地段）是6號幹線的重要組成部分✨，當中3.9 - Instagram",
-        "summary": "🏆【中九龍繞道（油麻地段）項目再奪兩項工程大獎 】🎉 貫通將軍澳與九龍東西的6號幹線於12月6日全線開通，為香港打通一條重要的交通動脈，提供更便捷的出行選擇🚗🌇。由路政署負責興建、全長約4.7公里的中",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "油麻地",
-        "has_location": true,
-        "hk80_northing": 819322,
-        "hk80_easting": 835693,
-        "nearest_lamppost": "",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sZVlkUkNzckNTYlZIemlDNjc4QjlmSWpfOTlXcXJNNVRFX196cV9iV2JxMUJ0dzBNZ211NDJ3ODdNRVRhTC02dG1xVWR5blpwYUE?oc=5",
-        "published_at": "2026-12-11T08:02:32+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "🏆【中九龍繞道（油麻地段）項目再奪兩項工程大獎 】🎉 貫通將軍澳與九龍東西的6號幹線於12月6日全線開通，為香港打通一條重要的交通動脈，提供更便捷的出行選擇🚗🌇。由路政署負責興建、全長約4.7公里的中九龍繞道（油麻地段）是6號幹線的重要組成部分✨，當中3.9 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sZVlkUkNzckNTYlZIemlDNjc4QjlmSWpfOTlXcXJNNVRFX196cV9iV2JxMUJ0dzBNZ211NDJ3ODdNRVRhTC02dG1xVWR5blpwYUE?oc=5",
-            "published_at": "2026-12-11T08:02:32+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "c1d1a3fa3dc8a5c7",
-        "title": "【與海外大學生交流「一國兩制」與北部都會區機遇】 今晨很榮幸獲「海上大學」（Semester at Sea）邀請，來到數碼港與一眾到訪香港的同學們舉行分享會。Semester at Sea 是一個非常獨特的全球旅行教育體驗課程，學生們利用一整個學期時間乘船環遊世界、造訪包括香港與新加坡等不同地方，藉此拓展國際視野。 參與是次交流的訪港學生約有三十位，他們大多來自美國、加拿大以及東歐地區。分享會上我向同學介紹香港「一國兩制」獨特優勢，講解香港如何憑藉背靠祖國、聯通世界的國際地位與廣泛的國際網絡，發揮好「超級聯繫人」的角色。 此外，我亦向他們分享了特區政府最新產業政策以及北部都會區長遠發展規劃。我向同學們表示現今創業與發展已不再局限於傳統模式，香港正積極推動創科與新型工業化，為年輕人及初創企業提供龐大發展空間。在場學生對香港的新產業政策和北部都會區發展都充滿興趣與熱情，並在互動環節踴躍提問及分享看法，讓我度過了既充實又愉快的早上。 - Facebook",
-        "summary": "【與海外大學生交流「一國兩制」與北部都會區機遇】 今晨很榮幸獲「海上大學」（Semester at Sea）邀請，來到數碼港與一眾到訪香港的同學們舉行分享會。Semester at Sea 是一個非常",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMikgZBVV95cUxNUHZyNENCQkdxenpZc1lUeUNjNXRUaXpwN3cwVnZmLUJLSG9OWTdHUC0zQ3R0dEtVSlk1WTFZUnowdEcwT3VEd3JLcTh2dUZjRWFkZ2NLOE5HRFFBdUdiMEV3TkIxdW5va29HUkNMTUttYlk4TUtqNlpRbTNXN1ZRYmRacVFVVlZ0RzR4ZXFHRUx2OThYcllVMXdOY0NES3dscDItdTZTVmU4TVA1MXV5RmR1VVNraVVIbGdWdUlHSE1PYnRTUEdNS3Z4VkFhcGxMN1B3WVZPMUxHOERSRHl0eTJEalV1QWFQUXpra2wyUHJjeVNoREpPMFVSWkxOS01RcFg2Z2l6dkJ6UndCV1k3RnBvNk9nZHczWHk2MkFLb0p4RDgtVGh4TlhHaEZUbXM5TUg4dFdVRVNKMWJVYmxKOVNMZWtqMDVnWGlBSW5qMHdLeVVNOFZWYW1xM0lkYXJGeXgyb082TFlWTXlDZldYODFHSHhTQ1hmSGxBcmJQaG52NUg2dDdxalpGd0VSRFNtOUtjQTJPZVdjY2IwSVJXV21WY2h0dUJkZjQ2Y3hCa1o5M1RkUnBCRGVmd3pEdE1Sb21TU1dOdmdPRmgzclVIUml0eWk5U0dZbGZRU3dVVDZvbWNZd3pMMHFLTTlBQ3JhdVZqckdOTUJMaGR6WThVWmh0MWhXUzNvdWNrelQ3TWNhQktrZGp3R3dLRmFtOFhIXzFFZjlESVhYLWhhV2hweEptSzd5ajBYUHdBSkp5WjgtUGVzU2RfYXRrNFNOQkcyRTk4Rjk1SWlkTWliSzFXR0h2cUx5TkpvZUk5NzdjZV9jM1dza1hjU3JaUjhybUktNnl6aGlMXzU4cHVNbVlZNV9XTzBkcENrRHRZRnRqNHgyZG1YQWI4UnFIel9hRFVEZ1Nvb0hJNDJMdVltV2xtS0VfaWdycl9lNFZnNUFFRjBxNTJ6SDAya1dtRGhvUHAzMHIxMnE5ZUJWVlJIMzNOWlpva3VEemVTam0zRU9SN3dYSXBtX0RtUDhaS283S1VJc0E?oc=5",
-        "published_at": "2026-12-11T07:54:51+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "【與海外大學生交流「一國兩制」與北部都會區機遇】 今晨很榮幸獲「海上大學」（Semester at Sea）邀請，來到數碼港與一眾到訪香港的同學們舉行分享會。Semester at Sea 是一個非常獨特的全球旅行教育體驗課程，學生們利用一整個學期時間乘船環遊世界、造訪包括香港與新加坡等不同地方，藉此拓展國際視野。 參與是次交流的訪港學生約有三十位，他們大多來自美國、加拿大以及東歐地區。分享會上我向同學介紹香港「一國兩制」獨特優勢，講解香港如何憑藉背靠祖國、聯通世界的國際地位與廣泛的國際網絡，發揮好「超級聯繫人」的角色。 此外，我亦向他們分享了特區政府最新產業政策以及北部都會區長遠發展規劃。我向同學們表示現今創業與發展已不再局限於傳統模式，香港正積極推動創科與新型工業化，為年輕人及初創企業提供龐大發展空間。在場學生對香港的新產業政策和北部都會區發展都充滿興趣與熱情，並在互動環節踴躍提問及分享看法，讓我度過了既充實又愉快的早上。 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMikgZBVV95cUxNUHZyNENCQkdxenpZc1lUeUNjNXRUaXpwN3cwVnZmLUJLSG9OWTdHUC0zQ3R0dEtVSlk1WTFZUnowdEcwT3VEd3JLcTh2dUZjRWFkZ2NLOE5HRFFBdUdiMEV3TkIxdW5va29HUkNMTUttYlk4TUtqNlpRbTNXN1ZRYmRacVFVVlZ0RzR4ZXFHRUx2OThYcllVMXdOY0NES3dscDItdTZTVmU4TVA1MXV5RmR1VVNraVVIbGdWdUlHSE1PYnRTUEdNS3Z4VkFhcGxMN1B3WVZPMUxHOERSRHl0eTJEalV1QWFQUXpra2wyUHJjeVNoREpPMFVSWkxOS01RcFg2Z2l6dkJ6UndCV1k3RnBvNk9nZHczWHk2MkFLb0p4RDgtVGh4TlhHaEZUbXM5TUg4dFdVRVNKMWJVYmxKOVNMZWtqMDVnWGlBSW5qMHdLeVVNOFZWYW1xM0lkYXJGeXgyb082TFlWTXlDZldYODFHSHhTQ1hmSGxBcmJQaG52NUg2dDdxalpGd0VSRFNtOUtjQTJPZVdjY2IwSVJXV21WY2h0dUJkZjQ2Y3hCa1o5M1RkUnBCRGVmd3pEdE1Sb21TU1dOdmdPRmgzclVIUml0eWk5U0dZbGZRU3dVVDZvbWNZd3pMMHFLTTlBQ3JhdVZqckdOTUJMaGR6WThVWmh0MWhXUzNvdWNrelQ3TWNhQktrZGp3R3dLRmFtOFhIXzFFZjlESVhYLWhhV2hweEptSzd5ajBYUHdBSkp5WjgtUGVzU2RfYXRrNFNOQkcyRTk4Rjk1SWlkTWliSzFXR0h2cUx5TkpvZUk5NzdjZV9jM1dza1hjU3JaUjhybUktNnl6aGlMXzU4cHVNbVlZNV9XTzBkcENrRHRZRnRqNHgyZG1YQWI4UnFIel9hRFVEZ1Nvb0hJNDJMdVltV2xtS0VfaWdycl9lNFZnNUFFRjBxNTJ6SDAya1dtRGhvUHAzMHIxMnE5ZUJWVlJIMzNOWlpva3VEemVTam0zRU9SN3dYSXBtX0RtUDhaS283S1VJc0E?oc=5",
-            "published_at": "2026-12-11T07:54:51+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "東涌西站",
-        "category": "construction",
-        "report_count": 2,
-        "published_at": "2026-12-11T03:12:27Z",
-        "hk80_easting": 812036,
-        "summary": "廉政公署「鐵壁」行動拘14人 揭東涌西站工程造假 月台32條石屎鋼筋支柱24條存施工缺陷 星島頭條",
-        "hk80_northing": 816283,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxOVy1hLU1MbWcwVUppNm04Z3haQm00dUpoZDVLanE5ZVlPd29WdlhEYzhIeFdJQ3JDQ3E4Y0FnemdUNVBtc044QkFqOEVFRzBSTzdyRi0taENzaE4weThkMUh1d1dLdnJvOFo5OGZ3SzJ2ay1VT01PRVRPemNDUE4tMmNMcHo2d3RWTFh0UDRENkl2QVI5bEswdW5Va1Etd2ViSHVKazNPT1NvaVlrOU55S25kZFFfQlJQeUFHZHNhRDBmLWRmbGJDNTB0Sy1RRDhaY3NzWEI2eEYwYW8yZGk4R0xTZXlNY21FVUVtUklJRnRWa1VYQ0JnV2E5Y3VLeFpTTFpZYWN4dHR0Snh5OWY3VGdQR3M2Qi1xZ2hDQWh4OV82WnY0cElRRjF2a1BrRUowSzBiSmVETHlyYzBDMnNSdUN2a3dIRWRXb1AwblNhQzlLSW9pU2VXRnNDcWw2UmFvdnVJWTNzbE1UaEp6aEZ0eEczbTN0MFIxWnJOd1BjRUVOSnZnLVFvb3JLbGtzMktxV0FROXdsUjRyUFE3WGczOVpUNFNxV04yaE9vUnNiTElYSGdZSHFNSENzbFM1cy1Xc3RsSXRSOWgzV045WGlwd1RROHFpUV80SXZQcDNqOVJidEZnNEI4eXNWZHN3UnRyeGRfSGdJZHU?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "廉政公署「鐵壁」行動拘14人 揭東涌西站工程造假 月台32條石屎鋼筋支柱24條存施工缺陷 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxOVy1hLU1MbWcwVUppNm04Z3haQm00dUpoZDVLanE5ZVlPd29WdlhEYzhIeFdJQ3JDQ3E4Y0FnemdUNVBtc044QkFqOEVFRzBSTzdyRi0taENzaE4weThkMUh1d1dLdnJvOFo5OGZ3SzJ2ay1VT01PRVRPemNDUE4tMmNMcHo2d3RWTFh0UDRENkl2QVI5bEswdW5Va1Etd2ViSHVKazNPT1NvaVlrOU55S25kZFFfQlJQeUFHZHNhRDBmLWRmbGJDNTB0Sy1RRDhaY3NzWEI2eEYwYW8yZGk4R0xTZXlNY21FVUVtUklJRnRWa1VYQ0JnV2E5Y3VLeFpTTFpZYWN4dHR0Snh5OWY3VGdQR3M2Qi1xZ2hDQWh4OV82WnY0cElRRjF2a1BrRUowSzBiSmVETHlyYzBDMnNSdUN2a3dIRWRXb1AwblNhQzlLSW9pU2VXRnNDcWw2UmFvdnVJWTNzbE1UaEp6aEZ0eEczbTN0MFIxWnJOd1BjRUVOSnZnLVFvb3JLbGtzMktxV0FROXdsUjRyUFE3WGczOVpUNFNxV04yaE9vUnNiTElYSGdZSHFNSENzbFM1cy1Xc3RsSXRSOWgzV045WGlwd1RROHFpUV80SXZQcDNqOVJidEZnNEI4eXNWZHN3UnRyeGRfSGdJZHU?oc=5",
-            "source": "星島頭條",
-            "tier": "media",
-            "published_at": "2026-12-11T03:12:27Z"
-          },
-          {
-            "title": "八分鐘本地新聞重點｜東涌西站工程問題14人被捕／轉數快銀聯合作推海外掃碼付款 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxOb0tud1hzUGpWZEhVYnZqb1E4VUR0aGpjY1AzNEw5NkJpSjJFSVRybHljb0VIWmJfZDI4NDBWd3VDNFZJLWRWU3dDR0dSNDdnaDZqZHZBT2c1ZUxoX3c0Y2FFME5YNS13RkhYQ3lQTjNDWW44azd4WWJaQkZZWmNQNmxUYnRRbEM3Uk5taTlTcXZhUnBmbHROcEpDYWU3MEtCaFd1WTRUQjhNNUVGdjVSS1RpU3BfOTBhMzdWdEY4RXI4YWlwOXJJU1VyUldNRUVJdDFFLVZWaUtOck1uMWJYTkxYVEtSX3JJU3VjWVY5NzBWY3pXaGJFaDlEdkc4UzNFWGJFYThsQXl4OHZydFJKUUNCenVvYUpseXI3SFZWMFBiQ3IzOWlDd3RwajNacThuSEpmMHdMdkdjaW5CYVhCY1R2UUM2MXZBWHRtTUFGRDBkVVdMVDhINV9tYUNMNDkwR0gwVHAwY0NsV3IyTkc5dnJxSUxhRUEta05SenBiTzFfNzA0NzJ0SFEwNGFWWWFiTFRnbi1iTVJOeFM2T2t3eDNCSVIwRnAtRmpGN2ZYcnlVN1NwZHd1WmdqMEZ5YlJkay1pejhPSXExSS1VMThmUlNEeGZMTlBGNnBEZ0ZhUVkzQQ?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-11T14:30:00Z"
-          }
-        ],
-        "source": "星島頭條",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "廉政公署「鐵壁」行動拘14人 揭東涌西站工程造假 月台32條石屎鋼筋支柱24條存施工缺陷 - 星島頭條",
-        "id": "d1c973f285a8"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          113.94174,
-          22.28527
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-11T02:15:00Z",
-        "hk80_easting": null,
-        "summary": "每日雜誌｜美景樓搭棚3年未拆疑發霉鬆散危危乎業主歎大維修後滲水鼠患加劇憂被追收10萬工程費 星島頭條",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxNd2pnMzJBbnZMM0JLZUF6aEtvTTNhWF9Ed2xXZlE1dVJ2c3F5Q3FrdGt5WGtseWxSZ2RsMEp2UU9BRWw3MWZWSFo2c3JUNExJbkR0aWRTQXhTbWdWU2phalNBanM5anN4a2NuZWlFMDB5bFJZa1VGc3JfdjdkOHdDVGZuLVBjaUt3X09hRmdLdnhMVENlVVhrdERhODFSV1NYLXhuUldJcVFYZ185ZXByVEtsdUpNVG8tWHRnZXl1Rnd6M2FoZTJUT0o1aHFiUHhPRF82NDBpT3BHRlRydC11YmFzNl9NUmRWSFBjMDdlR2N0cFgxWEZuQWJxSnFSNy10X19VUHBIVEhOTlgta00tdi1qSUluTmlHbktaMFFxZ3FrU0NjaFg2WjlJX3diNXJHVm14RjhuUXhJQmNUdmY2Q2s1TW42d2M0VzA0TE50b3FGbGo3NlBEMlhYX05HUm04VXlUX29tNW05TEdGZklRZ2VMeDAtaWlGX25wZHh5OW9OTnRiTUlaVkI1QjdnM3FReGstN3pDY0daNTNLLWI3Wk5rdkM5X1Y4X1RDNUhVai1RU3JxMFNzV0dod1NhdTZuR2VhNW5aNkVITFRWaXZUd3VDWW1nUldSSkJTeFBEQWZvaVJxYW8zVzVUTWk2STB4UV9BVjI3LUgxU1NkVlBNMjVkbVFUdS1WdUM3YzJkeFhfVzRIWmtjU2VUZG5JWi1QSnE1WlRMTWtjNFpEdmN6a3FHeHBYVzc1eEd4bk8tYXRyUFhrMS05Yzl3?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "每日雜誌｜美景樓搭棚3年未拆疑發霉鬆散危危乎業主歎大維修後滲水鼠患加劇憂被追收10萬工程費 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxNd2pnMzJBbnZMM0JLZUF6aEtvTTNhWF9Ed2xXZlE1dVJ2c3F5Q3FrdGt5WGtseWxSZ2RsMEp2UU9BRWw3MWZWSFo2c3JUNExJbkR0aWRTQXhTbWdWU2phalNBanM5anN4a2NuZWlFMDB5bFJZa1VGc3JfdjdkOHdDVGZuLVBjaUt3X09hRmdLdnhMVENlVVhrdERhODFSV1NYLXhuUldJcVFYZ185ZXByVEtsdUpNVG8tWHRnZXl1Rnd6M2FoZTJUT0o1aHFiUHhPRF82NDBpT3BHRlRydC11YmFzNl9NUmRWSFBjMDdlR2N0cFgxWEZuQWJxSnFSNy10X19VUHBIVEhOTlgta00tdi1qSUluTmlHbktaMFFxZ3FrU0NjaFg2WjlJX3diNXJHVm14RjhuUXhJQmNUdmY2Q2s1TW42d2M0VzA0TE50b3FGbGo3NlBEMlhYX05HUm04VXlUX29tNW05TEdGZklRZ2VMeDAtaWlGX25wZHh5OW9OTnRiTUlaVkI1QjdnM3FReGstN3pDY0daNTNLLWI3Wk5rdkM5X1Y4X1RDNUhVai1RU3JxMFNzV0dod1NhdTZuR2VhNW5aNkVITFRWaXZUd3VDWW1nUldSSkJTeFBEQWZvaVJxYW8zVzVUTWk2STB4UV9BVjI3LUgxU1NkVlBNMjVkbVFUdS1WdUM3YzJkeFhfVzRIWmtjU2VUZG5JWi1QSnE1WlRMTWtjNFpEdmN6a3FHeHBYVzc1eEd4bk8tYXRyUFhrMS05Yzl3?oc=5",
-            "source": "星島頭條",
-            "tier": "media",
-            "published_at": "2026-12-11T02:15:00Z"
-          }
-        ],
-        "source": "星島頭條",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "每日雜誌｜美景樓搭棚3年未拆疑發霉鬆散危危乎業主歎大維修後滲水鼠患加劇憂被追收10萬工程費 - 星島頭條",
-        "id": "6f48122f23da"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "西營盤",
-        "category": "fire",
-        "report_count": 1,
-        "published_at": "2026-12-10T14:49:23Z",
-        "hk80_easting": 833031,
-        "summary": "西營盤男子吸煙焫着床單釀火警 190住戶疏散1人不適送院 on.cc東網",
-        "hk80_northing": 816318,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjhENmd2S0FNaks4ZHBLTy1UTFRlU1c2Umt4SFhzNFRRZmQ1T0R0TDNUSmJnMlctY09hZUEzdHhIYmc2TFZHbi10R0NfVzZZbVB4bkY3cFN4dFplQlhLOC1CcGRBemdSLXVTaUs3VnJ5VzdXTGZvd1hPaThEMUwtVUNGQkNSd3dWTHVv?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "西營盤男子吸煙焫着床單釀火警 190住戶疏散1人不適送院 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjhENmd2S0FNaks4ZHBLTy1UTFRlU1c2Umt4SFhzNFRRZmQ1T0R0TDNUSmJnMlctY09hZUEzdHhIYmc2TFZHbi10R0NfVzZZbVB4bkY3cFN4dFplQlhLOC1CcGRBemdSLXVTaUs3VnJ5VzdXTGZvd1hPaThEMUwtVUNGQkNSd3dWTHVv?oc=5",
-            "source": "on.cc 東網",
-            "tier": "media",
-            "published_at": "2026-12-10T14:49:23Z"
-          }
-        ],
-        "source": "on.cc 東網",
-        "department": "消防處 (FSD)",
-        "title": "西營盤男子吸煙焫着床單釀火警 190住戶疏散1人不適送院 - on.cc東網",
-        "id": "0db845f6d028"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.14546,
-          22.28575
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "",
-        "category": "construction",
-        "report_count": 1,
-        "published_at": "2026-12-10T14:16:00Z",
-        "hk80_easting": null,
-        "summary": "民政事務總署工程督察涉收受承建商賄款及貸款 與另外五人被廉署拘控 TVB",
-        "hk80_northing": null,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNOVR4NmVoSk9lcUt2UzNISlNtS0JwMU9DQ2FWUGh3bE1xRTM3R2h1WVU1RUMtNmRPREQ5aDVRMkZlcUMyQmo3ZmtYdFdhaUJLMExKYTN2LTd6WHZTb3ZGWlhVOUYtTGpERjBZX1R5SU5Kd0dyRW54TzIxU0dGUWdGckJ2VEtQbmw2XzBVQ0ZVbjRBQk94YzJqNFVYMmdwRjEtNXlfYjg1MHJQWm5vSldCdU43eGhIVHhOMWNKM3BmWVVkZ3VNanZuajNOR1paWTRmOGZ4a0ZSNnBoOVpWMXR4MXNWRy1jNnZxMUowUnBJYlJxMVJLTnZhcVp6NnhFV1ZlU3UzaXptMGV4dXA4bUFiTjV1ZzJaZm5PSmhfXzE2SnBPYVJCQ0toQ2E1ZDlkUzZnSjgwVmlTeEhxbmJFLUpLV3hiYXZqMl92NzhScmg1UV9OR2pUVy1aenhBQlRwdl9nQndiYlNLbWtIX1lmU2s1dGh6UmhtM3VoV0pRbHlnTnZtc2ktbVJObnBlZ0RpaFJPa3JyNnJiTTROMmE2VFZ0SnRyRFhvTU9ERnFWakRXZndPR3FpcWY1Z053Zw?oc=5",
-        "has_location": false,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "民政事務總署工程督察涉收受承建商賄款及貸款 與另外五人被廉署拘控 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNOVR4NmVoSk9lcUt2UzNISlNtS0JwMU9DQ2FWUGh3bE1xRTM3R2h1WVU1RUMtNmRPREQ5aDVRMkZlcUMyQmo3ZmtYdFdhaUJLMExKYTN2LTd6WHZTb3ZGWlhVOUYtTGpERjBZX1R5SU5Kd0dyRW54TzIxU0dGUWdGckJ2VEtQbmw2XzBVQ0ZVbjRBQk94YzJqNFVYMmdwRjEtNXlfYjg1MHJQWm5vSldCdU43eGhIVHhOMWNKM3BmWVVkZ3VNanZuajNOR1paWTRmOGZ4a0ZSNnBoOVpWMXR4MXNWRy1jNnZxMUowUnBJYlJxMVJLTnZhcVp6NnhFV1ZlU3UzaXptMGV4dXA4bUFiTjV1ZzJaZm5PSmhfXzE2SnBPYVJCQ0toQ2E1ZDlkUzZnSjgwVmlTeEhxbmJFLUpLV3hiYXZqMl92NzhScmg1UV9OR2pUVy1aenhBQlRwdl9nQndiYlNLbWtIX1lmU2s1dGh6UmhtM3VoV0pRbHlnTnZtc2ktbVJObnBlZ0RpaFJPa3JyNnJiTTROMmE2VFZ0SnRyRFhvTU9ERnFWakRXZndPR3FpcWY1Z053Zw?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-10T14:16:00Z"
-          }
-        ],
-        "source": "TVB 無綫新聞",
-        "department": "發展局 / 路政署 / 運流局",
-        "title": "民政事務總署工程督察涉收受承建商賄款及貸款 與另外五人被廉署拘控 - TVB",
-        "id": "1675d7f38231"
-      },
-      "type": "Feature",
-      "geometry": null
-    },
-    {
-      "properties": {
-        "source_tier": "social",
-        "location_name": "土瓜灣漆咸道北與江西街",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2026-12-10T10:32:37Z",
-        "hk80_easting": 838024,
-        "summary": "土瓜灣爆水管淹浸地舖！為何需要兩小時才完全關閉水掣？ 昨日（9日）傍晚約五時，土瓜灣漆咸道北與江西街交界一條直徑300毫米的食水供水管爆裂。路面隨即出現多個「噴泉」，大量黃泥水不斷湧出，水深一度及膝，附近一帶地舖亦受波及...",
-        "hk80_northing": 820192,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Kdk1wQk5fRHU3RFRSMmZMMlY0dUlscml6Tlg0ZlNhaGR3RzhxUk9XZ1ZmamF6SDRlWDdtbmloaGdmTWwwSE8yX2JJRmhzM3lQUHZ1aWhR?oc=5",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "土瓜灣爆水管淹浸地舖！為何需要兩小時才完全關閉水掣？ 昨日（9日）傍晚約五時，土瓜灣漆咸道北與江西街交界一條直徑300毫米的食水供水管爆裂。路面隨即出現多個「噴泉」，大量黃泥水不斷湧出，水深一度及膝，附近一帶地舖亦受波及。適逢下班繁忙時段，路面嚴 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Kdk1wQk5fRHU3RFRSMmZMMlY0dUlscml6Tlg0ZlNhaGR3RzhxUk9XZ1ZmamF6SDRlWDdtbmloaGdmTWwwSE8yX2JJRmhzM3lQUHZ1aWhR?oc=5",
-            "source": "Instagram 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-10T10:32:37Z"
-          }
-        ],
-        "source": "Instagram 公開貼文",
-        "department": "水務署 (WSD)",
-        "title": "土瓜灣爆水管淹浸地舖！為何需要兩小時才完全關閉水掣？ 昨日（9日）傍晚約五時，土瓜灣漆咸道北與江西街交界一條直徑300毫米的食水供水管爆裂。路面隨即出現多個「噴泉」，大量黃泥水不斷湧出，水深一度及膝，附近一帶地舖亦受波及。適逢下班繁忙時段，路面嚴 - Instagram",
-        "id": "d66fb77afbb2"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.19392,
-          22.32074
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "social",
-        "location_name": "九龍城方向介乎新柳街與江西街",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2026-12-09T15:07:27Z",
-        "hk80_easting": 837302,
-        "summary": "⚠️ 土瓜灣馬頭圍道爆水管，街道頓成澤國，水深及膝，途人要涉水而行。 受事故影響，漆咸道北往九龍城方向介乎新柳街與江西街之間全線封閉，多條巴士路線須改道。 📰👉🏻 https://hk.epochtimes.com...",
-        "hk80_northing": 819473,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3ZEpvNFFGUXMyM3FaS3k2LUVpSHp2OE9aNDJLT0wxSU91TjFZZ3ZmTTFncW56UXZFajF6QVR6OV9mS0tQZlVsblRVSmFsOUJmTjYzQ0tn?oc=5",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "⚠️ 土瓜灣馬頭圍道爆水管，街道頓成澤國，水深及膝，途人要涉水而行。 受事故影響，漆咸道北往九龍城方向介乎新柳街與江西街之間全線封閉，多條巴士路線須改道。 📰👉🏻 https://hk.epochtimes.com/news/2026-12-09/1354776 來源：吳銳略攝 ✍︎ 給讀者的信 → http - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3ZEpvNFFGUXMyM3FaS3k2LUVpSHp2OE9aNDJLT0wxSU91TjFZZ3ZmTTFncW56UXZFajF6QVR6OV9mS0tQZlVsblRVSmFsOUJmTjYzQ0tn?oc=5",
-            "source": "Instagram 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-09T15:07:27Z"
-          }
-        ],
-        "source": "Instagram 公開貼文",
-        "department": "水務署 (WSD)",
-        "title": "⚠️ 土瓜灣馬頭圍道爆水管，街道頓成澤國，水深及膝，途人要涉水而行。 受事故影響，漆咸道北往九龍城方向介乎新柳街與江西街之間全線封閉，多條巴士路線須改道。 📰👉🏻 https://hk.epochtimes.com/news/2026-12-09/1354776 來源：吳銳略攝 ✍︎ 給讀者的信 → http - Instagram",
-        "id": "af6e095b81ff"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.18691,
-          22.31424
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "edef375d3d8db0bd",
-        "title": "水務署搶修漆咸道北爆裂水管食水供應不受影響- 香港 - 香港文匯報",
-        "summary": "水務署搶修漆咸道北爆裂水管食水供應不受影響- 香港 &nbsp;&nbsp; 香港文匯報",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtamFaODVVa05TV2Fobm8zekhlaV8zNjNmbUdFY1MycWZLUmw2NWs1QlFFYlRTd1FjbkhHcVV0Q1JseVRIVXRKNlpKR3NncjdyZzhVNVRSamhfRGZTR2VaMHpDOFIwQ05EVEFoX3VXVEI2RGoyczQ0?oc=5",
-        "published_at": "2026-12-09T14:44:24+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "水務署搶修漆咸道北爆裂水管食水供應不受影響- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtamFaODVVa05TV2Fobm8zekhlaV8zNjNmbUdFY1MycWZLUmw2NWs1QlFFYlRTd1FjbkhHcVV0Q1JseVRIVXRKNlpKR3NncjdyZzhVNVRSamhfRGZTR2VaMHpDOFIwQ05EVEFoX3VXVEI2RGoyczQ0?oc=5",
-            "published_at": "2026-12-09T14:44:24+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "土瓜灣",
-        "category": "water",
-        "report_count": 2,
-        "published_at": "2026-12-09T13:51:34Z",
-        "hk80_easting": 837703,
-        "summary": "土瓜灣爆水管｜漆咸道北全封逾4小時未開 水務署續搶修 出動「吸水小鯨魚」 星島頭條",
-        "hk80_northing": 819874,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPWl82Qy04bjRzMmp5d0dVS2JvS2lfT2Z2d0pQN1J3SVBJQUJ2MVFybGhpTmoxZlZUNHVHWDgxaC1Bd3FJQjhYN3hyOS1UVFktYmREV2VnY25vS1E3X1ZPWEFNaWdZbmxjZUFTMkpkaTVQd2pSUjNMTzVZSldRZ254a0xwNlVWcXZFOUM5RG8zbXlVU0gtb1o0WHhBMlJTU2NVMDFTNmNJWGRpbWJWOWxibFY2WS1DdUZabU4xczNzVFhXS0xIQ29QZkphSnl0QUphUGY5NmxLd1RiOHlkMEFEbDBoMU1fYlk1cGNnMm80a2xqVGRWZWhmVkNIRXQ0NEtkblBYV3ltZWlNNUhLTHRWcVViR0dVby1feUo4WC1KQWVCZ1pEcnhwaDhiNTViYmdBZUlJa3Y2dzlxZGZTZWRJYS1xV19iQzRhel80cTBxdmlvUTVyaHNvWE9ybWNHNmxaUzg0eG1iSjNRb2Q3bklfTkZNQTcyV2diQ2twMTZ2aThZQXRycEJiUmpiYko3TU1hUDBWczg1UjJJY0oyRkFTeDd5bE5uWHJNYWJ5U3g2cWlFMklJQU5lY0lvcGc4UTQtR1dzM1g2aWtwZw?oc=5",
-        "has_location": true,
-        "has_social": true,
-        "reports": [
-          {
-            "title": "土瓜灣爆水管｜漆咸道北全封逾4小時未開 水務署續搶修 出動「吸水小鯨魚」 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPWl82Qy04bjRzMmp5d0dVS2JvS2lfT2Z2d0pQN1J3SVBJQUJ2MVFybGhpTmoxZlZUNHVHWDgxaC1Bd3FJQjhYN3hyOS1UVFktYmREV2VnY25vS1E3X1ZPWEFNaWdZbmxjZUFTMkpkaTVQd2pSUjNMTzVZSldRZ254a0xwNlVWcXZFOUM5RG8zbXlVU0gtb1o0WHhBMlJTU2NVMDFTNmNJWGRpbWJWOWxibFY2WS1DdUZabU4xczNzVFhXS0xIQ29QZkphSnl0QUphUGY5NmxLd1RiOHlkMEFEbDBoMU1fYlk1cGNnMm80a2xqVGRWZWhmVkNIRXQ0NEtkblBYV3ltZWlNNUhLTHRWcVViR0dVby1feUo4WC1KQWVCZ1pEcnhwaDhiNTViYmdBZUlJa3Y2dzlxZGZTZWRJYS1xV19iQzRhel80cTBxdmlvUTVyaHNvWE9ybWNHNmxaUzg0eG1iSjNRb2Q3bklfTkZNQTcyV2diQ2twMTZ2aThZQXRycEJiUmpiYko3TU1hUDBWczg1UjJJY0oyRkFTeDd5bE5uWHJNYWJ5U3g2cWlFMklJQU5lY0lvcGc4UTQtR1dzM1g2aWtwZw?oc=5",
-            "source": "星島頭條",
-            "tier": "media",
-            "published_at": "2026-12-09T13:51:34Z"
-          },
-          {
-            "title": "📌訪問——土瓜灣江西街一帶爆水管 感謝無線新聞的採訪。 土瓜灣昨天（2026年12月9日）有水管爆裂導致水浸。指水浸令附近交通受阻。署方到場需時，經水務處搶修後，早上6時許部分受影響行車線重開。 阿博表示：“一水浸時，附近交通較擠塞，過來救援的部門會被塞 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kRjl5bU5nSmwwOU5VSC1icFRqSVF4Z1pHWlhodlJSaGdXbnlMMENzdFFnNmg1RGYtbmQ1NmFiYzZJVzFwdGo0Xy1aSnFuWUlUWXc?oc=5",
-            "source": "Instagram 公開貼文",
-            "tier": "social",
-            "published_at": "2026-12-10T10:31:28Z"
-          }
-        ],
-        "source": "星島頭條",
-        "department": "水務署 (WSD)",
-        "title": "土瓜灣爆水管｜漆咸道北全封逾4小時未開 水務署續搶修 出動「吸水小鯨魚」 - 星島頭條",
-        "id": "6f29470745f2"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.1908,
-          22.31786
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "406f4de1cb48147f",
-        "title": "台灣彰化一塑膠工廠發生火警 廠内黃金和百萬現金付之一炬 - hkcna.hk",
-        "summary": "台灣彰化一塑膠工廠發生火警 廠内黃金和百萬現金付之一炬 &nbsp;&nbsp; hkcna.hk",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xSHY3VW5yeGgxZ3FqNHdrMGlHNWxDbjFxdEVDQ0E3dk8xdU1jOUVsU0J2Mm5vNkRQMUhhWlpJaFNHQkFSTDZybjRxQ0ctamYwZ0pHdXBhSGNMT29CczFzeE1ubjFHVUF1MUNCbGR5bw?oc=5",
-        "published_at": "2026-12-08T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "台灣彰化一塑膠工廠發生火警 廠内黃金和百萬現金付之一炬 - hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xSHY3VW5yeGgxZ3FqNHdrMGlHNWxDbjFxdEVDQ0E3dk8xdU1jOUVsU0J2Mm5vNkRQMUhhWlpJaFNHQkFSTDZybjRxQ0ctamYwZ0pHdXBhSGNMT29CczFzeE1ubjFHVUF1MUNCbGR5bw?oc=5",
-            "published_at": "2026-12-08T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "bf17d2293c44a41a",
-        "title": "香港政府新聞網- 水務署資訊保安事故不涉個人用戶 - 香港政府新聞網",
-        "summary": "香港政府新聞網- 水務署資訊保安事故不涉個人用戶 &nbsp;&nbsp; 香港政府新聞網",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hd1p6MVVPQWE0NERPbUFzbWE2dl82R3hEQWpDU0YzeVFKR21wLWJnVFlHMldjaXFEYkkzXzM1RUN0NzZ6NzZOT0NQMnZzR0lvZkVtV0hHX1FyLThFaF9lOFlGNFJLbGtueHZ6YXJFMzNIRFhKSUlJTg?oc=5",
-        "published_at": "2026-12-05T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "香港政府新聞網- 水務署資訊保安事故不涉個人用戶 - 香港政府新聞網",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hd1p6MVVPQWE0NERPbUFzbWE2dl82R3hEQWpDU0YzeVFKR21wLWJnVFlHMldjaXFEYkkzXzM1RUN0NzZ6NzZOT0NQMnZzR0lvZkVtV0hHX1FyLThFaF9lOFlGNFJLbGtueHZ6YXJFMzNIRFhKSUlJTg?oc=5",
-            "published_at": "2026-12-05T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.13697,
-          22.25043
-        ]
-      },
-      "properties": {
-        "id": "f554cfd3d00c04be",
-        "title": "有片｜香港仔華富邨爆水管 鹹水柱噴射逾3米高 未有影響行車線 - 香港01",
-        "summary": "有片｜香港仔華富邨爆水管 鹹水柱噴射逾3米高 未有影響行車線 &nbsp;&nbsp; 香港01",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "香港仔華富邨",
-        "has_location": true,
-        "hk80_northing": 812407,
-        "hk80_easting": 832155,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQdEROMWlmNU53STFzb3RWdGZQRGRDY3V3NUgtNlAtTUgxUXRJTllFQVpPeUJuRFNscFhJYTBIRzhwM3BpS0M2VThCWkt0NkNka28tV3R3b2ZMc3RLdlluUDI5aGZ1U0VNdjhnVUpXelkwdWdhZU5Qa2JKdzhNVXZ3NmdTclBDVFhqSVFtSkoxVTdnSnRWVkxFME83d2N2OF80eGUzUXN2c0dMMVhWSEZBT3Yzb2xudG5pblFjV1h3cjRrRlNWUzRxLWVnTS1IX0VHaGdvd1VNOVJDaktCMDhhLWNUVVFPTjhwQ0txa3hqQnQtelFRTWNlTUd6Y09lVVRyM0U3eTlZbkJ1c3NRdzRjajRESGJ2akQ0UG42Y0xtZmtSVnVUNUlVMmx4NXdQRkpxMVBwOWpTcnBILXRUQVo3YWRVMTl5aHVxZUVxSDduVGFDd1l5S3dKdXBlMzY3dFEtODBfek16WWtpek5jclpxaHF0LThiTmpKeEFNbHhMemlkdnlZT3pZelFJakNMODhyTUFfLU1Vd3J2QXc?oc=5",
-        "published_at": "2026-12-05T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "有片｜香港仔華富邨爆水管 鹹水柱噴射逾3米高 未有影響行車線 - 香港01",
-            "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQdEROMWlmNU53STFzb3RWdGZQRGRDY3V3NUgtNlAtTUgxUXRJTllFQVpPeUJuRFNscFhJYTBIRzhwM3BpS0M2VThCWkt0NkNka28tV3R3b2ZMc3RLdlluUDI5aGZ1U0VNdjhnVUpXelkwdWdhZU5Qa2JKdzhNVXZ3NmdTclBDVFhqSVFtSkoxVTdnSnRWVkxFME83d2N2OF80eGUzUXN2c0dMMVhWSEZBT3Yzb2xudG5pblFjV1h3cjRrRlNWUzRxLWVnTS1IX0VHaGdvd1VNOVJDaktCMDhhLWNUVVFPTjhwQ0txa3hqQnQtelFRTWNlTUd6Y09lVVRyM0U3eTlZbkJ1c3NRdzRjajRESGJ2akQ0UG42Y0xtZmtSVnVUNUlVMmx4NXdQRkpxMVBwOWpTcnBILXRUQVo3YWRVMTl5aHVxZUVxSDduVGFDd1l5S3dKdXBlMzY3dFEtODBfek16WWtpek5jclpxaHF0LThiTmpKeEFNbHhMemlkdnlZT3pZelFJakNMODhyTUFfLU1Vd3J2QXc?oc=5",
-            "published_at": "2026-12-05T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "1f79f96aa0836c5e",
-        "title": "水務署電子申請系統被黑客入侵 當局正調查是否涉及個人資料外洩 - 香港電台新聞網",
-        "summary": "水務署電子申請系統被黑客入侵 當局正調查是否涉及個人資料外洩 &nbsp;&nbsp; 香港電台新聞網",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uREZPQVJPTXZCaThpX2RCX2EwQ3UtUGtEY1JqRXVLQ092RDB3cWZGdGM5eGtORGl1RzNIRnlGd0tkYktMbExaNUxidk5XenFQSmhnVHo1M1FsSEYtRUM0NXpaQ3BDcVRTM25ydzlMNA?oc=5",
-        "published_at": "2026-12-05T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "水務署電子申請系統被黑客入侵 當局正調查是否涉及個人資料外洩 - 香港電台新聞網",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uREZPQVJPTXZCaThpX2RCX2EwQ3UtUGtEY1JqRXVLQ092RDB3cWZGdGM5eGtORGl1RzNIRnlGd0tkYktMbExaNUxidk5XenFQSmhnVHo1M1FsSEYtRUM0NXpaQ3BDcVRTM25ydzlMNA?oc=5",
-            "published_at": "2026-12-05T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "882aa65be5ee4d8d",
-        "title": "香港水務署電子申請系統被黑客入侵 涉1400名系統用戶 - www.hkcna.hk",
-        "summary": "香港水務署電子申請系統被黑客入侵 涉1400名系統用戶 &nbsp;&nbsp; www.hkcna.hk",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vMjJtRFF5SFc2V1FnRUlRbjJKM0llakZhWnR0azIyRjdMSG5taDNDalFld0FCZ2ZyWkdObUNqNVZMdXM4clJ4SmdZU0kwdjNPVzFRRDdPWlIyNmNodEQwd3VkM1J0S1VpN3hVYk9sUkZOTDQ?oc=5",
-        "published_at": "2026-12-05T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "香港水務署電子申請系統被黑客入侵 涉1400名系統用戶 - www.hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vMjJtRFF5SFc2V1FnRUlRbjJKM0llakZhWnR0azIyRjdMSG5taDNDalFld0FCZ2ZyWkdObUNqNVZMdXM4clJ4SmdZU0kwdjNPVzFRRDdPWlIyNmNodEQwd3VkM1J0S1VpN3hVYk9sUkZOTDQ?oc=5",
-            "published_at": "2026-12-05T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "跑馬地",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2026-12-04T08:00:00Z",
-        "hk80_easting": 836587,
-        "summary": "跑馬地有後巷爆水管 凌晨4時恢復供水 TVB",
-        "hk80_northing": 815045,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaFp4TlAzV2xWcUI2dDcxUVpmakJMWDUwQ1VWUTltN0tDelo4TEszb1V0YTg1X2NmNTJVbm4zSzctR21ld0dsQzNkaVFLek1rbTN2S2tmaTU1Vy1acUVKY0wtU1JSLU8xSGJXZ3lJWTBPWFJQN21hV2hRZEtSc0hBR3kxTmROUFRJR0U5N25lWEduQkcwQWtscHRJWm9sQS02bGV0ZWxVLTh3b2gtM05lUUE2ck40UGhJYWIwRUVIMlZRRHBmQk1pUnR0dENqR3RRTDJEVmxNczNkSWU2NVMtdUhqajV4bFVrR2hrcWQyVUlJVlU5LTVkTXY1c0VrY01YSW9HSExIbVQ?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "跑馬地有後巷爆水管 凌晨4時恢復供水 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaFp4TlAzV2xWcUI2dDcxUVpmakJMWDUwQ1VWUTltN0tDelo4TEszb1V0YTg1X2NmNTJVbm4zSzctR21ld0dsQzNkaVFLek1rbTN2S2tmaTU1Vy1acUVKY0wtU1JSLU8xSGJXZ3lJWTBPWFJQN21hV2hRZEtSc0hBR3kxTmROUFRJR0U5N25lWEduQkcwQWtscHRJWm9sQS02bGV0ZWxVLTh3b2gtM05lUUE2ck40UGhJYWIwRUVIMlZRRHBmQk1pUnR0dENqR3RRTDJEVmxNczNkSWU2NVMtdUhqajV4bFVrR2hrcWQyVUlJVlU5LTVkTXY1c0VrY01YSW9HSExIbVQ?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-12-04T08:00:00Z"
-          }
-        ],
-        "source": "TVB 無綫新聞",
-        "department": "水務署 (WSD)",
-        "title": "跑馬地有後巷爆水管 凌晨4時恢復供水 - TVB",
-        "id": "f9db310736fe"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.17997,
-          22.27426
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.13697,
-          22.25043
-        ]
-      },
-      "properties": {
-        "id": "d9d9bec9db3f3a29",
-        "title": "香港仔華富邨重建地盤 吊船傾側撞跌工人 復遭鐵枝插傷腳送院 - 香港01",
-        "summary": "香港仔華富邨重建地盤 吊船傾側撞跌工人 復遭鐵枝插傷腳送院 &nbsp;&nbsp; 香港01",
-        "category": "construction",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "香港仔華富邨",
-        "has_location": true,
-        "hk80_northing": 812407,
-        "hk80_easting": 832155,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNTFU4cWNneFdHUjgzLVVFazctdWZsbjRrUlF1a1lyZ1hFM3JWRHBQUUhiYjJmaW9FRGowcXJfR1dGNjJxb0NpeEZRQWxFblRhQWpRVGVHYjUySFJDNTl6WG1lQ1lvU1Utdm9uVkZESUhGZnRreUNXVjJjYzlGdDNtcHNneHhCTE9USUpSWHVVYmRGWk90SFBscVVDR2pHUFJLSDJSZXJ0cEMySUczbFNDejJ2UFBINlpBak4yXzFaa1JtUGlsMVpTRjlhNU8zR19OQU05emhLRkRmaEZxOTc0M2UzdWZYWks5VlpkSDBJbXllWWNwR2N5elJVekpBeXluNVV0TTlFOXpvNE5ZN0dudnlLTEpXQWNkYVdwWm9OZXR5QUM4cDY5SC1jMEY5bS11YkUwZmd3RUZJM0VlSUQ5b0lqdFhuT043OUJmbDA3RkJodlZaSUNKeFgyRlNuVDlveFR2Mm13TzhRb2JWUjJROXF6emRVdDNZUUQwTmE2a2lYX1lVTXh3ODIwbVFLZllJM2dwNExobnJTTlg5UnJZWTdNUkE?oc=5",
-        "published_at": "2026-12-02T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "香港仔華富邨重建地盤 吊船傾側撞跌工人 復遭鐵枝插傷腳送院 - 香港01",
-            "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNTFU4cWNneFdHUjgzLVVFazctdWZsbjRrUlF1a1lyZ1hFM3JWRHBQUUhiYjJmaW9FRGowcXJfR1dGNjJxb0NpeEZRQWxFblRhQWpRVGVHYjUySFJDNTl6WG1lQ1lvU1Utdm9uVkZESUhGZnRreUNXVjJjYzlGdDNtcHNneHhCTE9USUpSWHVVYmRGWk90SFBscVVDR2pHUFJLSDJSZXJ0cEMySUczbFNDejJ2UFBINlpBak4yXzFaa1JtUGlsMVpTRjlhNU8zR19OQU05emhLRkRmaEZxOTc0M2UzdWZYWks5VlpkSDBJbXllWWNwR2N5elJVekpBeXluNVV0TTlFOXpvNE5ZN0dudnlLTEpXQWNkYVdwWm9OZXR5QUM4cDY5SC1jMEY5bS11YkUwZmd3RUZJM0VlSUQ5b0lqdFhuT043OUJmbDA3RkJodlZaSUNKeFgyRlNuVDlveFR2Mm13TzhRb2JWUjJROXF6emRVdDNZUUQwTmE2a2lYX1lVTXh3ODIwbVFLZllJM2dwNExobnJTTlg5UnJZWTdNUkE?oc=5",
-            "published_at": "2026-12-02T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.10589,
-          22.34243
-        ]
-      },
-      "properties": {
-        "id": "cb24b085cb1e27c3",
-        "title": "青衣鐵皮倉三級火濃煙沖天近4小時救熄無人受傷- 香港 - 香港文匯報",
-        "summary": "青衣鐵皮倉三級火濃煙沖天近4小時救熄無人受傷- 香港 &nbsp;&nbsp; 香港文匯報",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "青衣",
-        "has_location": true,
-        "hk80_northing": 822596,
-        "hk80_easting": 828956,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DTXZIdE90NTdxVW03ZjUxc1FBa3d1YXJEWkRfS0wweUl3SjIycDlnbGZ6Q21YdXk5SE0teG1UbXhraFBnX295Mk1PaWVMdDlXSTlncENLY0E4ZGdlR2FQSi1rZGs0bk5YNlZ4TmVYbFhxY0cxT1lr?oc=5",
-        "published_at": "2026-11-30T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "青衣鐵皮倉三級火濃煙沖天近4小時救熄無人受傷- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DTXZIdE90NTdxVW03ZjUxc1FBa3d1YXJEWkRfS0wweUl3SjIycDlnbGZ6Q21YdXk5SE0teG1UbXhraFBnX295Mk1PaWVMdDlXSTlncENLY0E4ZGdlR2FQSi1rZGs0bk5YNlZ4TmVYbFhxY0cxT1lr?oc=5",
-            "published_at": "2026-11-30T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.10589,
-          22.34243
-        ]
-      },
-      "properties": {
-        "id": "eb032cc0fed52763",
-        "title": "青衣鐵皮貨倉三級火大致救熄 - 香港電台新聞網",
-        "summary": "青衣鐵皮貨倉三級火大致救熄 &nbsp;&nbsp; 香港電台新聞網",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "青衣",
-        "has_location": true,
-        "hk80_northing": 822596,
-        "hk80_easting": 828956,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BUVZqdjhGU1pPRnJRallGMGpaTE03MXUyMk9LRFFPLUhaUTlFdVBrdm10MVlsM1k0QU5jVm9vRk1xTjloTXFEcmRfa0Z2WnJFN2VscXNNZmdNYmJRNEFQeDIwM3lldmppNzZHYTBENA?oc=5",
-        "published_at": "2026-11-29T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "青衣鐵皮貨倉三級火大致救熄 - 香港電台新聞網",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BUVZqdjhGU1pPRnJRallGMGpaTE03MXUyMk9LRFFPLUhaUTlFdVBrdm10MVlsM1k0QU5jVm9vRk1xTjloTXFEcmRfa0Z2WnJFN2VscXNNZmdNYmJRNEFQeDIwM3lldmppNzZHYTBENA?oc=5",
-            "published_at": "2026-11-29T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.17129,
-          22.31288
-        ]
-      },
-      "properties": {
-        "id": "933b7cd74e7f1a77",
-        "title": "（有片）油麻地唐樓火警約50人疏散疑戶主煮食肇禍- 香港 - 香港文匯報",
-        "summary": "（有片）油麻地唐樓火警約50人疏散疑戶主煮食肇禍- 香港 &nbsp;&nbsp; 香港文匯報",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "油麻地",
-        "has_location": true,
-        "hk80_northing": 819322,
-        "hk80_easting": 835693,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8ySUtCUnpVdTlGSVlTeGFXNjVsQWJheU1wV1B0S183LUdJb09kLWpFdWNfa1hDMFZPSXU4MkQ1dW1nVkNZY0wxVTFqQkNwRUNES043MWlFc2l2WHZjRXc2LU1JenpIQUYxVE5TeUxncklvM09VbDNZ?oc=5",
-        "published_at": "2026-11-29T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "（有片）油麻地唐樓火警約50人疏散疑戶主煮食肇禍- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8ySUtCUnpVdTlGSVlTeGFXNjVsQWJheU1wV1B0S183LUdJb09kLWpFdWNfa1hDMFZPSXU4MkQ1dW1nVkNZY0wxVTFqQkNwRUNES043MWlFc2l2WHZjRXc2LU1JenpIQUYxVE5TeUxncklvM09VbDNZ?oc=5",
-            "published_at": "2026-11-29T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.97482,
-          22.39848
-        ]
-      },
-      "properties": {
-        "id": "d106e06ebe13c047",
-        "title": "屯門工廈棚架火警料由煙頭造成 鄧炳強重申法例不容許地盤吸煙 - 香港電台新聞網",
-        "summary": "屯門工廈棚架火警料由煙頭造成 鄧炳強重申法例不容許地盤吸煙 &nbsp;&nbsp; 香港電台新聞網",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "屯門",
-        "has_location": true,
-        "hk80_northing": 828815,
-        "hk80_easting": 815462,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hOG5UNERBSndha1VLQ000UzAyUTVtWVBsclAtSmVFM0NKM2NCWmJwNmhBZ2xmaUNmdkstQ085cjVkT0FQbnlVanc1SVc5UFgtUllfRVlyRnV3ZEYxb2Z3NXhkNVpQeF82YkNOVE5raw?oc=5",
-        "published_at": "2026-11-29T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "屯門工廈棚架火警料由煙頭造成 鄧炳強重申法例不容許地盤吸煙 - 香港電台新聞網",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hOG5UNERBSndha1VLQ000UzAyUTVtWVBsclAtSmVFM0NKM2NCWmJwNmhBZ2xmaUNmdkstQ085cjVkT0FQbnlVanc1SVc5UFgtUllfRVlyRnV3ZEYxb2Z3NXhkNVpQeF82YkNOVE5raw?oc=5",
-            "published_at": "2026-11-29T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.97482,
-          22.39848
-        ]
-      },
-      "properties": {
-        "id": "543f9a71c90f0366",
-        "title": "屯門棚架火｜消防處：棚架及天台見多個煙頭 初步相信為火警肇因 - 香港01",
-        "summary": "屯門棚架火｜消防處：棚架及天台見多個煙頭 初步相信為火警肇因 &nbsp;&nbsp; 香港01",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "屯門",
-        "has_location": true,
-        "hk80_northing": 828815,
-        "hk80_easting": 815462,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPbF8xMVBiY2FBaVlJVi1KcTNBTFFwSHFSRXM3ZTNSeUROMDZBcWtjZnA1WUFBeEFkZzg3XzNRaWpMUF9laEo5eDBrWDgySnJZQ1d4NmFyUFF4SC1sbEdYMmpYSzUzeEttMXhhbElpUDdYdzdNU0o4MHVYZ2VZSmstbWliQjdva250dVVLMnNBSUIwS0c4blhjc3pxTHBHUkdJeDhlTDlvOERBMlFXYml5c3Q2dlNvUHVyNy1IcVhYMW1Za2g4eWZabmdvTUlUNUVhYzE3Q01PU0ZiVmZXVlUtR3RrcFdpcXEwNHhEZk9xLVVfSENXalRaYm1YV20yamtwVzVUWnZ3Q3ZFa0MxajRsTXRCSHZxb3c4Zlk0cEJYbnhQbkNqY3JEQUd4Rmh5QlVCeDBNMG9Sb2dsMmhGdFNpalpoRzAwSnhMNGNZeUo0cXp4a1U0YmJUTkpIZWxHRWlRQlBXMVp6YWMxNzhGajZQWFZPZkZvdjRUWTB2VXlYd0k2WFdmbVV3Smc1TDVwWkhZUGZWcUhtNjZGWHZOMklMamtYeXBkQQ?oc=5",
-        "published_at": "2026-11-28T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "屯門棚架火｜消防處：棚架及天台見多個煙頭 初步相信為火警肇因 - 香港01",
-            "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPbF8xMVBiY2FBaVlJVi1KcTNBTFFwSHFSRXM3ZTNSeUROMDZBcWtjZnA1WUFBeEFkZzg3XzNRaWpMUF9laEo5eDBrWDgySnJZQ1d4NmFyUFF4SC1sbEdYMmpYSzUzeEttMXhhbElpUDdYdzdNU0o4MHVYZ2VZSmstbWliQjdva250dVVLMnNBSUIwS0c4blhjc3pxTHBHUkdJeDhlTDlvOERBMlFXYml5c3Q2dlNvUHVyNy1IcVhYMW1Za2g4eWZabmdvTUlUNUVhYzE3Q01PU0ZiVmZXVlUtR3RrcFdpcXEwNHhEZk9xLVVfSENXalRaYm1YV20yamtwVzVUWnZ3Q3ZFa0MxajRsTXRCSHZxb3c4Zlk0cEJYbnhQbkNqY3JEQUd4Rmh5QlVCeDBNMG9Sb2dsMmhGdFNpalpoRzAwSnhMNGNZeUo0cXp4a1U0YmJUTkpIZWxHRWlRQlBXMVp6YWMxNzhGajZQWFZPZkZvdjRUWTB2VXlYd0k2WFdmbVV3Smc1TDVwWkhZUGZWcUhtNjZGWHZOMklMamtYeXBkQQ?oc=5",
-            "published_at": "2026-11-28T08:00:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "Google News HK"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.96886,
-          22.39732
-        ]
-      },
-      "properties": {
-        "id": "a680084afa3b2e70",
-        "title": "屯門利通工業大廈棚網起火 消防初步相信起火原因與煙頭有關 - 香港電台新聞網",
-        "summary": "屯門利通工業大廈棚網起火 消防初步相信起火原因與煙頭有關 &nbsp;&nbsp; 香港電台新聞網",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "屯門利通工業大廈",
-        "has_location": true,
-        "hk80_northing": 828687,
-        "hk80_easting": 814848,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9naTB6OFNVTmFvd0RROVBYOFFxMGhfWWxISS1hNnY4RzVqYlpCNWl4VkdKZTg3eGtYRVJwMzhRaEMtSVdKbUE0dUhKQUxMZjFUb1ZiMlY0NG9tVnc0bUZoUnJuTGV6Q3RDS1YtOUZRVQ?oc=5",
-        "published_at": "2026-11-28T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "屯門利通工業大廈棚網起火 消防初步相信起火原因與煙頭有關 - 香港電台新聞網",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9naTB6OFNVTmFvd0RROVBYOFFxMGhfWWxISS1hNnY4RzVqYlpCNWl4VkdKZTg3eGtYRVJwMzhRaEMtSVdKbUE0dUhKQUxMZjFUb1ZiMlY0NG9tVnc0bUZoUnJuTGV6Q3RDS1YtOUZRVQ?oc=5",
-            "published_at": "2026-11-28T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "9cd647a1dea550e5",
-        "title": "審計署批渠務署勘測失準監管不力 促全面檢討工程管理 翠屏河活化延誤兼超支 額外逾1.2億公帑埋單 - 香港文匯報",
-        "summary": "審計署批渠務署勘測失準監管不力 促全面檢討工程管理 翠屏河活化延誤兼超支 額外逾1.2億公帑埋單 &nbsp;&nbsp; 香港文匯報",
-        "category": "flooding",
-        "department": "渠務署 (DSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ydXZfREpqcHBOM0V6eXhtVmNOUUluMlhTSnZYNkRkNWF5OWd3akNWTGdmU3F6SVhjLS1RamU2Y3VJaHI5NkNWaVVTQTRYRlBUUHBHS1pHRlU5SnVjdjVqaDFQemRGa05FRFp0QTA2NmRFZGhjaUU4?oc=5",
-        "published_at": "2026-11-26T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "審計署批渠務署勘測失準監管不力 促全面檢討工程管理 翠屏河活化延誤兼超支 額外逾1.2億公帑埋單 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ydXZfREpqcHBOM0V6eXhtVmNOUUluMlhTSnZYNkRkNWF5OWd3akNWTGdmU3F6SVhjLS1RamU2Y3VJaHI5NkNWaVVTQTRYRlBUUHBHS1pHRlU5SnVjdjVqaDFQemRGa05FRFp0QTA2NmRFZGhjaUU4?oc=5",
-            "published_at": "2026-11-26T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "a5ed1c9675fdd198",
-        "title": "香港天文台天氣｜特別提示：未來一兩日早晚清涼 低窪明晚或水浸 - 香港01",
-        "summary": "香港天文台天氣｜特別提示：未來一兩日早晚清涼 低窪明晚或水浸 &nbsp;&nbsp; 香港01",
-        "category": "flooding",
-        "department": "渠務署 (DSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPYmZhNDdVYmtfNlZqVXJDTHd5bHlpdVdNMEJCWGxVTWFscHhHTzVBV0FMdlZ2MzZ4bVVOV0hMVTZYZk5VVlJiMlpmUmU5NGdPeFZrQjEwUHJHbjlfaWUwRktjeDNzSmtMMmZsVmFHOHRDQ2NDZmNfSTZqSlVCY0xsU01PdVBvTVpHMS1sRnpCYldBejdYQ25yZ2xXbWE0cVhOWDZYN2xiWU1pUVRCQ2hNdGgxdVJYVm9oY0NCeXdPY0VTdnR4aXdpUm9LU04ySWg5S2NHekduLVpFV2p6dnRscnZLTV9aWDlmV2xabFU3ekFjamdQNl9oa0VsazFYVzNQVEFJLUFSRElsM3hROTBzOXRtMUxNQzBoalhrR2tvdjZ3Z1ZWQUVZYzBRa2IwR3N2cUFrN1Z6RkgwemRlcmhmd2lYcG5Yd0drd3NzczFuN2xNN2xWNnE5WXNMajAtU2E0anBfYlBlLWJ1N0Fza0huN3c1UHpaeHVVNnRzMmVnSHAyNWhTNUd4ajhjZUwyY2JidDFIYWo2ZS01alZuYW1wbFhJVm4yUQ?oc=5",
-        "published_at": "2026-11-24T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "香港天文台天氣｜特別提示：未來一兩日早晚清涼 低窪明晚或水浸 - 香港01",
-            "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPYmZhNDdVYmtfNlZqVXJDTHd5bHlpdVdNMEJCWGxVTWFscHhHTzVBV0FMdlZ2MzZ4bVVOV0hMVTZYZk5VVlJiMlpmUmU5NGdPeFZrQjEwUHJHbjlfaWUwRktjeDNzSmtMMmZsVmFHOHRDQ2NDZmNfSTZqSlVCY0xsU01PdVBvTVpHMS1sRnpCYldBejdYQ25yZ2xXbWE0cVhOWDZYN2xiWU1pUVRCQ2hNdGgxdVJYVm9oY0NCeXdPY0VTdnR4aXdpUm9LU04ySWg5S2NHekduLVpFV2p6dnRscnZLTV9aWDlmV2xabFU3ekFjamdQNl9oa0VsazFYVzNQVEFJLUFSRElsM3hROTBzOXRtMUxNQzBoalhrR2tvdjZ3Z1ZWQUVZYzBRa2IwR3N2cUFrN1Z6RkgwemRlcmhmd2lYcG5Yd0drd3NzczFuN2xNN2xWNnE5WXNMajAtU2E0anBfYlBlLWJ1N0Fza0huN3c1UHpaeHVVNnRzMmVnSHAyNWhTNUd4ajhjZUwyY2JidDFIYWo2ZS01alZuYW1wbFhJVm4yUQ?oc=5",
-            "published_at": "2026-11-24T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "8dced61b542c4c99",
-        "title": "致命工業意外頻現不止 被斥香港之恥 - on.cc東網",
-        "summary": "致命工業意外頻現不止 被斥香港之恥 &nbsp;&nbsp; on.cc東網",
-        "category": "industrial",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNFFLNnhzVWl1ODlJNHNpTmFXX2ZoTUxsLTNQMzNQT0FJcDE3U0wzbFNfMzluMXB1R3RMRFlBTWVmUWpIWThhYkhBYlI1WHJSSUh3ZlRnck1NeURMQWszMGZfRmhfT0EySEN2dDRLN0JuNVk3X3YwV2lORWh5RlBqU29JOXphcG81dVlr?oc=5",
-        "published_at": "2026-11-21T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "致命工業意外頻現不止 被斥香港之恥 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNFFLNnhzVWl1ODlJNHNpTmFXX2ZoTUxsLTNQMzNQT0FJcDE3U0wzbFNfMzluMXB1R3RMRFlBTWVmUWpIWThhYkhBYlI1WHJSSUh3ZlRnck1NeURMQWszMGZfRmhfT0EySEN2dDRLN0JuNVk3X3YwV2lORWh5RlBqU29JOXphcG81dVlr?oc=5",
-            "published_at": "2026-11-21T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.11867,
-          22.37128
-        ]
-      },
-      "properties": {
-        "id": "cbeb93147f6f4a0f",
-        "title": "荃灣韻濤居暖風機火警男住客不適送院- 香港 - 香港文匯報",
-        "summary": "荃灣韻濤居暖風機火警男住客不適送院- 香港 &nbsp;&nbsp; 香港文匯報",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "荃灣",
-        "has_location": true,
-        "hk80_northing": 825790,
-        "hk80_easting": 830273,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZaGd3cW5lSEpYNHVQSFJhZy1nNFl4eTd0QTJIMDhCZ3dDamtkZktGOU9VT1VkekRtWThRbjAyRmFWbTBOU3NWaGFod250U2M3cG9xeFFVODF6V3BVSEs5R2l4TWxWVEo1SGFUR1FyY2N3OEJBVktB?oc=5",
-        "published_at": "2026-11-21T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "荃灣韻濤居暖風機火警男住客不適送院- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZaGd3cW5lSEpYNHVQSFJhZy1nNFl4eTd0QTJIMDhCZ3dDamtkZktGOU9VT1VkekRtWThRbjAyRmFWbTBOU3NWaGFod250U2M3cG9xeFFVODF6V3BVSEs5R2l4TWxWVEo1SGFUR1FyY2N3OEJBVktB?oc=5",
-            "published_at": "2026-11-21T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "d3ebb971f85d8df0",
-        "title": "建造業致命工業意外居高不下 議員形容是香港恥辱 - on.cc東網",
-        "summary": "建造業致命工業意外居高不下 議員形容是香港恥辱 &nbsp;&nbsp; on.cc東網",
-        "category": "industrial",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ2JySy0yQ2pCbzkzZW9CMXZZQW5JT2RQVUFyOTlUTjhrUVVrQW1NbDlpRGtmbnEzWnFYbkxReXAwaEJnRmlPd1NWb0VwU2hlZ0NkM1BycGtNUG8xbFpKelo4QWpzc0ViV2ZEM2VhSmVYVHhoVDlCNjJoZVI4RDBMWmZTYU5KQk04V1JZ?oc=5",
-        "published_at": "2026-11-20T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "建造業致命工業意外居高不下 議員形容是香港恥辱 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ2JySy0yQ2pCbzkzZW9CMXZZQW5JT2RQVUFyOTlUTjhrUVVrQW1NbDlpRGtmbnEzWnFYbkxReXAwaEJnRmlPd1NWb0VwU2hlZ0NkM1BycGtNUG8xbFpKelo4QWpzc0ViV2ZEM2VhSmVYVHhoVDlCNjJoZVI4RDBMWmZTYU5KQk04V1JZ?oc=5",
-            "published_at": "2026-11-20T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.19417,
-          22.34132
-        ]
-      },
-      "properties": {
-        "id": "aa01362a7a7b461c",
-        "title": "(有片) 黃大仙下邨再有火警龍和樓100人疏散有住客需戴氧氣罩- 香港 - 香港文匯報",
-        "summary": "(有片) 黃大仙下邨再有火警龍和樓100人疏散有住客需戴氧氣罩- 香港 &nbsp;&nbsp; 香港文匯報",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "黃大仙下邨",
-        "has_location": true,
-        "hk80_northing": 822471,
-        "hk80_easting": 838050,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50R3ZUS3VUMms2NVZrVEpoVUZoeEFGSU5meUVuSEgzQzU4Z0hpMThtNzBud3dpSUVNOEE5a3c0TWJpb0ZuZ28zcDZwOXB4X1hCZ1dPMjN0SGFlV2RKOXV2ck9haTZtdS1Pd1dfTzBWR0dsNVA0cXZr?oc=5",
-        "published_at": "2026-11-15T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "(有片) 黃大仙下邨再有火警龍和樓100人疏散有住客需戴氧氣罩- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50R3ZUS3VUMms2NVZrVEpoVUZoeEFGSU5meUVuSEgzQzU4Z0hpMThtNzBud3dpSUVNOEE5a3c0TWJpb0ZuZ28zcDZwOXB4X1hCZ1dPMjN0SGFlV2RKOXV2ck9haTZtdS1Pd1dfTzBWR0dsNVA0cXZr?oc=5",
-            "published_at": "2026-11-15T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "e45ef10f83f1d25c",
-        "title": "坪輋波鞋倉火警死灰復燃消防射水降溫清理雜物- 香港 - 香港文匯報",
-        "summary": "坪輋波鞋倉火警死灰復燃消防射水降溫清理雜物- 香港 &nbsp;&nbsp; 香港文匯報",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDQjBvWFRlM2Zsb09FRHdKSWd5VUZzOWpQTHFlZXJqN291UTRFMmxxbU0tZmdPaU5nMm5SekJySXk0Ry1INE9SdV85X0NjYUZYdWVla2Ryb0thZ1J5OVZ5dmZWLWNWd1dCTVBxY1dQNmlDaW1NYUtZ?oc=5",
-        "published_at": "2026-11-14T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "坪輋波鞋倉火警死灰復燃消防射水降溫清理雜物- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDQjBvWFRlM2Zsb09FRHdKSWd5VUZzOWpQTHFlZXJqN291UTRFMmxxbU0tZmdPaU5nMm5SekJySXk0Ry1INE9SdV85X0NjYUZYdWVla2Ryb0thZ1J5OVZ5dmZWLWNWd1dCTVBxY1dQNmlDaW1NYUtZ?oc=5",
-            "published_at": "2026-11-14T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "b67fdc47b645105e",
-        "title": "【本報專訪】「智管探」為水管「照胃鏡」AI鎖定滲漏源頭 水務署署長接受香港文匯報專訪 揭「秘密武器」全鏈條治理全港水管 - 香港文匯報",
-        "summary": "【本報專訪】「智管探」為水管「照胃鏡」AI鎖定滲漏源頭 水務署署長接受香港文匯報專訪 揭「秘密武器」全鏈條治理全港水管 &nbsp;&nbsp; 香港文匯報",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZ3RXcW1UT1AtckFYM05aSml6dG1aYnVnTkVpUlBnWjZPanpDNFlOWUF3Q1ZVZ1BjdzF1eUctUFAtVnZHa1VyVElDMFdkVXpFMkRNaWVlX2ptSzhvVzgyNzR3bFh3S2g3MXN1MElHaWlKWDRuaDBv?oc=5",
-        "published_at": "2026-11-02T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "【本報專訪】「智管探」為水管「照胃鏡」AI鎖定滲漏源頭 水務署署長接受香港文匯報專訪 揭「秘密武器」全鏈條治理全港水管 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZ3RXcW1UT1AtckFYM05aSml6dG1aYnVnTkVpUlBnWjZPanpDNFlOWUF3Q1ZVZ1BjdzF1eUctUFAtVnZHa1VyVElDMFdkVXpFMkRNaWVlX2ptSzhvVzgyNzR3bFh3S2g3MXN1MElHaWlKWDRuaDBv?oc=5",
-            "published_at": "2026-11-02T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "f436cbf2f8413ec3",
-        "title": "香港人工島焚化爐發生火警 一人不適送院 - www.hkcna.hk",
-        "summary": "香港人工島焚化爐發生火警 一人不適送院 &nbsp;&nbsp; www.hkcna.hk",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vejlKMDNma2tmem4wMk5hczM2U2d3MU9GMEJoem5KRW9pS1JSSlRGcjY3bEo4dEdVUkJqVTFwSlRWeTZKZDgyX0FWREdVTjZ5aGlDTmdnV2pPdExlcF9jRElybF9ndGgwTk9OekNZaw?oc=5",
-        "published_at": "2026-10-27T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "香港人工島焚化爐發生火警 一人不適送院 - www.hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vejlKMDNma2tmem4wMk5hczM2U2d3MU9GMEJoem5KRW9pS1JSSlRGcjY3bEo4dEdVUkJqVTFwSlRWeTZKZDgyX0FWREdVTjZ5aGlDTmdnV2pPdExlcF9jRElybF9ndGgwTk9OekNZaw?oc=5",
-            "published_at": "2026-10-27T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.22932,
-          22.27698
-        ]
-      },
-      "properties": {
-        "id": "1159cc206e224936",
-        "title": "筲箕灣爆水管│（有片）逾1萬戶受影響水務署爭取今晚凌晨前恢復供水- 香港 - 香港文匯報",
-        "summary": "筲箕灣爆水管│（有片）逾1萬戶受影響水務署爭取今晚凌晨前恢復供水- 香港 &nbsp;&nbsp; 香港文匯報",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "筲箕灣",
-        "has_location": true,
-        "hk80_northing": 815348,
-        "hk80_easting": 841673,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mZVJKbFplVV83d0tsXzVsWUVheUlzay1wSlR6TUw1M2w2MGtVUktBUXFmdDh1VDNWUFpNZE9NMFhzMWxJLVFsOFBpbms5YkN3bXoxMXpNNlhTNk1wc2ZJTnEtLXV1NE5zNkJuaXJ2cHBUNnhJaUNV?oc=5",
-        "published_at": "2026-10-27T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "筲箕灣爆水管│（有片）逾1萬戶受影響水務署爭取今晚凌晨前恢復供水- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mZVJKbFplVV83d0tsXzVsWUVheUlzay1wSlR6TUw1M2w2MGtVUktBUXFmdDh1VDNWUFpNZE9NMFhzMWxJLVFsOFBpbms5YkN3bXoxMXpNNlhTNk1wc2ZJTnEtLXV1NE5zNkJuaXJ2cHBUNnhJaUNV?oc=5",
-            "published_at": "2026-10-27T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "fc28d3c40159626f",
-        "title": "圖輯｜從塌樹到餐桌 香港木庫開放日 - 集誌社",
-        "summary": "圖輯｜從塌樹到餐桌 香港木庫開放日 &nbsp;&nbsp; 集誌社",
-        "category": "tree",
-        "department": "康文署 / 路政署",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdnhKZkVuak5QYnZmM1FPdVJTcEo3eEJzcXFSQmJybDUtX3dWVzh0Ti1jcHg2a3VNbFVXOW1hQ25UMU9KVW1RYXB6Vmh1Zzh2RkNiZ1BkSkpiRFNyczh5VUt6dDRLQnVUd2dGVkk0QnJGY1Q4MzZaRV9NU1BrdXAyWG9HRjBvcmZMOF9BZWMwRkNxUlpLUXlWTmJYQl84VHE1cU5admd3bHM4NThsd3pJZW5OSlVrN1dqZ2VpNnN1QVcwMVZPUUN3dEg5WnlaRTRjRVptcHVnbUZ3UlNWU0RRUVR4RDFaVERObkFjVXVRa1FCbXE1VTdnbGk5cVVESGZUcW5aX1RZQjBYZUZCb2hN?oc=5",
-        "published_at": "2026-10-25T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "圖輯｜從塌樹到餐桌 香港木庫開放日 - 集誌社",
-            "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdnhKZkVuak5QYnZmM1FPdVJTcEo3eEJzcXFSQmJybDUtX3dWVzh0Ti1jcHg2a3VNbFVXOW1hQ25UMU9KVW1RYXB6Vmh1Zzh2RkNiZ1BkSkpiRFNyczh5VUt6dDRLQnVUd2dGVkk0QnJGY1Q4MzZaRV9NU1BrdXAyWG9HRjBvcmZMOF9BZWMwRkNxUlpLUXlWTmJYQl84VHE1cU5admd3bHM4NThsd3pJZW5OSlVrN1dqZ2VpNnN1QVcwMVZPUUN3dEg5WnlaRTRjRVptcHVnbUZ3UlNWU0RRUVR4RDFaVERObkFjVXVRa1FCbXE1VTdnbGk5cVVESGZUcW5aX1RZQjBYZUZCb2hN?oc=5",
-            "published_at": "2026-10-25T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1721,
-          22.28077
-        ]
-      },
-      "properties": {
-        "id": "e0a2f72504e97103",
-        "title": "香港首辦APEC財長會議 灣仔北會議道、龍景街周五起臨時封路 - 香港01",
-        "summary": "香港首辦APEC財長會議 灣仔北會議道、龍景街周五起臨時封路 &nbsp;&nbsp; 香港01",
-        "category": "traffic",
-        "department": "運輸署 (TD)",
-        "location_name": "灣仔北會議道",
-        "has_location": true,
-        "hk80_northing": 815766,
-        "hk80_easting": 835776,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOdmw2YjB1S0FfMmxCUEtOb0JuNUhDQ1pOVHp0MThIcXpNZ3VjYy14TkQ0bzkzTzFOTG8wWHhRWGJ3WlMtTUZKYWNWRE9CMTNkXy1sVXI5cVUzMHFiOVBTNHpLZ21UeHdFLTJzM2twMzZXcWc5a3BpU3JJcDc0T09Ha003THZIanktUHZweGZRYTB0SVlXWVRlMmVhOG52SEo2dFlZejdzR0pHdklINmE0T0ZkQUszYzVnUGZJRTlxaG5Nc2NRT19NZDFMTG1odnVpNnV2TG1iSXgzSUJ0VHJfaC1UV2F5b2hvTmhoVWJWa244MGNWS1c5bHlfX0FWV2ZMblMyNmJWUVR6TW1YTDFYanhRZlQ0UFdBR0tscV93U3BHeUY3MElpMGd2SGRPZnlLdGJlcFNqU0g0VU5kbmRROWVBYjB5U1ZadG5oQWJlbWFxOUlISkRLeE5TNTFFRmphNHZJcEFyMFltTDNRSktsTDFCc3BuSHBpTjdhQUFlRHFrUnFpbUhENkxpTzdPUkxVaGpmM2xUNFdDanJPSGc?oc=5",
-        "published_at": "2026-10-16T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "香港首辦APEC財長會議 灣仔北會議道、龍景街周五起臨時封路 - 香港01",
-            "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOdmw2YjB1S0FfMmxCUEtOb0JuNUhDQ1pOVHp0MThIcXpNZ3VjYy14TkQ0bzkzTzFOTG8wWHhRWGJ3WlMtTUZKYWNWRE9CMTNkXy1sVXI5cVUzMHFiOVBTNHpLZ21UeHdFLTJzM2twMzZXcWc5a3BpU3JJcDc0T09Ha003THZIanktUHZweGZRYTB0SVlXWVRlMmVhOG52SEo2dFlZejdzR0pHdklINmE0T0ZkQUszYzVnUGZJRTlxaG5Nc2NRT19NZDFMTG1odnVpNnV2TG1iSXgzSUJ0VHJfaC1UV2F5b2hvTmhoVWJWa244MGNWS1c5bHlfX0FWV2ZMblMyNmJWUVR6TW1YTDFYanhRZlQ0UFdBR0tscV93U3BHeUY3MElpMGd2SGRPZnlLdGJlcFNqU0g0VU5kbmRROWVBYjB5U1ZadG5oQWJlbWFxOUlISkRLeE5TNTFFRmphNHZJcEFyMFltTDNRSktsTDFCc3BuSHBpTjdhQUFlRHFrUnFpbUhENkxpTzdPUkxVaGpmM2xUNFdDanJPSGc?oc=5",
-            "published_at": "2026-10-16T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.17503,
-          22.31597
-        ]
-      },
-      "properties": {
-        "id": "3970a30c6dd4a676",
-        "title": "何文田停電｜多幢大廈和酒店受影響 老翁呼吸困難送院 中電搶修 - 香港01",
-        "summary": "何文田停電｜多幢大廈和酒店受影響 老翁呼吸困難送院 中電搶修 &nbsp;&nbsp; 香港01",
-        "category": "power",
-        "department": "機電工程署 / 中電 / 港燈",
-        "location_name": "何文田",
-        "has_location": true,
-        "hk80_northing": 819664,
-        "hk80_easting": 836078,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPbXp5b3g3bXE3ajJpSk5rYXQ2ODJlZW1RNjBFNnd5bndrSHROZ3JYa05RcnRSdTlCSmhnTU8tNXF2UWR0VS13UWRFZFFWSXpVUWNvLTgzcGtqOHhtMGZkWEZwLWY3Tk45SmhpdWtRY3lOU3p4R1M4WUpCcWs2NFlOTVZaU0dsbXk5VWVaZ24ya0p2NmNzUmpRZDBUbVBteHNoTFZfU2lWVmVNMU44NHAteHhTX0FTX3E2WmZIVVlERTYwc29sWXFRU2tJSXVkbUhXb2RfMDJfWkhRek5uRkkzS3ZsNXo4aWxBMy1oaG94RXZ3WFA5QXpFQnlwX3FRbUh3MVdOOE5DbEtZNG0yWUVtZTlhcW82djZ6MEpmZkFlUE5IMWtyWG9XZXRaUzlzeWxqcnNfbXUzek1YMEFMN3FrbDAwcGhXdTl1eUdZMjRVb0lJS0ctdlFBZWJDMnFYQjhyNUJrOU8xZlhDbWtabU01X2NQY21xTk44anBfNWpCb2pFZDA1bzlvX05rcG5TZzFhVjNWTlJzeGpSYmhpQWpSN1lpc2VpUQ?oc=5",
-        "published_at": "2026-10-01T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "何文田停電｜多幢大廈和酒店受影響 老翁呼吸困難送院 中電搶修 - 香港01",
-            "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPbXp5b3g3bXE3ajJpSk5rYXQ2ODJlZW1RNjBFNnd5bndrSHROZ3JYa05RcnRSdTlCSmhnTU8tNXF2UWR0VS13UWRFZFFWSXpVUWNvLTgzcGtqOHhtMGZkWEZwLWY3Tk45SmhpdWtRY3lOU3p4R1M4WUpCcWs2NFlOTVZaU0dsbXk5VWVaZ24ya0p2NmNzUmpRZDBUbVBteHNoTFZfU2lWVmVNMU44NHAteHhTX0FTX3E2WmZIVVlERTYwc29sWXFRU2tJSXVkbUhXb2RfMDJfWkhRek5uRkkzS3ZsNXo4aWxBMy1oaG94RXZ3WFA5QXpFQnlwX3FRbUh3MVdOOE5DbEtZNG0yWUVtZTlhcW82djZ6MEpmZkFlUE5IMWtyWG9XZXRaUzlzeWxqcnNfbXUzek1YMEFMN3FrbDAwcGhXdTl1eUdZMjRVb0lJS0ctdlFBZWJDMnFYQjhyNUJrOU8xZlhDbWtabU01X2NQY21xTk44anBfNWpCb2pFZDA1bzlvX05rcG5TZzFhVjNWTlJzeGpSYmhpQWpSN1lpc2VpUQ?oc=5",
-            "published_at": "2026-10-01T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "ab73647671f7b40d",
-        "title": "渠務署工程項目榮獲「中國土木工程詹天佑獎」（附圖） - 香港政府資訊中心",
-        "summary": "渠務署工程項目榮獲「中國土木工程詹天佑獎」（附圖） &nbsp;&nbsp; 香港政府資訊中心",
-        "category": "flooding",
-        "department": "渠務署 (DSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTSEo1bHhRQkVMd2tRb2ZER0NLZzBSbXJ4ZEFIX3VheG5fa3BMdjFzaC1KemVHTVNaWTN4NklHSjhoQllXejNKZmRCeEZKel9wemdPQlNBSjRudzBkTGFMZmxXdXNfcUoyMnFvRFNXR1Nzdw?oc=5",
-        "published_at": "2026-09-22T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "渠務署工程項目榮獲「中國土木工程詹天佑獎」（附圖） - 香港政府資訊中心",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTSEo1bHhRQkVMd2tRb2ZER0NLZzBSbXJ4ZEFIX3VheG5fa3BMdjFzaC1KemVHTVNaWTN4NklHSjhoQllXejNKZmRCeEZKel9wemdPQlNBSjRudzBkTGFMZmxXdXNfcUoyMnFvRFNXR1Nzdw?oc=5",
-            "published_at": "2026-09-22T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.10589,
-          22.34243
-        ]
-      },
-      "properties": {
-        "id": "ad7d6173832bac04",
-        "title": "青衣IVE火警．有片｜香港專業教育學院分校失火 逾400人急疏散 - 香港01",
-        "summary": "青衣IVE火警．有片｜香港專業教育學院分校失火 逾400人急疏散 &nbsp;&nbsp; 香港01",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "青衣",
-        "has_location": true,
-        "hk80_northing": 822596,
-        "hk80_easting": 828956,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOVko1d3o5UFpiUmJubkpwR2k3amg1WmxBemNKNlVGX1pxMHV0UHBvTEZCdVUxQlZNdVB6Z2Z6aHhnWEFWQ0tONGFYcGc0YW40N3NHQkw5YWJQNm9YZnY0SVhmZmhlZzFvWnd1WXlrNzdHVnJ3a3FYbERIZW9WZFFYcUxqREhHMXAzeFNnN3FmcnJvc3VrbGc3c1RZQVJvcFkyZ0lmbElnLWt5WUF6MkdBek53ZUxsWGpEQ1hJcWlTbFY4N01BVTktc2czSUViVVZxRG14dzA1NGZKalFmcDgwMWNFdS1KV1dVWlV0VWhRdld1Y1RfOU9kU1dUWDNmUVYtUktrRm5EVjlvbWl0Vk12aTBZb09DdU5qTkxhUkpoZTgtWDVQZ0VYM3J5WTJxWWxYTlBva1haMzN3Y2FzQ2oyTDBDQUZmNm03QVV0bGFwUFFQaUZoRHRzWV90V2w2SjRaYTZHZFBiaHc2enQ1YkR3QlBUTUcyNTJrZ2l1SmxB?oc=5",
-        "published_at": "2026-09-04T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "青衣IVE火警．有片｜香港專業教育學院分校失火 逾400人急疏散 - 香港01",
-            "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOVko1d3o5UFpiUmJubkpwR2k3amg1WmxBemNKNlVGX1pxMHV0UHBvTEZCdVUxQlZNdVB6Z2Z6aHhnWEFWQ0tONGFYcGc0YW40N3NHQkw5YWJQNm9YZnY0SVhmZmhlZzFvWnd1WXlrNzdHVnJ3a3FYbERIZW9WZFFYcUxqREhHMXAzeFNnN3FmcnJvc3VrbGc3c1RZQVJvcFkyZ0lmbElnLWt5WUF6MkdBek53ZUxsWGpEQ1hJcWlTbFY4N01BVTktc2czSUViVVZxRG14dzA1NGZKalFmcDgwMWNFdS1KV1dVWlV0VWhRdld1Y1RfOU9kU1dUWDNmUVYtUktrRm5EVjlvbWl0Vk12aTBZb09DdU5qTkxhUkpoZTgtWDVQZ0VYM3J5WTJxWWxYTlBva1haMzN3Y2FzQ2oyTDBDQUZmNm03QVV0bGFwUFFQaUZoRHRzWV90V2w2SjRaYTZHZFBiaHc2enQ1YkR3QlBUTUcyNTJrZ2l1SmxB?oc=5",
-            "published_at": "2026-09-04T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "343fb992ff2295e9",
-        "title": "粵澳消防來港交流適逢火警 實地了解香港消防員工作並汲取經驗 - 香港電台新聞網",
-        "summary": "粵澳消防來港交流適逢火警 實地了解香港消防員工作並汲取經驗 &nbsp;&nbsp; 香港電台新聞網",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YWjBhMjZJZkJON1NpcjdmOVNsTThRNW1ZQi0ycVZ0QW9mM0VWWTN6bHg5TmdqT3U5aFVSOGd0WDNPWU9jLS1aTU5mRThsUlF3N1k4WTNPUjdOblMzMkNzTm4zUmpKaXhNU3pBQmU2RQ?oc=5",
-        "published_at": "2026-08-25T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "粵澳消防來港交流適逢火警 實地了解香港消防員工作並汲取經驗 - 香港電台新聞網",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YWjBhMjZJZkJON1NpcjdmOVNsTThRNW1ZQi0ycVZ0QW9mM0VWWTN6bHg5TmdqT3U5aFVSOGd0WDNPWU9jLS1aTU5mRThsUlF3N1k4WTNPUjdOblMzMkNzTm4zUmpKaXhNU3pBQmU2RQ?oc=5",
-            "published_at": "2026-08-25T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.18295,
-          22.28019
-        ]
-      },
-      "properties": {
-        "id": "66cd49907d52e3a2",
-        "title": "（有片）銅鑼灣軒尼詩大廈火警單位陷入一片火海- 香港 - 香港文匯報",
-        "summary": "（有片）銅鑼灣軒尼詩大廈火警單位陷入一片火海- 香港 &nbsp;&nbsp; 香港文匯報",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "銅鑼灣軒尼詩大廈",
-        "has_location": true,
-        "hk80_northing": 815702,
-        "hk80_easting": 836894,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wRGlObGJIZHF6cElNRDIxSTl1NGhVZDd4S09LU282d2o5S1l3SUlHRHYzclM4TTNrSnIxS29CU1ZpWVdlZVp4UmxBU3UxOXdsR21LQlhXQVdIcGtxYzdRM1JYWF82cUxjTXdqcTFLdlJzQWdjVjA0?oc=5",
-        "published_at": "2026-08-25T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "（有片）銅鑼灣軒尼詩大廈火警單位陷入一片火海- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wRGlObGJIZHF6cElNRDIxSTl1NGhVZDd4S09LU282d2o5S1l3SUlHRHYzclM4TTNrSnIxS29CU1ZpWVdlZVp4UmxBU3UxOXdsR21LQlhXQVdIcGtxYzdRM1JYWF82cUxjTXdqcTFLdlJzQWdjVjA0?oc=5",
-            "published_at": "2026-08-25T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "c7642bb30608029a",
-        "title": "香港科技大學（廣州）與香港水務署簽署合作備忘錄 攜手共建大灣區智慧水生態 - hkust(gz)",
-        "summary": "香港科技大學（廣州）與香港水務署簽署合作備忘錄 攜手共建大灣區智慧水生態 &nbsp;&nbsp; hkust(gz)",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPeFNaZC1sVVBUTWFmSjFpV3JTS0VfV2FjazhJNjAtSWtjVV96QV9lbk5SRFlCTmcxMW1aTmJmTjZLYkY3dnUzV0o2dUhyeWdrX0puczRhU1lfanpacVlfdHdwZmtaU2twWGVwX25kV2dCdXJJOEQ1T3FWbWlGY3ViMU5lUG5EbzNlckY0ZGJXeXhqQ1hBNnlnX2QzcGZZa0JNeW9NSi00UHRRZ0pqZkZEODBFcXNWS1hYcHFrdUxMb1YtOUJfVEd4cUJhWDBRUkVVLVJLNi1vZ0l2WWp4T21Oa3F5RWczbDAza0ZmaVNLZFB3cEdlMTYxRGhRcng0SWlmcTJZWm1JMXhqSV85OTRDWDRXaFFLOE5Oc0NTVDJPa0lPeEFGaWlQbjZDaUsxcDZfLUZRN2RyVURmWmJtaVFZNkRJOGdqYTVLY3pXdmZ4TWtJSVkyNzIwVnFwbVludUEtV0FzUW5kZzZXdlNjczNsVQ?oc=5",
-        "published_at": "2026-08-24T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "香港科技大學（廣州）與香港水務署簽署合作備忘錄 攜手共建大灣區智慧水生態 - hkust(gz)",
-            "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPeFNaZC1sVVBUTWFmSjFpV3JTS0VfV2FjazhJNjAtSWtjVV96QV9lbk5SRFlCTmcxMW1aTmJmTjZLYkY3dnUzV0o2dUhyeWdrX0puczRhU1lfanpacVlfdHdwZmtaU2twWGVwX25kV2dCdXJJOEQ1T3FWbWlGY3ViMU5lUG5EbzNlckY0ZGJXeXhqQ1hBNnlnX2QzcGZZa0JNeW9NSi00UHRRZ0pqZkZEODBFcXNWS1hYcHFrdUxMb1YtOUJfVEd4cUJhWDBRUkVVLVJLNi1vZ0l2WWp4T21Oa3F5RWczbDAza0ZmaVNLZFB3cEdlMTYxRGhRcng0SWlmcTJZWm1JMXhqSV85OTRDWDRXaFFLOE5Oc0NTVDJPa0lPeEFGaWlQbjZDaUsxcDZfLUZRN2RyVURmWmJtaVFZNkRJOGdqYTVLY3pXdmZ4TWtJSVkyNzIwVnFwbVludUEtV0FzUW5kZzZXdlNjczNsVQ?oc=5",
-            "published_at": "2026-08-24T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.23079,
-          22.28096
-        ]
-      },
-      "properties": {
-        "id": "dca4154e25ed79b8",
-        "title": "香港筲箕灣東大街一帶停水 水務署派水車供應 - hkcna.hk",
-        "summary": "香港筲箕灣東大街一帶停水 水務署派水車供應 &nbsp;&nbsp; hkcna.hk",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "筲箕灣東大街",
-        "has_location": true,
-        "hk80_northing": 815788,
-        "hk80_easting": 841824,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvOGRuc092dkFoYmN0MmppZmpnQWl0UzVBZVdPcVpBbFdXV2xWYmpETDc2VWFFNVJkTHQyc3A3X2s4RU5CY0F6WnVST1pMd01QMGpTT1UxZ1dqTDQ0OGYzU0JrTkJBY0dWRFlyVGpOWQ?oc=5",
-        "published_at": "2026-07-19T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "香港筲箕灣東大街一帶停水 水務署派水車供應 - hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvOGRuc092dkFoYmN0MmppZmpnQWl0UzVBZVdPcVpBbFdXV2xWYmpETDc2VWFFNVJkTHQyc3A3X2s4RU5CY0F6WnVST1pMd01QMGpTT1UxZ1dqTDQ0OGYzU0JrTkJBY0dWRFlyVGpOWQ?oc=5",
-            "published_at": "2026-07-19T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "a82c457b5e51bf52",
-        "title": "一滴水，一座城，六十年：專訪香港水務署署長黃恩諾——從東江生命線到國際窗口區- 香港 - 香港文匯報",
-        "summary": "一滴水，一座城，六十年：專訪香港水務署署長黃恩諾——從東江生命線到國際窗口區- 香港 &nbsp;&nbsp; 香港文匯報",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zbEw2TmJybFdDT3E4cmhnQ1BWQ3didjVtWkVPSHpaUXRJM1JzZVZQOTZzd01PZld5OEhCN2YxQi1ONUM3Tlg1Z0ZqVFU4aXU4bFhObFdKZXJCWXQ4aThfamhSSW9aRHk1d2VxdTFYdlZWWldlaGJz?oc=5",
-        "published_at": "2026-07-02T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "一滴水，一座城，六十年：專訪香港水務署署長黃恩諾——從東江生命線到國際窗口區- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zbEw2TmJybFdDT3E4cmhnQ1BWQ3didjVtWkVPSHpaUXRJM1JzZVZQOTZzd01PZld5OEhCN2YxQi1ONUM3Tlg1Z0ZqVFU4aXU4bFhObFdKZXJCWXQ4aThfamhSSW9aRHk1d2VxdTFYdlZWWldlaGJz?oc=5",
-            "published_at": "2026-07-02T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "6f3621d47e9603ce",
-        "title": "水務署與華南理工大學簽署合作備忘錄（附圖） - 香港政府資訊中心",
-        "summary": "水務署與華南理工大學簽署合作備忘錄（附圖） &nbsp;&nbsp; 香港政府資訊中心",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56MjA5cWYyM0RyUUxKUzhCemF1aGpWYmJLNWxlY3R0a1J0WUZxZi1laFBIUkpzemhIYzhWclAyZ1dKenl6aU1EXzEyRkl1OHVZRk9sRVdtcjhKaXVfT1VfN2RzSXc5UjUwMTJHdU1SYUZiZw?oc=5",
-        "published_at": "2026-06-29T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "水務署與華南理工大學簽署合作備忘錄（附圖） - 香港政府資訊中心",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56MjA5cWYyM0RyUUxKUzhCemF1aGpWYmJLNWxlY3R0a1J0WUZxZi1laFBIUkpzemhIYzhWclAyZ1dKenl6aU1EXzEyRkl1OHVZRk9sRVdtcjhKaXVfT1VfN2RzSXc5UjUwMTJHdU1SYUZiZw?oc=5",
-            "published_at": "2026-06-29T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "15564845f96f2841",
-        "title": "(多圖多片) 黑雨警告│多區水浸成澤國市民狼狽- 香港 - 香港文匯報",
-        "summary": "(多圖多片) 黑雨警告│多區水浸成澤國市民狼狽- 香港 &nbsp;&nbsp; 香港文匯報",
-        "category": "flooding",
-        "department": "渠務署 (DSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uMnZlc1k5R3dQcFdta1BQWDFvSk5OYWhWaU1rMzJqbTdXSjZvSU9TY09RcnZvbGZhSGFUMDBUZWFPbm1PYTJ6dGxuejVMckZPaDNBeXlNT1lyNTRYMnl3eVVRQVc0QU5zRWMwQ1FhdWJvajlVTU9z?oc=5",
-        "published_at": "2026-06-18T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "(多圖多片) 黑雨警告│多區水浸成澤國市民狼狽- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uMnZlc1k5R3dQcFdta1BQWDFvSk5OYWhWaU1rMzJqbTdXSjZvSU9TY09RcnZvbGZhSGFUMDBUZWFPbm1PYTJ6dGxuejVMckZPaDNBeXlNT1lyNTRYMnl3eVVRQVc0QU5zRWMwQ1FhdWJvajlVTU9z?oc=5",
-            "published_at": "2026-06-18T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "長沙灣",
-        "category": "fire",
-        "report_count": 1,
-        "published_at": "2026-02-06T08:00:00Z",
-        "hk80_easting": 834181,
-        "summary": "長沙灣發生火警冒出大量濃煙 消防處指疑涉非法流動加油站 TVB",
-        "hk80_northing": 821753,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxQQlJUSDFNdGdHLXVjVk5VTUxyYzZCRk5sYktXQzZMeVQzMlJZOF9yeER5ZlJ2bVk2NFVObU55UHhOQldyR1ZwOEVtOUZpS3hvSzNxWU43UGF1bHhFaWxDRzBpaFpYUXE1LUNuZTlDSDhnUUhsSGU4SllmSkpMUXBFSUk0SnNpb2hHMGtPS3M2Ulc3eDBmVUZMejBaUVQ4Sm1admVzMlNKQzdyUXNwMUtkMy1OVTU3VHNFTU9YVXZ2SnA3NzdrMkhuVTljMEhQX0xUY2pMNnFocjg1djA1REJ1dmZBeW9oRVVNamdYbHBvMjFJZWdFWnF3R3lpSjBQTVZRcGhIWlJ2VzF6VzY3bER0NGZZZjNDcVdMWWlpUmpxbTdoTHdlT2lEUW5VZURGMzlqdUZveFN4S0RCOG0wLWl5NWx3QjBnclpUUlBVOHNkcVJLMnZWR3lGLTdNdU1XdWQzdDhJTmUzbFhXQ21kSlI2UldtT09sTlpWbHh5UV9zQmR3NFllZzFXZUpTS1NFLVhNeWVEYThuOVQyY2hBUC04Zk5kX0tTSlo4RDJmWWZCTF8zblkwUUgxY3pkM3NZQ2hvblJTVGtoWm1wcFRjT0FrZVFYOW5LX1hhMjU2SEo2Z2w4c3Q0UTFQelBXV3RJNW1kUW1paVFFMlN3ZWpFTjd0SjYxQ2tTWlZ4ejY4d0tubUhSQTVIYVA0ZjUwdkl0YXE1Q3luQTFteF9GaHQ0Z294cTZtZmhCa1RqM25NVVdVbE5xRkRNcUJ2cnZwNDlpYms?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "長沙灣發生火警冒出大量濃煙 消防處指疑涉非法流動加油站 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxQQlJUSDFNdGdHLXVjVk5VTUxyYzZCRk5sYktXQzZMeVQzMlJZOF9yeER5ZlJ2bVk2NFVObU55UHhOQldyR1ZwOEVtOUZpS3hvSzNxWU43UGF1bHhFaWxDRzBpaFpYUXE1LUNuZTlDSDhnUUhsSGU4SllmSkpMUXBFSUk0SnNpb2hHMGtPS3M2Ulc3eDBmVUZMejBaUVQ4Sm1admVzMlNKQzdyUXNwMUtkMy1OVTU3VHNFTU9YVXZ2SnA3NzdrMkhuVTljMEhQX0xUY2pMNnFocjg1djA1REJ1dmZBeW9oRVVNamdYbHBvMjFJZWdFWnF3R3lpSjBQTVZRcGhIWlJ2VzF6VzY3bER0NGZZZjNDcVdMWWlpUmpxbTdoTHdlT2lEUW5VZURGMzlqdUZveFN4S0RCOG0wLWl5NWx3QjBnclpUUlBVOHNkcVJLMnZWR3lGLTdNdU1XdWQzdDhJTmUzbFhXQ21kSlI2UldtT09sTlpWbHh5UV9zQmR3NFllZzFXZUpTS1NFLVhNeWVEYThuOVQyY2hBUC04Zk5kX0tTSlo4RDJmWWZCTF8zblkwUUgxY3pkM3NZQ2hvblJTVGtoWm1wcFRjT0FrZVFYOW5LX1hhMjU2SEo2Z2w4c3Q0UTFQelBXV3RJNW1kUW1paVFFMlN3ZWpFTjd0SjYxQ2tTWlZ4ejY4d0tubUhSQTVIYVA0ZjUwdkl0YXE1Q3luQTFteF9GaHQ0Z294cTZtZmhCa1RqM25NVVdVbE5xRkRNcUJ2cnZwNDlpYms?oc=5",
-            "source": "TVB 無綫新聞",
-            "tier": "media",
-            "published_at": "2026-02-06T08:00:00Z"
-          }
-        ],
-        "source": "TVB 無綫新聞",
-        "department": "消防處 (FSD)",
-        "title": "長沙灣發生火警冒出大量濃煙 消防處指疑涉非法流動加油站 - TVB",
-        "id": "50bcf0c22241"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.15662,
-          22.33483
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "85c89b7bdb1e5ea3",
-        "title": "浪浪協進會、RCAP成澤國 沙律貓狗之家一度停電 - 東周刊",
-        "summary": "浪浪協進會、RCAP成澤國 沙律貓狗之家一度停電 &nbsp;&nbsp; 東周刊",
-        "category": "power",
-        "department": "機電工程署 / 中電 / 港燈",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "星島頭條",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPUG02NUpSSnRzMXFvV3poMTNBd2w1a2M0dUhXaEtMRHF2RDJDM0djbnhFTnQ4anN4XzUwWmE1R0Q1YTZ3RnZINjJoTG82QTdDb0F4SWZESmZTcHVJTVhHZDRqWDBSNmwxWnB6TXZRWm50X2xOTktOSko2WUtmZ1BuTDE2dGREYmRxdmN4Rm1CbFM4LUVFR1p4dWw0VHdncFV6a2VFdGZ4ZThvYXpabVhDNGZLZXJRbVhfUWZ2UzdZQWRvQjcwYkQxTzdVWklXMF9MVjRqQnRqXzQwd0lKOFdpNU5IRmZDWjZqVU1DR1MxakluUlRjX1hjTVlTM2cta2pJa21jUDN3OG9JajhXVlRWa3lRaEZtLWdRMk5xZ1VTcFJ4Nk9pNXJPclB1TmlPQ1JKc3JSazF0b0ZzTjVkOGVzUA?oc=5",
-        "published_at": "2025-09-24T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "星島頭條",
-            "title": "浪浪協進會、RCAP成澤國 沙律貓狗之家一度停電 - 東周刊",
-            "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPUG02NUpSSnRzMXFvV3poMTNBd2w1a2M0dUhXaEtMRHF2RDJDM0djbnhFTnQ4anN4XzUwWmE1R0Q1YTZ3RnZINjJoTG82QTdDb0F4SWZESmZTcHVJTVhHZDRqWDBSNmwxWnB6TXZRWm50X2xOTktOSko2WUtmZ1BuTDE2dGREYmRxdmN4Rm1CbFM4LUVFR1p4dWw0VHdncFV6a2VFdGZ4ZThvYXpabVhDNGZLZXJRbVhfUWZ2UzdZQWRvQjcwYkQxTzdVWklXMF9MVjRqQnRqXzQwd0lKOFdpNU5IRmZDWjZqVU1DR1MxakluUlRjX1hjTVlTM2cta2pJa21jUDN3OG9JajhXVlRWa3lRaEZtLWdRMk5xZ1VTcFJ4Nk9pNXJPclB1TmlPQ1JKc3JSazF0b0ZzTjVkOGVzUA?oc=5",
-            "published_at": "2025-09-24T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "d668d94922f024e9",
-        "title": "路上亂衝招意外 電池過熱惹火警 全國「禁速令」打擊「電雞」︱國際解碼 - 東周刊",
-        "summary": "路上亂衝招意外 電池過熱惹火警 全國「禁速令」打擊「電雞」︱國際解碼 &nbsp;&nbsp; 東周刊",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "星島頭條",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxQRjNwV0tkakE1d1Awa2t2M1JERDRZR0V2QnE4dWx5NmJFbWpCTHlNNC14ZWxIdkkzV3RjbUlnV1VrZkQ3QjJzb3RaQTlLSW5iTnI3My1yZXhYVENzRjJCb3lVRHRBa0k0bzF2YzFaZHBsYmF1a1IzLWR4aGtBWUJPdUl0d0MyTmRkTHptODBWSGdCV1M0RjdVNVltVm9wVVBPdGstd3pyMzhEcXFaVTVaZWp1SVcwZmFQbjh1RFl0RUtwc0dabDFMV3pfS2llSWZaSlBobWZWbUVnUkpZNTJ4WjZzNXF5M1gtUGNod3lRNGp0cnluVjAxQXhwUTE3NVF4WE9aYXNhUWRrS0pfVnFkbER1NDVUM0hBdW16S2p0a2Z5WV9pcDNCb2Z0Q2NnNnp0MTJzZkNIX0VxWFptU3k2WmhMbS1CcTJOMVdxdGpjR2VybmRLUnVLQ04yNW05VFY3cVNicnhqc1lvTXItRmhORUpXa2l0dkdNUzFIOU1ueDV5Qjk2bUZ1VDVQODlXdXdPVzRxY3ZKSHdRTVNTaU1nYTFBa3c4Z2FNM2JoT3BPVGZGTEVJUzJBQkduSVhvZFNnaUNCVW5WWXpBZjN5bmNtaw?oc=5",
-        "published_at": "2025-09-11T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "星島頭條",
-            "title": "路上亂衝招意外 電池過熱惹火警 全國「禁速令」打擊「電雞」︱國際解碼 - 東周刊",
-            "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxQRjNwV0tkakE1d1Awa2t2M1JERDRZR0V2QnE4dWx5NmJFbWpCTHlNNC14ZWxIdkkzV3RjbUlnV1VrZkQ3QjJzb3RaQTlLSW5iTnI3My1yZXhYVENzRjJCb3lVRHRBa0k0bzF2YzFaZHBsYmF1a1IzLWR4aGtBWUJPdUl0d0MyTmRkTHptODBWSGdCV1M0RjdVNVltVm9wVVBPdGstd3pyMzhEcXFaVTVaZWp1SVcwZmFQbjh1RFl0RUtwc0dabDFMV3pfS2llSWZaSlBobWZWbUVnUkpZNTJ4WjZzNXF5M1gtUGNod3lRNGp0cnluVjAxQXhwUTE3NVF4WE9aYXNhUWRrS0pfVnFkbER1NDVUM0hBdW16S2p0a2Z5WV9pcDNCb2Z0Q2NnNnp0MTJzZkNIX0VxWFptU3k2WmhMbS1CcTJOMVdxdGpjR2VybmRLUnVLQ04yNW05VFY3cVNicnhqc1lvTXItRmhORUpXa2l0dkdNUzFIOU1ueDV5Qjk2bUZ1VDVQODlXdXdPVzRxY3ZKSHdRTVNTaU1nYTFBa3c4Z2FNM2JoT3BPVGZGTEVJUzJBQkduSVhvZFNnaUNCVW5WWXpBZjN5bmNtaw?oc=5",
-            "published_at": "2025-09-11T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.97482,
-          22.39848
-        ]
-      },
-      "properties": {
-        "id": "4138d90c643afbca",
-        "title": "時事多面睇｜屯門接連爆水管 工程師指當區部分水管或老化增加事故風險 - TVB",
-        "summary": "時事多面睇｜屯門接連爆水管 工程師指當區部分水管或老化增加事故風險 &nbsp;&nbsp; TVB",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "屯門",
-        "has_location": true,
-        "hk80_northing": 828815,
-        "hk80_easting": 815462,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxPQlUwNmF5anpsSUV6TldlS1hQOUY1TXl4OGlQYklYejhpcl84OFZrNXYxSVVzNV95SndSWnRaS0FjemluVWdFRG5uSzEzWWFqWnN5Tlg3QzRSdEVaZHFMWEZCbEl2dGpBbXkzelJ2X1ZZajRIem9hR3VQTzZ1TmxKNGxkNjhMRkZzR05DbmYzN29BY21IOEpsN3Zia09fc2wxT3JIb2x0NVRGRHRPdmFybnROUGVzcVluRlVwbkV1ZE5MdE0ybTNXOWlNZTdvWWttaHAzYUJLejg2eVdrVk9RNjcyTnJyS09JakdCNFk0WmI2QklDM3JnbWgwNzFRaHAxVGMzQ1FqTEh1RzU4aXNwd3FBUmlmU0dmcVJXUXd3eUFSVlhrZ0l5SXNSYUlDNEVScTBPQUxubDZZTnVTc2M2TGZWZmdxSHJFSEZaSUI3Wm0zRXdPTU1lUjd0eFplVnRFbXdVbTR0VGN0VjhLRGFjZGNVYkNOSGhXa01UUFFqbnZZU2tVWmQxei1Rb2p4WjlhZ25KVE9hTTVrck9ZQ0JUY3hTbldrLTZzclNKOE9nVlpGbmgxVExJR3dsWkE3bldiMTB5S09Nd201QzhvV0VtbkxwcVpHVFhtS1NOQkFqQXgyX0ZGdHdwWGx4R2MzdlVhcmVoSEJkcGl5Ry1USHcta0I1czJLdVZ2emRTa1d3LWhRWTVTVGFab0ZNMnl6cmh4VTdKTHl2SElBQTY4NnM4Y1laV3Y0VEtDOU9Xc3VRX1JoanBZelRWNXpfamNjV2xfRC0wbjZ6bmhVckI0Rno3WFlGZXlYRkNNZ3Fwa1NhVkw1SmtCUFpRT1lxMmpzQnNjOTd1cjR1SWxIV01tWWlfYzc0aU0wdEhkX3BhRkFpQ2VkUFVuQXB2UnVLZU1jcmxxSnc?oc=5",
-        "published_at": "2025-06-04T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "時事多面睇｜屯門接連爆水管 工程師指當區部分水管或老化增加事故風險 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxPQlUwNmF5anpsSUV6TldlS1hQOUY1TXl4OGlQYklYejhpcl84OFZrNXYxSVVzNV95SndSWnRaS0FjemluVWdFRG5uSzEzWWFqWnN5Tlg3QzRSdEVaZHFMWEZCbEl2dGpBbXkzelJ2X1ZZajRIem9hR3VQTzZ1TmxKNGxkNjhMRkZzR05DbmYzN29BY21IOEpsN3Zia09fc2wxT3JIb2x0NVRGRHRPdmFybnROUGVzcVluRlVwbkV1ZE5MdE0ybTNXOWlNZTdvWWttaHAzYUJLejg2eVdrVk9RNjcyTnJyS09JakdCNFk0WmI2QklDM3JnbWgwNzFRaHAxVGMzQ1FqTEh1RzU4aXNwd3FBUmlmU0dmcVJXUXd3eUFSVlhrZ0l5SXNSYUlDNEVScTBPQUxubDZZTnVTc2M2TGZWZmdxSHJFSEZaSUI3Wm0zRXdPTU1lUjd0eFplVnRFbXdVbTR0VGN0VjhLRGFjZGNVYkNOSGhXa01UUFFqbnZZU2tVWmQxei1Rb2p4WjlhZ25KVE9hTTVrck9ZQ0JUY3hTbldrLTZzclNKOE9nVlpGbmgxVExJR3dsWkE3bldiMTB5S09Nd201QzhvV0VtbkxwcVpHVFhtS1NOQkFqQXgyX0ZGdHdwWGx4R2MzdlVhcmVoSEJkcGl5Ry1USHcta0I1czJLdVZ2emRTa1d3LWhRWTVTVGFab0ZNMnl6cmh4VTdKTHl2SElBQTY4NnM4Y1laV3Y0VEtDOU9Xc3VRX1JoanBZelRWNXpfamNjV2xfRC0wbjZ6bmhVckI0Rno3WFlGZXlYRkNNZ3Fwa1NhVkw1SmtCUFpRT1lxMmpzQnNjOTd1cjR1SWxIV01tWWlfYzc0aU0wdEhkX3BhRkFpQ2VkUFVuQXB2UnVLZU1jcmxxSnc?oc=5",
-            "published_at": "2025-06-04T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "properties": {
-        "source_tier": "media",
-        "location_name": "樂富邨",
-        "category": "water",
-        "report_count": 1,
-        "published_at": "2024-07-14T07:00:00Z",
-        "hk80_easting": 837203,
-        "summary": "樂富邨爆水管 關愛隊總動員「送水」︱政官莊 東周刊",
-        "hk80_northing": 822146,
-        "nearest_lamppost": "",
-        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUkx6YVBIY2ZsTjBjd0JZMXhfU1lMYm9YbnhxNzlLWlNqNDYwVUJpZlVOTjRhQmFJWDB4eVFYekY5MnBGelpvRUpmUE1Oem5qei1NNENVZDVMUUJwUTRzVDhDMkdpSWp0a0VhT01sNGJBN3VyX2NpbHMzNTFKT2xmYnlLTmRnLTByM3Ewd1NkdlJpdkNrTGxDdjNJbkdxYllOMkVWMVNGdFBtV1g3blZESnk1Y09UVHd4X0lkd2Rwd2U5VEQxRWhRYWlITkstZXBWdnJnRnhlMXppRnduVGtqSFNaQTBwdXlWOWl4QkhSR2pfcTlDX1RpU01vZWZOY2t6M0tFUWNtaXBndG1KUnNzU21pVXE1SjFtODFkOEJFVXprTmROandWS2Z5cld1eGtoQlRSU0NHNnlLWS1tYVE?oc=5",
-        "has_location": true,
-        "has_social": false,
-        "reports": [
-          {
-            "title": "樂富邨爆水管 關愛隊總動員「送水」︱政官莊 - 東周刊",
-            "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUkx6YVBIY2ZsTjBjd0JZMXhfU1lMYm9YbnhxNzlLWlNqNDYwVUJpZlVOTjRhQmFJWDB4eVFYekY5MnBGelpvRUpmUE1Oem5qei1NNENVZDVMUUJwUTRzVDhDMkdpSWp0a0VhT01sNGJBN3VyX2NpbHMzNTFKT2xmYnlLTmRnLTByM3Ewd1NkdlJpdkNrTGxDdjNJbkdxYllOMkVWMVNGdFBtV1g3blZESnk1Y09UVHd4X0lkd2Rwd2U5VEQxRWhRYWlITkstZXBWdnJnRnhlMXppRnduVGtqSFNaQTBwdXlWOWl4QkhSR2pfcTlDX1RpU01vZWZOY2t6M0tFUWNtaXBndG1KUnNzU21pVXE1SjFtODFkOEJFVXprTmROandWS2Z5cld1eGtoQlRSU0NHNnlLWS1tYVE?oc=5",
-            "source": "星島頭條",
-            "tier": "media",
-            "published_at": "2024-07-14T07:00:00Z"
-          }
-        ],
-        "source": "星島頭條",
-        "department": "水務署 (WSD)",
-        "title": "樂富邨爆水管 關愛隊總動員「送水」︱政官莊 - 東周刊",
-        "id": "3769bce6957a"
-      },
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          114.18595,
-          22.33838
-        ],
-        "type": "Point"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1908,
-          22.31786
-        ]
-      },
-      "properties": {
-        "id": "860e2f8cae4ee545",
-        "title": "土瓜灣爆水管封路 關愛隊做「人肉路牌」│政官莊 - 東周刊",
-        "summary": "土瓜灣爆水管封路 關愛隊做「人肉路牌」│政官莊 &nbsp;&nbsp; 東周刊",
-        "category": "water",
-        "department": "水務署 (WSD)",
-        "location_name": "土瓜灣爆水管封路",
-        "has_location": true,
-        "hk80_northing": 819874,
-        "hk80_easting": 837703,
-        "nearest_lamppost": "",
-        "source": "星島頭條",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxONlFtaE9zUGNwdGpwMmtxMTdyUlpQTzZoR1I5R3N6S2Y3dUJlLXF2TDh6bVh0YUhacURaVzAwcFE0N1VRSDhqcXRiam13Q29ObGRHM20wTlgzbmFNdjFtQnFlS1ZwZFZCZ3lpQnZEZW12dXZ5a0ptZlpKbm82b0hVZVBkX2pjYzRmRUltckR3OGhBa1I4V3U5WEVjdTRaUVJ4cmtSN1ktQlc1eHJka213bzdfYmo4RXJIVHloRFhTa3dnVTJJOUttYzJudE5iSFhaTWMwaFhNTTNCOGxnTERjTklRSE1EOElJblkxUzJNY2Q3YVM4WE9iVW9UbWV1bWxtSnlUWXpsVkthN2JPWXg3aFMzekhlQng5YktmMEx4TEdJM0JtVUZYYmdZQ28wYXhYNDk3NmZMTkVyTUMwcVgzZ1dJUFdLYTZhMWRhWmg5VVpGY0FralE?oc=5",
-        "published_at": "2024-05-20T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "星島頭條",
-            "title": "土瓜灣爆水管封路 關愛隊做「人肉路牌」│政官莊 - 東周刊",
-            "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxONlFtaE9zUGNwdGpwMmtxMTdyUlpQTzZoR1I5R3N6S2Y3dUJlLXF2TDh6bVh0YUhacURaVzAwcFE0N1VRSDhqcXRiam13Q29ObGRHM20wTlgzbmFNdjFtQnFlS1ZwZFZCZ3lpQnZEZW12dXZ5a0ptZlpKbm82b0hVZVBkX2pjYzRmRUltckR3OGhBa1I4V3U5WEVjdTRaUVJ4cmtSN1ktQlc1eHJka213bzdfYmo4RXJIVHloRFhTa3dnVTJJOUttYzJudE5iSFhaTWMwaFhNTTNCOGxnTERjTklRSE1EOElJblkxUzJNY2Q3YVM4WE9iVW9UbWV1bWxtSnlUWXpsVkthN2JPWXg3aFMzekhlQng5YktmMEx4TEdJM0JtVUZYYmdZQ28wYXhYNDk3NmZMTkVyTUMwcVgzZ1dJUFdLYTZhMWRhWmg5VVpGY0FralE?oc=5",
-            "published_at": "2024-05-20T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.94059,
-          22.28024
-        ]
-      },
-      "properties": {
-        "id": "8fbe37b45fe3bd4e",
-        "title": "東涌裕泰苑火警三人傷四貓死 疑涉五旬女戶主使用火槍時不慎燃點雜物 - TVB",
-        "summary": "東涌裕泰苑火警三人傷四貓死 疑涉五旬女戶主使用火槍時不慎燃點雜物 &nbsp;&nbsp; TVB",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "東涌裕泰苑",
-        "has_location": true,
-        "hk80_northing": 815727,
-        "hk80_easting": 811917,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxNS09Gcm9Fc0c1aEVtMVVWMHJNOWhiTl9nY19SZWl0Ykg3eGlndFRNQ0hDS1Z0MG5DMTE0cnZ0R09vSXpuYzkxTUZNVzZkanZmay04OC03VG9WMWRpdlVSQ25PLUpkZkttUXpWTHFoMi05bUN3QVh1clYtMzNXYzh5aTE1QlFfWTBOTHdySm4xVmx5NndJdF8zZEJNem5NcnFrMnVPa2w1TzZ1OE5MQmhHajFMTDBkSVZyZndJOGNHR0tvbThlczUtek91ckQyTkhIdE5fYkdiYnAxbEJkUk9wUlpqRHA1SmpObzBDOGxxcEJiTHJkNXQzVndWVlIwNVJZaVg1NWc3VzVsS0dva3JFbDJQTjBoRGtOcWppME1hczlfWVZwMlJDd3ZyNmZxQkdxVEx0WVJMdFB1QUZyQ3ZHNmYtOWtQUWlaQ1k1dE1sQ3ZFLXpZRnlhQkNodERQUElPT2E3TFhJRDlybExKZ3lfZ0F5ZC1pRnhEcDNNdzdpOUMyRktsdEd0WkFFMjFZYzlXbGZQSUNnelZVM09odGRGcVpESnlqZVRsTjFyb2ZWMXNLVjQxVXpXZUwyZnZlblRQUXNHRUNiMWFjVmdRUUIxVkRWdEVqT3BBVlVDNlY3eEdhb0VFOC11cFlfdzRya3c0VERWNHhLOVY0NmNWYWFyMExmSDl2c2ZGRHNMX0FqV2FVODd5dDBZc2dJRmY5cGFDT0w5dVVxcU9VZ0RoWFNjR2tEVDBZem1Udk4wd2NKVmhoTFVnOVRvcmItQ0hHRTF0M0M0MzJSZ093RU4xWTgtOURadFY0NWtBWi02LXdRYWFsenlZMzFGUjNYNF9sLWlXVm9ITDhDclRTV1kzVnRndnBKRkFFTUoyeC1HVjhBSEREdy04UGYzWGMwbFVlSllmcEE?oc=5",
-        "published_at": "2024-03-29T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "東涌裕泰苑火警三人傷四貓死 疑涉五旬女戶主使用火槍時不慎燃點雜物 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxNS09Gcm9Fc0c1aEVtMVVWMHJNOWhiTl9nY19SZWl0Ykg3eGlndFRNQ0hDS1Z0MG5DMTE0cnZ0R09vSXpuYzkxTUZNVzZkanZmay04OC03VG9WMWRpdlVSQ25PLUpkZkttUXpWTHFoMi05bUN3QVh1clYtMzNXYzh5aTE1QlFfWTBOTHdySm4xVmx5NndJdF8zZEJNem5NcnFrMnVPa2w1TzZ1OE5MQmhHajFMTDBkSVZyZndJOGNHR0tvbThlczUtek91ckQyTkhIdE5fYkdiYnAxbEJkUk9wUlpqRHA1SmpObzBDOGxxcEJiTHJkNXQzVndWVlIwNVJZaVg1NWc3VzVsS0dva3JFbDJQTjBoRGtOcWppME1hczlfWVZwMlJDd3ZyNmZxQkdxVEx0WVJMdFB1QUZyQ3ZHNmYtOWtQUWlaQ1k1dE1sQ3ZFLXpZRnlhQkNodERQUElPT2E3TFhJRDlybExKZ3lfZ0F5ZC1pRnhEcDNNdzdpOUMyRktsdEd0WkFFMjFZYzlXbGZQSUNnelZVM09odGRGcVpESnlqZVRsTjFyb2ZWMXNLVjQxVXpXZUwyZnZlblRQUXNHRUNiMWFjVmdRUUIxVkRWdEVqT3BBVlVDNlY3eEdhb0VFOC11cFlfdzRya3c0VERWNHhLOVY0NmNWYWFyMExmSDl2c2ZGRHNMX0FqV2FVODd5dDBZc2dJRmY5cGFDT0w5dVVxcU9VZ0RoWFNjR2tEVDBZem1Udk4wd2NKVmhoTFVnOVRvcmItQ0hHRTF0M0M0MzJSZ093RU4xWTgtOURadFY0NWtBWi02LXdRYWFsenlZMzFGUjNYNF9sLWlXVm9ITDhDclRTV1kzVnRndnBKRkFFTUoyeC1HVjhBSEREdy04UGYzWGMwbFVlSllmcEE?oc=5",
-            "published_at": "2024-03-29T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "9b74c7d88acc2ac0",
-        "title": "警方指慈樂邨火警涉家庭糾紛 消防稱火勢蔓延速度不尋常認為有可疑 - TVB",
-        "summary": "警方指慈樂邨火警涉家庭糾紛 消防稱火勢蔓延速度不尋常認為有可疑 &nbsp;&nbsp; TVB",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "",
-        "has_location": false,
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxNbEJkZlY5SG9wV0VOSURtUUdPR2ZVN2cwUUs2Nk5EQjc5M2tvXzk5eGZuYnFQMHNvRkVDVTduaE5kVUNCcG55UVVsWklVSDJGRnExOG5IZk5QaVkyanE1VUFfbWMxck1WaVAxbDBrdkoxTGVaM1hfSDhzMTg2UVcyaGM0RzFKTWxCb1lqVXR6S2E4QzVsc3ZiTEZnbExZZWM1c0JJNHBfQ2xtRlBsbjZ4YWNZV0hQeTRTNjMyUDAzRjJKMEVlWEJpYlR6eDNsZGRmM2JxQkExLTNwTEotQktUZlM1cFpMNlI1aUFHMFdiTngxQmM2RUFSQjNOSzBSemVaQ214c1VkcU1iUWdsa01YVV9iS3RwNzFiTWxueTcyTjQydXk0a0N1ZWhCeUQ1cm51RFpCdWlieFRMdmZwUW90STM0V1dJTGZhOGxfU0czM3B4QVVOMC1BWmZWWngydkFzQnVOOEpPVmJacXBGQ0ZKdDlDdG5tZnpRYjhLd2ZydVhXWUNNWERwaUtBOEdZM1RWZHhCLVlTSG80UF9CMDVic2YyYmdxTmNkbUxnenRUY19fbFVzanRiM0h6WUhRX3lidEZHX3kybVhZeGNjMUQ0dUhRMFVBUXZ5dDRUZ1VQeXRzTWl6VnoxaEl5OXQ1dEVmNUNoV19FZHdGYTJTQ3FDTUdkRGduVWRlYlI0dkhSdXBPcmIzdVRtaDJNWkxpemtCeDhHY1FsbHJQdnRfcVpvYko3YlVqYkhvUFgyUkZnZ3V1blM5dUpUQ0kxalpwc3pHU2dTbTZyX2xTaE8zN1B6Qlc0X3R0czRsd0QtYktxX09Halh5OUtxQ2w2X0ZVNVh0QndiRkZ5YzJ4ZUNkRXR3dlVMUE1rX1VZTDFya1Z3?oc=5",
-        "published_at": "2023-07-23T07:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "警方指慈樂邨火警涉家庭糾紛 消防稱火勢蔓延速度不尋常認為有可疑 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxNbEJkZlY5SG9wV0VOSURtUUdPR2ZVN2cwUUs2Nk5EQjc5M2tvXzk5eGZuYnFQMHNvRkVDVTduaE5kVUNCcG55UVVsWklVSDJGRnExOG5IZk5QaVkyanE1VUFfbWMxck1WaVAxbDBrdkoxTGVaM1hfSDhzMTg2UVcyaGM0RzFKTWxCb1lqVXR6S2E4QzVsc3ZiTEZnbExZZWM1c0JJNHBfQ2xtRlBsbjZ4YWNZV0hQeTRTNjMyUDAzRjJKMEVlWEJpYlR6eDNsZGRmM2JxQkExLTNwTEotQktUZlM1cFpMNlI1aUFHMFdiTngxQmM2RUFSQjNOSzBSemVaQ214c1VkcU1iUWdsa01YVV9iS3RwNzFiTWxueTcyTjQydXk0a0N1ZWhCeUQ1cm51RFpCdWlieFRMdmZwUW90STM0V1dJTGZhOGxfU0czM3B4QVVOMC1BWmZWWngydkFzQnVOOEpPVmJacXBGQ0ZKdDlDdG5tZnpRYjhLd2ZydVhXWUNNWERwaUtBOEdZM1RWZHhCLVlTSG80UF9CMDVic2YyYmdxTmNkbUxnenRUY19fbFVzanRiM0h6WUhRX3lidEZHX3kybVhZeGNjMUQ0dUhRMFVBUXZ5dDRUZ1VQeXRzTWl6VnoxaEl5OXQ1dEVmNUNoV19FZHdGYTJTQ3FDTUdkRGduVWRlYlI0dkhSdXBPcmIzdVRtaDJNWkxpemtCeDhHY1FsbHJQdnRfcVpvYko3YlVqYkhvUFgyUkZnZ3V1blM5dUpUQ0kxalpwc3pHU2dTbTZyX2xTaE8zN1B6Qlc0X3R0czRsd0QtYktxX09Halh5OUtxQ2w2X0ZVNVh0QndiRkZ5YzJ4ZUNkRXR3dlVMUE1rX1VZTDFya1Z3?oc=5",
-            "published_at": "2023-07-23T07:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.15851,
-          22.25106
-        ]
-      },
-      "properties": {
-        "id": "1720b3279fcaf401",
-        "title": "香港仔漁光道熟食中心火警無人傷 火勢曾蔓延至兩個舖位 - TVB",
-        "summary": "香港仔漁光道熟食中心火警無人傷 火勢曾蔓延至兩個舖位 &nbsp;&nbsp; TVB",
-        "category": "fire",
-        "department": "消防處 (FSD)",
-        "location_name": "香港仔漁光道熟食中心",
-        "has_location": true,
-        "hk80_northing": 812476,
-        "hk80_easting": 834375,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxPanBNdGdYQ1JzZGxxZUhQM3NMX0lGRXRrR2otOExhUHIxdENKbldmOVZGbU1hUkg1TFNkcmZRVXR3ZzEwQU1Fa25tUXJYaURkb3ZBbXhndG9zTVgtelh4dWN1dEl4VVZET3AwMVdJYlhJTEVubHhyaG8xRm1oWkt1SWRmNGlxTWhVYjJjN2xVMWcyN2xLY0RxcFhKR0Q0dFhUU2ZoSTE1T2hCVnlLRDJQUlRXcmxvQnZWQS1yUFlNSXlKUWRQdlRBNkFhUkJXcHdDbGFCXzhPNS1FU2VkNXFtekQ3ZEtNcUpwTi0zUzg3NFZOUFN0VnhLQUowaHZ0em9kWU5XbFl5NUJMNFExODMzRXRvTW9fSzJtaGhGZmpMQ3BrNnFTNF9NX3ppWFVXcVozaW5iUGJHOXp6Nkl0MzNwSTdwX3JlVzAyeEl0QW94b0ROLUxlbFpRVHhMSmdDVklFdTF5c0ZWNW1sQTlMdzlBXzBydnctUDRKOF9iQUZqTjdYeDA4Qkt3V3VnaTZud29UQ0RNNlpYM0xrd2tJVzFCQW56OFo4YWVQWFhOdDlsZl9KOERZQ3B0WDMxWUtNbjJUc2stV3JCSUZibklqU1RLRUFqY2hXYVpWY0xWbU4tWVRCcFZUZG5IcmQ1bC13Ri1GOFBWZ1BBODRBRUVYWVUzczZINkhmcEFQRVRpNWJBSlJzLXZTdk1SSVIwRHc5MjNkV3czdVdUTDdubnNjNU9MeDBVRWJiRUVUb3c?oc=5",
-        "published_at": "2018-12-01T08:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "香港仔漁光道熟食中心火警無人傷 火勢曾蔓延至兩個舖位 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxPanBNdGdYQ1JzZGxxZUhQM3NMX0lGRXRrR2otOExhUHIxdENKbldmOVZGbU1hUkg1TFNkcmZRVXR3ZzEwQU1Fa25tUXJYaURkb3ZBbXhndG9zTVgtelh4dWN1dEl4VVZET3AwMVdJYlhJTEVubHhyaG8xRm1oWkt1SWRmNGlxTWhVYjJjN2xVMWcyN2xLY0RxcFhKR0Q0dFhUU2ZoSTE1T2hCVnlLRDJQUlRXcmxvQnZWQS1yUFlNSXlKUWRQdlRBNkFhUkJXcHdDbGFCXzhPNS1FU2VkNXFtekQ3ZEtNcUpwTi0zUzg3NFZOUFN0VnhLQUowaHZ0em9kWU5XbFl5NUJMNFExODMzRXRvTW9fSzJtaGhGZmpMQ3BrNnFTNF9NX3ppWFVXcVozaW5iUGJHOXp6Nkl0MzNwSTdwX3JlVzAyeEl0QW94b0ROLUxlbFpRVHhMSmdDVklFdTF5c0ZWNW1sQTlMdzlBXzBydnctUDRKOF9iQUZqTjdYeDA4Qkt3V3VnaTZud29UQ0RNNlpYM0xrd2tJVzFCQW56OFo4YWVQWFhOdDlsZl9KOERZQ3B0WDMxWUtNbjJUc2stV3JCSUZibklqU1RLRUFqY2hXYVpWY0xWbU4tWVRCcFZUZG5IcmQ1bC13Ri1GOFBWZ1BBODRBRUVYWVUzczZINkhmcEFQRVRpNWJBSlJzLXZTdk1SSVIwRHc5MjNkV3czdVdUTDdubnNjNU9MeDBVRWJiRUVUb3c?oc=5",
-            "published_at": "2018-12-01T08:00:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    }
-  ]
+    "features":  [
+                     {
+                         "properties":  {
+                                            "id":  "d1c9e65c96e9",
+                                            "hk80_northing":  832628,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "八分鐘本地新聞重點｜洪水橋西線綠色集運公開招標／政府推長者健齡服務 - TVB",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNX1A1V1pKd3UxdnUyV0RJSm44dnlwZDgxdElUVlhtZUs1d0pXUWJBMTVkbTZ4bXFaUEFnSDl6US1pMllLTHZISUJsWXVXWm5VQTY1TEZBY196dW0yOUZSUGRVX0c3YmVvYXh4MDZUcVF4RUtQQ0VQYmdZWndxaGtCODYzWkF1OXJybG14VHVNV1hJSUNmR2tJR0p2WG5hcnllc0dwdUN1STJEb25DR1ljcEhMRjVtbGVILUtycEkyRjVZcThzYVJUQlR3ZXhCMlppbzE1X3FjY3V4WHo2UVZwMV9kdzlzSUkxeFJDLVphdzRVbmJjeGNDazlNMk5vVzhpUm9VVW5adUhYcXFLbjdsRU9pdmtDYmNOdEtRcWFuX08tWTRfcC1FQlFmMjR1amlxaWtUZUVxNnI3cldXNDByODU1TTRjWk1KTnE2REJCNEJxZFR4Sk90TUl5ellFWVNseE5BSmZjNUZfTGtfekhnT0s5YTNWc00zczBlNmh4aTBYWlA5RmJWQW5nTWJFX1JPVFIyTXNLVFhFbFFwLWNwdzlSenliZWRTZFB5Y3BtTmZhalFIMktpNHAzYw?oc=5",
+                                                                "source":  "TVB 無綫新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T13:50:00Z"
+                                                            },
+                                                            {
+                                                                "title":  "洪水橋西線綠色集運公開招標 政府出資逾14億建專屬車道及月台 - TVB",
+                                                                "url":  "https://news.google.com/rss/articles/CBMijgNBVV95cUxQTzYzMWFBNjZKdEhZVUZjU1NTWFU4Wm00dkhFWjRoZllsZUwxWE9xZE1qSWloemFIQm0xQXNzRGxjV25TNnJMWlA4eW1veDA5TUFXaFlDdG1jeVE4bS1WeUpKZG1LZVZ4LVh5R0NidEJoaWIwZkFYczkxX1YwOVV2R08yTFpuSHNUMDhXZ2o5b21Rc0pHQjVsZjFWNVBCNldzbnE0OWMwWGNFd3BCV1p4QVVJMkxrQ0VLLUJtQlI2aFJHdDBBcG9PY2VXUHRTc01MWmJJSk9FemZVa3QteUNxa3BLWXR2bTFuZU52TU1jdGliM2lDbVdfaFVzbF9yTmxXSURVVGFEOVJtRFR6RUw4MWNodXZvb3V6QzZkSzVTQ0ZETHlLbkpKVHpJYUxjejExaXhQVmQyTFptQkpNb2xWTmw5aXpfdjAwaUN6NDNwM3NVVzJxTjVRN0hIYXdueVBvVXJDWUNjSlFUc0hWTUZUcTVsd29ZeGNqMFZHNWFYdlVzSnNWTUJqWFAtc2Jvdw?oc=5",
+                                                                "source":  "TVB 無綫新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T10:06:00Z"
+                                                            },
+                                                            {
+                                                                "title":  "香港政府新聞網- 洪水橋西線綠色運輸系統招標 - 香港政府新聞網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KZFduOW9JaXVfdnQxZnhLX3JHU3g1OTBMc1dJSmNwOWVpdWF0UXRxQS1fSVhoU3lDU1drTXpWSURYZHlJeVB0RUpjbHpZYklOZFQ3Q21ZX3BEeHRzekpfZUkxeTVuSjJ0OXJ0em1xRnkwZHEyc2hiTQ?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T07:52:03Z"
+                                                            },
+                                                            {
+                                                                "title":  "洪水橋／厦村新發展區智慧綠色集體運輸系統洪水橋西線公開招標- 香港 - 香港文匯報",
+                                                                "url":  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzYjN2ZVpJN2VBcmdya1ZyVlBDa19zT05YbS1QQjc4OXdLU1M3YjRrTHVuZVBXTUdidktFQXhEeE5KdkgySTJQZklRdUQyRS1WeU1DbnA1bXFfdndBU24zMWxzMXdRVzAwLUoyb2pKaG9IX3V3eUo4?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T07:16:49Z"
+                                                            },
+                                                            {
+                                                                "title":  "洪水橋/厦村新發展區智慧綠色集體運輸系統 洪水橋西線項目即日起公開招標 - TVB",
+                                                                "url":  "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNMTRtSDMwbTBiVTFhMXNwSm4ySUtPV1U3RkZ5ZHVnZGtPbHJTVmJSanZZNWl1T2o0R1p4NGotcjZBY3lhSU40d3FHc2hGeW03TkVmdTJQUEEzMElyenMxdFFjOVY0UlAteW1jaGswcEtRdDBHSUc3RXVjLXJNQnJDVFIwdkMtWWJya3hPZnZOVjNLSV9sa1NjWTE1SkYzeDZzdnBpLWEyMU9aYnR4a280MnFQTmVOd3AwU08xVXpLeWtIOXZWT0wxcnpqSl9NQXBobV9aM0JXMkctaHdVVS1uaDFnMDNxdGRTdld0M0RXcmlXVUZfRG8yNGhXT1F5SlF3aTFUaklId0lzOG16WlNkd3kyNjVQZU1telJxTmc0Uk0tUDFGVWZHRzBfUURQX1V3YkczdHB3Q290RDE1SUoydHVZUU1BanJFaS1zZzRRS3pIeWFFQnNQeDNvdE1IMXI1NWlFMElHd3hTLVlsQ1lKX0RWdHJpb25QazNlRTRDenBqdEU0Mk1iSjlxbnNWX2JkOFlEQjdHX1JNOFZPRDJxaE05UWN6YmJuMDVjcWphZE1kMVoyVHluWmR1QWZqN3BxaU9KM1dEVWt2UHhKUkhpN0Zucw?oc=5",
+                                                                "source":  "TVB 無綫新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T06:31:00Z"
+                                                            }
+                                                        ],
+                                            "report_count":  5,
+                                            "loc_precision":  "district",
+                                            "title":  "八分鐘本地新聞重點｜洪水橋西線綠色集運公開招標／政府推長者健齡服務 - TVB",
+                                            "url":  "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNX1A1V1pKd3UxdnUyV0RJSm44dnlwZDgxdElUVlhtZUs1d0pXUWJBMTVkbTZ4bXFaUEFnSDl6US1pMllLTHZISUJsWXVXWm5VQTY1TEZBY196dW0yOUZSUGRVX0c3YmVvYXh4MDZUcVF4RUtQQ0VQYmdZWndxaGtCODYzWkF1OXJybG14VHVNV1hJSUNmR2tJR0p2WG5hcnllc0dwdUN1STJEb25DR1ljcEhMRjVtbGVILUtycEkyRjVZcThzYVJUQlR3ZXhCMlppbzE1X3FjY3V4WHo2UVZwMV9kdzlzSUkxeFJDLVphdzRVbmJjeGNDazlNMk5vVzhpUm9VVW5adUhYcXFLbjdsRU9pdmtDYmNOdEtRcWFuX08tWTRfcC1FQlFmMjR1amlxaWtUZUVxNnI3cldXNDByODU1TTRjWk1KTnE2REJCNEJxZFR4Sk90TUl5ellFWVNseE5BSmZjNUZfTGtfekhnT0s5YTNWc00zczBlNmh4aTBYWlA5RmJWQW5nTWJFX1JPVFIyTXNLVFhFbFFwLWNwdzlSenliZWRTZFB5Y3BtTmZhalFIMktpNHAzYw?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "洪水橋",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "TVB 無綫新聞",
+                                            "hk80_easting":  817606,
+                                            "published_at":  "2026-12-18T13:50:00Z",
+                                            "summary":  "八分鐘本地新聞重點｜洪水橋西線綠色集運公開招標／政府推長者健齡服務 TVB",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              113.99559,
+                                                              22.43294
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "2b9385a6e617",
+                                            "hk80_northing":  820871,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "珍惜生命｜將軍澳富康花園27歲男疑鎅頸昏迷家中 父揭發報案送院",
+                                                                "url":  "https://www.hk01.com/突發/60423543/珍惜生命-將軍澳富康花園27歲男疑鎅頸昏迷家中-父揭發報案送院",
+                                                                "source":  "HK01 香港01",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T12:19:56Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "珍惜生命｜將軍澳富康花園27歲男疑鎅頸昏迷家中 父揭發報案送院",
+                                            "url":  "https://www.hk01.com/突發/60423543/珍惜生命-將軍澳富康花園27歲男疑鎅頸昏迷家中-父揭發報案送院",
+                                            "priority":  "P3",
+                                            "department":  "警務處 / 救護",
+                                            "location_name":  "將軍澳",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "HK01 香港01",
+                                            "hk80_easting":  843743,
+                                            "published_at":  "2026-12-18T12:19:56Z",
+                                            "summary":  "在Google 追蹤《香港01》 港聞 突發 珍惜生命｜將軍澳富康花園27歲男疑鎅頸昏迷家中 父揭發報案送院 撰文： 凌逸德 出版： 2026-12-18 20:19 更新： 2026-12-18 22:37 在Goog...",
+                                            "category":  "other",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.24943,
+                                                              22.32685
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "fc5d251ed500",
+                                            "hk80_northing":  832628,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "團結香港基金歡迎洪水橋西線綠色運輸系統招標財經新聞Financial News - AAstocks",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdUcza2ZacTB5OVF1Tm9qX0NiTEd3bE1NZ0h3dDNoRFpQVDVQd05Rc0NHUXRUMmpmdTF2Q3JKQVh3bFl2eUZSY1FsWGF4S1BuN05JSFNQNndXcXBtU2xOckVJOVNqNl8yYzZmaW05cjkyUUF4Qm0zcldHdm9fOFk2TmMtRVkyYzc1?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T11:20:00Z"
+                                                            },
+                                                            {
+                                                                "title":  "洪水橋綠色運輸系統招標 近田心路用地獲批作財務資助 - on.cc東網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSks4bjdWeTR5TWpVTEZISTRvNThuMFpIMFg0YW1XYUdtTm9kNHQ3ajhPamdiMEQ4cnY1dDg2WEJ2eS0zaEQtRFc4dkhGeWJwSWd5ZVZmdnZYRDlTajVhUkdRYUpZdVRBV0ZLaVZpMkhOamV0NTZvQTAtTk1WMVVKeHZRR3VPc0ZfRURr?oc=5",
+                                                                "source":  "on.cc 東網",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T05:35:03Z"
+                                                            }
+                                                        ],
+                                            "report_count":  2,
+                                            "loc_precision":  "district",
+                                            "title":  "團結香港基金歡迎洪水橋西線綠色運輸系統招標財經新聞Financial News - AAstocks",
+                                            "url":  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdUcza2ZacTB5OVF1Tm9qX0NiTEd3bE1NZ0h3dDNoRFpQVDVQd05Rc0NHUXRUMmpmdTF2Q3JKQVh3bFl2eUZSY1FsWGF4S1BuN05JSFNQNndXcXBtU2xOckVJOVNqNl8yYzZmaW05cjkyUUF4Qm0zcldHdm9fOFk2TmMtRVkyYzc1?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "洪水橋",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "香港基建工程新聞",
+                                            "hk80_easting":  817606,
+                                            "published_at":  "2026-12-18T11:20:00Z",
+                                            "summary":  "團結香港基金歡迎洪水橋西線綠色運輸系統招標財經新聞Financial News AAstocks",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              113.99559,
+                                                              22.43294
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "5f67bd8c27f8",
+                                            "hk80_northing":  832628,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "香港北都區智慧綠色集體運輸系統公開招標 - www.hkcna.hk",
+                                                                "url":  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ycy1uUkcwbDRHdXBKYVEwSDBVaUZVZm9uNUlEZUNOSDB6WXpWNWxKNHU0TldaUnFpUGxEMlgtUU1vZGpSeDJIdzgxMjNGRV83VUlRUDB4U3ZIQXJSQ24yUTVobUEwNGJEcHRXekd2WQ?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T11:01:00Z"
+                                                            },
+                                                            {
+                                                                "title":  "洪水橋智慧綠色集體運輸系統｜政府即日起就第一期工程招標 - 星島頭條",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNVkxOa1NUd2RwRHhBekE5U2NxS2NuMGd1RFdOWVVzZGFQWnVnSTZ3X3o3T0tKTnNvOXlrNk9MbS1JMkVUaHgtejZvNTkzN0dFSEFBTVFKZWFPRmsyN2VDOHZWUldtaEpRVjNVVTdtVmIwYzhCY1hSdWR4MVI1U3NOU0VNeGxFQ1hjWjU0ZGV0TWtiWllxZnJmSWQ5MzhHaVU3bHlNeGpKZjJXNU1DZFR2Mm1nWVFWLTVWeThHN0s4SmVXSy1IOHZvOFV2OXlfX2J5anl4NTFQRmctaEFQVDJfXzFBQlZWQk1Ta1VNZ2E3WlZQRTJjTVNqRGFpb2s3NUtmeHZHdXNGT1VlZlFmR2ZvQXlqNjdsVUJYbFFFY0tSNG1tYWg3T3dZVjNzS1hHUjFobUktMjZycjM2aGhYQUY4bEt0bWFWODBsc1dhcHducjVnS3VFQlk1R2p0c2FSaXNGMkRXSzBUMllMRWEtSzN5bDRCT1hnWjVLRHJFdWgxN0FhNzkza2pJdzFNMWpwZVh2VFg2dDllRW5vd2UxYjJQSDA3Y3F3b191bE94b09GcDE3Skl2anJCaUhrNA?oc=5",
+                                                                "source":  "星島頭條",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T04:31:53Z"
+                                                            }
+                                                        ],
+                                            "report_count":  2,
+                                            "loc_precision":  "district",
+                                            "title":  "香港北都區智慧綠色集體運輸系統公開招標 - www.hkcna.hk",
+                                            "url":  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ycy1uUkcwbDRHdXBKYVEwSDBVaUZVZm9uNUlEZUNOSDB6WXpWNWxKNHU0TldaUnFpUGxEMlgtUU1vZGpSeDJIdzgxMjNGRV83VUlRUDB4U3ZIQXJSQ24yUTVobUEwNGJEcHRXekd2WQ?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "洪水橋",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "香港基建工程新聞",
+                                            "hk80_easting":  817606,
+                                            "published_at":  "2026-12-18T11:01:00Z",
+                                            "summary":  "香港北都區智慧綠色集體運輸系統公開招標 www.hkcna.hk",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              113.99559,
+                                                              22.43294
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "20ec1b1729b8",
+                                            "hk80_northing":  832628,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "洪水橋亦園閣最後一戶今遷出 居民嘆賠償低 或需動用棺材本置業",
+                                                                "url":  "https://www.hk01.com/突發/60423413/洪水橋亦園閣最後一戶今遷出-居民嘆賠償低-或需動用棺材本置業",
+                                                                "source":  "HK01 香港01",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T10:58:18Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "洪水橋亦園閣最後一戶今遷出 居民嘆賠償低 或需動用棺材本置業",
+                                            "url":  "https://www.hk01.com/突發/60423413/洪水橋亦園閣最後一戶今遷出-居民嘆賠償低-或需動用棺材本置業",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "洪水橋",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "HK01 香港01",
+                                            "hk80_easting":  817606,
+                                            "published_at":  "2026-12-18T10:58:18Z",
+                                            "summary":  "在Google 追蹤《香港01》 港聞 突發 洪水橋亦園閣最後一戶今遷出 居民嘆賠償低 或需動用棺材本置業 撰文： 黃學潤 出版： 2026-12-18 18:58 更新： 2026-12-18 18:58 在Googl...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              113.99559,
+                                                              22.43294
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "8fb46442a1e8",
+                                            "hk80_northing":  835494,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "珍惜生命｜大埔頌雅苑38歲男墮樓 送院不治",
+                                                                "url":  "https://www.hk01.com/突發/60423487/珍惜生命-大埔頌雅苑38歲男墮樓-送院不治",
+                                                                "source":  "HK01 香港01",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T10:25:13Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "exact",
+                                            "title":  "珍惜生命｜大埔頌雅苑38歲男墮樓 送院不治",
+                                            "url":  "https://www.hk01.com/突發/60423487/珍惜生命-大埔頌雅苑38歲男墮樓-送院不治",
+                                            "priority":  "P3",
+                                            "department":  "警務處 / 救護",
+                                            "location_name":  "大埔頌雅苑",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "HK01 香港01",
+                                            "hk80_easting":  835608,
+                                            "published_at":  "2026-12-18T10:25:13Z",
+                                            "summary":  "在Google 追蹤《香港01》 港聞 突發 珍惜生命｜大埔頌雅苑38歲男墮樓 送院不治 撰文： 凌逸德 出版： 2026-12-18 18:25 更新： 2026-12-18 22:39 在Google 追蹤《香港01...",
+                                            "category":  "other",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.17046,
+                                                              22.45892
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "f9ca09e4b544",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "香港引入央企「智軌」行走首個智慧集運系統 地產商奪標 料中港企業聯手成趨勢 - RFI",
+                                                                "url":  "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPRnkxY05kSWpNOHFPaUNJejA2WFdaQXNBeXZWUk9MLThhckVBdThzTjVRZ0FzVVVSNFQ0cFlvR2Q0U25OZmYtRU1OVUJGN2didEhFMDBQN1hXLUx6bnVCYnlmOGUyWGdLWVZOQWZkN0ZWbGNhZVhkcjFCOHlIWGVpN01OdUZpSkFfRXVtVVFJMU94NjYwMVhyRUpfOTVMSl82eVRraHhmMzk2MjVNLTltZXA0ejc5NXdJOUw5REw5MjhlMGNaY2thTFVOTzVYNHpSWGJuUENlRXZxWkpGMTFQRGlDOVVXa3hpMjBxa2hrU0Y0RzI4bFRZWG92RGtDa0oyLWk3QnMwLXdxcUtCUWZnd21pTkNNWXVRRUVmS096Wm4zUGtuSVc3SWNyWklLQm5fTHJzSE9RRk5xZ3ZmcnM3YUowMDRIWW54eGZYXzlwaXlQSTF6UnEtNlZnRHRmd2FuYzc2aXJIYW10LUNhdDVnWUJqWnFqQ2V1U29NTDlDSTE0NlNIejBDRC1EMXl3X1ZyRXJGT003dXY5MDBKN2lxS1lXMS1TTG5FTHg5N2VZcHNNMVpsUFFWMzZ0anQ3X2F5bEVjMEg4T3JnMFBDX2hnZ2diZmVJWjVNeXY0S2FuRnFXQkM1blU4UWpfRGNKZjlOell4Ymg4aS04N3BZ?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T08:21:33Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "香港引入央企「智軌」行走首個智慧集運系統 地產商奪標 料中港企業聯手成趨勢 - RFI",
+                                            "url":  "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPRnkxY05kSWpNOHFPaUNJejA2WFdaQXNBeXZWUk9MLThhckVBdThzTjVRZ0FzVVVSNFQ0cFlvR2Q0U25OZmYtRU1OVUJGN2didEhFMDBQN1hXLUx6bnVCYnlmOGUyWGdLWVZOQWZkN0ZWbGNhZVhkcjFCOHlIWGVpN01OdUZpSkFfRXVtVVFJMU94NjYwMVhyRUpfOTVMSl82eVRraHhmMzk2MjVNLTltZXA0ejc5NXdJOUw5REw5MjhlMGNaY2thTFVOTzVYNHpSWGJuUENlRXZxWkpGMTFQRGlDOVVXa3hpMjBxa2hrU0Y0RzI4bFRZWG92RGtDa0oyLWk3QnMwLXdxcUtCUWZnd21pTkNNWXVRRUVmS096Wm4zUGtuSVc3SWNyWklLQm5fTHJzSE9RRk5xZ3ZmcnM3YUowMDRIWW54eGZYXzlwaXlQSTF6UnEtNlZnRHRmd2FuYzc2aXJIYW10LUNhdDVnWUJqWnFqQ2V1U29NTDlDSTE0NlNIejBDRC1EMXl3X1ZyRXJGT003dXY5MDBKN2lxS1lXMS1TTG5FTHg5N2VZcHNNMVpsUFFWMzZ0anQ3X2F5bEVjMEg4T3JnMFBDX2hnZ2diZmVJWjVNeXY0S2FuRnFXQkM1blU4UWpfRGNKZjlOell4Ymg4aS04N3BZ?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  false,
+                                            "source":  "香港基建工程新聞",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-18T08:21:33Z",
+                                            "summary":  "香港引入央企「智軌」行走首個智慧集運系統 地產商奪標 料中港企業聯手成趨勢 RFI",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "478ddd747a2b",
+                                            "hk80_northing":  817296,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "愉景灣有食水管爆裂 多戶受影響 水務署派水車供水",
+                                                                "url":  "https://www.hk01.com/突發/60423371/愉景灣有食水管爆裂-多戶受影響-水務署派水車供水",
+                                                                "source":  "HK01 香港01",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T06:33:14Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "愉景灣有食水管爆裂 多戶受影響 水務署派水車供水",
+                                            "url":  "https://www.hk01.com/突發/60423371/愉景灣有食水管爆裂-多戶受影響-水務署派水車供水",
+                                            "priority":  "P1",
+                                            "department":  "水務署 (WSD)",
+                                            "location_name":  "愉景灣",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "HK01 香港01",
+                                            "hk80_easting":  819751,
+                                            "published_at":  "2026-12-18T06:33:14Z",
+                                            "summary":  "在Google 追蹤《香港01》 港聞 突發 愉景灣有食水管爆裂 多戶受影響 水務署派水車供水 撰文： 凌逸德 出版： 2026-12-18 14:33 更新： 2026-12-18 18:21 在Google 追蹤《香...",
+                                            "category":  "water",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.01659,
+                                                              22.2945
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "05342aa9ea11",
+                                            "hk80_northing":  817609,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "尖沙咀單位煙灰焫着雜物起火 11居民疏散有人帶同寵物犬 - on.cc東網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGxvZ09iVzZPTmRiWW4zejd3X1hqRkUwUlA4RGxWZ2U2amdWRUxsWkFYZE1xaTJ6RHVpN283TmdzQW5hUFRCUlNUU2pIWFFQSUlKMFBFSkFORktuQUdYZzhmaGM0a3RzR2dkN1czSk1JRC1lYU1MZlNvWWdUbzFIZmpSdFZqaHJ1MzZF?oc=5",
+                                                                "source":  "on.cc 東網",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T02:01:28Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "exact",
+                                            "title":  "尖沙咀單位煙灰焫着雜物起火 11居民疏散有人帶同寵物犬 - on.cc東網",
+                                            "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGxvZ09iVzZPTmRiWW4zejd3X1hqRkUwUlA4RGxWZ2U2amdWRUxsWkFYZE1xaTJ6RHVpN283TmdzQW5hUFRCUlNUU2pIWFFQSUlKMFBFSkFORktuQUdYZzhmaGM0a3RzR2dkN1czSk1JRC1lYU1MZlNvWWdUbzFIZmpSdFZqaHJ1MzZF?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "消防處 (FSD)",
+                                            "location_name":  "尖沙咀",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "on.cc 東網",
+                                            "hk80_easting":  835786,
+                                            "published_at":  "2026-12-18T02:01:28Z",
+                                            "summary":  "尖沙咀單位煙灰焫着雜物起火 11居民疏散有人帶同寵物犬 on.cc東網",
+                                            "category":  "fire",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.1722,
+                                                              22.29742
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "3a786fc07f5b",
+                                            "hk80_northing":  820241,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "珍惜生命︱牛頭角嘉和園女子墮樓 當場身亡",
+                                                                "url":  "https://www.hk01.com/突發/60423215/珍惜生命-牛頭角嘉和園女子墮樓-當場身亡",
+                                                                "source":  "HK01 香港01",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T00:57:15Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "珍惜生命︱牛頭角嘉和園女子墮樓 當場身亡",
+                                            "url":  "https://www.hk01.com/突發/60423215/珍惜生命-牛頭角嘉和園女子墮樓-當場身亡",
+                                            "priority":  "P3",
+                                            "department":  "警務處 / 救護",
+                                            "location_name":  "牛頭角",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "HK01 香港01",
+                                            "hk80_easting":  840188,
+                                            "published_at":  "2026-12-18T00:57:15Z",
+                                            "summary":  "在Google 追蹤《香港01》 港聞 突發 珍惜生命︱牛頭角嘉和園女子墮樓 當場身亡 撰文： 黃學潤 出版： 2026-12-18 08:57 更新： 2026-12-18 10:55 在Google 追蹤《香港01》...",
+                                            "category":  "other",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.21492,
+                                                              22.32117
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "906d2bc7ff9d",
+                                            "hk80_northing":  817763,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "油塘油美苑梯間紙皮起火 警列縱火調查 - 星島頭條",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPLVF5LW1CdzllMmVVcjlxc0s4eVhNckF2S1JYVExtNnhJOFpXSnNGdGs3WlVJcG50S3o4Q0kxajZxVGtmRjFIODR3Q3FjeEUzcFlTa3dNdEpOdHhjeXNYOF9Rdlk0VXBhRFJCWXJoY0V6RVE4OHlqNENmM2YxLUl5TEZqQkxtSjFyU2wwa3FxQkx2dFgyTGpZVTZObm9MTW8xc0s4VjBVZ1RQajdBdnpTUGZReWhDbnRjamtUMVJ1UHpSdnQzS1pIMkdQWHdrdHE4M0JRbTNiQVVyNC1LYy1iemEtMVNoa2VoV1VWY3VEZ2xTRm4wYmdzRktpaHM4YzJvVkdjeXctRVY2WnRFb1pJM2xoeFBZZTRuc1dYYi1yLU1INkZSR0tWYktmOA?oc=5",
+                                                                "source":  "星島頭條",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-18T00:17:30Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "exact",
+                                            "title":  "油塘油美苑梯間紙皮起火 警列縱火調查 - 星島頭條",
+                                            "url":  "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPLVF5LW1CdzllMmVVcjlxc0s4eVhNckF2S1JYVExtNnhJOFpXSnNGdGs3WlVJcG50S3o4Q0kxajZxVGtmRjFIODR3Q3FjeEUzcFlTa3dNdEpOdHhjeXNYOF9Rdlk0VXBhRFJCWXJoY0V6RVE4OHlqNENmM2YxLUl5TEZqQkxtSjFyU2wwa3FxQkx2dFgyTGpZVTZObm9MTW8xc0s4VjBVZ1RQajdBdnpTUGZReWhDbnRjamtUMVJ1UHpSdnQzS1pIMkdQWHdrdHE4M0JRbTNiQVVyNC1LYy1iemEtMVNoa2VoV1VWY3VEZ2xTRm4wYmdzRktpaHM4YzJvVkdjeXctRVY2WnRFb1pJM2xoeFBZZTRuc1dYYi1yLU1INkZSR0tWYktmOA?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "消防處 (FSD)",
+                                            "location_name":  "油塘油美苑",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "星島頭條",
+                                            "hk80_easting":  842631,
+                                            "published_at":  "2026-12-18T00:17:30Z",
+                                            "summary":  "油塘油美苑梯間紙皮起火 警列縱火調查 星島頭條",
+                                            "category":  "fire",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.23862,
+                                                              22.29879
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "fd02ed8f9fbf",
+                                            "hk80_northing":  816139,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "筲箕灣爆鹹水管一度影響愛東邨三座大廈供水 下午5時半起陸續恢復正常 - TVB",
+                                                                "url":  "https://news.google.com/rss/articles/CBMivANBVV95cUxPS1JTMWFqTlQ5T3pGOWFMQ0U2LUk4UlVCQUFiTlVtMXNaRDdFSkhoMFozNDVlR3B6OUlZdi1LYWpqYmFuOWdpZG5CWkg4cnctay1HTWVGUzNTdHRIOUx6eGZqSzlVbThubF83QktlN1ZXcUxKTkZjbWNvZEdfdUZZemlwS1l3elFWRFREWEFPcDhXNWU2bUJZa3drWWJMNGV5bE95Y2VDWldGZFNrSDFlQ2hJT2NUWXJja3BfQTB3ZEVacDZ6TlI2Z2V1Rjd2bWVRb1ZnZWEtSU1PMENlZlJ4T1pqclh0TWk0ZVhqMHRLSTlkWkNGc2lCT1JPQkZEYWJaeHVyQmk3dHZsbmNOWUFNdjJlSGF4c1JYWVZDbUFIZVNEeUNxTjZ6ODBmSUJsdkV6U3hkVVBZWVdITGppTnRGQzlMV1RENTZDazRkeTlCN1ZjMlpwV0NDZFVZMk1BWHBaWjZNUDNUaGphUmd2UXpSTWVWS1Bfa19xcFpXVXJhRUxLSzZkZG4xWTZ3NDR3YTJhRkpfREw3SlRYcmZRMmxSRGdXRGxGZ0dsWnVkaTlDdTNvbk1zVEhKakVrNUk?oc=5",
+                                                                "source":  "TVB 無綫新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-17T14:33:50Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "exact",
+                                            "title":  "筲箕灣爆鹹水管一度影響愛東邨三座大廈供水 下午5時半起陸續恢復正常 - TVB",
+                                            "url":  "https://news.google.com/rss/articles/CBMivANBVV95cUxPS1JTMWFqTlQ5T3pGOWFMQ0U2LUk4UlVCQUFiTlVtMXNaRDdFSkhoMFozNDVlR3B6OUlZdi1LYWpqYmFuOWdpZG5CWkg4cnctay1HTWVGUzNTdHRIOUx6eGZqSzlVbThubF83QktlN1ZXcUxKTkZjbWNvZEdfdUZZemlwS1l3elFWRFREWEFPcDhXNWU2bUJZa3drWWJMNGV5bE95Y2VDWldGZFNrSDFlQ2hJT2NUWXJja3BfQTB3ZEVacDZ6TlI2Z2V1Rjd2bWVRb1ZnZWEtSU1PMENlZlJ4T1pqclh0TWk0ZVhqMHRLSTlkWkNGc2lCT1JPQkZEYWJaeHVyQmk3dHZsbmNOWUFNdjJlSGF4c1JYWVZDbUFIZVNEeUNxTjZ6ODBmSUJsdkV6U3hkVVBZWVdITGppTnRGQzlMV1RENTZDazRkeTlCN1ZjMlpwV0NDZFVZMk1BWHBaWjZNUDNUaGphUmd2UXpSTWVWS1Bfa19xcFpXVXJhRUxLSzZkZG4xWTZ3NDR3YTJhRkpfREw3SlRYcmZRMmxSRGdXRGxGZ0dsWnVkaTlDdTNvbk1zVEhKakVrNUk?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "水務署 (WSD)",
+                                            "location_name":  "筲箕灣爆鹹水管一度影響愛東邨",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "TVB 無綫新聞",
+                                            "hk80_easting":  840773,
+                                            "published_at":  "2026-12-17T14:33:50Z",
+                                            "summary":  "筲箕灣爆鹹水管一度影響愛東邨三座大廈供水 下午5時半起陸續恢復正常 TVB",
+                                            "category":  "water",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.22059,
+                                                              22.28413
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "6574543b3d1b",
+                                            "hk80_northing":  820704,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "來論｜啟德綠色集運開新篇乘國家之力謀香港之興- 來論 - dotdotnews",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wa3publJaTi1iNVJFLWpUdFh1bnY5clpjVFAzYTFvV3R5Z3JBRmVOX0dKU3dJbmFFTXo0WXdvcE50cUx0UWRKT0psYkF0S2RKbWMtU2pYVzZGRWZ1STY3UF9xWlNxRXRoRlhLOTNpSTVyWFMxeWVkU1dn?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-17T13:10:04Z"
+                                                            },
+                                                            {
+                                                                "title":  "【33 億港元落定！香港首條「智軌」來了，全程約 6 元直通啟德體育園與郵輪碼頭】 困擾啟德居民、遊客及大型賽事觀眾已久的「最後一公里」交通難題，終於迎來歷史性突破。12 月 16 日，香港特區政府運輸及物流局正式公布啟德智慧綠色集體運輸系統項目的評標結果， - Instagram",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZTjVXTzVleHZsc2JTMmZmNGdnTnBHMlFJRDBzSi1vQVpEVWg3WThBM0g1TVdWVVlpY1NNWU5XTGd5Ni1VeDkxUExNYjA3QlE0ZVE?oc=5",
+                                                                "source":  "Instagram 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-17T11:00:07Z"
+                                                            },
+                                                            {
+                                                                "title":  "香港政府新聞網- 啟德綠色運輸系統招標結果公布 - 香港政府新聞網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LVWFieVJyOXQ1bHd1alliRkF6c1JDeEpBM3FwTXdFOXdZMjhfTFY2ZmFoVVVOcllDWm15eDh3ZG9zeTM5dmE4d2wzdUc0cGcwbmVqNzRURkoxTmxMSU1oeXcyNnMxRlF3dnJwSGIxMnF4WlBiY1RkMA?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-17T08:39:53Z"
+                                                            }
+                                                        ],
+                                            "report_count":  3,
+                                            "loc_precision":  "exact",
+                                            "title":  "來論｜啟德綠色集運開新篇乘國家之力謀香港之興- 來論 - dotdotnews",
+                                            "url":  "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wa3publJaTi1iNVJFLWpUdFh1bnY5clpjVFAzYTFvV3R5Z3JBRmVOX0dKU3dJbmFFTXo0WXdvcE50cUx0UWRKT0psYkF0S2RKbWMtU2pYVzZGRWZ1STY3UF9xWlNxRXRoRlhLOTNpSTVyWFMxeWVkU1dn?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "啟德體育園",
+                                            "has_social":  true,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "香港基建工程新聞",
+                                            "hk80_easting":  838315,
+                                            "published_at":  "2026-12-17T13:10:04Z",
+                                            "summary":  "來論｜啟德綠色集運開新篇乘國家之力謀香港之興- 來論 dotdotnews",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.19674,
+                                                              22.32536
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "3295a72f48c1",
+                                            "hk80_northing":  820704,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "啟德綠色集運丨新地夥九巴母企33億中標 引入中車智軌系統 - 信報網站",
+                                                                "url":  "https://news.google.com/rss/articles/CBMi4ARBVV95cUxPLWVNWmF4WC1kSndqX3I4ZjVXaWtBNFFLNXJqekUtSXhtOWdTNnNiOHI0VksyYS1qeWFici05dk1YVTR1enktaEhhdzVEeGhSSjhpSWhURS03eW1FNUpoSnR4SnQ4NEVMNmZVMTJXdFB4NzR1NE92NVRsQloyckIwSkVWZmk4MjR6N3MzbXB4M1NjOXZBZnZybWFEcVduR3gtZEVBR1pMVnBzSTc0R3owM2RSSy1Va3doSXhuZmFXMEVobjVjLUg4bXluekswbmEzUHNwZjZqZTExZGp1ZzQ4eHoyeTRKQWRORDdvMy1FanJ1T291VWIycmhtdjZzRzMwOTIyN2ZzZnpmc0E5S3NkWGlXaERiSndMWXY5SHJGY0J6cE1ya2lPWjFSUVVybjA2dXdIRVhNRkJsX1ROQzlrbVExb0NNSXZkazBTUFp1WWtNelVqOHlYY3QyMnN5eDRyMTRHdVlzQ29SVlVuRFUteVRqOExvOWdhc0lzWE1qT1A3VXMycjNlX0NXTUgxdk1obloyNFkzM3gza0ZBNnc5UzBUVHRZT3VRUlVsT25zNktENHAyZF9CRi1TVTFLbUctZVVfdjRVYkZxNEhvMHNwbXFqaTBhand5Nm51RURnc3FMWnVVQlFGWnE1ZHlSdUEzOGl1RlZWQ3NJd251cHFoT3JsQzhtT1Zwa0lvQjREU0h6WEdMVkdMNFh4RmhEMTBVRTlEdnhyVHRTS0hGMVNwREYtUlVjWUpRVTU3TUZZQUx1MWh0djhwbG1DUmZIUm0wOGVzWnFfMkktNDY2MkpNag?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-17T11:26:47Z"
+                                                            },
+                                                            {
+                                                                "title":  "新地與載通33億元中標啟德智慧綠色集體運輸系統項目 - LIHKG 討論區",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UWmVGNmMxZ1BZdEZhc0N6dGNyMlNlaUxNWUcya1JrRFpJZG9DWkpRLVFYcmN6Q3pTdURNWHF2RE9wZ2VjVDFkODhsdVo2bjVU?oc=5",
+                                                                "source":  "LIHKG 連登",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-17T01:30:21Z"
+                                                            }
+                                                        ],
+                                            "report_count":  2,
+                                            "loc_precision":  "district",
+                                            "title":  "啟德綠色集運丨新地夥九巴母企33億中標 引入中車智軌系統 - 信報網站",
+                                            "url":  "https://news.google.com/rss/articles/CBMi4ARBVV95cUxPLWVNWmF4WC1kSndqX3I4ZjVXaWtBNFFLNXJqekUtSXhtOWdTNnNiOHI0VksyYS1qeWFici05dk1YVTR1enktaEhhdzVEeGhSSjhpSWhURS03eW1FNUpoSnR4SnQ4NEVMNmZVMTJXdFB4NzR1NE92NVRsQloyckIwSkVWZmk4MjR6N3MzbXB4M1NjOXZBZnZybWFEcVduR3gtZEVBR1pMVnBzSTc0R3owM2RSSy1Va3doSXhuZmFXMEVobjVjLUg4bXluekswbmEzUHNwZjZqZTExZGp1ZzQ4eHoyeTRKQWRORDdvMy1FanJ1T291VWIycmhtdjZzRzMwOTIyN2ZzZnpmc0E5S3NkWGlXaERiSndMWXY5SHJGY0J6cE1ya2lPWjFSUVVybjA2dXdIRVhNRkJsX1ROQzlrbVExb0NNSXZkazBTUFp1WWtNelVqOHlYY3QyMnN5eDRyMTRHdVlzQ29SVlVuRFUteVRqOExvOWdhc0lzWE1qT1A3VXMycjNlX0NXTUgxdk1obloyNFkzM3gza0ZBNnc5UzBUVHRZT3VRUlVsT25zNktENHAyZF9CRi1TVTFLbUctZVVfdjRVYkZxNEhvMHNwbXFqaTBhand5Nm51RURnc3FMWnVVQlFGWnE1ZHlSdUEzOGl1RlZWQ3NJd251cHFoT3JsQzhtT1Zwa0lvQjREU0h6WEdMVkdMNFh4RmhEMTBVRTlEdnhyVHRTS0hGMVNwREYtUlVjWUpRVTU3TUZZQUx1MWh0djhwbG1DUmZIUm0wOGVzWnFfMkktNDY2MkpNag?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "啟德",
+                                            "has_social":  true,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "香港基建工程新聞",
+                                            "hk80_easting":  838315,
+                                            "published_at":  "2026-12-17T11:26:47Z",
+                                            "summary":  "啟德綠色集運丨新地夥九巴母企33億中標 引入中車智軌系統 信報網站",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.19674,
+                                                              22.32536
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "d99d6cb3145a",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "銀行公會：明年推金融基建升級支持實體經濟市場料明年存加息空間- 香港 - 大公文匯網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fWXg1Vl90X2h6Yzl3bUpRaFhJa3ZERm9GbFFJNXgxSUNINlhrX0hrRF9IYXJWaXVHY2gzZ2kzQjNBTFk4OE1JNlpvYjdZbkhMaEZDdFZ3Q050UWw1akpxNzduNVhFN3FwVTZkQnYxcWY?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-17T11:16:58Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "銀行公會：明年推金融基建升級支持實體經濟市場料明年存加息空間- 香港 - 大公文匯網",
+                                            "url":  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fWXg1Vl90X2h6Yzl3bUpRaFhJa3ZERm9GbFFJNXgxSUNINlhrX0hrRF9IYXJWaXVHY2gzZ2kzQjNBTFk4OE1JNlpvYjdZbkhMaEZDdFZ3Q050UWw1akpxNzduNVhFN3FwVTZkQnYxcWY?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  false,
+                                            "source":  "香港基建工程新聞",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-17T11:16:58Z",
+                                            "summary":  "銀行公會：明年推金融基建升級支持實體經濟市場料明年存加息空間- 香港 大公文匯網",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "b5c59e2ed7ec",
+                                            "hk80_northing":  820704,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "點觀香港｜房協啟德觀塘新盤7折發售 最平26萬上車 啟德綠色集運料2031年通車 - dotdotnews",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zeG5qTlZmUTB6b0d1QWdZQ2IwMXBwT3NKZW9WNGJkWGczRDZYS1lIUVBrbnhXLUl3Sm44ZXlwa0xrQXJsZ0g3M0dfYUx5VEtZbGI0Y3YtMC01SFQtTWQzeV9vTWNhQ29OclMwY2l1cmdTQmtSSU9Pd01R?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-17T11:15:01Z"
+                                                            },
+                                                            {
+                                                                "title":  "啟德綠色集運預留空間延伸系統 當局目標2031年落成 - on.cc東網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUnZURGpqNGhWNjBPZE1KU0JSZ2ZyWFNwdm5TZmpNN2daSTJmZmkycDNoNTFSc1I1elhCUFo3Y1JNZmdGRl9QRDQwc1lZckNfeUM1Ni1KSzFCc09Vd0NTUGNpcjlMdUJvMlRZdkhKNUNoZWlYVWJTTnYzRzlrY0RLMGowcGJkYjAzWllZ?oc=5",
+                                                                "source":  "on.cc 東網",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-17T05:06:53Z"
+                                                            },
+                                                            {
+                                                                "title":  "香港新基建：啟德智軌2031年通車新地擬打造香港新地標- 香港 - 香港文匯報",
+                                                                "url":  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lSXoyR2FNLVg2czdxN1dFajI3RGVRREhoN0I2N01CNUNRaUZUbjgteWZVY1hacVdjWm1MU2R2Rk5Xek1ObTl4bTVCZ0dOeUsxUHlIQjZtbFRBb0xTWTNNOFVGUHVpdjhja0ZiMGNmXzZoNXdobEZ3?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-17T01:08:07Z"
+                                                            }
+                                                        ],
+                                            "report_count":  3,
+                                            "loc_precision":  "district",
+                                            "title":  "點觀香港｜房協啟德觀塘新盤7折發售 最平26萬上車 啟德綠色集運料2031年通車 - dotdotnews",
+                                            "url":  "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zeG5qTlZmUTB6b0d1QWdZQ2IwMXBwT3NKZW9WNGJkWGczRDZYS1lIUVBrbnhXLUl3Sm44ZXlwa0xrQXJsZ0g3M0dfYUx5VEtZbGI0Y3YtMC01SFQtTWQzeV9vTWNhQ29OclMwY2l1cmdTQmtSSU9Pd01R?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "啟德",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "香港基建工程新聞",
+                                            "hk80_easting":  838315,
+                                            "published_at":  "2026-12-17T11:15:01Z",
+                                            "summary":  "點觀香港｜房協啟德觀塘新盤7折發售 最平26萬上車 啟德綠色集運料2031年通車 dotdotnews",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.19674,
+                                                              22.32536
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "473b952ff719",
+                                            "hk80_northing":  812476,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "【李澤湘：北部都會區宜「小步快跑」試點先行 打造創科產業集聚高地】香港科技大學教授、香港智能建造研發中心主任李澤湘15日接受人民網採訪時表示，北部都會區建設可採取「小步快跑」思路，以先行試點快速試錯，探索教育、人才、創科、產業一體化發展路徑，依託新工科教育與硬科技創業，構建特色鮮明的北都創科體系。 閲讀原文：http://gba.people.cn/n1/2026/1216/c42272-40852669.html - Facebook",
+                                                                "url":  "https://news.google.com/rss/articles/CBMihghBVV95cUxQeDVzeDZjMV9GeExhZkc3emtlLUhHMklSbk8wVUhkX0F5OEJyOTRmaUlhXzBaOWhVWjY3Q05GTUpGQWhudnBCcFAwdXAxLUxqQzNSOTBaMWlmdTVHMUdXNmpOOHJWTUFlbFhsTmVkOXlMZ0tpY0k2T0ViQThSTWJwWnZ4RnFrNkV3RXUxUGFxSUZwTnNDeUZlQnl2NGsxbmIzbmREd3g0QWtldk9GakNwalhqUjRCOGlhOWNhMmRjdW9XcGc5NXNCQWl6OUpzeHFLWmg1aXhNa1VWSjk5d21iaG1ZeFRRTnlQVFVvSFJYYTBDcGx2dGpPSDNkaUlwaUNHdjB1dk1LV1NuYmI0R3hZYWQ5WTk3MUJoYTMyaWRHTXZxMGVEb1NFYmhBVUpab19zNlJuN29ON1BkSWNHb00yOXVHMGtIakxUc01LNkhqdHZWWEp0cVZtRkhfaG8tamg3QWxyUWRnZzU3azRvNHN5eFEwLVVlQ1o4bDNMd19oMGQ5NVhkeGR5Y25hNUduck1ZaTgtaTNPeTlqTURYbU5YOHB3NVMwbTBJS2Jja0pFOWI1VWltTVJHQy1fUnY2aEx5VmFWVnNiaUE2NGc3eDdpazl0UlNqcWRkZXNLbjJLNHRIYVhpX2I0c0xmNS1FMllqTVpqRmRTX0ZzUTFkcDhLWWRTM1d4ei1wUzJzVFhkT3cyamlLMERDck1QVmhJTzczYW5taGtFTlQwQjI3RFRocWhhRHdZT0pVNFNZY2JGWDlGMUc1MjczX0FET3c2ejlnVjJORnFEeHBibjQ1SUZQajJWZjBtaG5vclBOSnJfZFVqOHZ0VE9VTEUzMjd2QmQ3aGptV0Q2OGIxWk84aWxhY3U4V1hncks1T21iajVXRDJQMEZmdDcwTkZPRWk1bTRKVWJHSEFtVUpUMGdQYVRRd19vcnY0b1hwV25KeTV5dGh2V1ctSy1QSlZpdzdfanVwQVpnd1M4dFdzNUgteWJRc2Job1FFMFV4a3ZscHk4QWZOSGZpbk91OTlKOGRKeGNrTi1MTFBZZWoxejdoR1VRUEc4RWIyNkt6eTZwTDV4VW1VOEZKVWJLaDFCSUJGYS1YZjlyeExjLWlSTDlrWVZTRjhIcmE2dHJnMy1Sb1llRFdZR2ZyZnFpVlRDZndncVNvOFhmaGVqbkFBRFY1aXM0WjRRamtXRUQ0SHlUYzVQNWc2SnpLNml3R3hjWThmQWF1SjBhck5SWDNFS0UzVzZFck1KUFJLOXFvRFZEdW9VWHcydWZpMWJkTzV2WGMzOEw2NWN6TnYwa1F5MjdWUkEzd2xocUhjT0c0ckdySmFGWnQ2T3V3clNFVndfNU8tanJnN2xtbUZn?oc=5",
+                                                                "source":  "Facebook 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-17T10:00:39Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "exact",
+                                            "title":  "【李澤湘：北部都會區宜「小步快跑」試點先行 打造創科產業集聚高地】香港科技大學教授、香港智能建造研發中心主任李澤湘15日接受人民網採訪時表示，北部都會區建設可採取「小步快跑」思路，以先行試點快速試錯，探索教育、人才、創科、產業一體化發展路徑，依託新工科教育與硬科技創業，構建特色鮮明的北都創科體系。 閲讀原文：http://gba.people.cn/n1/2026/1216/c42272-40852669.html - Facebook",
+                                            "url":  "https://news.google.com/rss/articles/CBMihghBVV95cUxQeDVzeDZjMV9GeExhZkc3emtlLUhHMklSbk8wVUhkX0F5OEJyOTRmaUlhXzBaOWhVWjY3Q05GTUpGQWhudnBCcFAwdXAxLUxqQzNSOTBaMWlmdTVHMUdXNmpOOHJWTUFlbFhsTmVkOXlMZ0tpY0k2T0ViQThSTWJwWnZ4RnFrNkV3RXUxUGFxSUZwTnNDeUZlQnl2NGsxbmIzbmREd3g0QWtldk9GakNwalhqUjRCOGlhOWNhMmRjdW9XcGc5NXNCQWl6OUpzeHFLWmg1aXhNa1VWSjk5d21iaG1ZeFRRTnlQVFVvSFJYYTBDcGx2dGpPSDNkaUlwaUNHdjB1dk1LV1NuYmI0R3hZYWQ5WTk3MUJoYTMyaWRHTXZxMGVEb1NFYmhBVUpab19zNlJuN29ON1BkSWNHb00yOXVHMGtIakxUc01LNkhqdHZWWEp0cVZtRkhfaG8tamg3QWxyUWRnZzU3azRvNHN5eFEwLVVlQ1o4bDNMd19oMGQ5NVhkeGR5Y25hNUduck1ZaTgtaTNPeTlqTURYbU5YOHB3NVMwbTBJS2Jja0pFOWI1VWltTVJHQy1fUnY2aEx5VmFWVnNiaUE2NGc3eDdpazl0UlNqcWRkZXNLbjJLNHRIYVhpX2I0c0xmNS1FMllqTVpqRmRTX0ZzUTFkcDhLWWRTM1d4ei1wUzJzVFhkT3cyamlLMERDck1QVmhJTzczYW5taGtFTlQwQjI3RFRocWhhRHdZT0pVNFNZY2JGWDlGMUc1MjczX0FET3c2ejlnVjJORnFEeHBibjQ1SUZQajJWZjBtaG5vclBOSnJfZFVqOHZ0VE9VTEUzMjd2QmQ3aGptV0Q2OGIxWk84aWxhY3U4V1hncks1T21iajVXRDJQMEZmdDcwTkZPRWk1bTRKVWJHSEFtVUpUMGdQYVRRd19vcnY0b1hwV25KeTV5dGh2V1ctSy1QSlZpdzdfanVwQVpnd1M4dFdzNUgteWJRc2Job1FFMFV4a3ZscHk4QWZOSGZpbk91OTlKOGRKeGNrTi1MTFBZZWoxejdoR1VRUEc4RWIyNkt6eTZwTDV4VW1VOEZKVWJLaDFCSUJGYS1YZjlyeExjLWlSTDlrWVZTRjhIcmE2dHJnMy1Sb1llRFdZR2ZyZnFpVlRDZndncVNvOFhmaGVqbkFBRFY1aXM0WjRRamtXRUQ0SHlUYzVQNWc2SnpLNml3R3hjWThmQWF1SjBhck5SWDNFS0UzVzZFck1KUFJLOXFvRFZEdW9VWHcydWZpMWJkTzV2WGMzOEw2NWN6TnYwa1F5MjdWUkEzd2xocUhjT0c0ckdySmFGWnQ2T3V3clNFVndfNU8tanJnN2xtbUZn?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "香港智能建造研發中心",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  true,
+                                            "source":  "Facebook 公開貼文",
+                                            "hk80_easting":  834375,
+                                            "published_at":  "2026-12-17T10:00:39Z",
+                                            "summary":  "【李澤湘：北部都會區宜「小步快跑」試點先行 打造創科產業集聚高地】香港科技大學教授、香港智能建造研發中心主任李澤湘15日接受人民網採訪時表示，北部都會區建設可採取「小步快跑」思路，以先行試點快速試錯，探索教育、人才、創科...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.15851,
+                                                              22.25106
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "5f9bbb305934",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "【香港政產學研齊聚 共謀北部都會區科創生態建設】「共育科創生態 賦能北都智造」2026北都科創生態體系建設研討會15日在港舉行。業界代表圍繞北部都會區建設現實需求，聚焦智能建造技術應用、科創人才培育、區域科創生態構建等議題深入研討，推動政產學研協同聯動，賦能北都高質量發展。 閲讀原文：http://app.people.cn/h5/detail/normal/7137785463538688 - Facebook",
+                                                                "url":  "https://news.google.com/rss/articles/CBMi0AdBVV95cUxQVjhOV3VkbzhKXy0zekRNaU40a0kwbEFOVTdWQnRqd1hxLWlNQ3JWSTRDVVdFRUxkWmZadVVZUG9YSVJ6RjBiX1hOZGRMZXFCdHNVcDBtN09ENGdhczcza0p4M3E0UWdHcVNjd3JqZlRpWjZ1b2QtY09sWTc3d3JWakE3cVBFcFhwQjRZbnlrcWMtMlRfRWpQUVltRzFLSE91ZzRJVUZKbkI5SlRuX0pBZWcyT0JhSktOUUF3bW5TVVNfVXR4c3V4UXVENE5WanJ3VDNPdmVvcTFnOGpGZnlaRkVKS2VlR1FxbHlRdW5lOUt1czYtNjZFOC1qRFN0S0pyRlB6SmktLTU3X0dEZHZNMUFrNm1kdXhFQVZLaDdhSUpsU0htR3NIcl9KZE5yV1cwS20ydFdPTnZSM1JxNGVsblJacEFLMEw2NUhoOGx6bFk4Uk1QZUF0NGo0b2k2UlNGTGFwdmxHUnhJZXZhWUlRQ185WFZyTGk2Q29hd0k2YXdtM2N3NF91eldaSnMxMkRHbXo1TlhBSjhiZU90eXZXY3lkdk92NHJQRmZlVk1lbUM0WlBDaWpmQWZJVXg4QkF5YWUwSkZqblhJV3llTmdlZkhUTDZXakJDenM4UjhWR3BYWHVJeWxaSmdCTmpHYXZ1V2daWW5DbERSQjlZOHBIWlZJVWpVOEc2UnVpdDZrY2xrVGdnSmU0WTRuOGttR1VWQWhRYlZ4X1VxQ1dnd2E1emlPelhuRzd4Uy10aEhqWlpPT1pTWHJFSUJtZjd4UlNlQU5TOGFDQ21EZG9lOXBEdmlINmFNb216UWlreDlwRk5xa0ZhQlZrQW02WTUzd1FLSmJfeTlmbVBvdnFMY0Y4TmlvaU5YR2Q3Sk1xUzZmaV9zVmNsSWVtdGdIZklUUF9XNXBjVmtHYnN2c0wyYkhyYy00QXhEdHA4RkNGakxDdVFUOEpKcmVjdXF6MTRQOUFfLVdza3NUdEdSZGJHWmxpbm5rUDduTE00UW9SNTFFUFlQbTlsbjB4VERjaURxdmhTc3hycGR2SEJYd1pweS1uNElhZUx3ekxlZ0RWRTdiVzBsWEpzX3VxUXZIa09ZaFN5ZEVtTTl1M1lyQTBCaklNZzR3LVlEeWNoTTVDSWh0Y3RHSXpYelFHZXlrM2ZFXzFWVl9pbWJvc0s3UGVteXdKdEx4YUVoUGtBdW9lVnY2UUNuREVabUk3Tm1INTVCdTZpeDFpZS0wcTVVNkZSRnZFcGNPNVZLT09wUGY3b2k4bzA3cWZ5OG5yNk4tamtoUGJl?oc=5",
+                                                                "source":  "Facebook 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-17T08:57:48Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "【香港政產學研齊聚 共謀北部都會區科創生態建設】「共育科創生態 賦能北都智造」2026北都科創生態體系建設研討會15日在港舉行。業界代表圍繞北部都會區建設現實需求，聚焦智能建造技術應用、科創人才培育、區域科創生態構建等議題深入研討，推動政產學研協同聯動，賦能北都高質量發展。 閲讀原文：http://app.people.cn/h5/detail/normal/7137785463538688 - Facebook",
+                                            "url":  "https://news.google.com/rss/articles/CBMi0AdBVV95cUxQVjhOV3VkbzhKXy0zekRNaU40a0kwbEFOVTdWQnRqd1hxLWlNQ3JWSTRDVVdFRUxkWmZadVVZUG9YSVJ6RjBiX1hOZGRMZXFCdHNVcDBtN09ENGdhczcza0p4M3E0UWdHcVNjd3JqZlRpWjZ1b2QtY09sWTc3d3JWakE3cVBFcFhwQjRZbnlrcWMtMlRfRWpQUVltRzFLSE91ZzRJVUZKbkI5SlRuX0pBZWcyT0JhSktOUUF3bW5TVVNfVXR4c3V4UXVENE5WanJ3VDNPdmVvcTFnOGpGZnlaRkVKS2VlR1FxbHlRdW5lOUt1czYtNjZFOC1qRFN0S0pyRlB6SmktLTU3X0dEZHZNMUFrNm1kdXhFQVZLaDdhSUpsU0htR3NIcl9KZE5yV1cwS20ydFdPTnZSM1JxNGVsblJacEFLMEw2NUhoOGx6bFk4Uk1QZUF0NGo0b2k2UlNGTGFwdmxHUnhJZXZhWUlRQ185WFZyTGk2Q29hd0k2YXdtM2N3NF91eldaSnMxMkRHbXo1TlhBSjhiZU90eXZXY3lkdk92NHJQRmZlVk1lbUM0WlBDaWpmQWZJVXg4QkF5YWUwSkZqblhJV3llTmdlZkhUTDZXakJDenM4UjhWR3BYWHVJeWxaSmdCTmpHYXZ1V2daWW5DbERSQjlZOHBIWlZJVWpVOEc2UnVpdDZrY2xrVGdnSmU0WTRuOGttR1VWQWhRYlZ4X1VxQ1dnd2E1emlPelhuRzd4Uy10aEhqWlpPT1pTWHJFSUJtZjd4UlNlQU5TOGFDQ21EZG9lOXBEdmlINmFNb216UWlreDlwRk5xa0ZhQlZrQW02WTUzd1FLSmJfeTlmbVBvdnFMY0Y4TmlvaU5YR2Q3Sk1xUzZmaV9zVmNsSWVtdGdIZklUUF9XNXBjVmtHYnN2c0wyYkhyYy00QXhEdHA4RkNGakxDdVFUOEpKcmVjdXF6MTRQOUFfLVdza3NUdEdSZGJHWmxpbm5rUDduTE00UW9SNTFFUFlQbTlsbjB4VERjaURxdmhTc3hycGR2SEJYd1pweS1uNElhZUx3ekxlZ0RWRTdiVzBsWEpzX3VxUXZIa09ZaFN5ZEVtTTl1M1lyQTBCaklNZzR3LVlEeWNoTTVDSWh0Y3RHSXpYelFHZXlrM2ZFXzFWVl9pbWJvc0s3UGVteXdKdEx4YUVoUGtBdW9lVnY2UUNuREVabUk3Tm1INTVCdTZpeDFpZS0wcTVVNkZSRnZFcGNPNVZLT09wUGY3b2k4bzA3cWZ5OG5yNk4tamtoUGJl?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  false,
+                                            "source":  "Facebook 公開貼文",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-17T08:57:48Z",
+                                            "summary":  "【香港政產學研齊聚 共謀北部都會區科創生態建設】「共育科創生態 賦能北都智造」2026北都科創生態體系建設研討會15日在港舉行。業界代表圍繞北部都會區建設現實需求，聚焦智能建造技術應用、科創人才培育、區域科創生態構建等議...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "05a785ae1099",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "【劉國勳｜陪同內地汽車及機械工業協會代表考察北都 探索產業發展機遇】 新能源汽車日漸普及，香港除了積極推動綠色運輸，亦應把握產業轉型帶來的新機遇，在科研創新、技術應用、人才培訓等方面開拓更大發展空間。國勳陪同中國汽車工業協會常務副會長兼秘書長 - Instagram",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MR2RlR0l3OFdRa2VibEFnaHUwU3dpSnBuSGNXVjkzSzI5N1Y3RDhVcFB5Z2NnazFOLWRtcTJYNnBvUjJHZU4yNmkyRkhMR256eEE?oc=5",
+                                                                "source":  "Instagram 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-17T05:55:46Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "【劉國勳｜陪同內地汽車及機械工業協會代表考察北都 探索產業發展機遇】 新能源汽車日漸普及，香港除了積極推動綠色運輸，亦應把握產業轉型帶來的新機遇，在科研創新、技術應用、人才培訓等方面開拓更大發展空間。國勳陪同中國汽車工業協會常務副會長兼秘書長 - Instagram",
+                                            "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MR2RlR0l3OFdRa2VibEFnaHUwU3dpSnBuSGNXVjkzSzI5N1Y3RDhVcFB5Z2NnazFOLWRtcTJYNnBvUjJHZU4yNmkyRkhMR256eEE?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  false,
+                                            "source":  "Instagram 公開貼文",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-17T05:55:46Z",
+                                            "summary":  "【劉國勳｜陪同內地汽車及機械工業協會代表考察北都 探索產業發展機遇】 新能源汽車日漸普及，香港除了積極推動綠色運輸，亦應把握產業轉型帶來的新機遇，在科研創新、技術應用、人才培訓等方面開拓更大發展空間。國勳陪同中國汽車工業...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "b9dc58a09cd5",
+                                            "hk80_northing":  815348,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "筲箕灣地底水管爆裂 10米水柱橫越4行車線 途經車輛遭激噴 - on.cc東網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVRHNzY4YmdXLVBzbzBQdVg1amFxUkJlbE1vRVRnRWlYMlJ0QmFWZklPWGxVRlB4d25fdU9aRnNwYVo1VklQNzUxN0QxTm83Q19WN0FoX1FYbklsZVpicjkzZFhJaS1PRGlTZVktbDJFOUR2MWRzbnJmUHRqZUtyZWczZ1VieWRHM2Rv?oc=5",
+                                                                "source":  "on.cc 東網",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-17T05:46:25Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "筲箕灣地底水管爆裂 10米水柱橫越4行車線 途經車輛遭激噴 - on.cc東網",
+                                            "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVRHNzY4YmdXLVBzbzBQdVg1amFxUkJlbE1vRVRnRWlYMlJ0QmFWZklPWGxVRlB4d25fdU9aRnNwYVo1VklQNzUxN0QxTm83Q19WN0FoX1FYbklsZVpicjkzZFhJaS1PRGlTZVktbDJFOUR2MWRzbnJmUHRqZUtyZWczZ1VieWRHM2Rv?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "水務署 (WSD)",
+                                            "location_name":  "筲箕灣",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "on.cc 東網",
+                                            "hk80_easting":  841673,
+                                            "published_at":  "2026-12-17T05:46:25Z",
+                                            "summary":  "筲箕灣地底水管爆裂 10米水柱橫越4行車線 途經車輛遭激噴 on.cc東網",
+                                            "category":  "water",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.22932,
+                                                              22.276979999999998
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "8f119fe6deba",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "香港2026之交通基建篇| 兩路一口岸開啟新格局港深聯繫更緊密- 香港 - 香港文匯報",
+                                                                "url":  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZT05WcjZCaFRuQjZuNDFjUGwweTZ3YVROR3JWSk9OMkFNcUl0VnBsX0ttZTU5SGF6X2VZM1JxNVdncWRBZDhNVGJ5MnZ5MmJVWUd4MzNhdXFZb1htMHl5VHZfdGx1MzhJblBabFVoaVVaYmhldlQ4?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-17T02:52:30Z"
+                                                            },
+                                                            {
+                                                                "title":  "【數看2026 之交通基建篇】攻克世界高難度工程 兩路一口岸啟新格局 交通大動脈打通 港深聯繫更緊密 - 香港文匯報",
+                                                                "url":  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SUHZwd3hRMVFfVzNWVXcyX09CTmFPU2p5b2FsaVFPTGdLcnVsVWF1b2pCSkt6OWJKSjZ5LUMwLTdYRHVpOFYyU1JZY1NmN2JCV3FYLThqVjJZQUhPZFhGY0VRRDZvZGtTWmtzZXNpY3BpSURFWUI0?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-16T20:43:18Z"
+                                                            }
+                                                        ],
+                                            "report_count":  2,
+                                            "loc_precision":  "district",
+                                            "title":  "香港2026之交通基建篇| 兩路一口岸開啟新格局港深聯繫更緊密- 香港 - 香港文匯報",
+                                            "url":  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZT05WcjZCaFRuQjZuNDFjUGwweTZ3YVROR3JWSk9OMkFNcUl0VnBsX0ttZTU5SGF6X2VZM1JxNVdncWRBZDhNVGJ5MnZ5MmJVWUd4MzNhdXFZb1htMHl5VHZfdGx1MzhJblBabFVoaVVaYmhldlQ4?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  false,
+                                            "source":  "香港基建工程新聞",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-17T02:52:30Z",
+                                            "summary":  "香港2026之交通基建篇| 兩路一口岸開啟新格局港深聯繫更緊密- 香港 香港文匯報",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "980c9a29a38c",
+                                            "hk80_northing":  820704,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "啟德智慧綠色集體運輸採中國中車系統 政府稱組裝法減對居民影響 - 香港電台新聞網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zMzRVemhkNDV1STJGTi1IZXRENVczUUpNeXNRb0tJVlkxRzVEb0FPOElVYWxhUTVTbXpEVV92TzBNRGFlYWpBdExkUjYyUXUzOVYzQWNhUUFwSHUybWMyNTF6SnVhMGxxYUJZcFF3UQ?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-17T01:41:00Z"
+                                                            },
+                                                            {
+                                                                "title":  "運輸及物流局公布，啟德智慧綠色集體運輸系統項目的評標工作已完成，新鴻基地產發展有限公司及載通國際控股有限公司的子公司綠色智軌集團有限公司，在技術及價格建議取得最高合併評分，獲批項目。政府今日與綠色智軌就項目簽署臨時協議。 綠色智軌將會採用 - Instagram",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SdTJZY1NLZ2NhdmhkdG1HV1VmTk9PTzdJWEZQNnkyMDBZMlVaMGZVSnpvTG82NU5yVUZfVlE4RGpJWlY2WEhXaXVRbXNfTDl3Vmc?oc=5",
+                                                                "source":  "Instagram 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-16T10:44:57Z"
+                                                            },
+                                                            {
+                                                                "title":  "啟德跑道區業主同成日去啟德體育園睇騷睇波嘅朋友有好消息！香港首個智慧綠色集體運輸系統正式定案，由 新地（00016.HK） 同九巴母企 載通國際（00062.HK） 旗下嘅「綠色智軌」以 33 億元 中標價奪得 當中設 6 個高架站： 路線全長約 3.5 公里，設 6 個高架車站，直 - Instagram",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xNlg4MDZydk0xTjM1eEF1a0FtSjBRTUw3MTgxUDY4Q3d3SjUzRVEwQ20tTFhCbktDNF9YaG1nWldmN1JDbVFma0llbkx2endHaWc?oc=5",
+                                                                "source":  "Instagram 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-16T10:03:43Z"
+                                                            },
+                                                            {
+                                                                "title":  "啟德智慧綠色集運系統完成招標 料2031年投入服務 - on.cc東網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWw4dlVZcXdQVmN1YmR3WEhVLUVIVV9Zakkwck11YVNMeDU0Rk5xR0xIcEh5VDZPMnQycjVzNmhGbzhRUkxONFBUV20zRTVfT0xTTHdrWEhGR1hFR1ozc1JjaG1fZmVfUzNRYkd3ai1GOFNrOTYweFp1OWd6X1N3a2Vyc1pveHJ0R1Jr?oc=5",
+                                                                "source":  "on.cc 東網",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-16T09:20:19Z"
+                                                            },
+                                                            {
+                                                                "title":  "新地旗下公司投得啟德智慧綠色集運系統 將採用中國中車智軌技術 - TVB",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiowNBVV95cUxPbWpTd0pSVkJVbmpId3NpbTNuN2RpSlRRQVpvdGh4dEVkWGtyTnNuSTF3Q0YtYU93MDU3dmI5QVdfMEVQWEkzN3UtQVpiYWdpWklfQ1h0TFBmSGNPNk4zRnlYS19udmcyYnpIcm1EbTNnczJCRDF1dWtEdHpmNlA1NlBRbWZNY2wzY292ODB1U2d0OGxPbWkyaEF2ZE9UTk9XalRQUzZUeTRBQnpxb0R0S1NFc0RrZlozUWtyQWx3ajI2OTBfTTFialdHbVoyOGR0M1JSamM4NHNwc3dsanNENTZ4STVNeXZOY3gzNU9BaDVyT2pWcHpFUUlRWW1VTU51NEswbXNTMlV2U19FcHpJSno5YUF6RVh3VVM5NkNtc1RGdnptdHhWM1pyVHBaYkprTEZGNGphRmE0Mk16SzRqWVJKSzV2WENwZVBUbWhBVVhDYzdlNURsU2psek0xSE54ZF9HUHpRTFAwSS01NU1MWDV2bFozczRPb2I4dmpUcUVjVkZGb2VXRVZkYWtmN2pTYUtkZUpfUUgzeUctVlhEOGN0bw?oc=5",
+                                                                "source":  "TVB 無綫新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-16T08:37:00Z"
+                                                            }
+                                                        ],
+                                            "report_count":  5,
+                                            "loc_precision":  "exact",
+                                            "title":  "啟德智慧綠色集體運輸採中國中車系統 政府稱組裝法減對居民影響 - 香港電台新聞網",
+                                            "url":  "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zMzRVemhkNDV1STJGTi1IZXRENVczUUpNeXNRb0tJVlkxRzVEb0FPOElVYWxhUTVTbXpEVV92TzBNRGFlYWpBdExkUjYyUXUzOVYzQWNhUUFwSHUybWMyNTF6SnVhMGxxYUJZcFF3UQ?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "啟德體育園",
+                                            "has_social":  true,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "香港基建工程新聞",
+                                            "hk80_easting":  838315,
+                                            "published_at":  "2026-12-17T01:41:00Z",
+                                            "summary":  "啟德智慧綠色集體運輸採中國中車系統 政府稱組裝法減對居民影響 香港電台新聞網",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.19674,
+                                                              22.32536
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "e3227e1a3a6d",
+                                            "hk80_northing":  820704,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "綠色智軌獲批啟德運輸系統 中標價33億 明年動工 2031年營運 票價6元 - 香港文匯報",
+                                                                "url":  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PQWtHTHREMkNTZFNYTVZHekFQUUJNcmxpeElnclhkbWxGQzNsRzZPV3JpaFFxNXFyenlyT0xQSlBsc2lrdUkwVGU5OXlxNGIwYldHVjRtUWsyMlRVRTQ5R0pwRUxuVXZzc2NzU2s3ZXRDeEx4dUI4?oc=5",
+                                                                "source":  "香港基建工程新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-16T20:57:00Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "綠色智軌獲批啟德運輸系統 中標價33億 明年動工 2031年營運 票價6元 - 香港文匯報",
+                                            "url":  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PQWtHTHREMkNTZFNYTVZHekFQUUJNcmxpeElnclhkbWxGQzNsRzZPV3JpaFFxNXFyenlyT0xQSlBsc2lrdUkwVGU5OXlxNGIwYldHVjRtUWsyMlRVRTQ5R0pwRUxuVXZzc2NzU2s3ZXRDeEx4dUI4?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "啟德",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "香港基建工程新聞",
+                                            "hk80_easting":  838315,
+                                            "published_at":  "2026-12-16T20:57:00Z",
+                                            "summary":  "綠色智軌獲批啟德運輸系統 中標價33億 明年動工 2031年營運 票價6元 香港文匯報",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.19674,
+                                                              22.32536
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "05c2f9ca70be",
+                                            "hk80_northing":  812476,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "中國日報亞太. . 「北部都會區不只是香港的北部都會區，可能也是大灣區、中國、世界的北部都會區」，被譽為「大疆教父」的李澤湘如是說。他表示，有許多內地和國際的高校和企業都希望加入北都，借力香港和大灣區的平臺優勢出海。李澤湘是香港科技大學電子與計算機工程學系教授、香港智能建造研發中心主任，也是大疆創新（DJI）的早期投資人及前董事長，近年一直深耕科創人才培育與初創孵化。在12月15日舉行的北都科創生態體系建設研討會上，他向China Daily闡述了北部都會區立足香港、聯動大灣區、輻射全國乃至全球的重要角色。#香港 #北部都會區 #科技 #大灣區 #大疆 - Facebook",
+                                                                "url":  "https://news.google.com/rss/articles/CBMitghBVV95cUxNQ1A5ZTVIWmZvQ05HRWYwd000RkxyZkFMS21nZUhQMXhIZ3NNWU9FOXpvNTJRamVRbzZNRDRqbWNlVU1Db25Qbjk3a09jTk9UYlE5RmlLWVg0OXltd0NwSVg0aGd6LXFLYXFGTnN3bmVua2dROUVjV0pERVNkRHp2aklVUzQ4MGhHTVQ5ZkR1ZTlWX2dOVkFkWHczelRGRHhSd3dDR1M0UFA2UC1BVmNCMkNocmE2NzZJdWt6dkF3eEVvcDlmUi1Wc1NfaXVUQjVubW8wQzJjZWNlX25RX2JIS0NwT09TaXVEaEpzcmhZZXczMER4RnppNktqLUVGbWliVkpBbEpDSDhkMElnUU9aZFZtQ3lhTFZWMnNDR2RXdVNfX2RSTzFuaThWR0FlNk9OTG82eDlVWC1kMmtTejhVRWR2Y0ZDeWZwemF3YWdXaUpWNDFfSEpnTzdyZXB1VEJ1QzdUM3FzZzlueV8zeEZWbzZqVzJxQ1BiWHRfRG9LZHdLZU03RDNVZ0xsWHRPMmQ2SFprRjBGUFp5WkM4NURpcHBIck5lNTllM1g5VTY0UDN2dmdMX25ZU2trQmV5djV3RXBQV1FhMnVrZWc1TEdXeURJYTA1UmNfdzFYRkc3N01wRE5LZFJnRGIzUlFBQl9uTkpLYTZyMllxRnhuNUl4Sk4xaTZ2VUNBMjZuWXI4UzVnX21UZnY3NlpMM2dfY0xOZ2xsN0h4dnZjOFBvUHNSNHJ5UlRxcTdXQU1YSjNBemg1UTY4TVlXY2NJRzNtMXg2TWRrRlJkVzNfS29mLW5WcThwVXRnbXN3ZlFNN2FnVUdlM1loc2dkUVIyOG1KWGc4R0RNVmxGX19xT0dfak1hVXdQMHlYdm9DbS14MTRoYjVqSm91MjFrbTd4MURyUVJQWGxycU5hS2szaElfckhyRWk0NkljVmZ2TUFmR0h6NWRlVVFSRURteWlQcFpGd3pNOHlwdGhqWV9XeTk2YUN1eHdYNE5rdDRCdWh4MWJ2RG0ySGUtVi1Rb1VUdV9INmdFVGZxdzNGckNXRzdHN3lvc0lHeHM5TXVRQm1DNjBVWHFJSURYSk1LTnFUSllRY21WTlNiRFFFMWg3YXc5VzlmbUZEd2QzS01IU2J2aXZaNXdEN1paV3g3bzJYMFN6THdzQ1hDdWdXMERNZkdLMW1nZ3FmOENqbFVqYU02QUx2REJYbFNDY2Jqb0lLd2Q2SXJERXJyc3FGS0VuSlNqOV9oNmpQbVZubW1WdHQ5RU1KLTlOTEZBWUdLTjNUckp5ZExvSmJfa3MyWmFScXJVV3R3aE13OFdfV3FCTUF0OFZNT2ZLSjF2LTR4aFBuTWNhV3NYS0VNeUpHUkNCMmxFNjhvMkdYY0pLbExmNEpoOGwzNDRYVkhzdnBEdTRvY3dNQUoyYjlSUG1B?oc=5",
+                                                                "source":  "Facebook 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-16T11:11:52Z"
+                                                            },
+                                                            {
+                                                                "title":  "【香港各界代表共議北部都會區創科生態建設】以「共育科創生態 賦能北都製造」為主題的2026北都科創生態體系建設研討會15日在港舉行。業界代表圍繞北部都會區建設的場景需求與挑戰、人才培育及科創生態建設等議題展開探討，推動創科力量賦能北都發展。 香港特區立法會主席李慧瓊致辭表示，北都已從藍圖進入全速建設階段。香港應發揮國際化科研與法治優勢，結合大灣區完整產業鏈，以智能建造提升施工安全與效率，把北都打造為國際高端人才集聚高地，建設「世界的北都、粵港澳大灣區的北都、國家的北都」。 香港科技大學副校長（研究及發展）鄭光廷表示，北都是香港未來發展的新引擎。香港的長遠競爭力離不開高水平人才支撐，必須推動科研成果走出實驗室、走向市場，建構「研究驅動創新、創新回饋研究」的產學研循環體系，將創新走廊延伸至北都，形成聯通大灣區、面向全球的創新網絡。 深圳大學土木與交通工程學院教授孫曉輝指出，發展北都可聚焦多域空間智能開發、跨境空地協同運輸與AI監管等治理方向，推動港深兩地高校及企業共建產學研聯合平台，打通「香港研發、河套中試、灣區落地」的成果轉化鏈條，打造超大城市AI治理的河套樣板。 香港科技大學教授、香港智能建造研發中心主任李澤湘圍繞「智能建造與北部都會區」發表演講。他表示，香港可通過新工科教育及硬科技創業構建北都科創體系，並建議依託「一地、多校、一平台、一園區」協同機制，立足工地真實需求，推動建築機器人等智能建造技術從研發走向現場應用，形成產學研協同的科創生態。 活動主辦方香港智能建造研發中心表示，未來將繼續聯動粵港澳大灣區人才及科技資源，支持北都建設與香港智能建造產業長遠發展，助力香港建設國際創新科技中心。（謝妞） #新華社 #新華香港 #香港 #北部都會區 #創科 - Facebook",
+                                                                "url":  "https://news.google.com/rss/articles/CBMi4AdBVV95cUxOV1Q1MFlWLXQ4RlFfTkhmbC1HYThHUXRUcTVhb25qS19lMDNfdHhtQTJKRjJPMVAwelZBNmZaS3N6ZV85UFFQQzIwdEc1UEF3RWVlWlpRV08yMGpTYWE2bThlLW5RVlJWX0NWZ01wbnc3Q2VJbDBweURSZnlzN09pZkliWGs1dkQtVHg4b2tiV1h5a1U2bm1TM0d3UkV2MHQzY08xUkE0TF9VVTBiVkN1VTM4MFF1WU5BY1FzMlhPQjYzRWEwRXhaN3J0Z2JieW5PNmh3UEJqTjU4WFFMZURycWNTSDh2WmtyQmoxUE04NndPVmtnaGQ5LURMRF9XSmNlMVlCZ3Y5djZrS0xNU1JWTTVzNXBDTWwwck1GcEtwUkNxNExNYTVkUkpSM2Z1RGhRN3lJalprbTZfcnhNV2R5Q2l2dFhsdWdlUFlsTDlfdEdRODk4V0tTbDlJR2xGMXhBZHBZRUc5TXJMYlZzd1ZsY3ZhOGhDQmRKOWdITTRKTnoybGpMeGhTNFJQdExCeUtLS3JrN3dXQTRmeFZaMndvSzVHdW81ZHZzZUJxcUQxLVZGSmgtSFdhR2VaWElPRVRaRXJQdEppcS1FWGtpdTNBZHg5RHdQeHk2RGtoM0k2Zmd6aTdPOEhGSjU5dFFseEFTaUtvbmJoZGNTZDZsRGtXbDl6aUFIampvbzVIcEFGQlpURHNfZzFxNFJZcUw5emVIWTFaQmp5LU5kRzY5RUJhNUFMeDN1aXB5dG1MenRJbUN3dXNyMGhiWjdSbkUtZElrZUQ3NHg2Uy15R0c1YzVHczFVb0N2U0VwZEt0V1E5SXlEdEFNVHdXbmZmTmY4Zk5mM1U3cHFCNFRmaElRRVoybnlKeHcwM0RQYzg2RnVZaERlSDlqTHM5djVlS1ZQa0t0Q3VQUjZ0VllxX0lBaTZsOUNQUlRhMWgxcS1kYmF1SjNjRl85TVdsN2VTVkgyQ3FJenltV1UwSVJuaHpudUh1aEFIM0NtWFBzcHBkSG1NbHByUnRKckdSMi1vaGdrb1R0Q3plUTZhN0tLeVdyX09MMTV6VklUdEh6a18tejExdjIzN0xOa1pBcHUycjdKNk1OaklvSjBSMnBVLXJETHN4WW5oVnNnQXdEQzJ6azlDQUFEY2Q0QmJndmx5RElUUEYtaWx0dTluNkpRQkhIbVE0Z1ItRVQ3bDFPa3N5YVFwTC13YUR4ZFRUM25NbzJCUnV4Z0JqRWhXWUNTU2NGZmRzczZYNWpkVUtzVV9VTGtCVGI3ZHlFOTRHWmVlb1RZenFsUTFZTEs5a2JuY21oMDV5SQ?oc=5",
+                                                                "source":  "Facebook 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-16T05:30:10Z"
+                                                            }
+                                                        ],
+                                            "report_count":  2,
+                                            "loc_precision":  "exact",
+                                            "title":  "中國日報亞太. . 「北部都會區不只是香港的北部都會區，可能也是大灣區、中國、世界的北部都會區」，被譽為「大疆教父」的李澤湘如是說。他表示，有許多內地和國際的高校和企業都希望加入北都，借力香港和大灣區的平臺優勢出海。李澤湘是香港科技大學電子與計算機工程學系教授、香港智能建造研發中心主任，也是大疆創新（DJI）的早期投資人及前董事長，近年一直深耕科創人才培育與初創孵化。在12月15日舉行的北都科創生態體系建設研討會上，他向China Daily闡述了北部都會區立足香港、聯動大灣區、輻射全國乃至全球的重要角色。#香港 #北部都會區 #科技 #大灣區 #大疆 - Facebook",
+                                            "url":  "https://news.google.com/rss/articles/CBMitghBVV95cUxNQ1A5ZTVIWmZvQ05HRWYwd000RkxyZkFMS21nZUhQMXhIZ3NNWU9FOXpvNTJRamVRbzZNRDRqbWNlVU1Db25Qbjk3a09jTk9UYlE5RmlLWVg0OXltd0NwSVg0aGd6LXFLYXFGTnN3bmVua2dROUVjV0pERVNkRHp2aklVUzQ4MGhHTVQ5ZkR1ZTlWX2dOVkFkWHczelRGRHhSd3dDR1M0UFA2UC1BVmNCMkNocmE2NzZJdWt6dkF3eEVvcDlmUi1Wc1NfaXVUQjVubW8wQzJjZWNlX25RX2JIS0NwT09TaXVEaEpzcmhZZXczMER4RnppNktqLUVGbWliVkpBbEpDSDhkMElnUU9aZFZtQ3lhTFZWMnNDR2RXdVNfX2RSTzFuaThWR0FlNk9OTG82eDlVWC1kMmtTejhVRWR2Y0ZDeWZwemF3YWdXaUpWNDFfSEpnTzdyZXB1VEJ1QzdUM3FzZzlueV8zeEZWbzZqVzJxQ1BiWHRfRG9LZHdLZU03RDNVZ0xsWHRPMmQ2SFprRjBGUFp5WkM4NURpcHBIck5lNTllM1g5VTY0UDN2dmdMX25ZU2trQmV5djV3RXBQV1FhMnVrZWc1TEdXeURJYTA1UmNfdzFYRkc3N01wRE5LZFJnRGIzUlFBQl9uTkpLYTZyMllxRnhuNUl4Sk4xaTZ2VUNBMjZuWXI4UzVnX21UZnY3NlpMM2dfY0xOZ2xsN0h4dnZjOFBvUHNSNHJ5UlRxcTdXQU1YSjNBemg1UTY4TVlXY2NJRzNtMXg2TWRrRlJkVzNfS29mLW5WcThwVXRnbXN3ZlFNN2FnVUdlM1loc2dkUVIyOG1KWGc4R0RNVmxGX19xT0dfak1hVXdQMHlYdm9DbS14MTRoYjVqSm91MjFrbTd4MURyUVJQWGxycU5hS2szaElfckhyRWk0NkljVmZ2TUFmR0h6NWRlVVFSRURteWlQcFpGd3pNOHlwdGhqWV9XeTk2YUN1eHdYNE5rdDRCdWh4MWJ2RG0ySGUtVi1Rb1VUdV9INmdFVGZxdzNGckNXRzdHN3lvc0lHeHM5TXVRQm1DNjBVWHFJSURYSk1LTnFUSllRY21WTlNiRFFFMWg3YXc5VzlmbUZEd2QzS01IU2J2aXZaNXdEN1paV3g3bzJYMFN6THdzQ1hDdWdXMERNZkdLMW1nZ3FmOENqbFVqYU02QUx2REJYbFNDY2Jqb0lLd2Q2SXJERXJyc3FGS0VuSlNqOV9oNmpQbVZubW1WdHQ5RU1KLTlOTEZBWUdLTjNUckp5ZExvSmJfa3MyWmFScXJVV3R3aE13OFdfV3FCTUF0OFZNT2ZLSjF2LTR4aFBuTWNhV3NYS0VNeUpHUkNCMmxFNjhvMkdYY0pLbExmNEpoOGwzNDRYVkhzdnBEdTRvY3dNQUoyYjlSUG1B?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "香港智能建造研發中心",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  true,
+                                            "source":  "Facebook 公開貼文",
+                                            "hk80_easting":  834375,
+                                            "published_at":  "2026-12-16T11:11:52Z",
+                                            "summary":  "中國日報亞太. . 「北部都會區不只是香港的北部都會區，可能也是大灣區、中國、世界的北部都會區」，被譽為「大疆教父」的李澤湘如是說。他表示，有許多內地和國際的高校和企業都希望加入北都，借力香港和大灣區的平臺優勢出海。李澤...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.15851,
+                                                              22.25106
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "e9821d6fb6f2",
+                                            "hk80_northing":  820704,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "‼️突發－喺啟德撞到宣萱同農夫！唔通佢地去踩線，準備出年喺體育園開返三五七場演唱會？原來宣萱做主持嘅《基建Chill一萱》今次嚟到第5集，佢同農夫去到啟德新區，今次嚟個「啟德local tour」，探索吓呢區嘅規劃、公共空間同基建！Jessica姐姐話呢區面積超過3.2 - Instagram",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBUkptcDBhSmkzUExrd2FPd2JWV3NhZmxzY1VHcHJMMlZJVU5BQllJVnJ1YVN4RE9WUzZZUmpGbGNIUlAwTnVyNHBydklJdDJpaGc0RDl3?oc=5",
+                                                                "source":  "Instagram 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-16T10:00:06Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "‼️突發－喺啟德撞到宣萱同農夫！唔通佢地去踩線，準備出年喺體育園開返三五七場演唱會？原來宣萱做主持嘅《基建Chill一萱》今次嚟到第5集，佢同農夫去到啟德新區，今次嚟個「啟德local tour」，探索吓呢區嘅規劃、公共空間同基建！Jessica姐姐話呢區面積超過3.2 - Instagram",
+                                            "url":  "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBUkptcDBhSmkzUExrd2FPd2JWV3NhZmxzY1VHcHJMMlZJVU5BQllJVnJ1YVN4RE9WUzZZUmpGbGNIUlAwTnVyNHBydklJdDJpaGc0RDl3?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "啟德",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  true,
+                                            "source":  "Instagram 公開貼文",
+                                            "hk80_easting":  838315,
+                                            "published_at":  "2026-12-16T10:00:06Z",
+                                            "summary":  "‼️突發－喺啟德撞到宣萱同農夫！唔通佢地去踩線，準備出年喺體育園開返三五七場演唱會？原來宣萱做主持嘅《基建Chill一萱》今次嚟到第5集，佢同農夫去到啟德新區，今次嚟個「啟德local tour」，探索吓呢區嘅規劃、公共...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.19674,
+                                                              22.32536
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "45dcf0aa53c5",
+                                            "hk80_northing":  821366,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "🏢【直擊啟德智慧基建！6號幹線通車 油麻地去將軍澳只需12分鐘⏱️】 啟德近年逐步發展成為集住宅、交通、體育及綠化於一身的全新社區，打造完善的「15分鐘生活圈」！🌱 配合節能逾35%的區域供冷系統，以及憑BIM技術一日完成6,000噸天幕鋼結構吊運及安裝的啟德主場館，展現智慧城市的創新魅力！✨ 貫穿區內地底的中九龍繞道（九龍灣段）於12月6日正式通車，連接將軍澳—藍田隧道組成6號幹線🚗，繁忙時段往來油麻地與將軍澳 的車程，更會由約65分鐘大幅縮短至約12分鐘⚡，有效紓緩九龍東交通壓力！ 在最新的第五集《基建遊一萱》中，宣萱聯同「農夫」陸永與C君，帶大家實地走訪啟德車站廣場、啟德主場館、區域供冷系統及海濱公園，更率先深入新隧道視察AI與LiDAR自動檢測等頂尖工程技術！🎬 即刻收看第五集，了解更多香港「基建世一」工程背後的巧思！👉 #建造業議會 #基建遊一萱 #啟德發展區 #6號幹線 #中九龍繞道 #15分鐘生活圈 #智慧城市 #基建世一 #feed - Facebook",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiwwdBVV95cUxNZHlDaWwwY0RHVkNKMTU5SUpsTTZJUkRRSGpOS0ZEWnNHQzVIOEd5cy12NWdEVVRYbUc5N1V4WDRvN0N4Rm9NeEhlZHdLbUNfMFdPd18tV0FZN3gtcW41aDhlOW5kQjhNeDJQLUtWckR6Tjgzald3MXRYLVNUSldHZzlsY3VINHBZUE5aeVh4VlpaZmNNeTZnby0tSF9oVmFKTjBRaGJaTk9FVGJjbWFaNU9aM0tHUkp6LXFfR2lOa1JXanU4bU9vZUY1OUpOWkcwM2ZoY0Z2aWNqYzNpMzNPSVVpOTEwcUJJXzdyY1BhZzBERzNkeEFNWlhjQmZmM1FqWE5FXzVvMG9UM2s4bVFBWTN2TFoybEVvMFRzNGZ4RklPLTdLTTRtb3pfTnJZdmswU2J4THZPZy1vVlZVTV9rVzJGenBYUVYxYV9CSGN2V1NPRDBwNTFmbTFrZVpJb0hOa3pqanBfSDFzLVFRVnNHS2NCUl9QaU01THkyb2NCR2ZzeFpoTEh0Z1Nvd21GcTJhM0hlT2lXVGFNN3k5MS1uY19PMTdTandIYkJvSWcyazhRSUxjdmlzQzB3aHhEcm9YUkxWYl9FWnJqZEN6R2xYbW52WG5iRG5BQ2FENFR1NlhGYncydWxWS3hWM0lrR2hURzFDMGRPWWN4aVduTk9HTG9CWlZoWUUwTllkWWNMTWtaa0ZkdTF4YjBHbDZQazBPZzlzZWk0LWh3ZHpfbTdjQVBYeUNaZTI0TlFlN2VzbE9RbzIxazlzNkR2MVhOU3BZWFF5NFE1ZE1fd0VVVktMLWlyazdjWE5ZdDF3UmRSUDh2amU3SG5LU3R1VG4tcUZrLXRRRVFfWGFIZTRYaVpkTnExLWZjdjBfRlAybFpoQmw2cHlsbEFaRl9US3ljWWFGMFZoNzgyWDNKV0tmYWV0ZWZSZ0Y0eWlqeGR5RUNiby01UzdtbncyU0ZoNERJMjRiRFNJdTdVS1V3Q3VUMkFELXgzbmo4WmVmUGxVcXMwNnBsX1F6aWFYUWhWMWI2RFFBYmZyUE1SUml2Ml9rRmJtblBEX1ZPWkVMQ09ZaWlQazlWZVZiT25XcUlGX2lpN3RiXzJXV09ZS3BBemJZYnFvOWNOUndMN0dHbmRVN054ZXJUSHctLUJoTlA5RGVTVl83ZE56WnZkVGd0WW5HejVYMDRPRkt4RzdtbVpmZ3NCeDRja3U3MDZwd0VnNFgxQTVyVXFpT29pYmtDVWNaOV9GN1h3TGZMa3FvYkR6MGM3ZjhCLUE?oc=5",
+                                                                "source":  "Facebook 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-16T10:00:01Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "exact",
+                                            "title":  "🏢【直擊啟德智慧基建！6號幹線通車 油麻地去將軍澳只需12分鐘⏱️】 啟德近年逐步發展成為集住宅、交通、體育及綠化於一身的全新社區，打造完善的「15分鐘生活圈」！🌱 配合節能逾35%的區域供冷系統，以及憑BIM技術一日完成6,000噸天幕鋼結構吊運及安裝的啟德主場館，展現智慧城市的創新魅力！✨ 貫穿區內地底的中九龍繞道（九龍灣段）於12月6日正式通車，連接將軍澳—藍田隧道組成6號幹線🚗，繁忙時段往來油麻地與將軍澳 的車程，更會由約65分鐘大幅縮短至約12分鐘⚡，有效紓緩九龍東交通壓力！ 在最新的第五集《基建遊一萱》中，宣萱聯同「農夫」陸永與C君，帶大家實地走訪啟德車站廣場、啟德主場館、區域供冷系統及海濱公園，更率先深入新隧道視察AI與LiDAR自動檢測等頂尖工程技術！🎬 即刻收看第五集，了解更多香港「基建世一」工程背後的巧思！👉 #建造業議會 #基建遊一萱 #啟德發展區 #6號幹線 #中九龍繞道 #15分鐘生活圈 #智慧城市 #基建世一 #feed - Facebook",
+                                            "url":  "https://news.google.com/rss/articles/CBMiwwdBVV95cUxNZHlDaWwwY0RHVkNKMTU5SUpsTTZJUkRRSGpOS0ZEWnNHQzVIOEd5cy12NWdEVVRYbUc5N1V4WDRvN0N4Rm9NeEhlZHdLbUNfMFdPd18tV0FZN3gtcW41aDhlOW5kQjhNeDJQLUtWckR6Tjgzald3MXRYLVNUSldHZzlsY3VINHBZUE5aeVh4VlpaZmNNeTZnby0tSF9oVmFKTjBRaGJaTk9FVGJjbWFaNU9aM0tHUkp6LXFfR2lOa1JXanU4bU9vZUY1OUpOWkcwM2ZoY0Z2aWNqYzNpMzNPSVVpOTEwcUJJXzdyY1BhZzBERzNkeEFNWlhjQmZmM1FqWE5FXzVvMG9UM2s4bVFBWTN2TFoybEVvMFRzNGZ4RklPLTdLTTRtb3pfTnJZdmswU2J4THZPZy1vVlZVTV9rVzJGenBYUVYxYV9CSGN2V1NPRDBwNTFmbTFrZVpJb0hOa3pqanBfSDFzLVFRVnNHS2NCUl9QaU01THkyb2NCR2ZzeFpoTEh0Z1Nvd21GcTJhM0hlT2lXVGFNN3k5MS1uY19PMTdTandIYkJvSWcyazhRSUxjdmlzQzB3aHhEcm9YUkxWYl9FWnJqZEN6R2xYbW52WG5iRG5BQ2FENFR1NlhGYncydWxWS3hWM0lrR2hURzFDMGRPWWN4aVduTk9HTG9CWlZoWUUwTllkWWNMTWtaa0ZkdTF4YjBHbDZQazBPZzlzZWk0LWh3ZHpfbTdjQVBYeUNaZTI0TlFlN2VzbE9RbzIxazlzNkR2MVhOU3BZWFF5NFE1ZE1fd0VVVktMLWlyazdjWE5ZdDF3UmRSUDh2amU3SG5LU3R1VG4tcUZrLXRRRVFfWGFIZTRYaVpkTnExLWZjdjBfRlAybFpoQmw2cHlsbEFaRl9US3ljWWFGMFZoNzgyWDNKV0tmYWV0ZWZSZ0Y0eWlqeGR5RUNiby01UzdtbncyU0ZoNERJMjRiRFNJdTdVS1V3Q3VUMkFELXgzbmo4WmVmUGxVcXMwNnBsX1F6aWFYUWhWMWI2RFFBYmZyUE1SUml2Ml9rRmJtblBEX1ZPWkVMQ09ZaWlQazlWZVZiT25XcUlGX2lpN3RiXzJXV09ZS3BBemJZYnFvOWNOUndMN0dHbmRVN054ZXJUSHctLUJoTlA5RGVTVl83ZE56WnZkVGd0WW5HejVYMDRPRkt4RzdtbVpmZ3NCeDRja3U3MDZwd0VnNFgxQTVyVXFpT29pYmtDVWNaOV9GN1h3TGZMa3FvYkR6MGM3ZjhCLUE?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "啟德車站廣場",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  true,
+                                            "source":  "Facebook 公開貼文",
+                                            "hk80_easting":  838640,
+                                            "published_at":  "2026-12-16T10:00:01Z",
+                                            "summary":  "🏢【直擊啟德智慧基建！6號幹線通車 油麻地去將軍澳只需12分鐘⏱️】 啟德近年逐步發展成為集住宅、交通、體育及綠化於一身的全新社區，打造完善的「15分鐘生活圈」！🌱 配合節能逾35%的區域供冷系統，以及憑BIM技術一...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.1999,
+                                                              22.33134
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "975a84877b60",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "北部都會區作為香港未來發展新引擎，集優質生活、創科產業與休閒於一身。隨着多項新發展區陸續入伙，大批具高消費力的年輕家庭及創科專才正加速湧入！ 九巴北都龐大巴士網絡，全面覆蓋區內核心幹線與跨區通勤熱點。 透過高曝光戶外巴士廣告，助品牌精準觸達 - Instagram",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xakdpYy1KdUo2U20zZmVOejhESXIxYi1UZWE5endKS1N3ak9MMUtVOFBONEdlVnpJSEtuOFJzajBPdzRVMldBbXFaNUtJS3hUSmc?oc=5",
+                                                                "source":  "Instagram 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-16T04:00:29Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "北部都會區作為香港未來發展新引擎，集優質生活、創科產業與休閒於一身。隨着多項新發展區陸續入伙，大批具高消費力的年輕家庭及創科專才正加速湧入！ 九巴北都龐大巴士網絡，全面覆蓋區內核心幹線與跨區通勤熱點。 透過高曝光戶外巴士廣告，助品牌精準觸達 - Instagram",
+                                            "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xakdpYy1KdUo2U20zZmVOejhESXIxYi1UZWE5endKS1N3ak9MMUtVOFBONEdlVnpJSEtuOFJzajBPdzRVMldBbXFaNUtJS3hUSmc?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  false,
+                                            "source":  "Instagram 公開貼文",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-16T04:00:29Z",
+                                            "summary":  "北部都會區作為香港未來發展新引擎，集優質生活、創科產業與休閒於一身。隨着多項新發展區陸續入伙，大批具高消費力的年輕家庭及創科專才正加速湧入！ 九巴北都龐大巴士網絡，全面覆蓋區內核心幹線與跨區通勤熱點。 透過高曝光戶外巴士...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "af7a7287eb58",
+                                            "hk80_northing":  827182,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "海珠路對開 發生 四個轆隊電單車交通意外 - LIHKG 討論區",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZRnBXYWljZkZzZF9rX3RxUGpDc0NGb2FIV0tuMEtNZ0FfbFZURnNyQUNFWDlHYTFGVk1lUWJrNVItNzFKLTBzMlJFZ0xfd1Jx?oc=5",
+                                                                "source":  "LIHKG 連登",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-16T03:10:42Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "exact",
+                                            "title":  "海珠路對開 發生 四個轆隊電單車交通意外 - LIHKG 討論區",
+                                            "url":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZRnBXYWljZkZzZF9rX3RxUGpDc0NGb2FIV0tuMEtNZ0FfbFZURnNyQUNFWDlHYTFGVk1lUWJrNVItNzFKLTBzMlJFZ0xfd1Jx?oc=5",
+                                            "priority":  "P2",
+                                            "department":  "運輸署 (TD)",
+                                            "location_name":  "海珠路",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  true,
+                                            "source":  "LIHKG 連登",
+                                            "hk80_easting":  815107,
+                                            "published_at":  "2026-12-16T03:10:42Z",
+                                            "summary":  "海珠路對開 發生 四個轆隊電單車交通意外 LIHKG 討論區",
+                                            "category":  "traffic",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              113.97139,
+                                                              22.38373
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "ebb111156b74",
+                                            "hk80_northing":  835810,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "大埔公路保時捷越雙白線撼工程車男乘客燒死 20歲司機涉危駕被捕 - on.cc東網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTNBa2V5cnpOYXNVc3Z3THoyejR1LW5lckVPOXB6RDJKNHBGZDJIMndYSkhtVnZsVzF6WFQwT0pMMnhPNGpsdUVJcnBBa2owZTBiaVo0cGVocE1fbGlFRUN2RVJYaGdMaVVZTmxOOWpmSnliUVFWeTNBVDhjQlVRMEt1NWRSZndwbTFN?oc=5",
+                                                                "source":  "on.cc 東網",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-15T16:23:35Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "exact",
+                                            "title":  "大埔公路保時捷越雙白線撼工程車男乘客燒死 20歲司機涉危駕被捕 - on.cc東網",
+                                            "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTNBa2V5cnpOYXNVc3Z3THoyejR1LW5lckVPOXB6RDJKNHBGZDJIMndYSkhtVnZsVzF6WFQwT0pMMnhPNGpsdUVJcnBBa2owZTBiaVo0cGVocE1fbGlFRUN2RVJYaGdMaVVZTmxOOWpmSnliUVFWeTNBVDhjQlVRMEt1NWRSZndwbTFN?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "大埔公路",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "on.cc 東網",
+                                            "hk80_easting":  833700,
+                                            "published_at":  "2026-12-15T16:23:35Z",
+                                            "summary":  "大埔公路保時捷越雙白線撼工程車男乘客燒死 20歲司機涉危駕被捕 on.cc東網",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.15192,
+                                                              22.46177
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "14ed31d70833",
+                                            "hk80_northing":  812476,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "【李慧琼：呼籲企業落戶北都 年輕人有龐大機遇 】 由香港智能建造研發中心（HKCRC）主辦的「共育科創生態 賦能北都智造」2026北都科創生態體系建設研討會今日舉行。立法會主席李慧琼接受香港商報訪問時表示，呼籲企業可落戶北部都會區，又指年輕人在北都亦會有 - Instagram",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wcGhkSnRpNzhDaFozRDJMZ293VjR5eFhaY1E2RW9mOUxEZUE3VDhWdkpKejljUElORG5pSjVUZmI4Z04wOVlZM1RGSlVzSk0xT054ZzhR?oc=5",
+                                                                "source":  "Instagram 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-15T15:26:54Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "exact",
+                                            "title":  "【李慧琼：呼籲企業落戶北都 年輕人有龐大機遇 】 由香港智能建造研發中心（HKCRC）主辦的「共育科創生態 賦能北都智造」2026北都科創生態體系建設研討會今日舉行。立法會主席李慧琼接受香港商報訪問時表示，呼籲企業可落戶北部都會區，又指年輕人在北都亦會有 - Instagram",
+                                            "url":  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wcGhkSnRpNzhDaFozRDJMZ293VjR5eFhaY1E2RW9mOUxEZUE3VDhWdkpKejljUElORG5pSjVUZmI4Z04wOVlZM1RGSlVzSk0xT054ZzhR?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "香港智能建造研發中心",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  true,
+                                            "source":  "Instagram 公開貼文",
+                                            "hk80_easting":  834375,
+                                            "published_at":  "2026-12-15T15:26:54Z",
+                                            "summary":  "【李慧琼：呼籲企業落戶北都 年輕人有龐大機遇 】 由香港智能建造研發中心（HKCRC）主辦的「共育科創生態 賦能北都智造」2026北都科創生態體系建設研討會今日舉行。立法會主席李慧琼接受香港商報訪問時表示，呼籲企業可落戶...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.15851,
+                                                              22.25106
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "da421de2a792",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "供水網升級計劃︱政府申547億10年換水管 議員關注造價 水務署：非開挖技術令價錢上升 - 星島頭條",
+                                                                "url":  "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPamZtb2RoaWR2M3I3am1CLWw0ekRQVndkLWlBRTEzbVVhZzYzRzJnc1VVbVFWNFZxTjhxY0tEMWVrb3BwdUI1NjJjNC10U1RCX1lXLXg4VDZTRlhrMHNaUzFOd1NLY3NyREdleGJVVklqZ3cxWV9PRlYtZTdrR3VJcklZMFAyeXBSYWVRNVNCaUE3Q0tOeXBnWjB3OVhCUm9jbFI2QVN2QkFCZU5QSU5RWWxsdFBIUjBrT3ZiRHZrcWNKWkYwMHI1eWNDZzRzOUg4VGVfZ3dwaFhTeHFTSWZJdlVleVlfUUpWMm41TFZXOHdnZXNpaDM5Qmp0NFJlblBCWHNPRFRlcUVVbnVycFc1RTBCOTVCV0JkZ3lYN05ZVkZRN2tqS0pPX29KOVFHRmZoQ1RJVS1BejkyZExmYVQ0c2RDWkI1c3EtSzZGZVhEbUg5UHVPbTdhMmR4UUViOTVXQlRrQmNUbjVVcVFhOGJnQVBxRXY3TXByckxLMkJyYmhVYV95TE5pYVk2SllXX0FITkRhUGRiZ0FULVBWVUpPNDRwWHJhWFBVYlZOcVFMbEd4aUdKRVVuZ0dzVDA2ampXMmpFXzdnem9aZTA3TDNNOHlrMTU2dGZCNEx2UE05OG9vaHV6TmdkYnBEdjJjVkJ0WllEbktZS28?oc=5",
+                                                                "source":  "星島頭條",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-15T10:45:32Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "供水網升級計劃︱政府申547億10年換水管 議員關注造價 水務署：非開挖技術令價錢上升 - 星島頭條",
+                                            "url":  "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPamZtb2RoaWR2M3I3am1CLWw0ekRQVndkLWlBRTEzbVVhZzYzRzJnc1VVbVFWNFZxTjhxY0tEMWVrb3BwdUI1NjJjNC10U1RCX1lXLXg4VDZTRlhrMHNaUzFOd1NLY3NyREdleGJVVklqZ3cxWV9PRlYtZTdrR3VJcklZMFAyeXBSYWVRNVNCaUE3Q0tOeXBnWjB3OVhCUm9jbFI2QVN2QkFCZU5QSU5RWWxsdFBIUjBrT3ZiRHZrcWNKWkYwMHI1eWNDZzRzOUg4VGVfZ3dwaFhTeHFTSWZJdlVleVlfUUpWMm41TFZXOHdnZXNpaDM5Qmp0NFJlblBCWHNPRFRlcUVVbnVycFc1RTBCOTVCV0JkZ3lYN05ZVkZRN2tqS0pPX29KOVFHRmZoQ1RJVS1BejkyZExmYVQ0c2RDWkI1c3EtSzZGZVhEbUg5UHVPbTdhMmR4UUViOTVXQlRrQmNUbjVVcVFhOGJnQVBxRXY3TXByckxLMkJyYmhVYV95TE5pYVk2SllXX0FITkRhUGRiZ0FULVBWVUpPNDRwWHJhWFBVYlZOcVFMbEd4aUdKRVVuZ0dzVDA2ampXMmpFXzdnem9aZTA3TDNNOHlrMTU2dGZCNEx2UE05OG9vaHV6TmdkYnBEdjJjVkJ0WllEbktZS28?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "水務署 (WSD)",
+                                            "location_name":  "",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  false,
+                                            "source":  "星島頭條",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-15T10:45:32Z",
+                                            "summary":  "供水網升級計劃︱政府申547億10年換水管 議員關注造價 水務署：非開挖技術令價錢上升 星島頭條",
+                                            "category":  "water",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "4dc70af3c4d9",
+                                            "hk80_northing":  815348,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "水務署擬未來5年完成更換或修復共約350公里水管 聚焦筲箕灣等地 - TVB",
+                                                                "url":  "https://news.google.com/rss/articles/CBMikANBVV95cUxObUYtRlBMQkJDYlVqME03QVhPb1BXdTRabTlOaE1MdXl2SkJGeEs3R2lFVG94dDFzcVJHZ25TWFhRNUtaR3NveUtGaWhFenlDTVVSdU84bmhHUVRMY0NiOHFuQU05RmYzMldQaUw4TVhxelNNWnp2WXpVTjN4Z3hKalcxWXl5d0JlWHg2a2VZZmw2d21maXZhd09zclJPdi1nV0tjUGpNR2hiYnd0Vy02VnRHYnNQbGhtdlhYRHdzOUNhMWk5cUdiWHBxeXVWT0JPX1pUZlE1dVZ2YnhaV0xPYkNkU1lpb1RCUHFsNUQ4VHJOa3NSWVZiQmFLLThSUkJVNXd6ekYzaDVfNWNHdmt2bWZIeWNhbVNsM3VXY283ZXRNeUdrMjlnY0RjVFVFOTVqOTJWWDhFTTN5TUQ0SWNuVTloSUdHUWVFazB6R0djbW9Cb0FOMlVxTWtHNXdNdjF6QWhHMG93Wko2YVhCcE4wa1RnMU9melI3Q2NXZXA5a1hmQ01oNFBKR2lxcUJjOFBa?oc=5",
+                                                                "source":  "TVB 無綫新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-15T10:33:00Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "水務署擬未來5年完成更換或修復共約350公里水管 聚焦筲箕灣等地 - TVB",
+                                            "url":  "https://news.google.com/rss/articles/CBMikANBVV95cUxObUYtRlBMQkJDYlVqME03QVhPb1BXdTRabTlOaE1MdXl2SkJGeEs3R2lFVG94dDFzcVJHZ25TWFhRNUtaR3NveUtGaWhFenlDTVVSdU84bmhHUVRMY0NiOHFuQU05RmYzMldQaUw4TVhxelNNWnp2WXpVTjN4Z3hKalcxWXl5d0JlWHg2a2VZZmw2d21maXZhd09zclJPdi1nV0tjUGpNR2hiYnd0Vy02VnRHYnNQbGhtdlhYRHdzOUNhMWk5cUdiWHBxeXVWT0JPX1pUZlE1dVZ2YnhaV0xPYkNkU1lpb1RCUHFsNUQ4VHJOa3NSWVZiQmFLLThSUkJVNXd6ekYzaDVfNWNHdmt2bWZIeWNhbVNsM3VXY283ZXRNeUdrMjlnY0RjVFVFOTVqOTJWWDhFTTN5TUQ0SWNuVTloSUdHUWVFazB6R0djbW9Cb0FOMlVxTWtHNXdNdjF6QWhHMG93Wko2YVhCcE4wa1RnMU9melI3Q2NXZXA5a1hmQ01oNFBKR2lxcUJjOFBa?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "水務署 (WSD)",
+                                            "location_name":  "筲箕灣",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "TVB 無綫新聞",
+                                            "hk80_easting":  841673,
+                                            "published_at":  "2026-12-15T10:33:00Z",
+                                            "summary":  "水務署擬未來5年完成更換或修復共約350公里水管 聚焦筲箕灣等地 TVB",
+                                            "category":  "water",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.22932,
+                                                              22.276979999999998
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "2be9c98d826d",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "大埔道保時捷撞工程車起火 20歲乘客困車燒死 (有片) - 東周刊",
+                                                                "url":  "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPMENUdnYxQWZIRmVBd0JrS0ZQUzJxX1lVTTVCNzJRQTA5Vm9kZy1fRDRJT2xDVk5ObHF6bzhJR193Q2JXTUt1TTBwc2FxeWNRTEdDVTliY1hfRnZpRDdKcjhFZVNzcFNfdFFVdXlZbXhpb1hLSWZFYlBuZXZGOVpnb2JqdnVMbFo5clpfOWNPdFBBSjFNU0pJTVEyRDR1Tk9yZVI1QnhfQnVRcUVEMFZsSmpRWHYzYVI2WS1ldWg4RGZZcElpU09keFYwZUJrX2lYaTd5ZUlydUM1UlpqS1p4aDdaaDhxUFNNbURIWFRIbG14YzR1anVBSk52dERfUXJELUtvd0paY0YtNFRBSnJHbDhPcG5KT0VRTzlGcEpZSlJrRS1XblZZcnF1VURmZmZvTkJsaV9vQTNzRGJ4Rm5xUEFvUHBOUnVsRjM1TWlLZ0pmUTRCRmkxbWlBcm0?oc=5",
+                                                                "source":  "星島頭條",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-15T03:36:08Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "大埔道保時捷撞工程車起火 20歲乘客困車燒死 (有片) - 東周刊",
+                                            "url":  "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPMENUdnYxQWZIRmVBd0JrS0ZQUzJxX1lVTTVCNzJRQTA5Vm9kZy1fRDRJT2xDVk5ObHF6bzhJR193Q2JXTUt1TTBwc2FxeWNRTEdDVTliY1hfRnZpRDdKcjhFZVNzcFNfdFFVdXlZbXhpb1hLSWZFYlBuZXZGOVpnb2JqdnVMbFo5clpfOWNPdFBBSjFNU0pJTVEyRDR1Tk9yZVI1QnhfQnVRcUVEMFZsSmpRWHYzYVI2WS1ldWg4RGZZcElpU09keFYwZUJrX2lYaTd5ZUlydUM1UlpqS1p4aDdaaDhxUFNNbURIWFRIbG14YzR1anVBSk52dERfUXJELUtvd0paY0YtNFRBSnJHbDhPcG5KT0VRTzlGcEpZSlJrRS1XblZZcnF1VURmZmZvTkJsaV9vQTNzRGJ4Rm5xUEFvUHBOUnVsRjM1TWlLZ0pmUTRCRmkxbWlBcm0?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "消防處 (FSD)",
+                                            "location_name":  "大埔道",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "星島頭條",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-15T03:36:08Z",
+                                            "summary":  "大埔道保時捷撞工程車起火 20歲乘客困車燒死 (有片) 東周刊",
+                                            "category":  "fire",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.1642,
+                                                              22.4508
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "4f00d7198292",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "錦綉花園小業主聯會質疑報告欠準確 冀水務署跟進維修工程 - on.cc東網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS09PYUNyUzFNak9SYWF6Q3JteThsd21OUGZLWm9qc0Vfd0pVWk5DZ0F2T1BwQjhLc2RRSDQwOHY5dUlPUlRGV1ZjN3dDRHlfQ2FIMER5TFFVTWFIVG1jZnJfVTVCcE9Gd3JDQ18wS0hUaHc4RGIwTnlQNW5pZWppcDk5cmZPS19Ub3pJ?oc=5",
+                                                                "source":  "on.cc 東網",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-14T15:21:48Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "錦綉花園小業主聯會質疑報告欠準確 冀水務署跟進維修工程 - on.cc東網",
+                                            "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS09PYUNyUzFNak9SYWF6Q3JteThsd21OUGZLWm9qc0Vfd0pVWk5DZ0F2T1BwQjhLc2RRSDQwOHY5dUlPUlRGV1ZjN3dDRHlfQ2FIMER5TFFVTWFIVG1jZnJfVTVCcE9Gd3JDQ18wS0hUaHc4RGIwTnlQNW5pZWppcDk5cmZPS19Ub3pJ?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "水務署 (WSD)",
+                                            "location_name":  "",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  false,
+                                            "source":  "on.cc 東網",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-14T15:21:48Z",
+                                            "summary":  "錦綉花園小業主聯會質疑報告欠準確 冀水務署跟進維修工程 on.cc東網",
+                                            "category":  "water",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "89038058c04d",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "車cam直擊｜大埔道保時捷逆線撼工程車 全車陷火海乘客監生燒死 - 星島頭條",
+                                                                "url":  "https://news.google.com/rss/articles/CBMimwNBVV95cUxNbUl4ZnBIVWtKcjRUa1pReWROaWt2cTlYc280WkNSVEVtMmJGUVBqYmNWMmdnc216UUxYZ2VRMWMzRGd4NGhzbUF6QWpKT2Y1NnBhQ21BQmZ5Nmlla0dSTjZoVjBMNWlzZnRHZnloNEZ0cGs2UzZ6V1dsZVZJVUdFWDVONW96dFNxbnZxWU1WYk5QQk1fUFdpNDYzU2Y1OGxrdTJNZnJRaWtFblowOUxIeEV5U0lnWW1HbmlhWXNLSkZJMzg1a2tOUHZtNnRSRzk5TzF1cGE2SWRrc0RULVVmTDc1Tk94aUFpdzYyU1dsMnNSQ1JwUktrV2FPSTZWWWVaMWRXZnRqSmRmdTVJNzY2UHhyS2Y1cXVpUU9VTUtOWV9weGdkTmlkY1lVLVJxV0s0dkdNNnY4ZHFONEN6Q3MtWlAwNHQyVHhYRmgzektPVVRQOWdGaW5SSFVCanpybHFoVUNnanlaVnVwb3l1SmJ3S3ZGMjVtZHFLaHh2ejd1NVRGMFYyNTA3SlJsdFN1aXZmWDI1Q004SWdXZG8?oc=5",
+                                                                "source":  "星島頭條",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-14T14:42:55Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "車cam直擊｜大埔道保時捷逆線撼工程車 全車陷火海乘客監生燒死 - 星島頭條",
+                                            "url":  "https://news.google.com/rss/articles/CBMimwNBVV95cUxNbUl4ZnBIVWtKcjRUa1pReWROaWt2cTlYc280WkNSVEVtMmJGUVBqYmNWMmdnc216UUxYZ2VRMWMzRGd4NGhzbUF6QWpKT2Y1NnBhQ21BQmZ5Nmlla0dSTjZoVjBMNWlzZnRHZnloNEZ0cGs2UzZ6V1dsZVZJVUdFWDVONW96dFNxbnZxWU1WYk5QQk1fUFdpNDYzU2Y1OGxrdTJNZnJRaWtFblowOUxIeEV5U0lnWW1HbmlhWXNLSkZJMzg1a2tOUHZtNnRSRzk5TzF1cGE2SWRrc0RULVVmTDc1Tk94aUFpdzYyU1dsMnNSQ1JwUktrV2FPSTZWWWVaMWRXZnRqSmRmdTVJNzY2UHhyS2Y1cXVpUU9VTUtOWV9weGdkTmlkY1lVLVJxV0s0dkdNNnY4ZHFONEN6Q3MtWlAwNHQyVHhYRmgzektPVVRQOWdGaW5SSFVCanpybHFoVUNnanlaVnVwb3l1SmJ3S3ZGMjVtZHFLaHh2ejd1NVRGMFYyNTA3SlJsdFN1aXZmWDI1Q004SWdXZG8?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "大埔道",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "星島頭條",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-14T14:42:55Z",
+                                            "summary":  "車cam直擊｜大埔道保時捷逆線撼工程車 全車陷火海乘客監生燒死 星島頭條",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.1642,
+                                                              22.4508
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "560a535a8578",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "香港對研發開支引入「加計扣減（超級扣稅）」制度，降低了企業創新的稅後成本，讓更多公司願意考慮把具技術潛力的項目在香港進行投資。事實上，香港若想要吸引企業特別是尖端科企落戶北部都會區，除了土地和基建，企業能否持續負擔研發投入，同樣會影響投資決定。立法會議員陳曉峰認為，若能善用及推廣「超級扣稅」這項政策，可以為企業增長及香港科研發展提供更長遠的支持，釋放技術潛力項目，絕對有助推動香港的科研發展。 陳曉峰 Nick Chan - Facebook",
+                                                                "url":  "https://news.google.com/rss/articles/CBMitAhBVV95cUxNRVJYaDBXODNHd0dJS2ZsbWtrenJMZ0EtaTZ3Zm9LVTJCVC1VX25DMHg0LU9LcFozTmlUc29ORlFNbzdra2s1cHJKZDJ6MTl3MWxrQW1WTlRnek5Hd2dBd1FsRXhfQjVyT0Z0NGhycGwyOU5BYnVuTHkwTVBKTmVvWjVXRWJlSkxBTElvaFlZNzhqaHBqOUhTdmJsbkZWRTk4bEdzWTg1YkxrYzZhemZ3bnRLMlp0VmZObzFBZHlXSFZ6Yl8xa0xJUkdldjFucVFQcjRWTDFPTmFJX0x2NXdkeV9ZeFYyNXdyZ0R1RUpFNmlwWk82eGFYbGdKdHZKZGlBZkFLS05SUUNFYVBzbVB0bnVDS0FKek1IVWRXSDhmUTFZNWJrVU9NV3JaZnZRLU5TOXN2Z0xBVFJabWtpd1JGcFZQSHd0ZFVJV2NUaXI5a1JWdERFYjhaN2pScVNzY3A2eHE1OUVoR0dYTG9JX0dkRnA3N0dlNGphVEtxeUdFcXFOU3ZuT2NDSjdDNWo1UzlIRGdnLU5pUHRVVUN2T0NLQ1REckJ3OEhucnJtQWVPYVFqNnJxeDlqd0lwaUhxWlVNQ3NhSF9XZ3VvaldnVVMtZy1RN2tJZDRUMDgyQTJUOVNNUkFmTTlvbHJxV3dzZmk5MktaRDFGOTVIWS1TQkVTQUdQNGFldjN0bXRBdGZxdldCdGE4X3hWcVhiczZadzk0TUVIT24yckxaN2x2cENpbmYzY0hqY0cxNmdDUVlEMldQMjZzTDBSUWVhZEZGWDQyNEh0TmI1bFBoOW92ZHBpcjFPOHZRdzM0ZURJMUhOX3NUTUxqdEFRckhVbU5WOUdZbTRZYkQxd3pnd3FhMG9mcXFzc08zY3J0RWpGZHdkWkZzRTZidWpUQk5uWFFoQzA0a2NqTmlpSjRJdUl6aWdQUnJFVklRUUFrdzd2c3QyY2YxbV9SNUMtQThQaGphNjVxdjRETjVPUlFWeWktYTczRVdwMUp5UjFSdGNPVXZqNlVkMXh5VURBb09NZDJLYjF5U3VVR3JhdE5rR3pkczNzZk1jMmZHa0V1SVd6akF4RHhHUk1WNUktVkZtTm9IMVJwclFaNDZLa21GbGlEM3ZSOWxjZ3NsWVQ5ejliRG5pTi1DVTBPMk9xQWR1S2w5OEZZTm9IbDgtWTdXb1R5MGVJMG05WWF1c2RuQWV6R2FvZUVPU2RNX2NwVmF5UTJvNFlVeFQzZjFiQjhhWEp0NWtVWVExYTVnUnE5ME1aaERYekFMZzktMFN3azVTY2xsVmctQktvV1dSYXlTaHNqa3FwUGVIbERLbVlvTEFMQzVLb3l6SzNwNHJyNVdjZTYwVmw3VC1acnRwSktqN1JuRGZEWlRlUE1icVdMUVhONVFocjlfSUJndmF6d1IydDEyTFBrY0k4Zw?oc=5",
+                                                                "source":  "Facebook 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-14T14:30:01Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "香港對研發開支引入「加計扣減（超級扣稅）」制度，降低了企業創新的稅後成本，讓更多公司願意考慮把具技術潛力的項目在香港進行投資。事實上，香港若想要吸引企業特別是尖端科企落戶北部都會區，除了土地和基建，企業能否持續負擔研發投入，同樣會影響投資決定。立法會議員陳曉峰認為，若能善用及推廣「超級扣稅」這項政策，可以為企業增長及香港科研發展提供更長遠的支持，釋放技術潛力項目，絕對有助推動香港的科研發展。 陳曉峰 Nick Chan - Facebook",
+                                            "url":  "https://news.google.com/rss/articles/CBMitAhBVV95cUxNRVJYaDBXODNHd0dJS2ZsbWtrenJMZ0EtaTZ3Zm9LVTJCVC1VX25DMHg0LU9LcFozTmlUc29ORlFNbzdra2s1cHJKZDJ6MTl3MWxrQW1WTlRnek5Hd2dBd1FsRXhfQjVyT0Z0NGhycGwyOU5BYnVuTHkwTVBKTmVvWjVXRWJlSkxBTElvaFlZNzhqaHBqOUhTdmJsbkZWRTk4bEdzWTg1YkxrYzZhemZ3bnRLMlp0VmZObzFBZHlXSFZ6Yl8xa0xJUkdldjFucVFQcjRWTDFPTmFJX0x2NXdkeV9ZeFYyNXdyZ0R1RUpFNmlwWk82eGFYbGdKdHZKZGlBZkFLS05SUUNFYVBzbVB0bnVDS0FKek1IVWRXSDhmUTFZNWJrVU9NV3JaZnZRLU5TOXN2Z0xBVFJabWtpd1JGcFZQSHd0ZFVJV2NUaXI5a1JWdERFYjhaN2pScVNzY3A2eHE1OUVoR0dYTG9JX0dkRnA3N0dlNGphVEtxeUdFcXFOU3ZuT2NDSjdDNWo1UzlIRGdnLU5pUHRVVUN2T0NLQ1REckJ3OEhucnJtQWVPYVFqNnJxeDlqd0lwaUhxWlVNQ3NhSF9XZ3VvaldnVVMtZy1RN2tJZDRUMDgyQTJUOVNNUkFmTTlvbHJxV3dzZmk5MktaRDFGOTVIWS1TQkVTQUdQNGFldjN0bXRBdGZxdldCdGE4X3hWcVhiczZadzk0TUVIT24yckxaN2x2cENpbmYzY0hqY0cxNmdDUVlEMldQMjZzTDBSUWVhZEZGWDQyNEh0TmI1bFBoOW92ZHBpcjFPOHZRdzM0ZURJMUhOX3NUTUxqdEFRckhVbU5WOUdZbTRZYkQxd3pnd3FhMG9mcXFzc08zY3J0RWpGZHdkWkZzRTZidWpUQk5uWFFoQzA0a2NqTmlpSjRJdUl6aWdQUnJFVklRUUFrdzd2c3QyY2YxbV9SNUMtQThQaGphNjVxdjRETjVPUlFWeWktYTczRVdwMUp5UjFSdGNPVXZqNlVkMXh5VURBb09NZDJLYjF5U3VVR3JhdE5rR3pkczNzZk1jMmZHa0V1SVd6akF4RHhHUk1WNUktVkZtTm9IMVJwclFaNDZLa21GbGlEM3ZSOWxjZ3NsWVQ5ejliRG5pTi1DVTBPMk9xQWR1S2w5OEZZTm9IbDgtWTdXb1R5MGVJMG05WWF1c2RuQWV6R2FvZUVPU2RNX2NwVmF5UTJvNFlVeFQzZjFiQjhhWEp0NWtVWVExYTVnUnE5ME1aaERYekFMZzktMFN3azVTY2xsVmctQktvV1dSYXlTaHNqa3FwUGVIbERLbVlvTEFMQzVLb3l6SzNwNHJyNVdjZTYwVmw3VC1acnRwSktqN1JuRGZEWlRlUE1icVdMUVhONVFocjlfSUJndmF6d1IydDEyTFBrY0k4Zw?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  false,
+                                            "source":  "Facebook 公開貼文",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-14T14:30:01Z",
+                                            "summary":  "香港對研發開支引入「加計扣減（超級扣稅）」制度，降低了企業創新的稅後成本，讓更多公司願意考慮把具技術潛力的項目在香港進行投資。事實上，香港若想要吸引企業特別是尖端科企落戶北部都會區，除了土地和基建，企業能否持續負擔研發投...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "0a66e2a7f7d6",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "【林琳｜新華集團週年酒會｜企業典範】 晚上榮幸出席新華集團週年酒會。新華自1957年植根香港，由海產業起步，拓展金融、科技、基建、文化等多元業務，堅持立足香港、背靠祖國、面向世界。蔡博士與蔡關穎琴女士攜手多年，不僅帶領集團穩步發展，亦積極推動經貿文化交流、熱心公益、扶持青年、推廣藝術文化，是香港極具擔當的企業伉儷典範。 香港正邁向由治及興，把握「十五五」、北部都會區等戰略機遇，期盼新華繼續發揮橋樑角色。 恭賀新華集團週年大吉，業務長虹；祝蔡冠深博士、蔡關穎琴女士、各位嘉賓身體康健、萬事順遂！ - Facebook",
+                                                                "url":  "https://news.google.com/rss/articles/CBMigwhBVV95cUxPUW9jMXo5WV96dnJFaGFwNGdENE9IUFB0ZkxVUEx2SlBYc2kxX0N1TklpQmIzMUIzLTN5M1BUU0gtbWx1YjFMNmdKYkpJNURTQzFFOXpTRGN5akZINzBvQng1YnI0V0ROTmJFYXRUd2VDMW82NVNhRU42LWNZaTZDbmVDYUhtUEVtLVBSQjNBOHN0ZzA4SWFFU2xqU21TUkliU0dJbU8tbVluZTljQWVKbWN4NW5tZGFZTFhkaG1Gem1EQldQVGpPcG9RX3VUTGN6aVY0Q3lKX2FGelBvNmVfUEFMWUdqQjgtZGJCVElrcTZfVV9oVUhWY3dfbEtiVk52OHFjVG1ERTMzX3kxUEhVaVZfLXZmNkxHZHEwS0RWOWlsY01lTVRwU0hKRXcwU2ZlcEVIeDVOd3FvUmc3U1pNRVJoUGlPelJDSXFxYWNIV2ZmbTJLY2xTdVQyU041M2hxOVFvTDBCaW1CV0o3bWVnaXFOd2FJZDAxenFxOU4yejJRelNzRWZsM3JwRENwcVhEc2RoY0tITXB4LXZ1UGhxLXN1OUdHdmM5QzFBcjREVmFvR0VoYmlpYW90cjBYYXVEd19zaGhaTGVKRlM4XzA0b3pmcGJ1QTR5ZzhkWXhUZGxIVmhfMll2Wkc4ZjQwam91OVdJa0Rxc2lBTHdJb0czSkI2TzB6MzdndjRQeDlFZWRxbTZ5cGI2Z2RXNmVsNld4NkNBQXEzV1UycG9Tck5BRVlNemdkVnNqUzhoZnRrUkEtNTJ5NTA2RzBmOHJqUUljWTczMlpub1ZjVXFNR1pZQ3V1UnA0cGRONF9wVW5GX0dma2s1RDUycXBhOHRySnE5ZFMtZkZHOU43TzFYYXdjZzh4TExHdUcyVUZwZWRaVkp5aEVDalhYbk1jOXJVVV9Pa0pxYnFGZUdlYlNqMmlTSlA2UGs2LUg4cVpQNXVnTGlxZ1h4andzWndRWlRSbDA2UE5KWXAwMGlNRHRCR1JsX1l5QjFnZTlfRUswdWVGeHRMMVBXYzQtWnJRQjVOeHMzSVFwbGI3T1IyQWk0ckpid19lZl8yeXFaR1VFUzk5dDVfcWhkc1VwQUlJY2xOVGQzWXF0cWhGckQ0RGU3MUxYNU1SS24wT3FpN1ZqVkVYejhCN1V4dlJJQkNxTXM1REV1LVI2bFg1UDc0OGlJQldWVC1oTWFjUkQ2RjZ0a3RPQkFjNk95aEI4QkRCSVVWYnJiNmVtUEItY0xyd01jV0NRRzRGd01tQm1jeGhUZkt6Y3NJSEdtZVNqSHVOdzJQZ2VocHQwMVd6RjZMbkZqVUxOQVAwU0ZrRFdQLUZ3eVp1Wmw1cWYyYUpiN3VOS1ZQcXhlcFhz?oc=5",
+                                                                "source":  "Facebook 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-14T14:19:49Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "【林琳｜新華集團週年酒會｜企業典範】 晚上榮幸出席新華集團週年酒會。新華自1957年植根香港，由海產業起步，拓展金融、科技、基建、文化等多元業務，堅持立足香港、背靠祖國、面向世界。蔡博士與蔡關穎琴女士攜手多年，不僅帶領集團穩步發展，亦積極推動經貿文化交流、熱心公益、扶持青年、推廣藝術文化，是香港極具擔當的企業伉儷典範。 香港正邁向由治及興，把握「十五五」、北部都會區等戰略機遇，期盼新華繼續發揮橋樑角色。 恭賀新華集團週年大吉，業務長虹；祝蔡冠深博士、蔡關穎琴女士、各位嘉賓身體康健、萬事順遂！ - Facebook",
+                                            "url":  "https://news.google.com/rss/articles/CBMigwhBVV95cUxPUW9jMXo5WV96dnJFaGFwNGdENE9IUFB0ZkxVUEx2SlBYc2kxX0N1TklpQmIzMUIzLTN5M1BUU0gtbWx1YjFMNmdKYkpJNURTQzFFOXpTRGN5akZINzBvQng1YnI0V0ROTmJFYXRUd2VDMW82NVNhRU42LWNZaTZDbmVDYUhtUEVtLVBSQjNBOHN0ZzA4SWFFU2xqU21TUkliU0dJbU8tbVluZTljQWVKbWN4NW5tZGFZTFhkaG1Gem1EQldQVGpPcG9RX3VUTGN6aVY0Q3lKX2FGelBvNmVfUEFMWUdqQjgtZGJCVElrcTZfVV9oVUhWY3dfbEtiVk52OHFjVG1ERTMzX3kxUEhVaVZfLXZmNkxHZHEwS0RWOWlsY01lTVRwU0hKRXcwU2ZlcEVIeDVOd3FvUmc3U1pNRVJoUGlPelJDSXFxYWNIV2ZmbTJLY2xTdVQyU041M2hxOVFvTDBCaW1CV0o3bWVnaXFOd2FJZDAxenFxOU4yejJRelNzRWZsM3JwRENwcVhEc2RoY0tITXB4LXZ1UGhxLXN1OUdHdmM5QzFBcjREVmFvR0VoYmlpYW90cjBYYXVEd19zaGhaTGVKRlM4XzA0b3pmcGJ1QTR5ZzhkWXhUZGxIVmhfMll2Wkc4ZjQwam91OVdJa0Rxc2lBTHdJb0czSkI2TzB6MzdndjRQeDlFZWRxbTZ5cGI2Z2RXNmVsNld4NkNBQXEzV1UycG9Tck5BRVlNemdkVnNqUzhoZnRrUkEtNTJ5NTA2RzBmOHJqUUljWTczMlpub1ZjVXFNR1pZQ3V1UnA0cGRONF9wVW5GX0dma2s1RDUycXBhOHRySnE5ZFMtZkZHOU43TzFYYXdjZzh4TExHdUcyVUZwZWRaVkp5aEVDalhYbk1jOXJVVV9Pa0pxYnFGZUdlYlNqMmlTSlA2UGs2LUg4cVpQNXVnTGlxZ1h4andzWndRWlRSbDA2UE5KWXAwMGlNRHRCR1JsX1l5QjFnZTlfRUswdWVGeHRMMVBXYzQtWnJRQjVOeHMzSVFwbGI3T1IyQWk0ckpid19lZl8yeXFaR1VFUzk5dDVfcWhkc1VwQUlJY2xOVGQzWXF0cWhGckQ0RGU3MUxYNU1SS24wT3FpN1ZqVkVYejhCN1V4dlJJQkNxTXM1REV1LVI2bFg1UDc0OGlJQldWVC1oTWFjUkQ2RjZ0a3RPQkFjNk95aEI4QkRCSVVWYnJiNmVtUEItY0xyd01jV0NRRzRGd01tQm1jeGhUZkt6Y3NJSEdtZVNqSHVOdzJQZ2VocHQwMVd6RjZMbkZqVUxOQVAwU0ZrRFdQLUZ3eVp1Wmw1cWYyYUpiN3VOS1ZQcXhlcFhz?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  false,
+                                            "source":  "Facebook 公開貼文",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-14T14:19:49Z",
+                                            "summary":  "【林琳｜新華集團週年酒會｜企業典範】 晚上榮幸出席新華集團週年酒會。新華自1957年植根香港，由海產業起步，拓展金融、科技、基建、文化等多元業務，堅持立足香港、背靠祖國、面向世界。蔡博士與蔡關穎琴女士攜手多年，不僅帶領集...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "5c79f40ad416",
+                                            "hk80_northing":  818661,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "12月14日，香港特區政府舉辦中共二十屆五中全會精神宣講會。香港立法會議員邱達根在接受《中國日報》採訪時表示，以北部都會區為例，香港可依託這一重大政策打造一個科技先進的城市，但當務之急是打破部門壁壘、提升政府與社會整體效率，並將這一思路延伸至香港其他治理領域，契合全會「提升治理效能」的精神。他提到，明年將迎來香港回歸祖國30週年，正是推進相關建設、破除治理障礙的良好契機。#香港 #五中全會 - Facebook",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiighBVV95cUxOMTVCS3cxWVJ1ZnlqV3ZGNG1VV0Zfd2MzR2RxUkhxdGhlVDY4UjdDZlhTNW9jd2NrbUV4ZmFmQWZDclFsMzVqY1ZabGhiamM4ME83N2hfQ196by1JekZGV0J5SmVWRmpSYXYxLWwwTFVaWjY1dzdhRmhXc09FVko5UHR1ZEd2QTBwR2RmTnI0aTU1ek5KUHFCRGktQkFaWTVWMFp3b2J5MHB5MUVIMFZZMGlDZXlwNHV4ZEpPSXBELUNmLUtYOTRXQ2Z3VllydkpaR2F0SDdZRERxT2JGMWpIU2xFckRMTmctYXZURlZrWHRid095ajFpaW0waXl4angzVWh2WWpkY2ozMkZtXzQ1OGRrRmY5N2JvSndUb3pPUnZGZVJWSDk3WmlKbmp0MF9VeWtZMGEtZXFieUotcm5CLVJJTDJLazFDMTFObWVRTVhlTnJXZFJhb01nOWxOazM2Z0hCR0FBSTItVU5OMWp1dk1YcFVnZ2VsRFdzTEtUaWd0QmpHa3hTQURJNUU3czJ2WjJNLW5ZUGF6R3g1czdvcjJ4Mm9Lbkc4b05DWE1SaC0temVReWM3enMtRHNSeWpfSDdDSXpPRkMyN1o4dDZiTkR2Xy1uNjFKNEs5ZUszQ29pX1FlQ2IwMnZhbi03N0JCVFZQZ2hEeEtYWXdxcS03djJUYmFkSjZOVFRmZVdKaGVOV19KRE5nNU05aEJHT2JBdm00VENyeFBMVUFtTmhzOTJiMEJTM042VU9JTjRicHMyeFpoeEtHenlpZVlzUlF6cTZfNWRTTERjSnhiQ25EOXNNU0NFaGlKMXJGUzduaTY2dHhybi1teXU4dVpXOXo0aVVmOHFXUXFteWU1M0RWakk5WHhmeHVmNmt3MFgwU3pIT1V2Z1hfc3FLYkZFT216a3MtckdtOHVXd09tSWRiNnBsb0xXa1d6YWtqUm9DdEtlZERwV1d4cHU2RDB0NHgxcURJYkpwU1Nha0lPVkRiUWR4dmEwby1lVHNNQ1NrcU5waHlNbGtmTGZBYjY5UkNuX0JxeVBUejRZbXhDaVJVaDVlbFhlMERuWk9hRG9qd0JsQjhzN1NzUWl4a2JGZkdWYXdrOTZWdlpkUGl1RWNBY21OWGRCcGU2RXBHTFVsRFRreEJINzhwdVBHY3NrLUFnSkwzcGdvZDVXZW94bkN2NWt3UFFTaG5CT3BZQjlyV1kzY1I4TGFyLWxiSmc3aTBwRzdTU0gtdGlJT1U1ZktSWXJCYXRqZV9PNkpkVkpjS1hrQ0FGeEgxYXhCeXFCZF9NTlVXOE8xT0Q5UTJPSVpFM3B3d2xvQy1vR3QyMndKNExiSkVuQi1CWDlpUjBaX3hfOEhrVXAxdGxXZw?oc=5",
+                                                                "source":  "Facebook 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-14T11:22:42Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "exact",
+                                            "title":  "12月14日，香港特區政府舉辦中共二十屆五中全會精神宣講會。香港立法會議員邱達根在接受《中國日報》採訪時表示，以北部都會區為例，香港可依託這一重大政策打造一個科技先進的城市，但當務之急是打破部門壁壘、提升政府與社會整體效率，並將這一思路延伸至香港其他治理領域，契合全會「提升治理效能」的精神。他提到，明年將迎來香港回歸祖國30週年，正是推進相關建設、破除治理障礙的良好契機。#香港 #五中全會 - Facebook",
+                                            "url":  "https://news.google.com/rss/articles/CBMiighBVV95cUxOMTVCS3cxWVJ1ZnlqV3ZGNG1VV0Zfd2MzR2RxUkhxdGhlVDY4UjdDZlhTNW9jd2NrbUV4ZmFmQWZDclFsMzVqY1ZabGhiamM4ME83N2hfQ196by1JekZGV0J5SmVWRmpSYXYxLWwwTFVaWjY1dzdhRmhXc09FVko5UHR1ZEd2QTBwR2RmTnI0aTU1ek5KUHFCRGktQkFaWTVWMFp3b2J5MHB5MUVIMFZZMGlDZXlwNHV4ZEpPSXBELUNmLUtYOTRXQ2Z3VllydkpaR2F0SDdZRERxT2JGMWpIU2xFckRMTmctYXZURlZrWHRid095ajFpaW0waXl4angzVWh2WWpkY2ozMkZtXzQ1OGRrRmY5N2JvSndUb3pPUnZGZVJWSDk3WmlKbmp0MF9VeWtZMGEtZXFieUotcm5CLVJJTDJLazFDMTFObWVRTVhlTnJXZFJhb01nOWxOazM2Z0hCR0FBSTItVU5OMWp1dk1YcFVnZ2VsRFdzTEtUaWd0QmpHa3hTQURJNUU3czJ2WjJNLW5ZUGF6R3g1czdvcjJ4Mm9Lbkc4b05DWE1SaC0temVReWM3enMtRHNSeWpfSDdDSXpPRkMyN1o4dDZiTkR2Xy1uNjFKNEs5ZUszQ29pX1FlQ2IwMnZhbi03N0JCVFZQZ2hEeEtYWXdxcS03djJUYmFkSjZOVFRmZVdKaGVOV19KRE5nNU05aEJHT2JBdm00VENyeFBMVUFtTmhzOTJiMEJTM042VU9JTjRicHMyeFpoeEtHenlpZVlzUlF6cTZfNWRTTERjSnhiQ25EOXNNU0NFaGlKMXJGUzduaTY2dHhybi1teXU4dVpXOXo0aVVmOHFXUXFteWU1M0RWakk5WHhmeHVmNmt3MFgwU3pIT1V2Z1hfc3FLYkZFT216a3MtckdtOHVXd09tSWRiNnBsb0xXa1d6YWtqUm9DdEtlZERwV1d4cHU2RDB0NHgxcURJYkpwU1Nha0lPVkRiUWR4dmEwby1lVHNNQ1NrcU5waHlNbGtmTGZBYjY5UkNuX0JxeVBUejRZbXhDaVJVaDVlbFhlMERuWk9hRG9qd0JsQjhzN1NzUWl4a2JGZkdWYXdrOTZWdlpkUGl1RWNBY21OWGRCcGU2RXBHTFVsRFRreEJINzhwdVBHY3NrLUFnSkwzcGdvZDVXZW94bkN2NWt3UFFTaG5CT3BZQjlyV1kzY1I4TGFyLWxiSmc3aTBwRzdTU0gtdGlJT1U1ZktSWXJCYXRqZV9PNkpkVkpjS1hrQ0FGeEgxYXhCeXFCZF9NTlVXOE8xT0Q5UTJPSVpFM3B3d2xvQy1vR3QyMndKNExiSkVuQi1CWDlpUjBaX3hfOEhrVXAxdGxXZw?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "並將這一思路",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  true,
+                                            "source":  "Facebook 公開貼文",
+                                            "hk80_easting":  836836,
+                                            "published_at":  "2026-12-14T11:22:42Z",
+                                            "summary":  "12月14日，香港特區政府舉辦中共二十屆五中全會精神宣講會。香港立法會議員邱達根在接受《中國日報》採訪時表示，以北部都會區為例，香港可依託這一重大政策打造一個科技先進的城市，但當務之急是打破部門壁壘、提升政府與社會整體效...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.18239,
+                                                              22.30691
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "461df6f8b91f",
+                                            "hk80_northing":  825734,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "葵涌國瑞路88號新豐中心下午發生火警，三人受傷，其中兩人昏迷送院。 警方表示，火警發生下午約三時許，現場一度傳出爆炸聲，初步懷疑是電磁爐爆炸導致火警，有冷氣機從大廈墮下。三名在大廈工作的女子受傷，其中兩人昏迷送往瑪嘉烈醫院，其餘一人清醒送院。 - Instagram",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDMVNaSG0tVzV4OEVpdWYxMkxqRm9ZTEM1VlBVVGVON2dQVWJiR1ZCWmFHU3k0X0FTNlF4RTE3STBJQ0RXSHkySDcweXltUGZlSHJsVF9B?oc=5",
+                                                                "source":  "Instagram 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-14T10:24:51Z"
+                                                            },
+                                                            {
+                                                                "title":  "葵涌國瑞路88號新豐中心下午發生火警，三人受傷，其中兩人昏迷送院。 警方表示，火警發生下午約三時許，現場一度傳出爆炸聲，初步懷疑是電磁爐爆炸導致火警，有冷氣機從大廈墮下。三名在大廈工作的女子受傷，其中兩人昏迷送往瑪嘉烈醫院，其餘一人清醒送院。 編輯：汪溟曦 #香港電台 #RTHK #火警 #新豐中心 - Facebook",
+                                                                "url":  "https://news.google.com/rss/articles/CBMijAhBVV95cUxObERLQXVuX1FhMWEyb2FYZWhXY01reXNybnpWMl9tb1FRU2dmQmRuWTk4WXVfNnNZMGJVOFFVc2kyQm9jc08zSkpkR0FDUzZyTmVJT0RSUWVFdTNxS3lJT19mSFdlWnEzdzZGMm9aY1hNX0w2cUlmVEI1VHhXWEZ4OVNxaEc1TjN2aVQ0YjFLZk83Q1ppdUtGbXBqZ3pKSWxxbXduWHJ3SjhEblY3cEt4QzY2RE1ha3dFclZuakw5ZXJWMGdQVVh5anoxT2xVS1BXNTVsZnIzQ1c5TzhncUJfNV9SYVpxYm4tcktDZkwwYjdKMjZpWHFSR29DWWJjaDBfQVdNdzZnak9TVzM3S2NKVDB5d3YtYkhmTVk2Rk5HbG1FbG9DWnc3S0d6OG9QeW1NZmJBRTJtMVZ4NC1YaHpRb3VfeWQ0ZDRzZWtWbHJic1Nlb0RVRXJHS1BnWGcxQzh5aE96Y3dMYVlnU0FtYzFOY1g4UlFBbDlBVDl2U0NBWE50cVZYcV8xUk5aeGl4UUl4dEhUXzhLNklyc1ZPM0s0Wk1HdFFkdzU1ZUZqZmRndEJ3cUZHMW13T19ETVR3T3J6MGxXYkdlcjB3SnFOdGxickxRMjVpS2tncTBtYy1aMjJRaEhrNzdXSENxRTd6aV9pWGNCaEhSZ0p3anBaWXR2TG9ZX3RnY2FFczcxZ1hmMC03VEViTXpQMVdGZGN3WF8xWWpGaFA5STBORFZQZ3lsTF9sd0tLVWNVRHFIVEFydm5OekgyQ3VaS0NaZlpkTG8ybUItT2RhbThEZTA0SDAxUFJOajU3Q3pZTEpEa1EwcEFWandFampXNzZyQjcteTVzUUdha19qc0cyei1tVVlManl6aWx4Z0JnT0d1X2ZMeEZQWnpKbUNWZm9NLWRaLWFLQmJudEVIaXJPT2tIeDUtVDRJanl3RTdLanlnSzhRRkcwYTlSZ1NEUF9fUzdWd3JZdXZkRjJvSVdZckxBUWVjbVNselFJWXUtdER6cjQxVGZIQzh5SXJNQzJvZVN3SWFCZjJqMVRJbWFBRzVYeFROX3UzblBOdzhIYmYyQzczcWs2M0ZqWWxYTzlvTW8xaFRRQVc1S05ucWJmRkJQdFNMZVJyUElIM2dKTS1SQU5NUEtZUExIcmV0cUliR1FITENlODY4WHBDUFRSQWJDVklJNUhaWkFxMUxodmhLVWdvUHcxLVVMdFRfaE1qM0FidkFVYWRER1JKdFVoNFlrNGIwV3BsTzBNMzF6S3d0elREakRHcnViUmltZXd4TWh5eHgzdjZhMEFQQ0hpX0RtX1VPeWR3YTE3UDZvaG5FakRGU0FuaHBCLVF2UjJrUzVIWERaS1F3SmdzbXRiYU9z?oc=5",
+                                                                "source":  "Facebook 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-14T10:21:48Z"
+                                                            },
+                                                            {
+                                                                "title":  "葵涌新豐中心火警 三人受傷 其中兩人昏迷 - Facebook",
+                                                                "url":  "https://news.google.com/rss/articles/CBMixgJBVV95cUxNa3g5NHFmWUNubGFTZTBwVE56ZUREbWl5bFpuT2FVQ1ZtQzRPNEFucDkyb2gwZVVIOHlhYkhaTWlIVjJEeWl1bVJvV2VzcHBJYTEzeGtlSlBRVDhMQVd5WjNoa3BveU9DWEF2S0lteW9ZR0dBU2xjYjAzeHF2d01uejNNYjVzMGh4OGpDVFFyVmxzS282MmRDZk9VNjhUTDZoSk9qeVlpd2RJX21KREx3THFWMm55aElqUE1BaXFxU05XdzRpblB3dW9JMkhSR1NxSkFkS0tMNkdGdnJhUHVZdmVwNmhURFZzbW1ncGJVbGI2eHduNWdNM3duT2tBcVlDM19HdE9ialJKbE5sZzA4a1AtdWdrTlFfdzdhNnBPMzNfWWdTb3hJcTZ6VWtCVjRka2V5Q3V2SkFaaEpUOHZzWHItbzlMQQ?oc=5",
+                                                                "source":  "Facebook 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-14T08:27:55Z"
+                                                            }
+                                                        ],
+                                            "report_count":  3,
+                                            "loc_precision":  "exact",
+                                            "title":  "葵涌國瑞路88號新豐中心下午發生火警，三人受傷，其中兩人昏迷送院。 警方表示，火警發生下午約三時許，現場一度傳出爆炸聲，初步懷疑是電磁爐爆炸導致火警，有冷氣機從大廈墮下。三名在大廈工作的女子受傷，其中兩人昏迷送往瑪嘉烈醫院，其餘一人清醒送院。 - Instagram",
+                                            "url":  "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDMVNaSG0tVzV4OEVpdWYxMkxqRm9ZTEM1VlBVVGVON2dQVWJiR1ZCWmFHU3k0X0FTNlF4RTE3STBJQ0RXSHkySDcweXltUGZlSHJsVF9B?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "消防處 (FSD)",
+                                            "location_name":  "葵涌國瑞路88號新豐中心",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  true,
+                                            "source":  "Instagram 公開貼文",
+                                            "hk80_easting":  831762,
+                                            "published_at":  "2026-12-14T10:24:51Z",
+                                            "summary":  "葵涌國瑞路88號新豐中心下午發生火警，三人受傷，其中兩人昏迷送院。 警方表示，火警發生下午約三時許，現場一度傳出爆炸聲，初步懷疑是電磁爐爆炸導致火警，有冷氣機從大廈墮下。三名在大廈工作的女子受傷，其中兩人昏迷送往瑪嘉烈醫...",
+                                            "category":  "fire",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.13312,
+                                                              22.37078
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "a88a0a3ad43c",
+                                            "hk80_northing":  821066,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "【創新科技貫穿隧道工程✨】 中九龍繞道（九龍灣段）喺12月6日正式通車啦🚗 作為六號幹線最後一塊拼圖，進一步貫通將軍澳、九龍東同九龍西，以後大家出行就更加方便快捷！ 一條道路由規劃、設計到落成通車，處處展現香港工程實力💡，全長約3.4公里嘅九龍灣段，當 - Instagram",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjRTQzVUQwUHlHdTV0cVJOUmJRYmFZanFPaXV5aWlyNkhPTjNEa1k5STNxTWtsenpVbU5oM1FKU0NubkJQNmZDaE4wSGloZ2VMMHc?oc=5",
+                                                                "source":  "Instagram 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-14T09:00:08Z"
+                                                            },
+                                                            {
+                                                                "title":  "【6號幹線全線貫通🚗｜將軍澳往來油麻地僅需約12分鐘！】 隨著中九龍繞道（九龍灣段）於2026年12月6日正式通車，標誌住整條6號幹線全線貫通，成功串聯東西九龍嘅重要交通命脈。依家市民來往將軍澳及油麻地車程只需要大約12分鐘，大大縮短出行時間，共享「時間 - Instagram",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02aGhUVUE4S3g1a2N1SEtidDdkWGVDSl9mdVBxRGFQc1NSeXk0YnFMSEFYSVJyZS1mSHNOS1IwbzRvQmJXOGlJS3VqMlJNTFBpc3RvOTRn?oc=5",
+                                                                "source":  "Instagram 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-14T07:24:06Z"
+                                                            }
+                                                        ],
+                                            "report_count":  2,
+                                            "loc_precision":  "district",
+                                            "title":  "【創新科技貫穿隧道工程✨】 中九龍繞道（九龍灣段）喺12月6日正式通車啦🚗 作為六號幹線最後一塊拼圖，進一步貫通將軍澳、九龍東同九龍西，以後大家出行就更加方便快捷！ 一條道路由規劃、設計到落成通車，處處展現香港工程實力💡，全長約3.4公里嘅九龍灣段，當 - Instagram",
+                                            "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjRTQzVUQwUHlHdTV0cVJOUmJRYmFZanFPaXV5aWlyNkhPTjNEa1k5STNxTWtsenpVbU5oM1FKU0NubkJQNmZDaE4wSGloZ2VMMHc?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "九龍灣",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  true,
+                                            "source":  "Instagram 公開貼文",
+                                            "hk80_easting":  839382,
+                                            "published_at":  "2026-12-14T09:00:08Z",
+                                            "summary":  "【創新科技貫穿隧道工程✨】 中九龍繞道（九龍灣段）喺12月6日正式通車啦🚗 作為六號幹線最後一塊拼圖，進一步貫通將軍澳、九龍東同九龍西，以後大家出行就更加方便快捷！ 一條道路由規劃、設計到落成通車，處處展現香港工程實力...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.2071,
+                                                              22.32863
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "0ec7d68de128",
+                                            "hk80_northing":  822700,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "葵涌住宅單位煮燶食物釀火警 100人疏散3女子送院救治 - on.cc東網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGd1ZFE3RnpCV2JEV1NaaHlKdzVFRHRlQ2xkUDBJc3ZVckpXZ0lTSmlLdTRFRjNsZ1VLZWFSdWpSbHg0aEQwb2o2aEVjMFU5dlFzdFBia0NFelBHUHpFYXg0YkxhaVRsMEprajEwa0FnNHlEaGpaWnpUVWJGOHFvc2tFOEVmTC1GQ3RJ?oc=5",
+                                                                "source":  "on.cc 東網",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-14T07:10:22Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "葵涌住宅單位煮燶食物釀火警 100人疏散3女子送院救治 - on.cc東網",
+                                            "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGd1ZFE3RnpCV2JEV1NaaHlKdzVFRHRlQ2xkUDBJc3ZVckpXZ0lTSmlLdTRFRjNsZ1VLZWFSdWpSbHg0aEQwb2o2aEVjMFU5dlFzdFBia0NFelBHUHpFYXg0YkxhaVRsMEprajEwa0FnNHlEaGpaWnpUVWJGOHFvc2tFOEVmTC1GQ3RJ?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "消防處 (FSD)",
+                                            "location_name":  "葵涌",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "on.cc 東網",
+                                            "hk80_easting":  831832,
+                                            "published_at":  "2026-12-14T07:10:22Z",
+                                            "summary":  "葵涌住宅單位煮燶食物釀火警 100人疏散3女子送院救治 on.cc東網",
+                                            "category":  "fire",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.13381,
+                                                              22.34338
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "656f5cfa9e2b",
+                                            "hk80_northing":  833978,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "元朗錦綉花園失水｜業主聯會指曾多次自費維修食水管成效不大 望水務署進場處理 - 星島頭條",
+                                                                "url":  "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNZGVSOGZqamxFODE0bDc0YVMtT01YVzQ4enJCbXc4eFNsQlRlQWRQdG5nLUlzTWhQNVB3Rkg2UWp0cUxiS290b0pCNmoxYmdELTBqLVNncHVSTzRfMXlDWHBwMWc3bTVZNTlxSGQyNFJtNTFsTmx5cnk0VzlkOG1Zc1kwRzVOVDlUcGdxeXRwS3NTaW5kTGRkQ0dpOUloT1YtNDhUQi1HSXBReEZQblNUUWNGUnFkaFNHZVhkRm5XODNqMXJzLWhXNEI4UGdPdmdxWU84eTA2eDBDNk5nc1BkcGx6WmI2TktDdFhnamNpTWFCNlFWWGNpSlduNXhGdlZxUk9XZ0Fhem9UZEhzSUJrUTh5SnBuRHBMd3ZVM24xMEVOUHRvc3o2SlEyT09EdEs5bmt2MzRXYlVEd3ZKdUxPQmFFWjhRbGV0NTJ5Qms0a0t2X1I4VEJpVVgzZjRfWkQtUmZZMmZXU3A2bW9zNjhxWGFNUDJ2S0FiUGJNUHRoQk5HbFRrTFc4SmhXelI0Q1E1QzU2NVV3X3VDUUdsYXF4ak5CbTFtU3pUaFZjdlFONUNHc2IyYTFVZlNmS1ZOWFVCQ3BmemNvT0ZfNWxlamVTZ21LSnc0QVJtNjRJa1FtNFdGa1ZISm9uZWdyX01kZEgtM1JzTlFTdHl5RTQ?oc=5",
+                                                                "source":  "星島頭條",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-14T05:40:32Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "元朗錦綉花園失水｜業主聯會指曾多次自費維修食水管成效不大 望水務署進場處理 - 星島頭條",
+                                            "url":  "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNZGVSOGZqamxFODE0bDc0YVMtT01YVzQ4enJCbXc4eFNsQlRlQWRQdG5nLUlzTWhQNVB3Rkg2UWp0cUxiS290b0pCNmoxYmdELTBqLVNncHVSTzRfMXlDWHBwMWc3bTVZNTlxSGQyNFJtNTFsTmx5cnk0VzlkOG1Zc1kwRzVOVDlUcGdxeXRwS3NTaW5kTGRkQ0dpOUloT1YtNDhUQi1HSXBReEZQblNUUWNGUnFkaFNHZVhkRm5XODNqMXJzLWhXNEI4UGdPdmdxWU84eTA2eDBDNk5nc1BkcGx6WmI2TktDdFhnamNpTWFCNlFWWGNpSlduNXhGdlZxUk9XZ0Fhem9UZEhzSUJrUTh5SnBuRHBMd3ZVM24xMEVOUHRvc3o2SlEyT09EdEs5bmt2MzRXYlVEd3ZKdUxPQmFFWjhRbGV0NTJ5Qms0a0t2X1I4VEJpVVgzZjRfWkQtUmZZMmZXU3A2bW9zNjhxWGFNUDJ2S0FiUGJNUHRoQk5HbFRrTFc4SmhXelI0Q1E1QzU2NVV3X3VDUUdsYXF4ak5CbTFtU3pUaFZjdlFONUNHc2IyYTFVZlNmS1ZOWFVCQ3BmemNvT0ZfNWxlamVTZ21LSnc0QVJtNjRJa1FtNFdGa1ZISm9uZWdyX01kZEgtM1JzTlFTdHl5RTQ?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "水務署 (WSD)",
+                                            "location_name":  "元朗",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "星島頭條",
+                                            "hk80_easting":  821359,
+                                            "published_at":  "2026-12-14T05:40:32Z",
+                                            "summary":  "元朗錦綉花園失水｜業主聯會指曾多次自費維修食水管成效不大 望水務署進場處理 星島頭條",
+                                            "category":  "water",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.03204,
+                                                              22.44517
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "64e0d9b3a098",
+                                            "hk80_northing":  841509,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "為拓寬同學的創科與生態視野，中三同學前往位於落馬洲的「河套科創築城館」參觀學習，深入了解香港北部都會區發展及深港創科合作的最新藍圖。同學參觀了展館內的沉浸式展區與工程技術設施，認識無人機巡查、AI安全監測及「組裝合成」建築法（MiC）等智慧工地科 - Instagram",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsT01tNWxOcHIxVnZhV3Buc3RySUh2OUloVDhFbF9DUUQzSF9JZ0podGJ2NlNQUmM3ZGxnQS03TlNZRmRLT1FjVDNoSmd5ZWRUWUE?oc=5",
+                                                                "source":  "Instagram 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-14T05:38:35Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "為拓寬同學的創科與生態視野，中三同學前往位於落馬洲的「河套科創築城館」參觀學習，深入了解香港北部都會區發展及深港創科合作的最新藍圖。同學參觀了展館內的沉浸式展區與工程技術設施，認識無人機巡查、AI安全監測及「組裝合成」建築法（MiC）等智慧工地科 - Instagram",
+                                            "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsT01tNWxOcHIxVnZhV3Buc3RySUh2OUloVDhFbF9DUUQzSF9JZ0podGJ2NlNQUmM3ZGxnQS03TlNZRmRLT1FjVDNoSmd5ZWRUWUE?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "落馬洲",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  true,
+                                            "source":  "Instagram 公開貼文",
+                                            "hk80_easting":  826282,
+                                            "published_at":  "2026-12-14T05:38:35Z",
+                                            "summary":  "為拓寬同學的創科與生態視野，中三同學前往位於落馬洲的「河套科創築城館」參觀學習，深入了解香港北部都會區發展及深港創科合作的最新藍圖。同學參觀了展館內的沉浸式展區與工程技術設施，認識無人機巡查、AI安全監測及「組裝合成」建...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.07982,
+                                                              22.51321
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "4dd0065d1217",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "錦綉花園有業主團體促水務署先更換水管 再由業主支付相關費用 - TVB",
+                                                                "url":  "https://news.google.com/rss/articles/CBMilwNBVV95cUxNS054WmdMXzZPeFBEc0pvSzg2ODJuM3RreHdFOW9oRVZjVUJvTjRvSDVnV0V1c1pfZW5kMnM5TGhtdFlkY3QxQU1aQkxnQUJVOGhvTDBuNEdzY2NDbS00Nlg3V0NQSms4dV8zdjNIRTBxT2VvMjNQTkVNVHNTVDVYTlFNRGFuOXVRbk5xQmdrMU9yNTlHNEVSTWtmRDRxdlVHaHpMY25xanB0QzNKaXZGLTBRSUJySjV0VGFLXzhkYkF6bnlTMl9OcG42WHphNkhjZ0poc3FiTFFmNHhyWm50TGY4d1FNNDNrZC1hUmZ3Skd0UzAxM1JwUDZrcFZPR045TXNXX05aNWJMVVJ2Z3UtOHVTd2FFdkZZTy1kdGpCR21tUHhLWFdIOHlQb1E3aU8wdXZFVU5pU1dLVkVsSkFmNFhtX1RSTUc4SE1Qc0ZPLTRoMEpQekY3N1FSTU9ESlg5VkI1dHZBRHpHSmI2dURJOUFIU0cydWxpLUdXYVRRdlVNQmVDNVFxaTB5bXR3SnZhSllrU1Nwaw?oc=5",
+                                                                "source":  "TVB 無綫新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-14T04:35:00Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "錦綉花園有業主團體促水務署先更換水管 再由業主支付相關費用 - TVB",
+                                            "url":  "https://news.google.com/rss/articles/CBMilwNBVV95cUxNS054WmdMXzZPeFBEc0pvSzg2ODJuM3RreHdFOW9oRVZjVUJvTjRvSDVnV0V1c1pfZW5kMnM5TGhtdFlkY3QxQU1aQkxnQUJVOGhvTDBuNEdzY2NDbS00Nlg3V0NQSms4dV8zdjNIRTBxT2VvMjNQTkVNVHNTVDVYTlFNRGFuOXVRbk5xQmdrMU9yNTlHNEVSTWtmRDRxdlVHaHpMY25xanB0QzNKaXZGLTBRSUJySjV0VGFLXzhkYkF6bnlTMl9OcG42WHphNkhjZ0poc3FiTFFmNHhyWm50TGY4d1FNNDNrZC1hUmZ3Skd0UzAxM1JwUDZrcFZPR045TXNXX05aNWJMVVJ2Z3UtOHVTd2FFdkZZTy1kdGpCR21tUHhLWFdIOHlQb1E3aU8wdXZFVU5pU1dLVkVsSkFmNFhtX1RSTUc4SE1Qc0ZPLTRoMEpQekY3N1FSTU9ESlg5VkI1dHZBRHpHSmI2dURJOUFIU0cydWxpLUdXYVRRdlVNQmVDNVFxaTB5bXR3SnZhSllrU1Nwaw?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "水務署 (WSD)",
+                                            "location_name":  "",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  false,
+                                            "source":  "TVB 無綫新聞",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-14T04:35:00Z",
+                                            "summary":  "錦綉花園有業主團體促水務署先更換水管 再由業主支付相關費用 TVB",
+                                            "category":  "water",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "488661c49a6c",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "現場｜錦綉花園業主團體︰一直有出資維修水管 地契列明水務署負責保養維修 - TVB",
+                                                                "url":  "https://news.google.com/rss/articles/CBMixwNBVV95cUxQYXo5VG8wRnl4TGxld1duSGtoNTUwem5zYXB5NExhSnVwR2doT2xIMTZUM2o1NVYxQldkdnpBbDIwUlZJYXl6ejJsRFdFUlczNlBSNGJ2Y193V09Nc0UybUdmSmdpY2hpNGFQZDRQaTYwRE5CbVNhZlZZSTh5MklfdDdCVE16b3hIenVfSGstUlRPNGhpNjJzZTE3SDloUkxISzhweTVyS3p5R3VrX1JydnVYZF9hOFpuaGdJSGpqUlVmc2VuNzRXT1RJUnV4aS1nUzFvMFBxSEY0NHdQOHBGcW9OYjFwdTZFTnZxbEhDeFdlN28zbmRNeTZaR01DanhHSXFCS1Z2ZUc1OTdNT1VkVlJkUG9aRUlzQ3p6OF9Fb251cHNCd3Y5NFNCb3NfOWNVMXhWd1pCQk1uMEpabTQ0X3hxTW1DV1k3VFgwZWZaN1V0VzBRZnM2R3hnRjBaSU9TMnBDS1Y2RWpydDBCb2RDdVpDNWdEV2o1Q3NueW5PeWFHX3NsWjJ3QXhTaHYxU0x6cVFhN2U5eFlGbnQzaTZwbGZabmxPeFFJaFByX05rUU42Qmc2d3ZYU1R5YlFVYVZnWkhJVExUaw?oc=5",
+                                                                "source":  "TVB 無綫新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-14T02:15:00Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "現場｜錦綉花園業主團體︰一直有出資維修水管 地契列明水務署負責保養維修 - TVB",
+                                            "url":  "https://news.google.com/rss/articles/CBMixwNBVV95cUxQYXo5VG8wRnl4TGxld1duSGtoNTUwem5zYXB5NExhSnVwR2doT2xIMTZUM2o1NVYxQldkdnpBbDIwUlZJYXl6ejJsRFdFUlczNlBSNGJ2Y193V09Nc0UybUdmSmdpY2hpNGFQZDRQaTYwRE5CbVNhZlZZSTh5MklfdDdCVE16b3hIenVfSGstUlRPNGhpNjJzZTE3SDloUkxISzhweTVyS3p5R3VrX1JydnVYZF9hOFpuaGdJSGpqUlVmc2VuNzRXT1RJUnV4aS1nUzFvMFBxSEY0NHdQOHBGcW9OYjFwdTZFTnZxbEhDeFdlN28zbmRNeTZaR01DanhHSXFCS1Z2ZUc1OTdNT1VkVlJkUG9aRUlzQ3p6OF9Fb251cHNCd3Y5NFNCb3NfOWNVMXhWd1pCQk1uMEpabTQ0X3hxTW1DV1k3VFgwZWZaN1V0VzBRZnM2R3hnRjBaSU9TMnBDS1Y2RWpydDBCb2RDdVpDNWdEV2o1Q3NueW5PeWFHX3NsWjJ3QXhTaHYxU0x6cVFhN2U5eFlGbnQzaTZwbGZabmxPeFFJaFByX05rUU42Qmc2d3ZYU1R5YlFVYVZnWkhJVExUaw?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "水務署 (WSD)",
+                                            "location_name":  "",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  false,
+                                            "source":  "TVB 無綫新聞",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-14T02:15:00Z",
+                                            "summary":  "現場｜錦綉花園業主團體︰一直有出資維修水管 地契列明水務署負責保養維修 TVB",
+                                            "category":  "water",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "5a6f92c7deeb",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "東方日報A1：假日監管欠奉 水缸工程殺地盤工 - on.cc東網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUXJQNE94RDZXVmwzVjVnZ09zY21KX05vclU2dVZXRVE4R1ZQNmJZN2NMc2hxM2xzS3FfaHp3OW9vUGxqT29jdTFYa05mNkZhRTJiZHFidmROZkFTSzhfdzhYdFFlMWU1OWRDN0p2U09rMS1pTS02SzZWNUlGM0NZMjFvZ3RNaUJ3WWc4?oc=5",
+                                                                "source":  "on.cc 東網",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-13T19:33:18Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "東方日報A1：假日監管欠奉 水缸工程殺地盤工 - on.cc東網",
+                                            "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUXJQNE94RDZXVmwzVjVnZ09zY21KX05vclU2dVZXRVE4R1ZQNmJZN2NMc2hxM2xzS3FfaHp3OW9vUGxqT29jdTFYa05mNkZhRTJiZHFidmROZkFTSzhfdzhYdFFlMWU1OWRDN0p2U09rMS1pTS02SzZWNUlGM0NZMjFvZ3RNaUJ3WWc4?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  false,
+                                            "source":  "on.cc 東網",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-13T19:33:18Z",
+                                            "summary":  "東方日報A1：假日監管欠奉 水缸工程殺地盤工 on.cc東網",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "2c53863ebe9e",
+                                            "hk80_northing":  821576,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "深水埗水缸安裝工程兩男工死傷 勞工處勒令地盤停工查成因 - on.cc東網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY2lwbHBLZWFMbF9tRDI0ZnpWcllIR3Fwb0dnQlY0eGN3TGdjOFdfRDlsNDMxMkhNdnE5X01wajBtcFhKWXl0REtHTDRFeTN5WmZDdUltRHNHNnMxZXVnMl84WlFSWERaNWpxSERGUGNtaXpkTEJKSWFnSnYxRUFGRWM2SEdndmJlQTh3?oc=5",
+                                                                "source":  "on.cc 東網",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-13T12:59:58Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "深水埗水缸安裝工程兩男工死傷 勞工處勒令地盤停工查成因 - on.cc東網",
+                                            "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY2lwbHBLZWFMbF9tRDI0ZnpWcllIR3Fwb0dnQlY0eGN3TGdjOFdfRDlsNDMxMkhNdnE5X01wajBtcFhKWXl0REtHTDRFeTN5WmZDdUltRHNHNnMxZXVnMl84WlFSWERaNWpxSERGUGNtaXpkTEJKSWFnSnYxRUFGRWM2SEdndmJlQTh3?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "勞工處 / 屋宇署 / 發展局",
+                                            "location_name":  "深水埗",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "on.cc 東網",
+                                            "hk80_easting":  833257,
+                                            "published_at":  "2026-12-13T12:59:58Z",
+                                            "summary":  "深水埗水缸安裝工程兩男工死傷 勞工處勒令地盤停工查成因 on.cc東網",
+                                            "category":  "industrial",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.14765,
+                                                              22.33323
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "afb6dadda40f",
+                                            "hk80_northing":  815491,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "灣仔駱克道爆食水管維修工程已完成 食水供應回復正常 - on.cc東網",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUTBXRmI4LTVCSGc1N0NfaEk1YllsUDhrLS03dnF0eUFVOFNEY1JQT0RwMU5fRVAtSDU5dklCSU52LUx4SDRYRC11TnJMMGF5LXRUdmZKZlkzUTRQR2U0c25uay1PY3pPazlkRk1lZy1mZG1ndTFNR3pJeUlxWlMwYndTUHdFYm9PbmlV?oc=5",
+                                                                "source":  "on.cc 東網",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-12-13T12:57:34Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "exact",
+                                            "title":  "灣仔駱克道爆食水管維修工程已完成 食水供應回復正常 - on.cc東網",
+                                            "url":  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUTBXRmI4LTVCSGc1N0NfaEk1YllsUDhrLS03dnF0eUFVOFNEY1JQT0RwMU5fRVAtSDU5dklCSU52LUx4SDRYRC11TnJMMGF5LXRUdmZKZlkzUTRQR2U0c25uay1PY3pPazlkRk1lZy1mZG1ndTFNR3pJeUlxWlMwYndTUHdFYm9PbmlV?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "水務署 (WSD)",
+                                            "location_name":  "灣仔駱克道",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "on.cc 東網",
+                                            "hk80_easting":  835751,
+                                            "published_at":  "2026-12-13T12:57:34Z",
+                                            "summary":  "灣仔駱克道爆食水管維修工程已完成 食水供應回復正常 on.cc東網",
+                                            "category":  "water",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.17186,
+                                                              22.27828
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "8ea11c39257d",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "【從算力基建到日常終端：AI 浪潮下，香港外貿正悄然切換新引擎】 在人工智慧浪潮席捲全球的當下，科技變革不僅重塑著人們的生活方式，也正在悄然改寫國際貿易的增長版圖。12 月 10 日，香港貿易發展局發布最新預測，在 AI 持續推動貿易顯著增長的帶動下，香港出 - Instagram",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GcGhVWTl4MTllZWJ3WV9CVlU1RDZvbnVpNEJzaXhtbm05ZmhzT0kyRDJPSGFsbTBVOUpvVnlkNjNjVWMyalFGanlDYXMwSFRKZmc?oc=5",
+                                                                "source":  "Instagram 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-13T11:00:16Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "【從算力基建到日常終端：AI 浪潮下，香港外貿正悄然切換新引擎】 在人工智慧浪潮席捲全球的當下，科技變革不僅重塑著人們的生活方式，也正在悄然改寫國際貿易的增長版圖。12 月 10 日，香港貿易發展局發布最新預測，在 AI 持續推動貿易顯著增長的帶動下，香港出 - Instagram",
+                                            "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GcGhVWTl4MTllZWJ3WV9CVlU1RDZvbnVpNEJzaXhtbm05ZmhzT0kyRDJPSGFsbTBVOUpvVnlkNjNjVWMyalFGanlDYXMwSFRKZmc?oc=5",
+                                            "priority":  "P3",
+                                            "department":  "發展局 / 路政署 / 運流局",
+                                            "location_name":  "",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  false,
+                                            "source":  "Instagram 公開貼文",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-12-13T11:00:16Z",
+                                            "summary":  "【從算力基建到日常終端：AI 浪潮下，香港外貿正悄然切換新引擎】 在人工智慧浪潮席捲全球的當下，科技變革不僅重塑著人們的生活方式，也正在悄然改寫國際貿易的增長版圖。12 月 10 日，香港貿易發展局發布最新預測，在 AI...",
+                                            "category":  "construction",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "10c62f1ab588",
+                                            "hk80_northing":  821375,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "香港01. . 深水埗長沙灣道一個地盤發生工業意外，一人當場不治，另一人清醒送院。《香港01》接獲讀者提供的片段，直擊消防及救護員救起兩名工人的過程，第二名男工人被救出陷入昏迷，救護員剪開其衣物急救。 全文：https://www.hk01.com/sns/article/60421301?utm_medium=Social\u0026utm_source=fbpost\u0026utm_campaign=mama - Facebook",
+                                                                "url":  "https://news.google.com/rss/articles/CBMimghBVV95cUxQSU9KSlM4cGxHbXRQM19vRlMybWt6YjdITzV3NUJQbWg1LWdtaEhpRHhKZ0VQMzYwOWw5ZEVHSEZ0cXVXbUNGQzFPTzJSYUZMY01CQm5vODhHMG1reGZ5WjcwdWlSajNYRmtsYjJEVGl1cHRWeUNTTm01bGFENUpyTVBudjc2cnd5ZmFCQmd2WDZOSFlJVGZhZDFjczM2MnB4b0hmMXRqRTQ4Nm1uWXpCc3JfeTFuNUxhNG52bk5WekRKdDNoVkFLakdrTzhEdnFXSVVLM2s0OFh0SHBIWnJ5Um00YnJCVkNGTDlrVEtsTU5fOEpYTkFNWGpEUnF2RVkyZ1pRS2kxbnE1Ni1NUnRFUlVIanQ5N1NQMEdZNGV3ZnFob0pzTHpjQlJPOUxJVkJZUVFkRG1GaFpObEl2TnZVVmRhRDM0LVhwSVowR296NlJ4Z3JneWdLb05TRnNDbDRwQ0dSZGNRRG5zWXdoSENFZXVKU3I3VHhqM1A0V29JSWRjY1N5M3g4bEd4di10dVllam1FOHJnUFNKUFM4V2NzanlpRGxNclllM25aRDFZRU5kNmxDU0hNanZrN0pLLTdXSDlzVTBrNTNtU05nQUhOYjJzT3lCNGw3NnRXT1FqV2cyZ2pvTHllUmFhLVBIMmJYdDJXdzV2NGYwUkxSa19JOWdjUHpXaTBUY2hxOWctMXkwVlpoaVFIVVN5ZEtVelJnTS1Sb0ZnUjhDUlZyWnV2aWNlWC0welZUWlBSSlJrd2VjSWpJNTc0ZlhYWVBiRld5NnVyX1ZBdndGUkpYWGtFZ0RadEc1VTJBRm5iQldLRnMtb0ExZ2QxR2VSUHhrcGpOZHNLN3gtc05IX0dFN2NSdFB3NXRJaFh4YXlrRWlTbmRpU0tiVU9CTGZiWU5hNGZ6ZDhnN2pXOTZYeW9ybld1SEhVQ1I4S1k3XzNnMjVfcWx6ZUk5RHk5ME02RXhJNDVZN2VSU1U3cDJvQTR5d3VFQkV6NE9zbDlPQWViSFN3bEVUT3VSR1JaczdQYjdCaEVDNDJHUS0xamQ0N2dZSlQwX2F2VlVkalFRVFRqeGFLYW5PVm1CSGRDSkF1cnZiUlRvTGxibzlwdDJUa2xaUE5yZ1g5TXdQUnFHSlA1VmZrOGh6V3BuV0tWVkNHQ0wxWHd0bXZDRmZETnFLbGJpSzNobkR2WjVSX2swNWtXV1Z0aTFYelZCREtxcjkxajJhRzZnYl9rYTQzUXg3NTczSDVkQ2E5Wm4ybWxKVmZNekhhWVAzbnFIMk9tYXkyM05XMVhaNlI1Ti1FRVRxWWxDM2d0VzRUb0tZMFlZVWRxRGtLYkRNQlFEaEltd2V0TWxCRFY2ek1taFNoa1ZmNko4VXRaNS1RV2tGWUpFM0E?oc=5",
+                                                                "source":  "Facebook 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-13T08:15:34Z"
+                                                            },
+                                                            {
+                                                                "title":  "長沙灣道一個地盤早上發生工業意外，懷疑墮坑的兩名工人已被救出，一人不治，另一人送院時清醒。 警方表示，早上8時許接報，兩名男工人在長沙灣道280號一個地盤，懷疑墮進約5米深坑。 編輯：詹可揚 #香港電台 #RTHK #長沙灣道 #地盤 #工業意外 - Facebook",
+                                                                "url":  "https://news.google.com/rss/articles/CBMi7AdBVV95cUxQV2xHMmxzdndOSzlER3JWNFRPSlNSb0RxZzRhVVBZTE00bjNMZGxCMmFRckc1TEZienVJNk1nMnFodE5NM3BFZXpmeE9fSmlGb2YzMHBfZXBfdjh1WG1USi1mUnBKMnQySC1ybXdCV0VKUmZDU1FNMHo1TVlRNk5rdUpyY3dOUDMyeFlBZ0FybTd6LVp4SndOTEV1TE1KbVhnbUIxemhZX05mRXBzNXE1VzFCRDlVdTZ4dXY3LVhheTVoWGM3cllmVFhFeEliTUc2OGtNOEZFVFF4NDNkNF9yN3lhZmdGWmZ5SFVvcmZKUTctUTlxRGx5OHZMdUtZRVpCZmVWQ3doWEd6ZS1SWG9PRnRQdzJmZ3EyaG11SFFTd051T3QtMDN3M2VLTFdmam1ncVBIZU5VclMxUzQwQ3g3SGxTWXpLRGRic1JueVhUWE9ZWm1tNkZBNGpEUWZCNkx2N09uVlBqU21EVW96UFl3ODB2ZUlNcTNXWC1aam1pYUZXSTdpV2FZM2hhdVBjVkU3ZjhZMVRUYWhnS2pjWkwySjJBa3M4bTdpS2NmelNEQjVsTGZmem9zZ0RQczZndHZCSXNPdjNYaFNZdjE3NVVyay15azk2TUQwcl9CV01HQy1KT0tfSm1XYjMxXzIzX3ZEeEwzbjRMRk5OamlPbUI1WDlPNEEwSjNRZTBMalVrMVlITW11aDQ1c0JSMXU4UGE1S3dNT0tCeF9oSW84ZHhtV0M3MlN0SE9yTmhqeWlYb3BoR1BaNG1JcFpyLVpnZk9Gd2xaZk9FZE9SVWNpejZMUnVidWZ2SFlIc0NlcmEtU0pXV2ZVd1dvbkFCWXlIMzJuOUZrUVp2ZHA4aFdYLWhiQnhIbW9iWkplY3VCdnhkcHhKc1JjMkdnSDNRMEF3OW9zYU9MVEtKbUZKUFg3SnNvUjkzNGctanlnLTgwakoycnFuMDNRYTZqbWh6S3BMc25zbXdJd1dXMENPZlVtbGpWaHQ2QW1IbWtwTWdyVzlnZl9VMFpHRW52cGg0Y3FIb2c3cFF5bmZmRnJENEFmWVYzbXRIbDBkOGF0QW5sak1Db19odHVuOWFMb3p0T1Y2OTAwQkJ5VEJWaGxobDZRUkdhVFYyM25RU1dKcEhsYkxYNGpfWjJfOFY3R0RzVUpWU0FnVjFILUdzSlhLZGZoVHBlTGFBWkZWcWZlakxLS1g0YWtBZ25rZUE1WnZPaFNCRk9heXhiSzJia2pGSDRMYVVMYnhITXRjc19CeXVkMHh3dDdGUFUzWFFHMEl1cW41bzk4T01MOGh3THZWY1g4TUxocC0xTUlxVEU5aGFhcg?oc=5",
+                                                                "source":  "Facebook 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-13T04:47:29Z"
+                                                            }
+                                                        ],
+                                            "report_count":  2,
+                                            "loc_precision":  "exact",
+                                            "title":  "香港01. . 深水埗長沙灣道一個地盤發生工業意外，一人當場不治，另一人清醒送院。《香港01》接獲讀者提供的片段，直擊消防及救護員救起兩名工人的過程，第二名男工人被救出陷入昏迷，救護員剪開其衣物急救。 全文：https://www.hk01.com/sns/article/60421301?utm_medium=Social\u0026utm_source=fbpost\u0026utm_campaign=mama - Facebook",
+                                            "url":  "https://news.google.com/rss/articles/CBMimghBVV95cUxQSU9KSlM4cGxHbXRQM19vRlMybWt6YjdITzV3NUJQbWg1LWdtaEhpRHhKZ0VQMzYwOWw5ZEVHSEZ0cXVXbUNGQzFPTzJSYUZMY01CQm5vODhHMG1reGZ5WjcwdWlSajNYRmtsYjJEVGl1cHRWeUNTTm01bGFENUpyTVBudjc2cnd5ZmFCQmd2WDZOSFlJVGZhZDFjczM2MnB4b0hmMXRqRTQ4Nm1uWXpCc3JfeTFuNUxhNG52bk5WekRKdDNoVkFLakdrTzhEdnFXSVVLM2s0OFh0SHBIWnJ5Um00YnJCVkNGTDlrVEtsTU5fOEpYTkFNWGpEUnF2RVkyZ1pRS2kxbnE1Ni1NUnRFUlVIanQ5N1NQMEdZNGV3ZnFob0pzTHpjQlJPOUxJVkJZUVFkRG1GaFpObEl2TnZVVmRhRDM0LVhwSVowR296NlJ4Z3JneWdLb05TRnNDbDRwQ0dSZGNRRG5zWXdoSENFZXVKU3I3VHhqM1A0V29JSWRjY1N5M3g4bEd4di10dVllam1FOHJnUFNKUFM4V2NzanlpRGxNclllM25aRDFZRU5kNmxDU0hNanZrN0pLLTdXSDlzVTBrNTNtU05nQUhOYjJzT3lCNGw3NnRXT1FqV2cyZ2pvTHllUmFhLVBIMmJYdDJXdzV2NGYwUkxSa19JOWdjUHpXaTBUY2hxOWctMXkwVlpoaVFIVVN5ZEtVelJnTS1Sb0ZnUjhDUlZyWnV2aWNlWC0welZUWlBSSlJrd2VjSWpJNTc0ZlhYWVBiRld5NnVyX1ZBdndGUkpYWGtFZ0RadEc1VTJBRm5iQldLRnMtb0ExZ2QxR2VSUHhrcGpOZHNLN3gtc05IX0dFN2NSdFB3NXRJaFh4YXlrRWlTbmRpU0tiVU9CTGZiWU5hNGZ6ZDhnN2pXOTZYeW9ybld1SEhVQ1I4S1k3XzNnMjVfcWx6ZUk5RHk5ME02RXhJNDVZN2VSU1U3cDJvQTR5d3VFQkV6NE9zbDlPQWViSFN3bEVUT3VSR1JaczdQYjdCaEVDNDJHUS0xamQ0N2dZSlQwX2F2VlVkalFRVFRqeGFLYW5PVm1CSGRDSkF1cnZiUlRvTGxibzlwdDJUa2xaUE5yZ1g5TXdQUnFHSlA1VmZrOGh6V3BuV0tWVkNHQ0wxWHd0bXZDRmZETnFLbGJpSzNobkR2WjVSX2swNWtXV1Z0aTFYelZCREtxcjkxajJhRzZnYl9rYTQzUXg3NTczSDVkQ2E5Wm4ybWxKVmZNekhhWVAzbnFIMk9tYXkyM05XMVhaNlI1Ti1FRVRxWWxDM2d0VzRUb0tZMFlZVWRxRGtLYkRNQlFEaEltd2V0TWxCRFY2ek1taFNoa1ZmNko4VXRaNS1RV2tGWUpFM0E?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "勞工處 / 屋宇署 / 發展局",
+                                            "location_name":  "深水埗長沙灣道",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  true,
+                                            "source":  "Facebook 公開貼文",
+                                            "hk80_easting":  834715,
+                                            "published_at":  "2026-12-13T08:15:34Z",
+                                            "summary":  "香港01. . 深水埗長沙灣道一個地盤發生工業意外，一人當場不治，另一人清醒送院。《香港01》接獲讀者提供的片段，直擊消防及救護員救起兩名工人的過程，第二名男工人被救出陷入昏迷，救護員剪開其衣物急救。 全文：https:...",
+                                            "category":  "industrial",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.1618,
+                                                              22.33142
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "6743e6c1681d",
+                                            "hk80_northing":  821753,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "條路爛晒兼浸晒 全文：https://www.hk01.com/sns/article/60421156?utm_medium=Social\u0026utm_source=fbpost\u0026utm_campaign=news #長沙灣 #東京街 #保安道 #爆水管 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
+                                                                "url":  "https://news.google.com/rss/articles/CBMiwAVBVV95cUxNWnB6MWN6S2hpNUZiQ2NBRHBXM0w5REh2Z0dtQzZ6X2pGOU5jRnhoWEI0TzhPWjEyM2ZnZmlzdTI3MnJYcC1hNWJRalQ3ZU9wYmFQWWlRLWZKcVI4WkFSU2x0Nm4zTkNBT19iY2J3Y1hhdERPam9SckVKSTh2OXByOWE2LUl5aHhMSDZwYV9HSlMzSlE3akl0eXpvYnNPZHYwQlVKMWJnOVRmZVA1T0xBMEtwX2hsUGdmZHB3aTZJczlKTnBBVjdIaENsMWZOaHlzOXJDZnRIdkxVSC1YR3dmWHRRc25rbEtEWlgxNXF6M2EyMl95a3RXWmRVeVpadEZCVzhYeTlyMlh0emxGLWtaT0Y5bmN1MDZGZ2Z5cTRyemp1d1V0X1llNVZTY1NaN19Za09zeFFOWXpickpNeFNOQklOcS1HYXFFLURvY1dWblRKT1VEclhEQ0kwRFB6RF9NaS03ZkRzeFJLT3J5SkJ1cWI5UHcwQUJMc1RzeExPbmk2S2hQdHo5RTg3ZzAzTzQzN25BaHpsN0hXUmQtRF92alpKWU5wSURUVnlQTmRaSXZ2MUhfVkZNMlFXYWFmZDdycTRBQ2lnMXlFYVpNTWFvNVp5MkpSam16VHZaZHFwQnhpSm0yTlc2dFA3MW1BYnQzcUNwMU1ybzhGWkdjWjRiblNjemV0dVY3SjlwcmVQbW92SjVpZTdVN1dhVmJtM285RzFtVlptQXh3NVRzdnQtUk80R0dZRUx5SFpoTzNueE1GZHNPWXF3c0wwWDlDd292bTQ3amowcVczZ3IxU1pELUF4TUVINkFGYzVTek5wbEtPYTRwVjZMWWhyZ0lJZS1vYTJTUTctX0JnNzlybDhYY0NxeFAxUWF0MDVSaWdfbzZidms1ZzdUeGxETUEzeUpsSmVsQURaNVVyc2d3ZjU5MQ?oc=5",
+                                                                "source":  "Facebook 公開貼文",
+                                                                "tier":  "social",
+                                                                "published_at":  "2026-12-12T09:16:09Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "條路爛晒兼浸晒 全文：https://www.hk01.com/sns/article/60421156?utm_medium=Social\u0026utm_source=fbpost\u0026utm_campaign=news #長沙灣 #東京街 #保安道 #爆水管 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
+                                            "url":  "https://news.google.com/rss/articles/CBMiwAVBVV95cUxNWnB6MWN6S2hpNUZiQ2NBRHBXM0w5REh2Z0dtQzZ6X2pGOU5jRnhoWEI0TzhPWjEyM2ZnZmlzdTI3MnJYcC1hNWJRalQ3ZU9wYmFQWWlRLWZKcVI4WkFSU2x0Nm4zTkNBT19iY2J3Y1hhdERPam9SckVKSTh2OXByOWE2LUl5aHhMSDZwYV9HSlMzSlE3akl0eXpvYnNPZHYwQlVKMWJnOVRmZVA1T0xBMEtwX2hsUGdmZHB3aTZJczlKTnBBVjdIaENsMWZOaHlzOXJDZnRIdkxVSC1YR3dmWHRRc25rbEtEWlgxNXF6M2EyMl95a3RXWmRVeVpadEZCVzhYeTlyMlh0emxGLWtaT0Y5bmN1MDZGZ2Z5cTRyemp1d1V0X1llNVZTY1NaN19Za09zeFFOWXpickpNeFNOQklOcS1HYXFFLURvY1dWblRKT1VEclhEQ0kwRFB6RF9NaS03ZkRzeFJLT3J5SkJ1cWI5UHcwQUJMc1RzeExPbmk2S2hQdHo5RTg3ZzAzTzQzN25BaHpsN0hXUmQtRF92alpKWU5wSURUVnlQTmRaSXZ2MUhfVkZNMlFXYWFmZDdycTRBQ2lnMXlFYVpNTWFvNVp5MkpSam16VHZaZHFwQnhpSm0yTlc2dFA3MW1BYnQzcUNwMU1ybzhGWkdjWjRiblNjemV0dVY3SjlwcmVQbW92SjVpZTdVN1dhVmJtM285RzFtVlptQXh3NVRzdnQtUk80R0dZRUx5SFpoTzNueE1GZHNPWXF3c0wwWDlDd292bTQ3amowcVczZ3IxU1pELUF4TUVINkFGYzVTek5wbEtPYTRwVjZMWWhyZ0lJZS1vYTJTUTctX0JnNzlybDhYY0NxeFAxUWF0MDVSaWdfbzZidms1ZzdUeGxETUEzeUpsSmVsQURaNVVyc2d3ZjU5MQ?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "水務署 (WSD)",
+                                            "location_name":  "長沙灣",
+                                            "has_social":  true,
+                                            "source_tier":  "social",
+                                            "has_location":  true,
+                                            "source":  "Facebook 公開貼文",
+                                            "hk80_easting":  834181,
+                                            "published_at":  "2026-12-12T09:16:09Z",
+                                            "summary":  "條路爛晒兼浸晒 全文：https://www.hk01.com/sns/article/60421156?utm_medium=Social\u0026utm_source=fbpost\u0026utm_campaign=news #長沙...",
+                                            "category":  "water",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.15662,
+                                                              22.33483
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "44b827424b34",
+                                            "hk80_northing":  null,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "黃雨警告 | 新界北多區水浸 渠務署出動「龍吸水」處理 - 東周刊",
+                                                                "url":  "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOYl9qc3JIem93c2lZUlV5MlJkcnlqdjR1RnNEMFF2MElKaUNJY29HNXNab1RzWDFZaWhUZU1RT3NYQXVwNWlNc2I2a2ZvdjUzM25QSVpFU3M4YWdQNHlEXzUxUzJsWUJROEtpXzVKSmZSNVRKWlVfRkVXVDAzWjVnOWNEeWdUMkRHWVpzUURYV1FhczR3d1Z6cEpYdnlFUjZSX29EWjhOMi1Sb002RUx5YmVyNmhkRUU3T2o0SlRBbVlldlpDSEFUVkR0a3JfbUxXSTJUd3czTTJ3LTB0NGY2TXFJUXM4YjV1aXUwSmZnYjJSX1BfejQ1NGtHQmhwdWpybFpDQkVfcXEyM1EtSUxDN1pXVDY5QWRmbmNRNEZyOWUxZ2FZSWw4WkVrQTZ0bnRVS21FYXlIQXBQcm1oTFpfOEZxVkdVdkllcGtBNzVjVnZTX2dwbGtOeTBwOWxmSkRJbXZWUjJIOFlQcmpMRm5aUw?oc=5",
+                                                                "source":  "星島頭條",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-07-07T07:00:00Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "黃雨警告 | 新界北多區水浸 渠務署出動「龍吸水」處理 - 東周刊",
+                                            "url":  "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOYl9qc3JIem93c2lZUlV5MlJkcnlqdjR1RnNEMFF2MElKaUNJY29HNXNab1RzWDFZaWhUZU1RT3NYQXVwNWlNc2I2a2ZvdjUzM25QSVpFU3M4YWdQNHlEXzUxUzJsWUJROEtpXzVKSmZSNVRKWlVfRkVXVDAzWjVnOWNEeWdUMkRHWVpzUURYV1FhczR3d1Z6cEpYdnlFUjZSX29EWjhOMi1Sb002RUx5YmVyNmhkRUU3T2o0SlRBbVlldlpDSEFUVkR0a3JfbUxXSTJUd3czTTJ3LTB0NGY2TXFJUXM4YjV1aXUwSmZnYjJSX1BfejQ1NGtHQmhwdWpybFpDQkVfcXEyM1EtSUxDN1pXVDY5QWRmbmNRNEZyOWUxZ2FZSWw4WkVrQTZ0bnRVS21FYXlIQXBQcm1oTFpfOEZxVkdVdkllcGtBNzVjVnZTX2dwbGtOeTBwOWxmSkRJbXZWUjJIOFlQcmpMRm5aUw?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "渠務署 (DSD)",
+                                            "location_name":  "",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  false,
+                                            "source":  "星島頭條",
+                                            "hk80_easting":  null,
+                                            "published_at":  "2026-07-07T07:00:00Z",
+                                            "summary":  "黃雨警告 | 新界北多區水浸 渠務署出動「龍吸水」處理 東周刊",
+                                            "category":  "flooding",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  null
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "50bcf0c22241",
+                                            "hk80_northing":  821753,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "長沙灣發生火警冒出大量濃煙 消防處指疑涉非法流動加油站 - TVB",
+                                                                "url":  "https://news.google.com/rss/articles/CBMizwRBVV95cUxQQlJUSDFNdGdHLXVjVk5VTUxyYzZCRk5sYktXQzZMeVQzMlJZOF9yeER5ZlJ2bVk2NFVObU55UHhOQldyR1ZwOEVtOUZpS3hvSzNxWU43UGF1bHhFaWxDRzBpaFpYUXE1LUNuZTlDSDhnUUhsSGU4SllmSkpMUXBFSUk0SnNpb2hHMGtPS3M2Ulc3eDBmVUZMejBaUVQ4Sm1admVzMlNKQzdyUXNwMUtkMy1OVTU3VHNFTU9YVXZ2SnA3NzdrMkhuVTljMEhQX0xUY2pMNnFocjg1djA1REJ1dmZBeW9oRVVNamdYbHBvMjFJZWdFWnF3R3lpSjBQTVZRcGhIWlJ2VzF6VzY3bER0NGZZZjNDcVdMWWlpUmpxbTdoTHdlT2lEUW5VZURGMzlqdUZveFN4S0RCOG0wLWl5NWx3QjBnclpUUlBVOHNkcVJLMnZWR3lGLTdNdU1XdWQzdDhJTmUzbFhXQ21kSlI2UldtT09sTlpWbHh5UV9zQmR3NFllZzFXZUpTS1NFLVhNeWVEYThuOVQyY2hBUC04Zk5kX0tTSlo4RDJmWWZCTF8zblkwUUgxY3pkM3NZQ2hvblJTVGtoWm1wcFRjT0FrZVFYOW5LX1hhMjU2SEo2Z2w4c3Q0UTFQelBXV3RJNW1kUW1paVFFMlN3ZWpFTjd0SjYxQ2tTWlZ4ejY4d0tubUhSQTVIYVA0ZjUwdkl0YXE1Q3luQTFteF9GaHQ0Z294cTZtZmhCa1RqM25NVVdVbE5xRkRNcUJ2cnZwNDlpYms?oc=5",
+                                                                "source":  "TVB 無綫新聞",
+                                                                "tier":  "media",
+                                                                "published_at":  "2026-02-06T08:00:00Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "district",
+                                            "title":  "長沙灣發生火警冒出大量濃煙 消防處指疑涉非法流動加油站 - TVB",
+                                            "url":  "https://news.google.com/rss/articles/CBMizwRBVV95cUxQQlJUSDFNdGdHLXVjVk5VTUxyYzZCRk5sYktXQzZMeVQzMlJZOF9yeER5ZlJ2bVk2NFVObU55UHhOQldyR1ZwOEVtOUZpS3hvSzNxWU43UGF1bHhFaWxDRzBpaFpYUXE1LUNuZTlDSDhnUUhsSGU4SllmSkpMUXBFSUk0SnNpb2hHMGtPS3M2Ulc3eDBmVUZMejBaUVQ4Sm1admVzMlNKQzdyUXNwMUtkMy1OVTU3VHNFTU9YVXZ2SnA3NzdrMkhuVTljMEhQX0xUY2pMNnFocjg1djA1REJ1dmZBeW9oRVVNamdYbHBvMjFJZWdFWnF3R3lpSjBQTVZRcGhIWlJ2VzF6VzY3bER0NGZZZjNDcVdMWWlpUmpxbTdoTHdlT2lEUW5VZURGMzlqdUZveFN4S0RCOG0wLWl5NWx3QjBnclpUUlBVOHNkcVJLMnZWR3lGLTdNdU1XdWQzdDhJTmUzbFhXQ21kSlI2UldtT09sTlpWbHh5UV9zQmR3NFllZzFXZUpTS1NFLVhNeWVEYThuOVQyY2hBUC04Zk5kX0tTSlo4RDJmWWZCTF8zblkwUUgxY3pkM3NZQ2hvblJTVGtoWm1wcFRjT0FrZVFYOW5LX1hhMjU2SEo2Z2w4c3Q0UTFQelBXV3RJNW1kUW1paVFFMlN3ZWpFTjd0SjYxQ2tTWlZ4ejY4d0tubUhSQTVIYVA0ZjUwdkl0YXE1Q3luQTFteF9GaHQ0Z294cTZtZmhCa1RqM25NVVdVbE5xRkRNcUJ2cnZwNDlpYms?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "消防處 (FSD)",
+                                            "location_name":  "長沙灣",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "TVB 無綫新聞",
+                                            "hk80_easting":  834181,
+                                            "published_at":  "2026-02-06T08:00:00Z",
+                                            "summary":  "長沙灣發生火警冒出大量濃煙 消防處指疑涉非法流動加油站 TVB",
+                                            "category":  "fire",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.15662,
+                                                              22.33483
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "3769bce6957a",
+                                            "hk80_northing":  822146,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "樂富邨爆水管 關愛隊總動員「送水」︱政官莊 - 東周刊",
+                                                                "url":  "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUkx6YVBIY2ZsTjBjd0JZMXhfU1lMYm9YbnhxNzlLWlNqNDYwVUJpZlVOTjRhQmFJWDB4eVFYekY5MnBGelpvRUpmUE1Oem5qei1NNENVZDVMUUJwUTRzVDhDMkdpSWp0a0VhT01sNGJBN3VyX2NpbHMzNTFKT2xmYnlLTmRnLTByM3Ewd1NkdlJpdkNrTGxDdjNJbkdxYllOMkVWMVNGdFBtV1g3blZESnk1Y09UVHd4X0lkd2Rwd2U5VEQxRWhRYWlITkstZXBWdnJnRnhlMXppRnduVGtqSFNaQTBwdXlWOWl4QkhSR2pfcTlDX1RpU01vZWZOY2t6M0tFUWNtaXBndG1KUnNzU21pVXE1SjFtODFkOEJFVXprTmROandWS2Z5cld1eGtoQlRSU0NHNnlLWS1tYVE?oc=5",
+                                                                "source":  "星島頭條",
+                                                                "tier":  "media",
+                                                                "published_at":  "2024-07-14T07:00:00Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "exact",
+                                            "title":  "樂富邨爆水管 關愛隊總動員「送水」︱政官莊 - 東周刊",
+                                            "url":  "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUkx6YVBIY2ZsTjBjd0JZMXhfU1lMYm9YbnhxNzlLWlNqNDYwVUJpZlVOTjRhQmFJWDB4eVFYekY5MnBGelpvRUpmUE1Oem5qei1NNENVZDVMUUJwUTRzVDhDMkdpSWp0a0VhT01sNGJBN3VyX2NpbHMzNTFKT2xmYnlLTmRnLTByM3Ewd1NkdlJpdkNrTGxDdjNJbkdxYllOMkVWMVNGdFBtV1g3blZESnk1Y09UVHd4X0lkd2Rwd2U5VEQxRWhRYWlITkstZXBWdnJnRnhlMXppRnduVGtqSFNaQTBwdXlWOWl4QkhSR2pfcTlDX1RpU01vZWZOY2t6M0tFUWNtaXBndG1KUnNzU21pVXE1SjFtODFkOEJFVXprTmROandWS2Z5cld1eGtoQlRSU0NHNnlLWS1tYVE?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "水務署 (WSD)",
+                                            "location_name":  "樂富邨",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "星島頭條",
+                                            "hk80_easting":  837203,
+                                            "published_at":  "2024-07-14T07:00:00Z",
+                                            "summary":  "樂富邨爆水管 關愛隊總動員「送水」︱政官莊 東周刊",
+                                            "category":  "water",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.18595,
+                                                              22.33838
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "id":  "6ee444cd8b6d",
+                                            "hk80_northing":  819874,
+                                            "reports":  [
+                                                            {
+                                                                "title":  "土瓜灣爆水管封路 關愛隊做「人肉路牌」│政官莊 - 東周刊",
+                                                                "url":  "https://news.google.com/rss/articles/CBMi1gJBVV95cUxONlFtaE9zUGNwdGpwMmtxMTdyUlpQTzZoR1I5R3N6S2Y3dUJlLXF2TDh6bVh0YUhacURaVzAwcFE0N1VRSDhqcXRiam13Q29ObGRHM20wTlgzbmFNdjFtQnFlS1ZwZFZCZ3lpQnZEZW12dXZ5a0ptZlpKbm82b0hVZVBkX2pjYzRmRUltckR3OGhBa1I4V3U5WEVjdTRaUVJ4cmtSN1ktQlc1eHJka213bzdfYmo4RXJIVHloRFhTa3dnVTJJOUttYzJudE5iSFhaTWMwaFhNTTNCOGxnTERjTklRSE1EOElJblkxUzJNY2Q3YVM4WE9iVW9UbWV1bWxtSnlUWXpsVkthN2JPWXg3aFMzekhlQng5YktmMEx4TEdJM0JtVUZYYmdZQ28wYXhYNDk3NmZMTkVyTUMwcVgzZ1dJUFdLYTZhMWRhWmg5VVpGY0FralE?oc=5",
+                                                                "source":  "星島頭條",
+                                                                "tier":  "media",
+                                                                "published_at":  "2024-05-20T07:00:00Z"
+                                                            }
+                                                        ],
+                                            "report_count":  1,
+                                            "loc_precision":  "exact",
+                                            "title":  "土瓜灣爆水管封路 關愛隊做「人肉路牌」│政官莊 - 東周刊",
+                                            "url":  "https://news.google.com/rss/articles/CBMi1gJBVV95cUxONlFtaE9zUGNwdGpwMmtxMTdyUlpQTzZoR1I5R3N6S2Y3dUJlLXF2TDh6bVh0YUhacURaVzAwcFE0N1VRSDhqcXRiam13Q29ObGRHM20wTlgzbmFNdjFtQnFlS1ZwZFZCZ3lpQnZEZW12dXZ5a0ptZlpKbm82b0hVZVBkX2pjYzRmRUltckR3OGhBa1I4V3U5WEVjdTRaUVJ4cmtSN1ktQlc1eHJka213bzdfYmo4RXJIVHloRFhTa3dnVTJJOUttYzJudE5iSFhaTWMwaFhNTTNCOGxnTERjTklRSE1EOElJblkxUzJNY2Q3YVM4WE9iVW9UbWV1bWxtSnlUWXpsVkthN2JPWXg3aFMzekhlQng5YktmMEx4TEdJM0JtVUZYYmdZQ28wYXhYNDk3NmZMTkVyTUMwcVgzZ1dJUFdLYTZhMWRhWmg5VVpGY0FralE?oc=5",
+                                            "priority":  "P1",
+                                            "department":  "水務署 (WSD)",
+                                            "location_name":  "土瓜灣爆水管封路",
+                                            "has_social":  false,
+                                            "source_tier":  "media",
+                                            "has_location":  true,
+                                            "source":  "星島頭條",
+                                            "hk80_easting":  837703,
+                                            "published_at":  "2024-05-20T07:00:00Z",
+                                            "summary":  "土瓜灣爆水管封路 關愛隊做「人肉路牌」│政官莊 東周刊",
+                                            "category":  "water",
+                                            "nearest_lamppost":  ""
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.1908,
+                                                              22.31786
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     }
+                 ],
+    "type":  "FeatureCollection",
+    "metadata":  {
+                     "generated_at":  "2026-12-18T16:04:08Z",
+                     "total_records":  55,
+                     "merged_reports":  21,
+                     "sources_active":  10,
+                     "mapped_records":  40,
+                     "unmapped_records":  15
+                 }
 };

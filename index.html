@@ -2,7 +2,7 @@
 <html lang="zh-HK" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Wiser HK — 香港工程基建與突發空間情報</title>
   <meta name="theme-color" content="#060a13" />
   <link rel="manifest" href="manifest.json" />
@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css?v=20261221" />
 </head>
 <body>
   <!-- 100% Full-Bleed Map Canvas -->
@@ -60,10 +60,6 @@
 
     <!-- Right Action Controls -->
     <div class="hud-capsule actions-capsule">
-      <button id="btnPitch3D" class="hud-btn" title="切換 2D 平面 / 3D 傾斜視角">
-        <span class="ico-slot" data-ico="cube"></span>
-        <span id="pitchLabel">3D</span>
-      </button>
       <button id="btnTheme" class="hud-btn" title="切換曜石暗夜 / 建築日光主題">
         <span class="ico-slot" id="themeIcoSlot" data-ico="sun"></span>
       </button>
@@ -115,7 +111,8 @@
         <span class="ico-slot" data-ico="layers"></span>
         <span>空間圖層與底圖</span>
       </div>
-      <button class="icon-btn" id="btnCloseLeft" title="收起圖層欄">
+      <button class="icon-btn panel-close-btn" id="btnCloseLeft" title="收起圖層欄">
+        <span class="mob-back-label">返回地圖</span>
         <span class="ico-slot" data-ico="chevronLeft"></span>
       </button>
     </div>
@@ -169,7 +166,8 @@
         <button class="glass-chip-btn" id="btnExportLearn" title="匯出學習字典 (location_corrections.json)">
           <span class="ico-slot" data-ico="download"></span><span>學習</span>
         </button>
-        <button class="icon-btn" id="btnCloseRight" title="收起新聞欄">
+        <button class="icon-btn panel-close-btn" id="btnCloseRight" title="收起新聞欄">
+          <span class="mob-back-label">返回地圖</span>
           <span class="ico-slot" data-ico="chevronRight"></span>
         </button>
       </div>
@@ -222,18 +220,27 @@
     <div id="landsdCredit" class="landsd-credit">© 香港特別行政區政府地政總署 Map from Lands Department · CSDI / HKO</div>
   </div>
 
-  <!-- Mobile Bottom Navigation Bar -->
-  <nav class="mobile-nav">
-    <button id="mobBtnMap" class="mob-nav-btn active">
-      <span class="ico-slot" data-ico="pin"></span><span>地圖</span>
-    </button>
-    <button id="mobBtnNews" class="mob-nav-btn">
-      <span class="ico-slot" data-ico="feed"></span><span>情報 (<span id="mobNewsCount" class="mono">0</span>)</span>
-    </button>
-    <button id="mobBtnLayers" class="mob-nav-btn">
-      <span class="ico-slot" data-ico="layers"></span><span>圖層</span>
-    </button>
-  </nav>
+  <!-- Mobile Unified Bottom 1/5 Top-Priority News Dock -->
+  <section id="mobileNewsDock" class="mobile-news-dock" aria-label="即時優先突發新聞">
+    <div class="mob-dock-header">
+      <button id="btnToggleDock" class="mob-dock-toggle" type="button" title="收起或展開突發新聞欄">
+        <span class="mob-dock-red-dot" aria-hidden="true"></span>
+        <span class="mob-dock-title">TOP PRIORITY 突發</span>
+        <span class="ico-slot" id="dockChevronSlot" data-ico="chevronDown"></span>
+      </button>
+      <div class="mob-dock-actions">
+        <button id="mobDockBtnNews" class="mob-dock-pill" type="button">
+          <span class="ico-slot" data-ico="feed"></span>
+          <span>全部 (<span id="mobNewsCount" class="mono">0</span>)</span>
+        </button>
+        <button id="mobDockBtnLayers" class="mob-dock-pill" type="button">
+          <span class="ico-slot" data-ico="layers"></span>
+          <span>圖層</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobileTop3Row" class="mob-top3-row"></div>
+  </section>
 
   <!-- Manual Private Group Report Modal -->
   <div id="manualModal" class="modal-backdrop" style="display:none;">
@@ -306,16 +313,17 @@
   </div>
 
   <!-- Local file:// fallback data scripts -->
-  <script src="data/location-corrections.js"></script>
-  <script src="data/news-data.js"></script>
-  <script src="data/layers-meta.js"></script>
+  <script src="data/location-corrections.js?v=20261221"></script>
+  <script src="data/news-data.js?v=20261221"></script>
+  <script src="data/layers-meta.js?v=20261221"></script>
 
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
-  <script src="js/icons.js"></script>
-  <script src="js/config.js"></script>
-  <script src="js/hk80.js"></script>
-  <script src="js/csdi-client.js"></script>
-  <script src="js/live-feeds.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/icons.js?v=20261221"></script>
+  <script src="js/config.js?v=20261221"></script>
+  <script src="js/hk80.js?v=20261221"></script>
+  <script src="js/csdi-client.js?v=20261221"></script>
+  <script src="js/consolidate.js?v=20261221"></script>
+  <script src="js/live-feeds.js?v=20261221"></script>
+  <script src="js/app.js?v=20261221"></script>
 </body>
 </html>

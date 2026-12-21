@@ -32,6 +32,8 @@ window.WISER_ICONS = (function () {
     chat: (sz = 12) => S('<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>', sz),
     chevronLeft: (sz = 14) => S('<path d="m15 18-6-6 6-6"/>', sz),
     chevronRight: (sz = 14) => S('<path d="m9 18 6-6-6-6"/>', sz),
+    chevronDown: (sz = 14) => S('<path d="m6 9 6 6 6-6"/>', sz),
+    chevronUp: (sz = 14) => S('<path d="m18 15-6-6-6 6"/>', sz),
     close: (sz = 14) => S('<path d="M18 6 6 18"/><path d="m6 6 12 12"/>', sz)
   };
 

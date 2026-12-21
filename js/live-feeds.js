@@ -36,12 +36,20 @@ window.LiveFeeds = (function () {
     const staticData = staticRes.status === "fulfilled" && staticRes.value ? staticRes.value : { metadata: {}, features: [] };
     const edgeData = edgeRes.status === "fulfilled" && edgeRes.value ? edgeRes.value : null;
 
-    if (!edgeData) return staticData;
+    if (!edgeData) {
+      return {
+        ...staticData,
+        features: window.WiserConsolidate
+          ? window.WiserConsolidate.consolidateFeatures(staticData.features || [])
+          : staticData.features || []
+      };
+    }
 
-    // Merge Edge KV real-time features + static GitHub features (edge takes priority for newest items)
-    const map = new Map();
-    for (const f of staticData.features || []) map.set(f.properties?.id || f.properties?.title, f);
-    for (const f of edgeData.features || []) map.set(f.properties?.id || f.properties?.title, f);
+    // Combine Edge KV real-time features + static GitHub features, then run multi-signal consolidation
+    const combined = [...(edgeData.features || []), ...(staticData.features || [])];
+    const features = window.WiserConsolidate
+      ? window.WiserConsolidate.consolidateFeatures(combined)
+      : combined;
 
     return {
       type: "FeatureCollection",
@@ -50,7 +58,7 @@ window.LiveFeeds = (function () {
         ...(edgeData.metadata || {}),
         engine: "cloudflare-edge-3m"
       },
-      features: Array.from(map.values())
+      features
     };
   }
 

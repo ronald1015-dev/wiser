@@ -9,7 +9,6 @@
 
   let map;
   let activeBasemap = "landsd_topo";
-  let is3D = true;
   let allNewsFeatures = [];
   let currentMappedFeatures = [];
   let newsMeta = {};
@@ -27,6 +26,9 @@
   let viewportDebounce = null;
   let pickingEvent = null;
   let editingEvent = null;
+  let activePopup = null;
+  let selectedDockId = null;
+  let mobileDockCollapsed = false;
   const activeGovLayers = new Set();
   const customLayers = [];
   const activeHtmlMarkers = new Map(); // id -> MapLibre Marker
@@ -147,16 +149,20 @@
     map = new maplibregl.Map({
       container: "map",
       style: buildInitialMapStyle(activeBasemap),
-      center: [114.1694, 22.34],
-      zoom: 10.1,
+      center: REGIONS.hk.center,
+      zoom: REGIONS.hk.zoom,
       pitch: 0,
-      bearing: -5,
+      bearing: 0,
+      maxPitch: 0,
+      dragRotate: false,
+      touchPitch: false,
+      pitchWithRotate: false,
       minZoom: CFG.minZoom,
       maxZoom: CFG.maxZoom,
       attributionControl: false
     });
 
-    map.addControl(new maplibregl.NavigationControl({ showCompass: true }), "top-right");
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
     map.addControl(new maplibregl.ScaleControl({ maxWidth: 110, unit: "metric" }), "bottom-right");
 
     map.on("load", async () => {
@@ -170,19 +176,6 @@
         if (l.defaultOn) activeGovLayers.add(l.id);
       }
       syncGovLayersVisibility();
-
-      // Cinematic 3D fly-in over Victoria Harbour & Hong Kong
-      setTimeout(() => {
-        map.easeTo({
-          center: REGIONS.hk.center,
-          zoom: REGIONS.hk.zoom,
-          pitch: 34,
-          bearing: 0,
-          duration: 1100,
-          easing: (t) => 1 - Math.pow(1 - t, 3)
-        });
-        $("btnPitch3D").classList.add("active");
-      }, 180);
     });
 
     map.on("mousemove", (e) => {
@@ -309,9 +302,20 @@
     });
   }
 
+  function haversineApproxM(lat1, lon1, lat2, lon2) {
+    const R = 6371000;
+    const toRad = (d) => (d * Math.PI) / 180;
+    const a = Math.sin(toRad(lat2 - lat1) / 2) ** 2 +
+      Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(toRad(lon2 - lon1) / 2) ** 2;
+    return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
+
   function renderAllRadarMarkers(mappedFeatures) {
     clearAllRadarMarkers();
     if (!map) return;
+
+    // Track marker positions to prevent distinct events at identical coords (<20m) from overlapping 100%
+    const placedCoords = [];
 
     for (const fullFeat of mappedFeatures) {
       if (!hasValidCoords(fullFeat)) continue;
@@ -320,8 +324,28 @@
       const count = (Array.isArray(p.reports) && p.reports.length) || p.report_count || 1;
       const isSocial = p.source_tier === "social";
 
+      let [lon, lat] = fullFeat.geometry.coordinates;
+      let clusterIdx = 0;
+      for (const pc of placedCoords) {
+        if (haversineApproxM(lat, lon, pc[1], pc[0]) < 20) clusterIdx++;
+      }
+      placedCoords.push([lon, lat]);
+
+      let dispLon = lon;
+      let dispLat = lat;
+      if (clusterIdx > 0) {
+        const angle = ((clusterIdx - 1) * 2 * Math.PI) / Math.max(6, clusterIdx + 2);
+        const radius = 0.00020; // ~20m deterministic ring offset
+        dispLon = lon + radius * Math.cos(angle);
+        dispLat = lat + radius * Math.sin(angle);
+      }
+
+      const prio = inferPriority(p);
+      const anchorEl = document.createElement("div");
+      anchorEl.className = "radar-marker-anchor";
+
       const el = document.createElement("div");
-      el.className = `radar-marker ${isSocial ? "social-pin" : ""}`;
+      el.className = `radar-marker ${isSocial ? "social-pin" : ""} ${prio === "P1" ? "prio-p1" : ""}`.trim();
       el.style.setProperty("--m-color", p.color || "#38bdf8");
       el.title = `${p.location_name || "香港"} · ${p.title}`;
       el.innerHTML = `
@@ -334,9 +358,10 @@
         ev.stopPropagation();
         openNewsPopup(fullFeat);
       };
+      anchorEl.appendChild(el);
 
-      const marker = new maplibregl.Marker({ element: el, anchor: "center" })
-        .setLngLat(fullFeat.geometry.coordinates)
+      const marker = new maplibregl.Marker({ element: anchorEl, anchor: "center" })
+        .setLngLat([dispLon, dispLat])
         .addTo(map);
       activeHtmlMarkers.set(id, marker);
     }
@@ -347,6 +372,124 @@
     if (["water", "flooding", "slope", "industrial", "fire"].includes(p.category)) return "P1";
     if (["power", "tree", "traffic"].includes(p.category)) return "P2";
     return "P3";
+  }
+
+  function prioRank(p) {
+    const pr = inferPriority(p || {});
+    if (pr === "P1") return 1;
+    if (pr === "P2") return 2;
+    return 3;
+  }
+
+  function sortFeaturesByPriority(list) {
+    return [...list].sort((a, b) => {
+      const pa = a.properties || {};
+      const pb = b.properties || {};
+      const rd = prioRank(pa) - prioRank(pb);
+      if (rd !== 0) return rd;
+      const ta = Date.parse(pa.published_at || "") || 0;
+      const tb = Date.parse(pb.published_at || "") || 0;
+      if (tb !== ta) return tb - ta;
+      return (pb.report_count || 1) - (pa.report_count || 1);
+    });
+  }
+
+  function formatRelativeAge(isoStr) {
+    const ts = Date.parse(isoStr || "");
+    if (isNaN(ts)) return "";
+    const diffMin = Math.max(0, Math.floor((Date.now() - ts) / 60000));
+    if (diffMin < 2) return "剛剛";
+    if (diffMin < 60) return `${diffMin}m`;
+    const diffHr = Math.floor(diffMin / 60);
+    if (diffHr < 24) return `${diffHr}h`;
+    return `${Math.floor(diffHr / 24)}d`;
+  }
+
+  function cleanMiniTitle(title, locName) {
+    let s = (title || "").trim();
+    s = s.replace(/\s*[-｜|︱—]\s*(?:香港01|HK01|on\.cc東網|東網|TVB|無綫新聞|Now\s*新聞|明報|星島頭條|星島|香港電台\S*|RTHK|Yahoo\S*|東周刊|有線新聞|dotdotnews|metrohk\S*|www\.\S+).*$/i, "");
+    s = s.replace(/^(?:有片|車cam直擊|突發|快訊|珍惜生命)\s*[｜|︱：:]\s*/i, "");
+    if (locName && s.startsWith(locName) && s.length > locName.length + 4) {
+      s = s.slice(locName.length).replace(/^[｜|︱：:\s\-]+/, "");
+    }
+    return s.trim() || (title || "").trim();
+  }
+
+  function renderMobileTop3(features) {
+    const row = $("mobileTop3Row");
+    if (!row) return;
+    if (!features || features.length === 0) {
+      row.innerHTML = `<div class="mob-dock-empty">目前篩選暫無突發新聞，請於「全部」放寬時段或分類</div>`;
+      return;
+    }
+
+    const dockTier = (f) => {
+      const pr = inferPriority(f.properties || {});
+      if (pr === "P1") return f._mapped ? 0 : 1;
+      if (pr === "P2") return f._mapped ? 2 : 4;
+      return f._mapped ? 3 : 5;
+    };
+
+    const top3 = [...features]
+      .sort((a, b) => {
+        const td = dockTier(a) - dockTier(b);
+        if (td !== 0) return td;
+        const ta = Date.parse(a.properties?.published_at || "") || 0;
+        const tb = Date.parse(b.properties?.published_at || "") || 0;
+        return tb - ta;
+      })
+      .slice(0, 3);
+
+    row.innerHTML = "";
+    for (const f of top3) {
+      const p = f.properties || {};
+      const prio = inferPriority(p);
+      const shortCat = (p.category_label || "突發").split(" / ")[0].slice(0, 4);
+      const badgeLabel = prio === "P1" ? `P1 ${shortCat}` : prio === "P2" ? `P2 ${shortCat}` : shortCat;
+      const locLabel = f._mapped ? (p.location_name || "香港") : "未定位 · 詳情";
+      const ageLabel = formatRelativeAge(p.published_at);
+
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = `mob-mini-card prio-${prio} ${selectedDockId === p.id ? "selected" : ""}`.trim();
+      card.dataset.eventId = p.id;
+      card.innerHTML = `
+        <div class="mc-top">
+          <span class="mc-prio">${badgeLabel}</span>
+          <span class="mc-age">${ageLabel}</span>
+        </div>
+        <div class="mc-loc">${locLabel}</div>
+        <div class="mc-title">${cleanMiniTitle(p.title, p.location_name)}</div>
+      `;
+      card.onclick = () => {
+        selectedDockId = p.id;
+        row.querySelectorAll(".mob-mini-card").forEach((c) => c.classList.toggle("selected", c === card));
+        if (f._mapped && map) {
+          setMobileView("map");
+          const [lon, lat] = f.geometry.coordinates;
+          map.flyTo({
+            center: [lon, lat],
+            zoom: 16.2,
+            pitch: 0,
+            speed: 1.45,
+            padding: { top: 96, bottom: 165, left: 16, right: 16 }
+          });
+          openNewsPopup(f);
+        } else {
+          if (selectedLocMode === "mapped") {
+            selectedLocMode = "all";
+            document.querySelectorAll(".loc-mode-btn").forEach((b) => b.classList.toggle("active", b.dataset.locmode === "all"));
+            applyNewsFilters();
+          }
+          setMobileView("news");
+          requestAnimationFrame(() => {
+            const targetCard = document.querySelector(`.news-card[data-event-id="${CSS.escape ? CSS.escape(p.id) : p.id}"]`);
+            if (targetCard) targetCard.scrollIntoView({ behavior: "smooth", block: "center" });
+          });
+        }
+      };
+      row.appendChild(card);
+    }
   }
 
   function updateBreakingTicker() {
@@ -440,19 +583,21 @@
         ? preCategory
         : preCategory.filter((f) => ((f.properties && f.properties.category) || "other") === selectedCategory);
 
-    const enrichedAll = baseFiltered.map((f) => {
-      const cat = CFG.categories[f.properties.category] || CFG.categories.other;
-      const mapped = hasValidCoords(f);
-      return {
-        ...f,
-        _mapped: mapped,
-        properties: {
-          ...f.properties,
-          color: cat.color,
-          category_label: cat.label
-        }
-      };
-    });
+    const enrichedAll = sortFeaturesByPriority(
+      baseFiltered.map((f) => {
+        const cat = CFG.categories[f.properties.category] || CFG.categories.other;
+        const mapped = hasValidCoords(f);
+        return {
+          ...f,
+          _mapped: mapped,
+          properties: {
+            ...f.properties,
+            color: cat.color,
+            category_label: cat.label
+          }
+        };
+      })
+    );
 
     const mappedItems = enrichedAll.filter((f) => f._mapped);
     const unmappedItems = enrichedAll.filter((f) => !f._mapped);
@@ -479,6 +624,7 @@
     else if (selectedLocMode === "unmapped") listToRender = unmappedItems;
 
     renderNewsList(listToRender);
+    renderMobileTop3(enrichedAll);
   }
 
   function renderNewsList(features) {
@@ -498,18 +644,20 @@
           : [{ source: p.source || "新聞", title: p.title, url: p.url }];
       const reportCount = reports.length;
 
+      const prio = inferPriority(p);
       const card = document.createElement("div");
-      card.className = `news-card ${isMapped ? "" : "unmapped"}`;
+      card.className = `news-card ${isMapped ? "" : "unmapped"} ${prio === "P1" ? "is-p1" : ""}`.trim();
       card.style.borderLeftColor = isMapped ? p.color : "var(--text-muted)";
+      card.dataset.eventId = p.id;
 
+      const locSuffix = p.loc_precision === "district" ? " (分區概略)" : "";
       const locBadge = isMapped
-        ? `<span class="loc-tag">${ICO.UI.pin(11)}<span>${p.location_name || "香港"}</span></span>`
+        ? `<span class="loc-tag">${ICO.UI.pin(11)}<span>${p.location_name || "香港"}${locSuffix}</span></span>`
         : `<span class="loc-tag unmapped-tag">未定位（無明確地點）</span>`;
 
       const multiBadge =
         reportCount > 1 ? `<span class="multi-src-badge mono">${reportCount} 間報道</span>` : "";
 
-      const prio = inferPriority(p);
       const prioBadge =
         prio === "P1"
           ? `<span class="prio-badge prio-P1">P1</span>`
@@ -576,9 +724,16 @@
       card.onclick = () => {
         if (isMapped) {
           const [lon, lat] = f.geometry.coordinates;
-          map.flyTo({ center: [lon, lat], zoom: 16.5, pitch: is3D ? 42 : 0, speed: 1.4 });
+          const isMob = window.innerWidth <= 980;
+          if (isMob) setMobileView("map");
+          map.flyTo({
+            center: [lon, lat],
+            zoom: isMob ? 16.2 : 16.5,
+            pitch: 0,
+            speed: 1.4,
+            padding: isMob ? { top: 96, bottom: 165, left: 16, right: 16 } : { top: 40, bottom: 40, left: 40, right: 40 }
+          });
           openNewsPopup(f);
-          if (window.innerWidth <= 980) setMobileView("map");
         } else {
           showToast("此新聞未有明確地點，可按「改位置 / 上圖」或點擊下方連結閱讀原文");
         }
@@ -612,12 +767,13 @@
       )
       .join("");
 
+    const locSuffix = p.loc_precision === "district" ? " (分區概略)" : "";
     const renderHTML = (lpText) => `
       <div class="popup-title"><span style="color:${cat.color}">${ICO.catIcon(p.category, 15)}</span><span>${p.title}</span></div>
       <div class="popup-meta mono">${formatHKTime(p.published_at)} · 共 ${reports.length} 間報道 · ${p.department || "相關部門"}</div>
       <div class="popup-summary">${p.summary || ""}</div>
       <div class="popup-eng-box">
-        地點：${p.location_name || "香港"}<br/>
+        地點：${p.location_name || "香港"}${locSuffix}<br/>
         WGS84: ${lat.toFixed(5)}, ${lon.toFixed(5)}<br/>
         HK80 : N ${hk.northing}, E ${hk.easting}<br/>
         最近燈柱：${lpText}
@@ -633,14 +789,23 @@
       </div>
     `;
 
+    if (activePopup) {
+      activePopup.remove();
+      activePopup = null;
+    }
     const initialLp = p.nearest_lamppost ? `<strong>${p.nearest_lamppost}</strong>` : "查詢路政署 API 中...";
-    const popup = new maplibregl.Popup({ maxWidth: "350px" })
+    const popup = new maplibregl.Popup({ maxWidth: window.innerWidth <= 980 ? "300px" : "350px" })
       .setLngLat([lon, lat])
       .setHTML(renderHTML(initialLp))
       .addTo(map);
+    activePopup = popup;
+    popup.on("close", () => {
+      if (activePopup === popup) activePopup = null;
+    });
 
     if (!p.nearest_lamppost) {
       const lp = await window.CSDIClient.findNearestLamppost(lat, lon);
+      if (activePopup !== popup) return;
       const lpText = lp ? `<strong>${lp.lampNo}</strong>（約 ${lp.distanceM}m）` : "250m 內未搵到燈柱";
       popup.setHTML(renderHTML(lpText));
     }
@@ -766,6 +931,7 @@
     feature.geometry = { type: "Point", coordinates: [lon, lat] };
     p.location_name = finalLocName;
     p.has_location = true;
+    p.loc_precision = "exact";
     p.hk80_northing = hk.northing;
     p.hk80_easting = hk.easting;
     p.nearest_lamppost = lpStr;
@@ -1040,18 +1206,20 @@
         window.LiveFeeds.fetchHKOData().catch(() => ({ warnings: [], rainfallGeoJSON: { type: "FeatureCollection", features: [] } }))
       ]);
 
-      const mergedMap = new Map();
-      for (const f of newsData.features || []) mergedMap.set(f.properties.id || f.properties.title, f);
-      if (scrapeData && scrapeData.features) {
-        for (const f of scrapeData.features) mergedMap.set(f.properties.id || f.properties.title, f);
-      }
+      // Merge Edge KV + Static + Immediate Scrape + Manual reports, then run client consolidation & sanitization
+      const combined = [];
+      for (const f of (scrapeData && scrapeData.features) || []) combined.push(f);
+      for (const f of newsData.features || []) combined.push(f);
       try {
         for (const mf of JSON.parse(localStorage.getItem("wiser_manual_reports") || "[]")) {
-          mergedMap.set(mf.properties.id, mf);
+          combined.push(mf);
         }
       } catch {}
 
-      allNewsFeatures = Array.from(mergedMap.values()).sort(
+      allNewsFeatures = (window.WiserConsolidate
+        ? window.WiserConsolidate.consolidateFeatures(combined)
+        : combined
+      ).sort(
         (a, b) => new Date(b.properties.published_at || 0) - new Date(a.properties.published_at || 0)
       );
 
@@ -1080,6 +1248,7 @@
           f.geometry = { type: "Point", coordinates: [ov.lon, ov.lat] };
           p.location_name = ov.location_name || p.location_name;
           p.has_location = true;
+          p.loc_precision = "exact";
           p.hk80_northing = ov.hk80_northing;
           p.hk80_easting = ov.hk80_easting;
           if (ov.nearest_lamppost) p.nearest_lamppost = ov.nearest_lamppost;
@@ -1087,6 +1256,7 @@
           const cp = corr.places[p.location_name];
           f.geometry = { type: "Point", coordinates: [cp.lon, cp.lat] };
           p.has_location = true;
+          p.loc_precision = "exact";
           if (cp.hk80_northing) p.hk80_northing = cp.hk80_northing;
           if (cp.hk80_easting) p.hk80_easting = cp.hk80_easting;
         }
@@ -1217,9 +1387,7 @@
   function setMobileView(view) {
     $("leftSidebar").classList.toggle("mob-open", view === "layers");
     $("rightSidebar").classList.toggle("mob-open", view === "news");
-    $("mobBtnMap").classList.toggle("active", view === "map");
-    $("mobBtnNews").classList.toggle("active", view === "news");
-    $("mobBtnLayers").classList.toggle("active", view === "layers");
+    document.body.classList.toggle("mob-drawer-open", view !== "map");
   }
 
   function bindUI() {
@@ -1233,21 +1401,13 @@
       applyTheme(cur === "dark" ? "light" : "dark");
     };
 
-    // 2D / 3D pitch toggle
-    $("btnPitch3D").onclick = () => {
-      is3D = !is3D;
-      $("btnPitch3D").classList.toggle("active", is3D);
-      $("pitchLabel").textContent = is3D ? "3D" : "2D";
-      map.easeTo({ pitch: is3D ? 40 : 0, duration: 600 });
-    };
-
     // Region quick-jump
     document.querySelectorAll(".reg-btn").forEach((btn) => {
       btn.onclick = () => {
         const reg = REGIONS[btn.dataset.region];
         if (!reg) return;
         document.querySelectorAll(".reg-btn").forEach((b) => b.classList.toggle("active", b === btn));
-        map.flyTo({ center: reg.center, zoom: reg.zoom, pitch: is3D ? 35 : 0, speed: 1.35 });
+        map.flyTo({ center: reg.center, zoom: reg.zoom, pitch: 0, speed: 1.35 });
       };
     });
 
@@ -1296,9 +1456,13 @@
     timeSlider.addEventListener("pointerup", () => (draggingSlider = false));
     timeSlider.addEventListener("pointercancel", () => (draggingSlider = false));
 
-    // Floating Glass Panel Collapse/Expand
-    const toggleLeft = () => $("leftSidebar").classList.toggle("collapsed");
+    // Floating Glass Panel Collapse/Expand (mobile closes drawer back to map)
+    const toggleLeft = () => {
+      if (window.innerWidth <= 980) return setMobileView("map");
+      $("leftSidebar").classList.toggle("collapsed");
+    };
     const toggleRight = () => {
+      if (window.innerWidth <= 980) return setMobileView("map");
       const collapsed = $("rightSidebar").classList.toggle("collapsed");
       document.body.classList.toggle("right-collapsed", collapsed);
     };
@@ -1307,15 +1471,23 @@
     $("btnToggleRight").onclick = toggleRight;
     $("btnCloseRight").onclick = toggleRight;
 
-    // Mobile nav
-    $("mobBtnMap").onclick = () => setMobileView("map");
-    $("mobBtnNews").onclick = () => setMobileView("news");
-    $("mobBtnLayers").onclick = () => setMobileView("layers");
+    // Mobile 1/5 Top-Priority Dock Controls
+    if ($("mobDockBtnNews")) $("mobDockBtnNews").onclick = () => setMobileView("news");
+    if ($("mobDockBtnLayers")) $("mobDockBtnLayers").onclick = () => setMobileView("layers");
+    if ($("btnToggleDock")) {
+      $("btnToggleDock").onclick = () => {
+        mobileDockCollapsed = !mobileDockCollapsed;
+        $("mobileNewsDock").classList.toggle("dock-collapsed", mobileDockCollapsed);
+        document.body.classList.toggle("mob-dock-collapsed", mobileDockCollapsed);
+        const chev = $("dockChevronSlot");
+        if (chev) chev.innerHTML = mobileDockCollapsed ? ICO.UI.chevronUp() : ICO.UI.chevronDown();
+      };
+    }
 
     // Bloomberg Breaking Ticker buttons
     $("btnBreakingJump").onclick = () => {
       if (!breakingFeature || !hasValidCoords(breakingFeature)) return;
-      map.flyTo({ center: breakingFeature.geometry.coordinates, zoom: 16.5, pitch: is3D ? 42 : 0, speed: 1.5 });
+      map.flyTo({ center: breakingFeature.geometry.coordinates, zoom: 16.5, pitch: 0, speed: 1.5 });
       openNewsPopup(breakingFeature);
     };
     $("btnBreakingClose").onclick = () => {
@@ -1438,8 +1610,8 @@
       let loc = ($("manLocation").value || "").trim();
       if (!text && !loc) return showToast("請填寫地點或貼上群組內容");
       if (!loc) {
-        const m = text.match(/((?:中西區|中環|灣仔|銅鑼灣|北角|太古|柴灣|香港仔|尖沙咀|油麻地|旺角|深水埗|長沙灣|紅磡|土瓜灣|九龍城|黃大仙|觀塘|將軍澳|西貢|荃灣|葵涌|青衣|沙田|大圍|馬鞍山|大埔|粉嶺|上水|元朗|天水圍|屯門|東涌)(?:[\u4e00-\u9fff0-9]{0,10}(?:道|街|路|邨|苑|大廈|站|隧道))?)/);
-        if (m) loc = m[1];
+        const gm = window.WiserConsolidate && window.WiserConsolidate.findGazetteerMatch(text);
+        if (gm) loc = gm.name;
       }
       showToast("正在向地政總署 ALS 定位並查詢最近燈柱...");
       let geom = null, hkN = null, hkE = null, lpStr = "";
