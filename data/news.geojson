@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-21T04:54:39.261879+00:00",
+    "generated_at": "2026-12-21T07:05:44.986433+00:00",
     "total_records": 283,
     "mapped_records": 148,
     "unmapped_records": 135,
-    "new_events": 9,
-    "merged_reports": 29,
+    "new_events": 0,
+    "merged_reports": 19,
     "ai_enabled": true
   },
   "features": [
@@ -120,7 +120,7 @@
         "has_social": false,
         "url": "https://www.hk01.com/突發/60424164/有片-秀茂坪邨爆水管-水柱激噴數米高如-水舞間-小巴急閃避",
         "published_at": "2026-12-21T04:44:35+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "HK01 香港01",
@@ -135,11 +135,19 @@
             "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWG1kMDltaG5KcUQyekRZU1ZOdEdOaE5yZlh6SXdMT19nR0l4V082azJfaVRySFhZZjZEMjJxa2xCR0wxbGQ4T2lVa1hmNnA3QktrcnN4bndwcXRFUHJoLU1jWmVyU29KcUVFVDV0SnRsVV9EZ2U5dEZhek9maTNEcFFCSEtOQlRJZEtwUURMLWJMQkhHR3Z4cXFKVW96UFlCbDdzTWY0dllWMFY5T0hJNkdQNXR3YmlvNE51TnhrTDBGdUVWM0JxLW4tMXZpQVViUlFRdU1Na1NkZXpEU0xSNTR4dHdHYTJ1WXAyTVNfaHN6enNleG85dE9CVHQ5dk0tMTNhRUtGVDJrXzFVT1BpREpzUQ?oc=5",
             "published_at": "2026-12-21T04:17:04+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "秀茂坪邨有鹹水管爆裂",
+            "url": "https://news.now.com/home/local/player?newsId=674039",
+            "published_at": "2026-12-21T06:03:42+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "HK01 香港01",
-          "星島頭條"
+          "星島頭條",
+          "Now 新聞"
         ]
       }
     },
@@ -290,7 +298,7 @@
         "has_social": false,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20261221/bkn-20261221084021758-1221_00822_001.html",
         "published_at": "2026-12-21T02:48:17.809732+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -298,7 +306,18 @@
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20261221/bkn-20261221084021758-1221_00822_001.html",
             "published_at": "2026-12-21T02:48:17.809732+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Google News HK",
+            "title": "黃竹坑南朗山道爆水管馬路猶如河道- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDZkFGZUlUc2NLV2VGdERrLU9VOGhGRDczS3E5VjZPZ0NGWlhud2Y4ZW4zaEZBeVBaQmpWU2pXTVFtWjZvam43ak5LTWxONFpDMjhxNVYwN1BVdm1kanBmaHdudEh0YmVydHZidjMwYnhBT0JueU1R?oc=5",
+            "published_at": "2026-12-21T04:55:45+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "Google News HK"
         ]
       }
     },
