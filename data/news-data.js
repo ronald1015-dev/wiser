@@ -1,15 +1,120 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-21T01:01:20.674928+00:00",
-    "total_records": 271,
-    "mapped_records": 137,
-    "unmapped_records": 134,
-    "new_events": 4,
-    "merged_reports": 19,
+    "generated_at": "2026-12-21T02:49:25.691198+00:00",
+    "total_records": 274,
+    "mapped_records": 139,
+    "unmapped_records": 135,
+    "new_events": 3,
+    "merged_reports": 23,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16554,
+          22.24358
+        ]
+      },
+      "properties": {
+        "id": "57db3d034e9b9e42",
+        "title": "黃竹坑南朗山道水管爆裂 黃泥水湧出馬路交通受阻",
+        "summary": "黃竹坑南朗山道水管爆裂 黃泥水湧出馬路交通受阻",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "黃竹坑南朗山道",
+        "has_location": true,
+        "hk80_northing": 811648,
+        "hk80_easting": 835100,
+        "nearest_lamppost": "19034 (34m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261221/bkn-20261221084021758-1221_00822_001.html",
+        "published_at": "2026-12-21T02:48:17.809732+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "黃竹坑南朗山道水管爆裂 黃泥水湧出馬路交通受阻",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261221/bkn-20261221084021758-1221_00822_001.html",
+            "published_at": "2026-12-21T02:48:17.809732+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "5f711ab8ceb5007d",
+        "title": "水務署署長出席聯合國水大會 推廣香港國際水務科技樞紐角色 - 巴士的報",
+        "summary": "水務署署長出席聯合國水大會 推廣香港國際水務科技樞紐角色 &nbsp;&nbsp; 巴士的報",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOel8xemlxZjVQYTRmd2xDcGtaQk0yR3JIM1A0cFpsb09vN1RDbUhfVzJ1UjVjOU9aZktfVnlpcjdXN0VDd0dtZGp3ZmdzTTVoeTlaU1ZMdERnUC11ZWEtRFJaMkdqYVp4M3dNRGlLVGh5N3NNZm13WFA2aFVnUU41NWRtZnFYNF9WOElvVkczQzJoUDlkTk4yUno3dUs2eWV4OTFZZHV4RlNEeDRzQTF4SFlUSkRBckp1MWlNTXVOLVdNaG95Skt1OFM5eGxCWEVXVTU0US1GN1ExOWZEZ0VjVDJzQmtsUnQ3MmF1R3hXRlhBN1BCNlVfUERnRDBJZnRlVVZwdEwzbkJQWEI4cDg0UDZYd2RsOFk3d3I3Z040TFQzRDJ6MnhFcndnS2lqSFRnLUtlUHZBT1BrYkdhZkZ4cXNIZWN2VzE4bTVQUUc0eUhYWG5zN21Gd0h2US1ocjhVMHJId2hRUThscEd3U0lZ?oc=5",
+        "published_at": "2026-12-21T02:42:49+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "水務署署長出席聯合國水大會 推廣香港國際水務科技樞紐角色 - 巴士的報",
+            "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOel8xemlxZjVQYTRmd2xDcGtaQk0yR3JIM1A0cFpsb09vN1RDbUhfVzJ1UjVjOU9aZktfVnlpcjdXN0VDd0dtZGp3ZmdzTTVoeTlaU1ZMdERnUC11ZWEtRFJaMkdqYVp4M3dNRGlLVGh5N3NNZm13WFA2aFVnUU41NWRtZnFYNF9WOElvVkczQzJoUDlkTk4yUno3dUs2eWV4OTFZZHV4RlNEeDRzQTF4SFlUSkRBckp1MWlNTXVOLVdNaG95Skt1OFM5eGxCWEVXVTU0US1GN1ExOWZEZ0VjVDJzQmtsUnQ3MmF1R3hXRlhBN1BCNlVfUERnRDBJZnRlVVZwdEwzbkJQWEI4cDg0UDZYd2RsOFk3d3I3Z040TFQzRDJ6MnhFcndnS2lqSFRnLUtlUHZBT1BrYkdhZkZ4cXNIZWN2VzE4bTVQUUc0eUhYWG5zN21Gd0h2US1ocjhVMHJId2hRUThscEd3U0lZ?oc=5",
+            "published_at": "2026-12-21T02:42:49+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19674,
+          22.32536
+        ]
+      },
+      "properties": {
+        "id": "b4cbfbd63f114f5d",
+        "title": "瑞銀: 料新地啟德智慧綠色集體運輸系統項目總投資成本173億 - AAstocks",
+        "summary": "瑞銀: 料新地啟德智慧綠色集體運輸系統項目總投資成本173億 &nbsp;&nbsp; AAstocks",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "啟德",
+        "has_location": true,
+        "hk80_northing": 820704,
+        "hk80_easting": 838315,
+        "nearest_lamppost": "DF4206 (123m)",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sV2NXdTAwSXMxcDhobG05Z0FpcmZUc2Y2dkg0cDNCcFlvelVLaXpqcEtKWlJJcEtsUHpoQTd1ZWE1V2xpWE9XNlNuU0NnVU9JQUxpcEpnbm5IVENXMkZvd3c0ZWgxeVpWUnZvWF9EV0FkbW8?oc=5",
+        "published_at": "2026-12-21T02:11:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "瑞銀: 料新地啟德智慧綠色集體運輸系統項目總投資成本173億 - AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sV2NXdTAwSXMxcDhobG05Z0FpcmZUc2Y2dkg0cDNCcFlvelVLaXpqcEtKWlJJcEtsUHpoQTd1ZWE1V2xpWE9XNlNuU0NnVU9JQUxpcEpnbm5IVENXMkZvd3c0ZWgxeVpWUnZvWF9EV0FkbW8?oc=5",
+            "published_at": "2026-12-21T02:11:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -208,7 +313,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtc2tLT2ZWdmZiMmlMZG41cndGTWxWbUF0Q2RTR2p2NHhYazFOemRHZHVUUGllSy1DWTdINXBfVS1zRzIyMVBCVy1nVE00dVM2VGZKN3NjVUxmY1dxekhkZUgyNDR0ZXlK?oc=5",
         "published_at": "2026-12-20T19:27:08+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "Google News HK",
@@ -216,7 +321,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtc2tLT2ZWdmZiMmlMZG41cndGTWxWbUF0Q2RTR2p2NHhYazFOemRHZHVUUGllSy1DWTdINXBfVS1zRzIyMVBCVy1nVE00dVM2VGZKN3NjVUxmY1dxekhkZUgyNDR0ZXlK?oc=5",
             "published_at": "2026-12-20T19:27:08+00:00",
             "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "北角有地底鹹水管爆裂 地磚沙石湧出行車線",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261221/bkn-20261221090728958-1221_00822_001.html",
+            "published_at": "2026-12-21T02:48:17.809762+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "Google News HK",
+          "on.cc 東網"
         ]
       }
     },
