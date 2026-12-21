@@ -1,15 +1,270 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-21T02:49:25.691198+00:00",
-    "total_records": 274,
-    "mapped_records": 139,
+    "generated_at": "2026-12-21T04:54:39.261879+00:00",
+    "total_records": 283,
+    "mapped_records": 148,
     "unmapped_records": 135,
-    "new_events": 3,
-    "merged_reports": 23,
+    "new_events": 9,
+    "merged_reports": 29,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0631,
+          22.4176
+        ]
+      },
+      "properties": {
+        "id": "2dc42531d722e45c",
+        "title": "大欖隧道私家車車頭冒煙 往元朗方向快線封閉",
+        "summary": "大欖隧道私家車車頭冒煙 往元朗方向快線封閉",
+        "category": "fire",
+        "department": "消防處 (FSD)",
+        "location_name": "大欖隧道",
+        "has_location": true,
+        "hk80_northing": 830916,
+        "hk80_easting": 824546,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261221/bkn-20261221112026363-1221_00822_001.html",
+        "published_at": "2026-12-21T04:53:04.025180+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "大欖隧道私家車車頭冒煙 往元朗方向快線封閉",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261221/bkn-20261221112026363-1221_00822_001.html",
+            "published_at": "2026-12-21T04:53:04.025180+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "車Cam直擊｜大欖隧道管道內私家車起火　往元朗快線冒大量白煙",
+            "url": "https://www.hk01.com/突發/60424148/車cam直擊-大欖隧道管道內私家車起火-往元朗快線冒大量白煙",
+            "published_at": "2026-12-21T04:08:21+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22917,
+          22.32436
+        ]
+      },
+      "properties": {
+        "id": "e68a09178d922736",
+        "title": "秀茂坪水管爆裂變噴泉 路面下陷地磚四散",
+        "summary": "秀茂坪水管爆裂變噴泉 路面下陷地磚四散",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "秀茂坪",
+        "has_location": true,
+        "hk80_northing": 820594,
+        "hk80_easting": 841656,
+        "nearest_lamppost": "CF1413 (46m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261221/bkn-20261221121432634-1221_00822_001.html",
+        "published_at": "2026-12-21T04:53:04.025148+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "秀茂坪水管爆裂變噴泉 路面下陷地磚四散",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261221/bkn-20261221121432634-1221_00822_001.html",
+            "published_at": "2026-12-21T04:53:04.025148+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.23284,
+          22.31948
+        ]
+      },
+      "properties": {
+        "id": "c327a7fd05e74bd6",
+        "title": "有片｜秀茂坪邨爆水管　水柱激噴數米高如「水舞間」　小巴急閃避",
+        "summary": "今日（21日）中午12時01分，警方接獲報案，指秀茂坪邨秀緻樓外近秀豐街有水管爆裂。網上片段可見，水柱從地底猛烈噴湧而出，高達數米如同噴泉，強 在Google 追蹤《香港01》 港聞 突發 有片｜秀茂",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "秀茂坪邨秀緻樓外近秀豐街",
+        "has_location": true,
+        "hk80_northing": 820054,
+        "hk80_easting": 842034,
+        "nearest_lamppost": "AB5366 (95m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60424164/有片-秀茂坪邨爆水管-水柱激噴數米高如-水舞間-小巴急閃避",
+        "published_at": "2026-12-21T04:44:35+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜秀茂坪邨爆水管　水柱激噴數米高如「水舞間」　小巴急閃避",
+            "url": "https://www.hk01.com/突發/60424164/有片-秀茂坪邨爆水管-水柱激噴數米高如-水舞間-小巴急閃避",
+            "published_at": "2026-12-21T04:44:35+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "秀茂坪秀豐街爆水管 噴出巨大水柱 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWG1kMDltaG5KcUQyekRZU1ZOdEdOaE5yZlh6SXdMT19nR0l4V082azJfaVRySFhZZjZEMjJxa2xCR0wxbGQ4T2lVa1hmNnA3QktrcnN4bndwcXRFUHJoLU1jWmVyU29KcUVFVDV0SnRsVV9EZ2U5dEZhek9maTNEcFFCSEtOQlRJZEtwUURMLWJMQkhHR3Z4cXFKVW96UFlCbDdzTWY0dllWMFY5T0hJNkdQNXR3YmlvNE51TnhrTDBGdUVWM0JxLW4tMXZpQVViUlFRdU1Na1NkZXpEU0xSNTR4dHdHYTJ1WXAyTVNfaHN6enNleG85dE9CVHQ5dk0tMTNhRUtGVDJrXzFVT1BpREpzUQ?oc=5",
+            "published_at": "2026-12-21T04:17:04+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "星島頭條"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19674,
+          22.32536
+        ]
+      },
+      "properties": {
+        "id": "fbed1ced796fdf97",
+        "title": "甯漢豪：渠務署全數接納審計署建議 致力提升排水設施能力",
+        "summary": "發展局局長甯漢豪出席立法會政府帳目委員會公開聆訊渠務署活化和改善河道及明渠的工作，表示審計署長報告書提出各項建議，渠務署全數接納。 甯漢豪表示，近年渠務署致力提升排水設施防洪能力，啟德河的排洪能力已由",
+        "category": "flooding",
+        "department": "渠務署 (DSD)",
+        "location_name": "啟德",
+        "has_location": true,
+        "hk80_northing": 820704,
+        "hk80_easting": 838315,
+        "nearest_lamppost": "DF4206 (123m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882306-20261221.htm",
+        "published_at": "2026-12-21T04:37:35+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "甯漢豪：渠務署全數接納審計署建議 致力提升排水設施能力",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882306-20261221.htm",
+            "published_at": "2026-12-21T04:37:35+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "政府新聞公報",
+            "title": "​發展局局長於立法會政府帳目委員會公開聆訊開場發言（只有中文）",
+            "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100260.htm",
+            "published_at": "2026-12-21T02:55:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "政府新聞公報"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18698,
+          22.2671
+        ]
+      },
+      "properties": {
+        "id": "96d823c88d22d399",
+        "title": "跑馬地晉源街讓線路口2車相撞　嚴重損毀　3人輕傷清醒送院",
+        "summary": "今日（21日）上午9時26分，跑馬地成和道與晉源街交界發生交通意外，兩輛車駛出路口時相撞，其中一輛為政府車輛。意外中，2車上共3人受輕傷，其中1 在Google 追蹤《香港01》 港聞 突發 跑馬地晉",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "跑馬地成和道與晉源街",
+        "has_location": true,
+        "hk80_northing": 814253,
+        "hk80_easting": 837310,
+        "nearest_lamppost": "49679 (65m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60424160/跑馬地晉源街讓線路口2車相撞-嚴重損毀-3人輕傷清醒送院",
+        "published_at": "2026-12-21T04:31:28+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "跑馬地晉源街讓線路口2車相撞　嚴重損毀　3人輕傷清醒送院",
+            "url": "https://www.hk01.com/突發/60424160/跑馬地晉源街讓線路口2車相撞-嚴重損毀-3人輕傷清醒送院",
+            "published_at": "2026-12-21T04:31:28+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18525,
+          22.28045
+        ]
+      },
+      "properties": {
+        "id": "b4a49ea6ab20dc6e",
+        "title": "銅鑼灣維園道運油車與電單車相撞　鐵騎士受傷倒地",
+        "summary": "今日（21日）上午9時53分，警方接報指，銅鑼灣維園道東行往北角方向、近百德新街對開發生交通意外。一輛運油車與一輛電單車相撞，電單車司機受輕傷 在Google 追蹤《香港01》 港聞 突發 銅鑼灣維園",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "北角方向近百德新街",
+        "has_location": true,
+        "hk80_northing": 815730,
+        "hk80_easting": 837133,
+        "nearest_lamppost": "50238 (49m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60424106/銅鑼灣維園道運油車與電單車相撞-鐵騎士受傷倒地",
+        "published_at": "2026-12-21T04:05:33+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "銅鑼灣維園道運油車與電單車相撞　鐵騎士受傷倒地",
+            "url": "https://www.hk01.com/突發/60424106/銅鑼灣維園道運油車與電單車相撞-鐵騎士受傷倒地",
+            "published_at": "2026-12-21T04:05:33+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -83,6 +338,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.0372,
+          22.3652
+        ]
+      },
+      "properties": {
+        "id": "a2b54ecb121527a7",
+        "title": "六旬司機屯門公路駕駛時昏迷撞石壆 送院不治",
+        "summary": "屯門公路往九龍方向近大欖角雷達站對開發生致命交通意外。今早（21日）7時許，警方接獲途經駕駛者報案，指一輛私家車於上址疑失控撞向石壆，車內男司機俯伏軚盤懷疑暈倒。60餘歲男司機陷入昏迷並隨即由救護車送",
+        "category": "traffic",
+        "department": "運輸署 (TD)",
+        "location_name": "屯門公路",
+        "has_location": true,
+        "hk80_northing": 825115,
+        "hk80_easting": 821877,
+        "nearest_lamppost": "VC0298 (212m)",
+        "source": "明報即時新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261221/s00001/1797815443281/%e5%85%ad%e6%97%ac%e5%8f%b8%e6%a9%9f%e5%b1%af%e9%96%80%e5%85%ac%e8%b7%af%e9%a7%95%e9%a7%9b%e6%99%82%e6%98%8f%e8%bf%b7%e6%92%9e%e7%9f%b3%e5%a3%86-%e9%80%81%e9%99%a2%e4%b8%8d%e6%b2%bb",
+        "published_at": "2026-12-21T02:34:22+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "明報即時新聞",
+            "title": "六旬司機屯門公路駕駛時昏迷撞石壆 送院不治",
+            "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261221/s00001/1797815443281/%e5%85%ad%e6%97%ac%e5%8f%b8%e6%a9%9f%e5%b1%af%e9%96%80%e5%85%ac%e8%b7%af%e9%a7%95%e9%a7%9b%e6%99%82%e6%98%8f%e8%bf%b7%e6%92%9e%e7%9f%b3%e5%a3%86-%e9%80%81%e9%99%a2%e4%b8%8d%e6%b2%bb",
+            "published_at": "2026-12-21T02:34:22+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.19674,
           22.32536
         ]
@@ -120,6 +412,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.1696,
+          22.27787
+        ]
+      },
+      "properties": {
+        "id": "ea889135d57c1d92",
+        "title": "北部都會區與灣區融合正重塑城市空間肌理與居民日常。在宏大規劃之外，社區規劃與研究如何轉化為有溫度的「地方營造（Placemaking）」，凝聚社群並保留在地文化？ 承接上期對藝術策展的探討，今期研討會我們將目光聚焦於「社區規劃及研究」！我們邀請了三位跨領域實踐者——藝術創作者、學者與創新策略專家，親身分享前線案例與實踐成效，共同探索北都發展下的地方營造新模式。 📅 日期： 2027年1月8日（星期五） ⏰ 時間： 下午2:30 – 4:45（2:15 開始登記） 📍 地點： 灣仔溫莎公爵社會服務大廈 2樓 201室 👥 名額 ： 25 🔗 立即網上報名 https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=QD-x87UfpE6JRfj-7vL8JotAolFPBRZAp1_1uXpVWcJUNTE0SkVJWVVEMUtXNElaWUpLTDRRT1hMSi4u 🗓️ 截止報名日期： 2027年1月6日（成功報名者將獲發確認電郵） 📧 查詢： sd@hkcss.org.hk（社聯政策研究及倡議團隊） - Facebook",
+        "summary": "北部都會區與灣區融合正重塑城市空間肌理與居民日常。在宏大規劃之外，社區規劃與研究如何轉化為有溫度的「地方營造（Placemaking）」，凝聚社群並保留在地文化？ 承接上期對藝術策展的探討，今期研討會",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "灣仔溫莎公爵社會服務大廈",
+        "has_location": true,
+        "hk80_northing": 815445,
+        "hk80_easting": 835518,
+        "nearest_lamppost": "45467 (12m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiqwdBVV95cUxQcmlVVDhabkIzQVl5ZkdSOU4ydGxqNXZSQW5QMUJ5Q3RieV9xcDg0U3JoX2hERzhqcEh0YTJNekJNOEpBSWRYMzBwNm5qWW1jU2xhamcteGVKVkNjak01NkstUHRrTmpWM1JXLWt1bmlHR3ZrUEhxNm1hVm9mTDN1MEFTdGRJT2RWOHhZbXJjSnNzMkItQlpsbXg3cTdpdVhYd2RoVFhNLTI0RjdTN2REcW5OYUtVV2lNMXA5WVZNR0NCcDFMT21GSTF6bmlLVUgycFEzZ2pOWkE2RUVaTDlaM0xSVHhjVXJVaTlpcnZHd240X2J6XzhIT1FvdkpwWG9JbFI1MmlSdlNPSEhYMDZON3lIbm5LMTlTZ0dMaHNsdGMyZmhycjF6ZW9UTVdTZWFoQVFpUjdHNjZmTzFUQmt6aFktQkFIdFZjMFRWTU9tMlBWc1FHT3QzOHV6UmxOc3k5WEttdGZGTFZPVHQtRnI0b25iT2dqdVZMLUxQQng1aWNsRFBiNTE1RlR5V1dZb0x5enhacldRZTVGY0ZKOXR1aHZwenBYV21MZkFBZjE5WWxLQW13ZDVZZ0ExOXp5RkwtVVZpa1h4WVlVZFpFTnFVUXJ2SWlmWFRLSFFaR08zN0lXVHluUkxyXzZITUhSWVhScTlwWl9GdWcwVzNmYzQ3TWhJX1Z0TDF5ckFzUlkyQkVqRThBTmFFTF9aVHhlMzA0NDF6WkZtS08zZnRzd2ZsVzVjaEhzWW52ZzlZbEthOEphOE1laHdXeVA5X0FkUm9acXoyQ0xKMzQxdDkxTnR6TjV6QU1KWjRJSnBDcEJ4UzJ6b1RpV3lnU0x0Z0tGOENhb2RhaGtXeWFTYW5iYlVUTDN3TzNrVWt5VlVVeUtiZXZxZlNMb19lMnRXSU1ISFNyc21kQ3FSbTYzajJ2MVBHYlM5RWdDREtnUzIwbXFzYWZncFRqbE0zY2R4dXdscy12N2NXeXBTMGxHZHFPeEx0Q0NvNlpZNl9JRWFhNEFYY1lVWml1LXg5Z1lrRWJQLVpUWXMydmxEODBHamw5cFh3T09EbzRqc2hJUGJORWkxUDlmSjNJdFJ3ZXlFZmJqTXZuWVhaX0NJc2N2RTFTbjJEVXE2ekZncVFyTXR5R181NDBGNHhFejU3eTBTVk4xUlhOMHl6QlJQUVNCVkxBUlk2NDlzTmlaR0ppRTRBSXA4TUlCN2J0TjRad2pGa01jR0h1em5xWEp5QThCQUE?oc=5",
+        "published_at": "2026-12-21T01:56:47+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "北部都會區與灣區融合正重塑城市空間肌理與居民日常。在宏大規劃之外，社區規劃與研究如何轉化為有溫度的「地方營造（Placemaking）」，凝聚社群並保留在地文化？ 承接上期對藝術策展的探討，今期研討會我們將目光聚焦於「社區規劃及研究」！我們邀請了三位跨領域實踐者——藝術創作者、學者與創新策略專家，親身分享前線案例與實踐成效，共同探索北都發展下的地方營造新模式。 📅 日期： 2027年1月8日（星期五） ⏰ 時間： 下午2:30 – 4:45（2:15 開始登記） 📍 地點： 灣仔溫莎公爵社會服務大廈 2樓 201室 👥 名額 ： 25 🔗 立即網上報名 https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=QD-x87UfpE6JRfj-7vL8JotAolFPBRZAp1_1uXpVWcJUNTE0SkVJWVVEMUtXNElaWUpLTDRRT1hMSi4u 🗓️ 截止報名日期： 2027年1月6日（成功報名者將獲發確認電郵） 📧 查詢： sd@hkcss.org.hk（社聯政策研究及倡議團隊） - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiqwdBVV95cUxQcmlVVDhabkIzQVl5ZkdSOU4ydGxqNXZSQW5QMUJ5Q3RieV9xcDg0U3JoX2hERzhqcEh0YTJNekJNOEpBSWRYMzBwNm5qWW1jU2xhamcteGVKVkNjak01NkstUHRrTmpWM1JXLWt1bmlHR3ZrUEhxNm1hVm9mTDN1MEFTdGRJT2RWOHhZbXJjSnNzMkItQlpsbXg3cTdpdVhYd2RoVFhNLTI0RjdTN2REcW5OYUtVV2lNMXA5WVZNR0NCcDFMT21GSTF6bmlLVUgycFEzZ2pOWkE2RUVaTDlaM0xSVHhjVXJVaTlpcnZHd240X2J6XzhIT1FvdkpwWG9JbFI1MmlSdlNPSEhYMDZON3lIbm5LMTlTZ0dMaHNsdGMyZmhycjF6ZW9UTVdTZWFoQVFpUjdHNjZmTzFUQmt6aFktQkFIdFZjMFRWTU9tMlBWc1FHT3QzOHV6UmxOc3k5WEttdGZGTFZPVHQtRnI0b25iT2dqdVZMLUxQQng1aWNsRFBiNTE1RlR5V1dZb0x5enhacldRZTVGY0ZKOXR1aHZwenBYV21MZkFBZjE5WWxLQW13ZDVZZ0ExOXp5RkwtVVZpa1h4WVlVZFpFTnFVUXJ2SWlmWFRLSFFaR08zN0lXVHluUkxyXzZITUhSWVhScTlwWl9GdWcwVzNmYzQ3TWhJX1Z0TDF5ckFzUlkyQkVqRThBTmFFTF9aVHhlMzA0NDF6WkZtS08zZnRzd2ZsVzVjaEhzWW52ZzlZbEthOEphOE1laHdXeVA5X0FkUm9acXoyQ0xKMzQxdDkxTnR6TjV6QU1KWjRJSnBDcEJ4UzJ6b1RpV3lnU0x0Z0tGOENhb2RhaGtXeWFTYW5iYlVUTDN3TzNrVWt5VlVVeUtiZXZxZlNMb19lMnRXSU1ISFNyc21kQ3FSbTYzajJ2MVBHYlM5RWdDREtnUzIwbXFzYWZncFRqbE0zY2R4dXdscy12N2NXeXBTMGxHZHFPeEx0Q0NvNlpZNl9JRWFhNEFYY1lVWml1LXg5Z1lrRWJQLVpUWXMydmxEODBHamw5cFh3T09EbzRqc2hJUGJORWkxUDlmSjNJdFJ3ZXlFZmJqTXZuWVhaX0NJc2N2RTFTbjJEVXE2ekZncVFyTXR5R181NDBGNHhFejU3eTBTVk4xUlhOMHl6QlJQUVNCVkxBUlk2NDlzTmlaR0ppRTRBSXA4TUlCN2J0TjRad2pGa01jR0h1em5xWEp5QThCQUE?oc=5",
+            "published_at": "2026-12-21T01:56:47+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           113.9679,
           22.39745
         ]
@@ -140,7 +469,7 @@
         "has_social": false,
         "url": "https://www.hk01.com/突發/60424063/珍惜生命-屯門工廈男子墮樓-當場不治",
         "published_at": "2026-12-21T00:22:48+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "HK01 香港01",
@@ -148,7 +477,18 @@
             "url": "https://www.hk01.com/突發/60424063/珍惜生命-屯門工廈男子墮樓-當場不治",
             "published_at": "2026-12-21T00:22:48+00:00",
             "tier": "media"
+          },
+          {
+            "source": "明報即時新聞",
+            "title": "屯門工廈男子墮樓亡",
+            "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261221/s00001/1797815934639/%e5%b1%af%e9%96%80%e5%b7%a5%e5%bb%88%e7%94%b7%e5%ad%90%e5%a2%ae%e6%a8%93%e4%ba%a1",
+            "published_at": "2026-12-21T01:18:26+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "明報即時新聞"
         ]
       }
     },
@@ -977,6 +1317,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.1618,
+          22.33142
+        ]
+      },
+      "properties": {
+        "id": "bf4b40a310a29000",
+        "title": "長沙灣道地盤意外 許澤森：黏著劑含或有毒化合物 與意外關係待查",
+        "summary": "深水埗長沙灣道282號地盤上周發生工業意外，一名工人在深約5米的水缸工作時暈倒後死亡，意外成因待查。勞工處長許澤森說，有關情况不常見，初步調查發現當時工人正進行黏貼工序，而工地使用的黏著劑溶液含有可能",
+        "category": "industrial",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "深水埗長沙灣道",
+        "has_location": true,
+        "hk80_northing": 821375,
+        "hk80_easting": 834715,
+        "nearest_lamppost": "AA6142 (32m)",
+        "source": "明報即時新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261220/s00001/1797740837970/%e9%95%b7%e6%b2%99%e7%81%a3%e9%81%93%e5%9c%b0%e7%9b%a4%e6%84%8f%e5%a4%96-%e8%a8%b1%e6%be%a4%e6%a3%ae-%e9%bb%8f%e8%91%97%e5%8a%91%e5%90%ab%e6%88%96%e6%9c%89%e6%af%92%e5%8c%96%e5%90%88%e7%89%a9-%e8%88%87%e6%84%8f%e5%a4%96%e9%97%9c%e4%bf%82%e5%be%85%e6%9f%a5",
+        "published_at": "2026-12-20T04:26:56+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "明報即時新聞",
+            "title": "長沙灣道地盤意外 許澤森：黏著劑含或有毒化合物 與意外關係待查",
+            "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261220/s00001/1797740837970/%e9%95%b7%e6%b2%99%e7%81%a3%e9%81%93%e5%9c%b0%e7%9b%a4%e6%84%8f%e5%a4%96-%e8%a8%b1%e6%be%a4%e6%a3%ae-%e9%bb%8f%e8%91%97%e5%8a%91%e5%90%ab%e6%88%96%e6%9c%89%e6%af%92%e5%8c%96%e5%90%88%e7%89%a9-%e8%88%87%e6%84%8f%e5%a4%96%e9%97%9c%e4%bf%82%e5%be%85%e6%9f%a5",
+            "published_at": "2026-12-20T04:26:56+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.23693,
           22.31761
         ]
@@ -1045,7 +1422,7 @@
         "has_social": false,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220090923258-1220_00822_001.html",
         "published_at": "2026-12-20T02:30:37.670626+00:00",
-        "report_count": 3,
+        "report_count": 4,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -1067,12 +1444,20 @@
             "url": "https://hk.news.yahoo.com/%E6%9D%B1%E6%B6%8C%E5%8F%8A%E6%B2%99%E7%94%B0-%E6%97%A5%E5%85%A9%E5%AE%97%E9%85%92%E9%A7%95%E6%92%9E%E8%BB%8A-%E7%94%B7-%E5%A5%B3%E5%8F%B8%E6%A9%9F%E9%85%92%E6%B8%AC%E8%B6%85%E6%A8%99%E8%BF%913%E5%80%8D%E8%A2%AB%E6%8D%95-050000967.html",
             "published_at": "2026-12-19T21:00:00+00:00",
             "tier": "media"
+          },
+          {
+            "source": "明報即時新聞",
+            "title": "涉東涌及沙田車禍 兩名私家車司機酒測超標近3倍被捕",
+            "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261220/s00001/1797738275917/%e6%b6%89%e6%9d%b1%e6%b6%8c%e5%8f%8a%e6%b2%99%e7%94%b0%e8%bb%8a%e7%a6%8d-%e5%85%a9%e5%90%8d%e7%a7%81%e5%ae%b6%e8%bb%8a%e5%8f%b8%e6%a9%9f%e9%85%92%e6%b8%ac%e8%b6%85%e6%a8%99%e8%bf%913%e5%80%8d%e8%a2%ab%e6%8d%95",
+            "published_at": "2026-12-20T03:48:01+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "on.cc 東網",
           "HK01 香港01",
-          "Yahoo 香港新聞"
+          "Yahoo 香港新聞",
+          "明報即時新聞"
         ]
       }
     },
@@ -1607,7 +1992,7 @@
         "has_social": false,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1882139-20261219.htm",
         "published_at": "2026-12-19T03:37:55+00:00",
-        "report_count": 4,
+        "report_count": 5,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -1636,13 +2021,21 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONEF5WDQwaGR3UkNZcTZFX190aFQ4aFlXcjYwdmN6c0kxZlNQMXBiRzZNWW9JVHpBemlWb3E0bmc3QWJMUXRlX1h0dTI1Rk1yc2NqQWQ4a1RtSHpDM3h4Vi1NWkRveGM1NU1uN1JoSUYzSTVMQmhmSmZ3NFltQlRFUWVkb1FRSWgyV2Zn?oc=5",
             "published_at": "2026-12-19T03:14:43+00:00",
             "tier": "media"
+          },
+          {
+            "source": "明報即時新聞",
+            "title": "屯門山景邨兩單位起火 分別涉及電暖氈及按摩椅 其中一單位兩貓亡",
+            "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261219/s00001/1797658451803/%e5%b1%af%e9%96%80%e5%b1%b1%e6%99%af%e9%82%a8%e5%85%a9%e5%96%ae%e4%bd%8d%e8%b5%b7%e7%81%ab-%e5%88%86%e5%88%a5%e6%b6%89%e5%8f%8a%e9%9b%bb%e6%9a%96%e6%b0%88%e5%8f%8a%e6%8c%89%e6%91%a9%e6%a4%85-%e5%85%b6%e4%b8%ad%e4%b8%80%e5%96%ae%e4%bd%8d%e5%85%a9%e8%b2%93%e4%ba%a1",
+            "published_at": "2026-12-19T06:27:36+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "RTHK 本地新聞",
           "HK01 香港01",
           "Yahoo 香港新聞",
-          "on.cc 東網"
+          "on.cc 東網",
+          "明報即時新聞"
         ]
       }
     },
@@ -1671,7 +2064,7 @@
         "has_social": true,
         "url": "https://www.hk01.com/突發/60423648/香港仔華貴邨單位疑抽濕機起火-曾傳爆炸聲-附消委會安全5招",
         "published_at": "2026-12-19T03:09:50+00:00",
-        "report_count": 5,
+        "report_count": 6,
         "reports": [
           {
             "source": "HK01 香港01",
@@ -1707,6 +2100,13 @@
             "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSUZPb05ReUFuNXFhb0Zsd1FuMnlVa0xmMlhoMWZTa1VkZ0lETFJvOF9LMUFSMFZMWGJYUzVHUzAtdnRiSFVELTlOS0t0bVRBTEpmemRYajE1M1pGUE16QmVoS0pLRF9oQl96cHkxY1ItZ0J2RHR1X1N1Q20xY2NSZXlOMlMyNWFOV1lxd09JbHFUakI4WnhOY2NLUEp4WkxDeFVKcm9rSkthc0tYb3pSMHUzUjdSMS05X21ESDhDMWtRRmxEOW1IWFY2OGxFcVlLRTBzTWJMcWU2TzNHT0d5eTJVWjY1aEt1bTRPS0JHQWNLbWM0LVdaT0NWczNVYzNHQlBhYQ?oc=5",
             "published_at": "2026-12-19T06:53:18+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "香港仔華貴邨抽濕機疑故障起火 一度傳出爆炸聲居民疏散 今日（19日）早上10時許，華貴邨華孝樓一單位發生火警，不斷冒出濃煙及傳出爆炸聲，驚動鄰居報警，約10名居民自行疏散到安全地方。消防員接報趕至射水灌救，10多分鐘成功將火救熄，初步調查懷疑單位內 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3SlgxR0tmcHBKOENtQ3hZaGVhX1YyeU1CU2ZfT0VnLWRoei1qS2JkbnN5aURvNkdWUDdLUUhSZHBXbVd5M2QzSThtM3ZaaTNudlE?oc=5",
+            "published_at": "2026-12-19T04:00:05+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
@@ -1714,7 +2114,8 @@
           "Yahoo 香港新聞",
           "Facebook 公開貼文",
           "RTHK 本地新聞",
-          "Google News HK"
+          "Google News HK",
+          "Instagram 公開貼文"
         ]
       }
     },
@@ -1921,7 +2322,7 @@
         "has_social": false,
         "url": "https://www.hk01.com/01觀點/60423255/新地九巴中標啟德-智軌-擺脫港鐵獨市可破舊局-01觀點",
         "published_at": "2026-12-19T00:00:27+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "HK01 香港01",
@@ -1936,11 +2337,19 @@
             "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNV055N3MxM2tSdnhJREFUNkVCdnc3b1MtZkFrRFhTMEZvVk9fWmgyMFF6VGprZmRhT0hPYk40bjg4YjR3RWJnX3NJQUw0a1Zra1laSVp6cUNJRHY5a2k1cVkycnM0WDc5cTFaVjlaeGxWcFdJaHZyWlhCcHRtOUtlc1FDUnMzbkN5WWNrbUJfSk83bnZaZk1jT1Rxa05rYXpabmFTYU5PZmNRRzBjQzVuay1pVzl5eHpkS2Q5VWRBcU54Y00xb1NaYWtvd2R0aE13V09QTVZ3RUxSb2tGX0lIZy1saExFYnhSdnpWWkNIVzRJNHJJcEJGY1BvdllrRkc0LV9EcXRIZ25DNGZQa2MwSmpoN3ktcm5MSkJ3UGFkOFJUTEVxc2h5U2ZyUUpSeTh1R1J5OXdaTXBJUlh3NkkxSmZ1eFdfN2RzM082X0llYWdOcDZwczBWRUwwMTdVWDdXOFgwVUdOaEhhdVJmcEcw?oc=5",
             "published_at": "2026-12-19T00:00:27+00:00",
             "tier": "media"
+          },
+          {
+            "source": "明報即時新聞",
+            "title": "啟德集運將設長者及學童優惠 系統能應付颱風及黑雨",
+            "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261219/s00001/1797657661886/%e5%95%9f%e5%be%b7%e9%9b%86%e9%81%8b%e5%b0%87%e8%a8%ad%e9%95%b7%e8%80%85%e5%8f%8a%e5%ad%b8%e7%ab%a5%e5%84%aa%e6%83%a0-%e7%b3%bb%e7%b5%b1%e8%83%bd%e6%87%89%e4%bb%98%e9%a2%b1%e9%a2%a8%e5%8f%8a%e9%bb%91%e9%9b%a8",
+            "published_at": "2026-12-19T05:25:32+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "HK01 香港01",
-          "香港基建工程新聞"
+          "香港基建工程新聞",
+          "明報即時新聞"
         ]
       }
     },
