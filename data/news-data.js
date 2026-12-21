@@ -1,15 +1,46 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-21T07:05:44.986433+00:00",
-    "total_records": 283,
-    "mapped_records": 148,
-    "unmapped_records": 135,
-    "new_events": 0,
-    "merged_reports": 19,
+    "generated_at": "2026-12-21T08:53:38.707051+00:00",
+    "total_records": 285,
+    "mapped_records": 149,
+    "unmapped_records": 136,
+    "new_events": 2,
+    "merged_reports": 26,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "659b0fa695e62c21",
+        "title": "二零二六年九月從業人士及職位空缺統計數字",
+        "summary": "根據政府統計處今日（十二月二十一日）發表的從業人士及職位空缺統計數字，二零二六年九月與上年同期比較，統計調查所涵蓋行業的私營機構的總從業人數變動輕微（減少100人）；而職位空缺數目為45 350個，較",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100294.htm",
+        "published_at": "2026-12-21T08:30:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "二零二六年九月從業人士及職位空缺統計數字",
+            "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100294.htm",
+            "published_at": "2026-12-21T08:30:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -83,7 +114,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20261221/bkn-20261221121432634-1221_00822_001.html",
         "published_at": "2026-12-21T04:53:04.025148+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -91,7 +122,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20261221/bkn-20261221121432634-1221_00822_001.html",
             "published_at": "2026-12-21T04:53:04.025148+00:00",
             "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "秀茂坪有地底鹹水管爆裂 附近供水未受影響 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNQk1OejAyZWhocm1WUl9rbGhxUkduazJHb2xSbnJueWdsYkdRVkhjbll0UUJ3WFFrY1lIQjRyOWQzTldaZUJhZkNlR1J2d216YVl2N3Zsb0VZR25wZjh6cEdqbnRTNkpUZjlmQ0VfUFk3a0t2eTlaRE0zZG1GWDZfVUk5VHphbC1uenZZbE5xX2doZFBKSHZQV2FYUmo5Q05rdTlDSVJ2b1Y4WjljS0xGQnplR1JEcmp6cU00WlFaTlBiR0poRDhKT3JLSzQ5NDc0WE1SUDVfYnVCcWtwczJVR2lJcTY2LUYyenN2ZWoyMlQzYUM0VXBldjJ2VWNNUkJzNHcwZ05WNXh5YzRkal9RUzBHb3ljNW41N09INW91Y3FZaWhZTUFTTXVZMA?oc=5",
+            "published_at": "2026-12-21T07:48:00+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "TVB 無綫新聞"
         ]
       }
     },
@@ -377,7 +419,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261221/s00001/1797815443281/%e5%85%ad%e6%97%ac%e5%8f%b8%e6%a9%9f%e5%b1%af%e9%96%80%e5%85%ac%e8%b7%af%e9%a7%95%e9%a7%9b%e6%99%82%e6%98%8f%e8%bf%b7%e6%92%9e%e7%9f%b3%e5%a3%86-%e9%80%81%e9%99%a2%e4%b8%8d%e6%b2%bb",
         "published_at": "2026-12-21T02:34:22+00:00",
-        "report_count": 1,
+        "report_count": 3,
         "reports": [
           {
             "source": "明報即時新聞",
@@ -385,7 +427,26 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261221/s00001/1797815443281/%e5%85%ad%e6%97%ac%e5%8f%b8%e6%a9%9f%e5%b1%af%e9%96%80%e5%85%ac%e8%b7%af%e9%a7%95%e9%a7%9b%e6%99%82%e6%98%8f%e8%bf%b7%e6%92%9e%e7%9f%b3%e5%a3%86-%e9%80%81%e9%99%a2%e4%b8%8d%e6%b2%bb",
             "published_at": "2026-12-21T02:34:22+00:00",
             "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "私家車屯門公路懷疑失控撞壆 司機送院後證實死亡",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882333-20261221.htm",
+            "published_at": "2026-12-21T08:27:11+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "政府新聞公報",
+            "title": "青山致命交通意外",
+            "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100504.htm",
+            "published_at": "2026-12-21T08:07:46+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "明報即時新聞",
+          "RTHK 本地新聞",
+          "政府新聞公報"
         ]
       }
     },
@@ -4706,6 +4767,43 @@ window.WISER_NEWS_DATA = {
         ],
         "sources_list": [
           "Facebook 公開貼文"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2071,
+          22.32863
+        ]
+      },
+      "properties": {
+        "id": "f031d130dce0f4db",
+        "title": "宣萱 + 農夫再次合體Chill一「萱」玩轉啟德 農夫掘地種蘿蔔竟意外打開「摺疊空間」? 直闖最新6號幹線中九龍繞道（九龍灣段） 勁dope！ 繼上集挑戰大澳及北角兩條「識郁」嘅橋，宣萱與「農夫」#陸永、#C君今集 再度合體！第五集《#基建Chill一萱》三人齊齊Chill遊啟德，由 - Instagram",
+        "summary": "宣萱 + 農夫再次合體Chill一「萱」玩轉啟德 農夫掘地種蘿蔔竟意外打開「摺疊空間」? 直闖最新6號幹線中九龍繞道（九龍灣段） 勁dope！ 繼上集挑戰大澳及北角兩條「識郁」嘅橋，宣萱與「農夫」#陸",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "九龍灣",
+        "has_location": true,
+        "hk80_northing": 821066,
+        "hk80_easting": 839382,
+        "nearest_lamppost": "AF2169 (34m)",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBMmFLSkNGYlhqbGxwbWxxSVZBd2tzWXpCNVl3OXhLdXRUYzJNdUVqWlUxV243dkNYdERsV2xkVjBaMEhEX0QybTJUcWlNTkNVcWRHZFR3?oc=5",
+        "published_at": "2026-12-16T10:34:19+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "宣萱 + 農夫再次合體Chill一「萱」玩轉啟德 農夫掘地種蘿蔔竟意外打開「摺疊空間」? 直闖最新6號幹線中九龍繞道（九龍灣段） 勁dope！ 繼上集挑戰大澳及北角兩條「識郁」嘅橋，宣萱與「農夫」#陸永、#C君今集 再度合體！第五集《#基建Chill一萱》三人齊齊Chill遊啟德，由 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBMmFLSkNGYlhqbGxwbWxxSVZBd2tzWXpCNVl3OXhLdXRUYzJNdUVqWlUxV243dkNYdERsV2xkVjBaMEhEX0QybTJUcWlNTkNVcWRHZFR3?oc=5",
+            "published_at": "2026-12-16T10:34:19+00:00",
+            "tier": "social"
+          }
         ]
       }
     },
@@ -9639,6 +9737,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-09-22T07:00:00+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "Google News HK"
         ]
       }
     },
