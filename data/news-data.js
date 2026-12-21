@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-21T12:47:00.217173+00:00",
-    "total_records": 296,
-    "mapped_records": 155,
+    "generated_at": "2026-12-21T14:46:39.705130+00:00",
+    "total_records": 297,
+    "mapped_records": 156,
     "unmapped_records": 141,
-    "new_events": 7,
-    "merged_reports": 14,
+    "new_events": 1,
+    "merged_reports": 22,
     "ai_enabled": true
   },
   "features": [
@@ -6477,6 +6477,43 @@ window.WISER_NEWS_DATA = {
       },
       "type": "Feature",
       "geometry": null
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.11867,
+          22.37128
+        ]
+      },
+      "properties": {
+        "id": "1d4cc613d6aff6e2",
+        "title": "【基建設施】香港黃金交易所主席張德熙表示，港金所初步有意在北部都會區發展黃金產業園區，張德熙解釋，主要整合倉儲、精煉、物流和檢測等服務，惟暫未有具體細節可披露。 張德熙透露，港金所計劃在荃灣設立容量達到500噸的黃金倉庫，預計明年首季可以啟用，存放黃金、白銀等貴金屬。 #港金所 #HKGX #北都 #黃金產業園 - Facebook",
+        "summary": "【基建設施】香港黃金交易所主席張德熙表示，港金所初步有意在北部都會區發展黃金產業園區，張德熙解釋，主要整合倉儲、精煉、物流和檢測等服務，惟暫未有具體細節可披露。 張德熙透露，港金所計劃在荃灣設立容量達",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "荃灣",
+        "has_location": true,
+        "hk80_northing": 825790,
+        "hk80_easting": 830273,
+        "nearest_lamppost": "AC1497 (45m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMirwhBVV95cUxOTGFVXzM4OHdjbUZnbDR0aldDWU9YSVQtX0Y5OFd1clUwVzZpSEpPeklteWIzWE9YXzBFRzMzZEJBNm02M0RvMmlDMkJrZUJVX2ZESWVUd1NaWDRZemF5VTFEOHlrWEs1V1NNSkJnMFJyNHhXU21KSlA2eFZ0akdUNndiSFhUaGZEWDlPZGlGR2Z2MFRmMFZwaTVYZ1IwRlloaHRuM0xtMFlFQkxBMWhta2ZYRFc5eHZLYlZ5NEM4a0pnSDBvMnRWWFJMT3FZZlRuVUJMcmNmYUM2UTBqbnBwUUY4UXFMaG5IRmZzSEYyVVJ2TFBTcy1NTmJqelFsaURQdHItOUYySllydzV0Ui1MY0o2NXFXT21rZkNwckZDOHdtXzRxcTBDOVZyakdCOHNTczYwdFlvX0U5a0VzWU1TdWFtdW1HR1J6RHAtNFNGT3dQMDJxakp6UjRpd013eUFaR1JrcEdPd2d0OUFQNGFvUXp0VzN6T0NmLVo1V3UyTm43eUdkQ0pOWnNNal80SDZUcXlUZnZhVWdxWlp1WDdEd3ZiZUdkWkFQWS0td25wYURWX0JZVHdxbll5X2N0UjUzNDFFTVZDalhRNmhFQkppQjRaYkllLTJqQklhYWFJT3hOZEtMUGpBTnQxYi1QLWxkWU00c0NYcGFOMVREbEE1X2ZYeWpzY2hfRFB6WnlTUHZVdU1RTmp1eEZKSTR4dUg4ZG12dkhMM0pmSWN3ZkJ2c3U2aHRLMXpBTElrdERVeThBSGFkSEl0Vk1sUU50OXRXb0VyeTlSSzF5ZExNYVNCNkdlenJCYWJka3g5Z1VlY3FHS2lwREcwZTlWNExGV0cwVkJDOUtfeHRUUUxqeVRGZGJKbWZqeEwxdlVVcFhMd1MxQUYtVFkzZUlzTWNVak0yWm5Ga092cjVCMThvU0U0WHBoY053Y3VsYmM3b2NwNXYwcGFqM3M4RjRJcjhQUUp0Z2JmSm9yTEdyY1RBUEZ6NkZodmMyMHk3SS11Z2VDdUJCTVBEUnJBUWxqNVl0VjZQU1BRa3lmdVhMREY2YjRXTENqVWJYUFFsQzJhbWZ1dXdfVzloU205aVloamg5NXc3Q29hUkprbTBSWkc5cHRIVU94MUJobWxNbi1VXzNNVHg1LTdPNTlsN3VoM09LbDJfWV9mQjVwQ2sxakF3eTBfLVV3ZGpDNTZfd1ptelpyVjR5N0J1elNpSUg3aE5peWFrZDRfVEJUMWc1R1ZxMTZ5SnFNYmd1LXNBRVQ4U0xpbXUxT3JCSnZobEktUWppQzB6RTBHaks4TmMxQ19pbjFXY0Q1LUE0XzNGa3Ytd1plX2lpRUtZdE1Hay1GbGlZWWpfaEZ2aENEaU9INGNEckZtanZqRXRUMFNNWVdRM1Z2bUhMekRUSE96Nl9FOWFpaFE?oc=5",
+        "published_at": "2026-12-15T07:46:02+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【基建設施】香港黃金交易所主席張德熙表示，港金所初步有意在北部都會區發展黃金產業園區，張德熙解釋，主要整合倉儲、精煉、物流和檢測等服務，惟暫未有具體細節可披露。 張德熙透露，港金所計劃在荃灣設立容量達到500噸的黃金倉庫，預計明年首季可以啟用，存放黃金、白銀等貴金屬。 #港金所 #HKGX #北都 #黃金產業園 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMirwhBVV95cUxOTGFVXzM4OHdjbUZnbDR0aldDWU9YSVQtX0Y5OFd1clUwVzZpSEpPeklteWIzWE9YXzBFRzMzZEJBNm02M0RvMmlDMkJrZUJVX2ZESWVUd1NaWDRZemF5VTFEOHlrWEs1V1NNSkJnMFJyNHhXU21KSlA2eFZ0akdUNndiSFhUaGZEWDlPZGlGR2Z2MFRmMFZwaTVYZ1IwRlloaHRuM0xtMFlFQkxBMWhta2ZYRFc5eHZLYlZ5NEM4a0pnSDBvMnRWWFJMT3FZZlRuVUJMcmNmYUM2UTBqbnBwUUY4UXFMaG5IRmZzSEYyVVJ2TFBTcy1NTmJqelFsaURQdHItOUYySllydzV0Ui1MY0o2NXFXT21rZkNwckZDOHdtXzRxcTBDOVZyakdCOHNTczYwdFlvX0U5a0VzWU1TdWFtdW1HR1J6RHAtNFNGT3dQMDJxakp6UjRpd013eUFaR1JrcEdPd2d0OUFQNGFvUXp0VzN6T0NmLVo1V3UyTm43eUdkQ0pOWnNNal80SDZUcXlUZnZhVWdxWlp1WDdEd3ZiZUdkWkFQWS0td25wYURWX0JZVHdxbll5X2N0UjUzNDFFTVZDalhRNmhFQkppQjRaYkllLTJqQklhYWFJT3hOZEtMUGpBTnQxYi1QLWxkWU00c0NYcGFOMVREbEE1X2ZYeWpzY2hfRFB6WnlTUHZVdU1RTmp1eEZKSTR4dUg4ZG12dkhMM0pmSWN3ZkJ2c3U2aHRLMXpBTElrdERVeThBSGFkSEl0Vk1sUU50OXRXb0VyeTlSSzF5ZExNYVNCNkdlenJCYWJka3g5Z1VlY3FHS2lwREcwZTlWNExGV0cwVkJDOUtfeHRUUUxqeVRGZGJKbWZqeEwxdlVVcFhMd1MxQUYtVFkzZUlzTWNVak0yWm5Ga092cjVCMThvU0U0WHBoY053Y3VsYmM3b2NwNXYwcGFqM3M4RjRJcjhQUUp0Z2JmSm9yTEdyY1RBUEZ6NkZodmMyMHk3SS11Z2VDdUJCTVBEUnJBUWxqNVl0VjZQU1BRa3lmdVhMREY2YjRXTENqVWJYUFFsQzJhbWZ1dXdfVzloU205aVloamg5NXc3Q29hUkprbTBSWkc5cHRIVU94MUJobWxNbi1VXzNNVHg1LTdPNTlsN3VoM09LbDJfWV9mQjVwQ2sxakF3eTBfLVV3ZGpDNTZfd1ptelpyVjR5N0J1elNpSUg3aE5peWFrZDRfVEJUMWc1R1ZxMTZ5SnFNYmd1LXNBRVQ4U0xpbXUxT3JCSnZobEktUWppQzB6RTBHaks4TmMxQ19pbjFXY0Q1LUE0XzNGa3Ytd1plX2lpRUtZdE1Hay1GbGlZWWpfaEZ2aENEaU9INGNEckZtanZqRXRUMFNNWVdRM1Z2bUhMekRUSE96Nl9FOWFpaFE?oc=5",
+            "published_at": "2026-12-15T07:46:02+00:00",
+            "tier": "social"
+          }
+        ]
+      }
     },
     {
       "type": "Feature",
