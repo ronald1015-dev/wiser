@@ -1,15 +1,114 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-21T08:53:38.707051+00:00",
-    "total_records": 285,
-    "mapped_records": 149,
-    "unmapped_records": 136,
-    "new_events": 2,
-    "merged_reports": 26,
+    "generated_at": "2026-12-21T10:45:22.049822+00:00",
+    "total_records": 289,
+    "mapped_records": 150,
+    "unmapped_records": 139,
+    "new_events": 4,
+    "merged_reports": 23,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "9fe68bb7751ac270",
+        "title": "長江基建集團(01038)出現大手成交10萬股，成交價$69.375，涉資693.75萬 - AAstocks",
+        "summary": "長江基建集團(01038)出現大手成交10萬股，成交價$69.375，涉資693.75萬 &nbsp;&nbsp; AAstocks",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vSjhHLTlJR1lDNVpoNVpqUEk0LWhfUTE3MGEtSTYxb0ZfZTVaNzRaM0FBTEEwWl84bTVGRGFfdkxpRHFiMDVjX29abDBnbms5c3RHSFBWZEpXT1Zmb190OEZqcXVJek91STdoNlB1Z2RGdVU?oc=5",
+        "published_at": "2026-12-21T09:53:33+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "長江基建集團(01038)出現大手成交10萬股，成交價$69.375，涉資693.75萬 - AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vSjhHLTlJR1lDNVpoNVpqUEk0LWhfUTE3MGEtSTYxb0ZfZTVaNzRaM0FBTEEwWl84bTVGRGFfdkxpRHFiMDVjX29abDBnbms5c3RHSFBWZEpXT1Zmb190OEZqcXVJek91STdoNlB1Z2RGdVU?oc=5",
+            "published_at": "2026-12-21T09:53:33+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1923,
+          22.37811
+        ]
+      },
+      "properties": {
+        "id": "e3e1b25846414e44",
+        "title": "地政總署公布沙田用地招標結果",
+        "summary": "地政總署今日（十二月二十一日）公布，一幅位於新界沙田石門大涌橋路與安心街交界的沙田市地段第626號用地，以三十二億八百萬元批予Newton Investments Limited（母公司: 長江實業集",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "沙田石門大涌橋路與安心街",
+        "has_location": true,
+        "hk80_northing": 826545,
+        "hk80_easting": 837857,
+        "nearest_lamppost": "EB3247 (44m)",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100529.htm",
+        "published_at": "2026-12-21T09:15:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "地政總署公布沙田用地招標結果",
+            "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100529.htm",
+            "published_at": "2026-12-21T09:15:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "799a1dab9f605dbf",
+        "title": "公務員優質服務獎勵計劃 政府跨部門公營房屋項目統籌專隊獲獎",
+        "summary": "公務員優質服務獎勵計劃舉行頒獎禮。政府跨部門公營房屋項目統籌專隊，獲得「『同一個政府』卓越獎」金獎。專隊由房屋署、土木工程拓展署、屋宇署、消防處、水務署、運輸署及地政總署組成。 房屋署助理處長王國興表",
+        "category": "water",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882337-20261221.htm",
+        "published_at": "2026-12-21T09:00:09+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "公務員優質服務獎勵計劃 政府跨部門公營房屋項目統籌專隊獲獎",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882337-20261221.htm",
+            "published_at": "2026-12-21T09:00:09+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -483,6 +582,37 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sV2NXdTAwSXMxcDhobG05Z0FpcmZUc2Y2dkg0cDNCcFlvelVLaXpqcEtKWlJJcEtsUHpoQTd1ZWE1V2xpWE9XNlNuU0NnVU9JQUxpcEpnbm5IVENXMkZvd3c0ZWgxeVpWUnZvWF9EV0FkbW8?oc=5",
             "published_at": "2026-12-21T02:11:00+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "2605ea1503dcdc1a",
+        "title": "北部都會區與灣區融合正重塑城市空間肌理與居民日常。在宏大規劃之外，社區規劃與研究如何轉化為有溫度的「地方營造（Placemaking）」，凝聚社群並保留在地文化？ 承接上期對藝術策展的探討，今期研討會我們將目光聚焦於「社區規劃及研究」！我們邀請了三位跨 - Instagram",
+        "summary": "北部都會區與灣區融合正重塑城市空間肌理與居民日常。在宏大規劃之外，社區規劃與研究如何轉化為有溫度的「地方營造（Placemaking）」，凝聚社群並保留在地文化？ 承接上期對藝術策展的探討，今期研討會",
+        "category": "construction",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04T1BVUzlCY2tfaDR5akZrMXFwNThobk9vRjNwV0oteE9UTjhMQkJoSGxGX25pM25JaWpQTldkSXpFbXV0alpsQnhLYjIxdWdKaVE?oc=5",
+        "published_at": "2026-12-21T01:59:21+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "北部都會區與灣區融合正重塑城市空間肌理與居民日常。在宏大規劃之外，社區規劃與研究如何轉化為有溫度的「地方營造（Placemaking）」，凝聚社群並保留在地文化？ 承接上期對藝術策展的探討，今期研討會我們將目光聚焦於「社區規劃及研究」！我們邀請了三位跨 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04T1BVUzlCY2tfaDR5akZrMXFwNThobk9vRjNwV0oteE9UTjhMQkJoSGxGX25pM25JaWpQTldkSXpFbXV0alpsQnhLYjIxdWdKaVE?oc=5",
+            "published_at": "2026-12-21T01:59:21+00:00",
+            "tier": "social"
           }
         ]
       }
@@ -1767,6 +1897,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-19T12:33:41.944489+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "on.cc 東網"
         ]
       }
     },
