@@ -1,15 +1,48 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-24T18:35:22.598143+00:00",
-    "total_records": 114,
-    "mapped_records": 79,
-    "unmapped_records": 35,
-    "new_events": 3,
-    "merged_reports": 14,
+    "generated_at": "2026-12-24T20:31:39.920126+00:00",
+    "total_records": 118,
+    "mapped_records": 81,
+    "unmapped_records": 37,
+    "new_events": 4,
+    "merged_reports": 18,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "350084dcf97e9b18",
+        "title": "車輛追撞事故致起火釀1死 3車受損",
+        "summary": "車輛追撞事故致起火釀1死 3車受損",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225040524578-1225_00822_001.html",
+        "published_at": "2026-12-24T20:30:50.896435+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "車輛追撞事故致起火釀1死 3車受損",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225040524578-1225_00822_001.html",
+            "published_at": "2026-12-24T20:30:50.896435+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -182,6 +215,48 @@
             "title": "渣打料AI基建投資 全球累計達9萬億美元|香港經濟日報 - 香港經濟日報HKET",
             "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQYXlscmQ4eWl1U2ZKSFNSaEhkb3RnVlpzWU1DTGdPME5tb3Z3WjVIS0RnUUF5QXJXSUlFNzNEY1BGejRXNTJoVXZsU1BsOFNKSDRLX2cxYUd5ZlV4OVBjY3VuQXhSSWlBWDktY1VNTlUwSGxsbEJ1WHFUdG1uMl96eTg5X1pydUV4bVVnWUVxMjhESUc0OGdIUEs0LXBuempuZU5CLTktcHdUbFpyRDBHdGxUWWhaWTRha3doZHRTT2Y1SjN4MmhlTm9XUW0ya0JBLWpzM1NBdnFxNHFaQm4zUVNDUFRzZDBiT2JEWVA0QUY2eEl1NDJKYjAyN19WTWJMV0VmWUhsR3kzbVRjY0tkblNTTzNjSDg2WC03aUlPajI0YTc1NVdv?oc=5",
             "published_at": "2026-12-24T16:29:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "香港基建工程新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18105,
+          22.34178
+        ]
+      },
+      "properties": {
+        "id": "3c1cff42acb67bdb",
+        "title": "港台電視 32 廣播道會客室 - 千億基建點回本？金澤培帶領港鐵挑戰「快、靚、平」 - 香港電台",
+        "summary": "港台電視 32 廣播道會客室 - 千億基建點回本？金澤培帶領港鐵挑戰「快、靚、平」 &nbsp;&nbsp; 香港電台",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "廣播道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 822522,
+        "hk80_easting": 836698,
+        "nearest_lamppost": "AF1888 (57m)",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45VHZFd3llNFQtUVBJN1JSZjhMVTRseGYtTE9ySXY0aU9ROS03MFNoWmJpWTdveGZYaVY2ZzNTa1drUGxabFJFdHFyWEFBalhLU3V2WktnWXFVUFFUQ1pYRkdPejh1MzhWcldhOG9fZE43MG5KY2V2ajlGOA?oc=5",
+        "published_at": "2026-12-24T16:17:26+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "港台電視 32 廣播道會客室 - 千億基建點回本？金澤培帶領港鐵挑戰「快、靚、平」 - 香港電台",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45VHZFd3llNFQtUVBJN1JSZjhMVTRseGYtTE9ySXY0aU9ROS03MFNoWmJpWTdveGZYaVY2ZzNTa1drUGxabFJFdHFyWEFBalhLU3V2WktnWXFVUFFUQ1pYRkdPejh1MzhWcldhOG9fZE43MG5KY2V2ajlGOA?oc=5",
+            "published_at": "2026-12-24T16:17:26+00:00",
             "tier": "media"
           }
         ]
@@ -2350,8 +2425,47 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.07744,
-          22.49942
+          114.15326,
+          22.2774
+        ]
+      },
+      "properties": {
+        "id": "59ad9eba68bde243",
+        "title": "【羅便臣道車禍．天眼直擊｜電動車停車場落斜 高速撞穿圍牆欄杆】 今日（22日）早上半山發生奪命車禍，一輛電動車於舊山頂道柏詩苑停車場失事撞塌圍牆，直墮約20米下的羅便臣道反轉起火，62歲菲律賓籍男司機當場不治。網上流傳涉事停車場的閉路電視片段，顯示 - Instagram",
+        "summary": "【羅便臣道車禍．天眼直擊｜電動車停車場落斜 高速撞穿圍牆欄杆】 今日（22日）早上半山發生奪命車禍，一輛電動車於舊山頂道柏詩苑停車場失事撞塌圍牆，直墮約20米下的羅便臣道反轉起火，62歲菲律賓籍男司機",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "山頂道柏詩苑",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 815393,
+        "hk80_easting": 833834,
+        "nearest_lamppost": "14662 (41m)",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb3U2VXdaWm84OWZvTnh0SFRYOEdtZWMwRXhzWFVWZms2eGx2UGZ0WnRjTEd3Z1lyZTJyM1ZHbEZjOC1IUU55QU83bnFxbnRPV2Rib0tR?oc=5",
+        "published_at": "2026-12-22T10:51:56+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【羅便臣道車禍．天眼直擊｜電動車停車場落斜 高速撞穿圍牆欄杆】 今日（22日）早上半山發生奪命車禍，一輛電動車於舊山頂道柏詩苑停車場失事撞塌圍牆，直墮約20米下的羅便臣道反轉起火，62歲菲律賓籍男司機當場不治。網上流傳涉事停車場的閉路電視片段，顯示 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb3U2VXdaWm84OWZvTnh0SFRYOEdtZWMwRXhzWFVWZms2eGx2UGZ0WnRjTEd3Z1lyZTJyM1ZHbEZjOC1IUU55QU83bnFxbnRPV2Rib0tR?oc=5",
+            "published_at": "2026-12-22T10:51:56+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
         ]
       },
       "properties": {
@@ -2361,18 +2475,18 @@
         "category": "construction",
         "priority": "P3",
         "department": "發展局 / 路政署 / 運流局",
-        "location_name": "新田",
+        "location_name": "洪水橋",
         "has_location": true,
         "loc_precision": "district",
-        "hk80_northing": 839982,
-        "hk80_easting": 826037,
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
         "nearest_lamppost": "FC0690 (104m)",
         "source": "Instagram 公開貼文",
         "source_tier": "social",
         "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14LUM0Q1ZnVTJQOUg5UTJpeE5fbmRvUHU3MFVxaDBzUVNoSk9Cd2FmdjJ0aU1HUTZPVnVtZ3ZoUVRsNENTOFpUNEJZck9kYUFLcFE?oc=5",
         "published_at": "2026-12-22T09:00:06+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "Instagram 公開貼文",
@@ -2380,10 +2494,18 @@
             "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14LUM0Q1ZnVTJQOUg5UTJpeE5fbmRvUHU3MFVxaDBzUVNoSk9Cd2FmdjJ0aU1HUTZPVnVtZ3ZoUVRsNENTOFpUNEJZck9kYUFLcFE?oc=5",
             "published_at": "2026-12-22T09:00:06+00:00",
             "tier": "social"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【《基礎建設債券報告2026 》和 《綠色債券報告2026》今日發布】 政府今日發布《基礎建設債券報告2026》和《綠色債券報告2026》。 財經事務及庫務局（財庫局）局長許正宇表示：「《基礎建設債券報告2026》和《綠色債券報告2026》分別闡述政府基礎建設債券（基建債）計劃和政府可持續債券計劃下發行的綠色債券（綠債）所募得資金的分配情況。基建債募得的資金已撥入基本工程儲備基金，而發行綠債所募得的資金則全數分配或預留予綠色項目。」 「這些資金對香港的長遠發展，無論是在基建方面，推動香港的可持續金融發展，還是鞏固香港的國際金融中心地位均有堅實的支持作用，也配合《香港五年規劃》的路向，以「金融＋」策略推動產業和綠色發展。當中，基建債募得資金有助加快推進北部都會區（北都）等惠及經濟民生的基建和城市建設，進一步提升香港競爭力和市民生活質素。基建債亦為市民提供安全和穩定的投資選項，讓市民參與推動香港長遠發展的基建項目並同時受惠其中。」 截至今年3月，政府已發行約2,293億港元等值基建債，募得資金已全數分配或預留予基建項目，包括20項位於北都的重要發展項目，例如新田科技城（包括河套區）、古洞北／粉嶺北新發展區、洪水橋／厦村新發展區、元朗南新發展區及流浮山新發展區等。 許正宇補充說：「除募得資金的分配情況外，《綠色債券報告2026》也詳述獲融資的多個本地綠色項目的預期環境效益，報告內容由政府委聘的香港品質保證局核實。報告透過全面並具透明度的方式向投資者展示其投資對可持續發展的實際貢獻，既為潛在發行人樹立良好市場範例，同時亦提升公眾對綠色金融發展的關注，進一步鞏固香港作為區內綠色金融樞紐的地位。」 政府至今已發行約2,780億港元等值綠債，募得資金已全數分配或預留予綠色項目，包括沙田濾水廠原地重置工程（南廠）、香港中醫醫院和北區雨水排放系統改善工程 - 第1期等。 許正宇說：「北都是香港未來發展的重要新引擎，除透過基本工程儲備基金推展北都項目外，財庫局亦聯同金融管理局積極研究在現行的銀行業資本要求框架下，釋放更多融資彈性，從而助力園區公司和資助大學等政府關聯機構推進北都的發展。就此，政府建議修訂《銀行業（資本）規則》，指定包括11間專上院校和3間園區公司的政府關聯機構為「本地公營單位」。此舉有助降低銀行資金成本，促進相關機構獲取銀行融資，以加速落實北都項目。政府擬 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi0gZBVV95cUxQa0hCVEVrVjNwaXhONm4tWFZFQXVmelp2WlVGUlptWHFYRDVmVUkxX1FfWEp0UzRteHhka0NqTVRYOXVtR1U5UzlPM0NHOUNuREtmaWk5SmRjSGJVb3FwXzlOYmxNVzJuQU05Xy1FNHQ4cWZGaC13SGRCOXkxMlhvR2hUekF6b3RIZnFnbmV6bFFMNGNZV3JLOW1zbEhSaUt5WjFJWnNiU21NTmZZREx5TkViMWdudVkwVlZYRW52N0Z5eEVGQVNyZ0FfY1NPYkE1UUNhMnF6S1FUNkxFS1NLWDY0X2xVby1VNlZ3V3lONzk5NERNSS1qUFJXQnRjdDRrZHRjajRWQ2N4MHRXbWFEbFpCcnlJMHp6Wll4clhIZDF3eU43UUJ3MF92bHEyaWU3RkNvQzlRWVc2dC1RTHZJSnlyM0laZnhwc0dlZzkwMkpjcVN4RHh1UEUzbmVsTkUwbHYzSF9RdnlVRFZPU3hWNTQzQ1FkNWxycXc3OV9Ibmw2RWJxSVFKblpoeXhWTXRfMFcyVVpuZHpNR2RGNEo2SjA0UGFZU290V256al9HRlo0S0pxNU9PSkJ1SFdCODBFcE9qOGgwYWh1TDZPUm1NLXRPTkRMeEdYWXhkNnlLMEsxaUVHR2ZIQzJpTlJCb1VPR0prcGlfcmpyN3dsNjlSUnU4UFNWbzN4WVVSWmZFTHJqejBZUUVsYXdBclZ5YkpkeGJhNmFXMTF0UnRjUGk1aVNwWFNzUFV4T2NQcl9NdVpiT3NUc1RSdEVfb1ZUVVUxejZCTG5uVm15eGZyTmJuclFwWl9BdnhyX01tZWtOQklRQnAyTnB3SzU2TF8yTGExYUl2VnZFaTZFZFByNnk3b0QzTTdSSDRPdi1HQ045bkJIQ1FZNXpsQWRZNzktMUlPd1FIVThGekNXbHBzRW5PRmkwVG1ORE4yZjNKdUUyOUVLR3dQbzJIUnctWmZiSThVeVJ4UmZ4ZjB5OFRpUkhPdm9Wc29GUVJXRjAwclUxZTFENjVxZmcxcGp2ZWNDcjBVV1NpMVplMVRoQklqQ2ZaZU94VVBtXzdQcWhxN2I5Mk43SVdVZGJGY2VialVtYndQVHozSnQ1TEdSTUx0MWxEVTZB?oc=5",
+            "published_at": "2026-12-22T06:00:02+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
-          "Instagram 公開貼文"
+          "Instagram 公開貼文",
+          "Facebook 公開貼文"
         ]
       }
     },
@@ -2434,8 +2556,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.9586,
-          22.23495
+          113.94059,
+          22.28024
         ]
       },
       "properties": {
@@ -2445,18 +2567,18 @@
         "category": "traffic",
         "priority": "P2",
         "department": "運輸署 (TD)",
-        "location_name": "大嶼山",
+        "location_name": "大嶼山東涌道",
         "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 810709,
-        "hk80_easting": 813766,
-        "nearest_lamppost": "",
+        "loc_precision": "exact",
+        "hk80_northing": 815727,
+        "hk80_easting": 811917,
+        "nearest_lamppost": "FC2535 (26m)",
         "source": "on.cc 東網",
         "source_tier": "media",
         "has_social": false,
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLV9LRjY4X05OaFF4MXpUeGNTZm96bUpTczNPclNaeEpnaXkwU2lJblBXT0F0endtNlNYWFRmS09NaHdHeGhXM1NFYTN0bnpYNHFuc3hia21kNk05akI5MWJvYm55cHdMRURXckhHTjJFUlc2dlRjTTZQRGJZQTJqWFI0c1dXaWlpLW1r?oc=5",
-        "published_at": "2026-12-22T04:19:49+00:00",
-        "report_count": 1,
+        "published_at": "2026-12-22T08:24:16+00:00",
+        "report_count": 2,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -2464,7 +2586,18 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLV9LRjY4X05OaFF4MXpUeGNTZm96bUpTczNPclNaeEpnaXkwU2lJblBXT0F0endtNlNYWFRmS09NaHdHeGhXM1NFYTN0bnpYNHFuc3hia21kNk05akI5MWJvYm55cHdMRURXckhHTjJFUlc2dlRjTTZQRGJZQTJqWFI0c1dXaWlpLW1r?oc=5",
             "published_at": "2026-12-22T04:19:49+00:00",
             "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "大嶼山東涌道兩車相撞 貨車女乘客送院搶救後不治 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOVFQ1UUZ6NENzMGlQY1dReGhVV0VsRjFfbU9PbVpXTTRlUFY2MXVCUGtQTlZtdWtfc2h2amhfZlhHLUNPNlFkcUdhODlzT09nelpMdzBUa2FJSGJiYldlV1Z1X0s5al9JRFd5Vl9fNHJ2VExEdy1WdUhwWThzSTBiTU1mS3ZhMV9FaU5tUEl1dS1PX0FTNk5sT2ZFQTc3Vk9rc01uMnBaRWVZU3dpNFQzN2FjcnBlRVJnbElabldCV21XLTBld09RcDY3RXNRRDlFQmFxdWNac2pYV3hNazVRVlpISElCQzhCMm9jdWVBMkJWS2o0b2VkQTgyOEFjUjNyUGNhRVMtdkd4WFRBUDhRVXNtUmdiQk1UYm5FdTllNm5JOVg2bjN0MWhlMzRPczE2RVo1WERoRVZCNGgwQk1pUWptQzJqaFp3MDJZMTFZYw?oc=5",
+            "published_at": "2026-12-22T08:24:16+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "TVB 無綫新聞"
         ]
       }
     },
@@ -4065,6 +4198,39 @@
             "title": "香港人工島焚化爐發生火警 一人不適送院 - www.hkcna.hk",
             "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vejlKMDNma2tmem4wMk5hczM2U2d3MU9GMEJoem5KRW9pS1JSSlRGcjY3bEo4dEdVUkJqVTFwSlRWeTZKZDgyX0FWREdVTjZ5aGlDTmdnV2pPdExlcF9jRElybF9ndGgwTk9OekNZaw?oc=5",
             "published_at": "2026-10-27T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "fc28d3c40159626f",
+        "title": "圖輯｜從塌樹到餐桌 香港木庫開放日 - 集誌社",
+        "summary": "圖輯｜從塌樹到餐桌 香港木庫開放日 &nbsp;&nbsp; 集誌社",
+        "category": "tree",
+        "priority": "P2",
+        "department": "康文署 / 路政署",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdnhKZkVuak5QYnZmM1FPdVJTcEo3eEJzcXFSQmJybDUtX3dWVzh0Ti1jcHg2a3VNbFVXOW1hQ25UMU9KVW1RYXB6Vmh1Zzh2RkNiZ1BkSkpiRFNyczh5VUt6dDRLQnVUd2dGVkk0QnJGY1Q4MzZaRV9NU1BrdXAyWG9HRjBvcmZMOF9BZWMwRkNxUlpLUXlWTmJYQl84VHE1cU5admd3bHM4NThsd3pJZW5OSlVrN1dqZ2VpNnN1QVcwMVZPUUN3dEg5WnlaRTRjRVptcHVnbUZ3UlNWU0RRUVR4RDFaVERObkFjVXVRa1FCbXE1VTdnbGk5cVVESGZUcW5aX1RZQjBYZUZCb2hN?oc=5",
+        "published_at": "2026-10-25T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "圖輯｜從塌樹到餐桌 香港木庫開放日 - 集誌社",
+            "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdnhKZkVuak5QYnZmM1FPdVJTcEo3eEJzcXFSQmJybDUtX3dWVzh0Ti1jcHg2a3VNbFVXOW1hQ25UMU9KVW1RYXB6Vmh1Zzh2RkNiZ1BkSkpiRFNyczh5VUt6dDRLQnVUd2dGVkk0QnJGY1Q4MzZaRV9NU1BrdXAyWG9HRjBvcmZMOF9BZWMwRkNxUlpLUXlWTmJYQl84VHE1cU5admd3bHM4NThsd3pJZW5OSlVrN1dqZ2VpNnN1QVcwMVZPUUN3dEg5WnlaRTRjRVptcHVnbUZ3UlNWU0RRUVR4RDFaVERObkFjVXVRa1FCbXE1VTdnbGk5cVVESGZUcW5aX1RZQjBYZUZCb2hN?oc=5",
+            "published_at": "2026-10-25T07:00:00+00:00",
             "tier": "media"
           }
         ]
