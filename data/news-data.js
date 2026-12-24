@@ -1,15 +1,93 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-24T16:40:38.919764+00:00",
-    "total_records": 112,
-    "mapped_records": 77,
+    "generated_at": "2026-12-24T18:35:22.598143+00:00",
+    "total_records": 114,
+    "mapped_records": 79,
     "unmapped_records": 35,
-    "new_events": 17,
-    "merged_reports": 20,
+    "new_events": 3,
+    "merged_reports": 14,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.31954,
+          22.39787
+        ]
+      },
+      "properties": {
+        "id": "e24078341da6cb3a",
+        "title": "錦上路兩車相撞 疑女乘客坐路中與人爭執 1司機涉酒駕被捕",
+        "summary": "錦上路兩車相撞 疑女乘客坐路中與人爭執 1司機涉酒駕被捕",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "女乘客坐路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 828740,
+        "hk80_easting": 850959,
+        "nearest_lamppost": "N2261 (50m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225005923034-1225_00822_001.html",
+        "published_at": "2026-12-24T18:34:42.351238+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "錦上路兩車相撞 疑女乘客坐路中與人爭執 1司機涉酒駕被捕",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225005923034-1225_00822_001.html",
+            "published_at": "2026-12-24T18:34:42.351238+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.06276,
+          22.43427
+        ]
+      },
+      "properties": {
+        "id": "145aa62edf1b58e2",
+        "title": "八鄉兩車相撞　長髮女又跌又跪理論　一司機吹波波超標｜有片",
+        "summary": "八鄉發生車禍。昨日（24日）正值平安夜，晚上11時許，兩輛私家車在錦上路近吳家村對開相撞，一人頸部受輕傷，兩車司機在場接受酒精呼氣測試。據了 在Google 追蹤《香港01》 港聞 突發 八鄉兩車相撞",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "兩輛私家車在錦上路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 832769,
+        "hk80_easting": 824521,
+        "nearest_lamppost": "AD4880 (146m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60425662/八鄉兩車相撞-長髮女又跌又跪理論-一司機吹波波超標-有片",
+        "published_at": "2026-12-24T17:50:14+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "八鄉兩車相撞　長髮女又跌又跪理論　一司機吹波波超標｜有片",
+            "url": "https://www.hk01.com/突發/60425662/八鄉兩車相撞-長髮女又跌又跪理論-一司機吹波波超標-有片",
+            "published_at": "2026-12-24T17:50:14+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -2090,11 +2168,11 @@ window.WISER_NEWS_DATA = {
         "hk80_easting": 817606,
         "nearest_lamppost": "AD2834 (75m)",
         "source": "Facebook 公開貼文",
-        "source_tier": "social",
+        "source_tier": "media",
         "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMi9wZBVV95cUxOa2x2NFkwLWZVR0JyTmpvejVQZzVPcTYzLWV1cjhlZjhoVU1JQUhzbnQ4UW9tLVNFcUFhbG9nR1JmdjBGR0ZNZ0V2ZmRIbzZoRFN0WkRkM2w5OFBwV3BXbzhrUVYzZmtxLXlWdmhVX0wtcHg0NzhIRWg0eGxQYWI2TnBYN1FpTEdfM0F4S3NlaU1laVBQQ3g2OVlCVnRPSHZZSHY5V1g2UktCU042VC15S0lhR1ZtNXdlVC1Uc3VSNEFWcFpGbG5rMUVyUnZobXQtay1sTVdNU0hrWEZTQXFDczJTQ1dzRV9Qb2RVRmQ0LWpyOGQ2QkEwdEx5c3pQYkx2WkNwSW12NHR2MUx4aS01WGJ6SHlOaEhSZFl2MDlMd1BiX0RRU1BvV2NIWnNQVVJXQzIzTDJzOEQ1Rl9VZ19fM3VJdVlRdWJsTU1hZmRZTHUzdDZqU2FVX2doZDVQSFNCYkZIYjlvRTZac3JpQkZfR0J0enNQN0JnTFV4MVo4bzQ0VkpMeHdGak5IVWdZVHBqbVpnVjg5MjhUY1hQNkp6OXFBWWhLTi1EUzUzQTZJRFZJQTBwNnBDOGN2bUVaU0RUZU1HUGtFTko0cHRlQU1pS19IUVd2Q193R29OOTZ0NTV1OXI0SkROcWV2NHk4MUNqcXJheDhJSFZIZld1Q3VwM3QxdmR3eV9ORmFMVWgxckFaMXhWUEJja3RtRC1TMmtFUnhYU3ZKTk1mbV9NRHA4cHI5S0d5Qkx5UkV0SlVEVzROWnY2OXhUQzRaeEVPdl95VUh0OGlfWDJqMmJkYnhkQ2ZIT1RtbnN1a1NFQ2EtR2U2bEFCNnhmT1Z4Y01aVlpGbVJPbzg0MTZteTA3Q2FCb3pSODFRWUZZbFNGdzUyOWFUWE9FRmMxQmpFUHAyQXJucTlkR2RlS1NDejNKS3JQdEVqN3g1QVU3NGZvXzB1Z19KX0FvZUtxSHZCLTdOU0xCT3QxVjNyWG8yTzRQSWwwWkVKMnh4TGxvWGJrYmwyU0hDLUNTUFEwWVpaLWlScERneW81VDFmV2tHaGtlcmNRNXlwS09GUDNNcFF3SllRY1Qwd0NqbHNoa0FFVDBRMnh2T0hRelEtRDU4ckZvYUNQX2FWVGJELW9BRno4aXU3RjI4V09scnQtUktENXVjamZXUGFoai1udw?oc=5",
         "published_at": "2026-12-23T04:00:26+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "Facebook 公開貼文",
@@ -2102,7 +2180,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMi9wZBVV95cUxOa2x2NFkwLWZVR0JyTmpvejVQZzVPcTYzLWV1cjhlZjhoVU1JQUhzbnQ4UW9tLVNFcUFhbG9nR1JmdjBGR0ZNZ0V2ZmRIbzZoRFN0WkRkM2w5OFBwV3BXbzhrUVYzZmtxLXlWdmhVX0wtcHg0NzhIRWg0eGxQYWI2TnBYN1FpTEdfM0F4S3NlaU1laVBQQ3g2OVlCVnRPSHZZSHY5V1g2UktCU042VC15S0lhR1ZtNXdlVC1Uc3VSNEFWcFpGbG5rMUVyUnZobXQtay1sTVdNU0hrWEZTQXFDczJTQ1dzRV9Qb2RVRmQ0LWpyOGQ2QkEwdEx5c3pQYkx2WkNwSW12NHR2MUx4aS01WGJ6SHlOaEhSZFl2MDlMd1BiX0RRU1BvV2NIWnNQVVJXQzIzTDJzOEQ1Rl9VZ19fM3VJdVlRdWJsTU1hZmRZTHUzdDZqU2FVX2doZDVQSFNCYkZIYjlvRTZac3JpQkZfR0J0enNQN0JnTFV4MVo4bzQ0VkpMeHdGak5IVWdZVHBqbVpnVjg5MjhUY1hQNkp6OXFBWWhLTi1EUzUzQTZJRFZJQTBwNnBDOGN2bUVaU0RUZU1HUGtFTko0cHRlQU1pS19IUVd2Q193R29OOTZ0NTV1OXI0SkROcWV2NHk4MUNqcXJheDhJSFZIZld1Q3VwM3QxdmR3eV9ORmFMVWgxckFaMXhWUEJja3RtRC1TMmtFUnhYU3ZKTk1mbV9NRHA4cHI5S0d5Qkx5UkV0SlVEVzROWnY2OXhUQzRaeEVPdl95VUh0OGlfWDJqMmJkYnhkQ2ZIT1RtbnN1a1NFQ2EtR2U2bEFCNnhmT1Z4Y01aVlpGbVJPbzg0MTZteTA3Q2FCb3pSODFRWUZZbFNGdzUyOWFUWE9FRmMxQmpFUHAyQXJucTlkR2RlS1NDejNKS3JQdEVqN3g1QVU3NGZvXzB1Z19KX0FvZUtxSHZCLTdOU0xCT3QxVjNyWG8yTzRQSWwwWkVKMnh4TGxvWGJrYmwyU0hDLUNTUFEwWVpaLWlScERneW81VDFmV2tHaGtlcmNRNXlwS09GUDNNcFF3SllRY1Qwd0NqbHNoa0FFVDBRMnh2T0hRelEtRDU4ckZvYUNQX2FWVGJELW9BRno4aXU3RjI4V09scnQtUktENXVjamZXUGFoai1udw?oc=5",
             "published_at": "2026-12-23T04:00:26+00:00",
             "tier": "social"
+          },
+          {
+            "source": "香港基建工程新聞",
+            "title": "發展提速/基建債發行2293億 助力北都20項目建設 財庫局︰以「金融＋」推動產業發展 提升香港競爭力 - 大公文匯網",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpSHk3WnlVbUZkaFduR1NnWDFrRFpBRllmY01rV1hsUUFyWnBJZVo0OFRFdnFNaFlwSDhYb1ZWaTZoZFpaZnNadTZDR29XMTJ0RGVBM3BiSzJGbk1ZRjFIMjl0U3VxakQxSWRlejc2X1c5QlBr?oc=5",
+            "published_at": "2026-12-22T20:26:23+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "Facebook 公開貼文",
+          "香港基建工程新聞"
         ]
       }
     },
@@ -2214,56 +2303,6 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-22T21:43:48+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.99559,
-          22.43294
-        ]
-      },
-      "properties": {
-        "id": "9c98fef51201bb59",
-        "title": "發展提速/基建債發行2293億 助力北都20項目建設 財庫局︰以「金融＋」推動產業發展 提升香港競爭力 - 大公文匯網",
-        "summary": "發展提速/基建債發行2293億 助力北都20項目建設 財庫局︰以「金融＋」推動產業發展 提升香港競爭力 &nbsp;&nbsp; 大公文匯網",
-        "category": "construction",
-        "priority": "P3",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "洪水橋",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 832628,
-        "hk80_easting": 817606,
-        "nearest_lamppost": "AD2834 (75m)",
-        "source": "香港基建工程新聞",
-        "source_tier": "media",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpSHk3WnlVbUZkaFduR1NnWDFrRFpBRllmY01rV1hsUUFyWnBJZVo0OFRFdnFNaFlwSDhYb1ZWaTZoZFpaZnNadTZDR29XMTJ0RGVBM3BiSzJGbk1ZRjFIMjl0U3VxakQxSWRlejc2X1c5QlBr?oc=5",
-        "published_at": "2026-12-22T20:26:23+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "香港基建工程新聞",
-            "title": "發展提速/基建債發行2293億 助力北都20項目建設 財庫局︰以「金融＋」推動產業發展 提升香港競爭力 - 大公文匯網",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpSHk3WnlVbUZkaFduR1NnWDFrRFpBRllmY01rV1hsUUFyWnBJZVo0OFRFdnFNaFlwSDhYb1ZWaTZoZFpaZnNadTZDR29XMTJ0RGVBM3BiSzJGbk1ZRjFIMjl0U3VxakQxSWRlejc2X1c5QlBr?oc=5",
-            "published_at": "2026-12-22T20:26:23+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Facebook 公開貼文",
-            "title": "【《基礎建設債券報告2026 》和 《綠色債券報告2026》今日發布】 政府今日發布《基礎建設債券報告2026》和《綠色債券報告2026》。 財經事務及庫務局（財庫局）局長許正宇表示：「《基礎建設債券報告2026》和《綠色債券報告2026》分別闡述政府基礎建設債券（基建債）計劃和政府可持續債券計劃下發行的綠色債券（綠債）所募得資金的分配情況。基建債募得的資金已撥入基本工程儲備基金，而發行綠債所募得的資金則全數分配或預留予綠色項目。」 「這些資金對香港的長遠發展，無論是在基建方面，推動香港的可持續金融發展，還是鞏固香港的國際金融中心地位均有堅實的支持作用，也配合《香港五年規劃》的路向，以「金融＋」策略推動產業和綠色發展。當中，基建債募得資金有助加快推進北部都會區（北都）等惠及經濟民生的基建和城市建設，進一步提升香港競爭力和市民生活質素。基建債亦為市民提供安全和穩定的投資選項，讓市民參與推動香港長遠發展的基建項目並同時受惠其中。」 截至今年3月，政府已發行約2,293億港元等值基建債，募得資金已全數分配或預留予基建項目，包括20項位於北都的重要發展項目，例如新田科技城（包括河套區）、古洞北／粉嶺北新發展區、洪水橋／厦村新發展區、元朗南新發展區及流浮山新發展區等。 許正宇補充說：「除募得資金的分配情況外，《綠色債券報告2026》也詳述獲融資的多個本地綠色項目的預期環境效益，報告內容由政府委聘的香港品質保證局核實。報告透過全面並具透明度的方式向投資者展示其投資對可持續發展的實際貢獻，既為潛在發行人樹立良好市場範例，同時亦提升公眾對綠色金融發展的關注，進一步鞏固香港作為區內綠色金融樞紐的地位。」 政府至今已發行約2,780億港元等值綠債，募得資金已全數分配或預留予綠色項目，包括沙田濾水廠原地重置工程（南廠）、香港中醫醫院和北區雨水排放系統改善工程 - 第1期等。 許正宇說：「北都是香港未來發展的重要新引擎，除透過基本工程儲備基金推展北都項目外，財庫局亦聯同金融管理局積極研究在現行的銀行業資本要求框架下，釋放更多融資彈性，從而助力園區公司和資助大學等政府關聯機構推進北都的發展。就此，政府建議修訂《銀行業（資本）規則》，指定包括11間專上院校和3間園區公司的政府關聯機構為「本地公營單位」。此舉有助降低銀行資金成本，促進相關機構獲取銀行融資，以加速落實北都項目。政府擬 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMi0gZBVV95cUxQa0hCVEVrVjNwaXhONm4tWFZFQXVmelp2WlVGUlptWHFYRDVmVUkxX1FfWEp0UzRteHhka0NqTVRYOXVtR1U5UzlPM0NHOUNuREtmaWk5SmRjSGJVb3FwXzlOYmxNVzJuQU05Xy1FNHQ4cWZGaC13SGRCOXkxMlhvR2hUekF6b3RIZnFnbmV6bFFMNGNZV3JLOW1zbEhSaUt5WjFJWnNiU21NTmZZREx5TkViMWdudVkwVlZYRW52N0Z5eEVGQVNyZ0FfY1NPYkE1UUNhMnF6S1FUNkxFS1NLWDY0X2xVby1VNlZ3V3lONzk5NERNSS1qUFJXQnRjdDRrZHRjajRWQ2N4MHRXbWFEbFpCcnlJMHp6Wll4clhIZDF3eU43UUJ3MF92bHEyaWU3RkNvQzlRWVc2dC1RTHZJSnlyM0laZnhwc0dlZzkwMkpjcVN4RHh1UEUzbmVsTkUwbHYzSF9RdnlVRFZPU3hWNTQzQ1FkNWxycXc3OV9Ibmw2RWJxSVFKblpoeXhWTXRfMFcyVVpuZHpNR2RGNEo2SjA0UGFZU290V256al9HRlo0S0pxNU9PSkJ1SFdCODBFcE9qOGgwYWh1TDZPUm1NLXRPTkRMeEdYWXhkNnlLMEsxaUVHR2ZIQzJpTlJCb1VPR0prcGlfcmpyN3dsNjlSUnU4UFNWbzN4WVVSWmZFTHJqejBZUUVsYXdBclZ5YkpkeGJhNmFXMTF0UnRjUGk1aVNwWFNzUFV4T2NQcl9NdVpiT3NUc1RSdEVfb1ZUVVUxejZCTG5uVm15eGZyTmJuclFwWl9BdnhyX01tZWtOQklRQnAyTnB3SzU2TF8yTGExYUl2VnZFaTZFZFByNnk3b0QzTTdSSDRPdi1HQ045bkJIQ1FZNXpsQWRZNzktMUlPd1FIVThGekNXbHBzRW5PRmkwVG1ORE4yZjNKdUUyOUVLR3dQbzJIUnctWmZiSThVeVJ4UmZ4ZjB5OFRpUkhPdm9Wc29GUVJXRjAwclUxZTFENjVxZmcxcGp2ZWNDcjBVV1NpMVplMVRoQklqQ2ZaZU94VVBtXzdQcWhxN2I5Mk43SVdVZGJGY2VialVtYndQVHozSnQ1TEdSTUx0MWxEVTZB?oc=5",
-            "published_at": "2026-12-22T06:00:02+00:00",
-            "tier": "social"
-          }
-        ],
-        "sources_list": [
-          "香港基建工程新聞",
-          "Facebook 公開貼文"
         ]
       }
     },
@@ -3921,6 +3960,45 @@ window.WISER_NEWS_DATA = {
             "title": "物聯網火警系統擴展助舊樓平衡消防安全- 香港 - 香港文匯報",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YbnUzYzNpd0JJcUE2QWpzN1lOb0VKUGFmeVlRbFZ2d2hKNkpfVk5ycnhmWENXWEI3ZWVENjBYckNzTklaT2laSFRHV3V2NUVxWFVkNTk4TXJPTVByb2N1WUFweXNBS0tKTXl4OWZXOV9Jck5SYURR?oc=5",
             "published_at": "2026-11-27T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19417,
+          22.34132
+        ]
+      },
+      "properties": {
+        "id": "aa01362a7a7b461c",
+        "title": "(有片) 黃大仙下邨再有火警龍和樓100人疏散有住客需戴氧氣罩- 香港 - 香港文匯報",
+        "summary": "(有片) 黃大仙下邨再有火警龍和樓100人疏散有住客需戴氧氣罩- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "黃大仙下邨",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 822471,
+        "hk80_easting": 838050,
+        "nearest_lamppost": "DF4672 (18m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50R3ZUS3VUMms2NVZrVEpoVUZoeEFGSU5meUVuSEgzQzU4Z0hpMThtNzBud3dpSUVNOEE5a3c0TWJpb0ZuZ28zcDZwOXB4X1hCZ1dPMjN0SGFlV2RKOXV2ck9haTZtdS1Pd1dfTzBWR0dsNVA0cXZr?oc=5",
+        "published_at": "2026-11-15T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "(有片) 黃大仙下邨再有火警龍和樓100人疏散有住客需戴氧氣罩- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50R3ZUS3VUMms2NVZrVEpoVUZoeEFGSU5meUVuSEgzQzU4Z0hpMThtNzBud3dpSUVNOEE5a3c0TWJpb0ZuZ28zcDZwOXB4X1hCZ1dPMjN0SGFlV2RKOXV2ck9haTZtdS1Pd1dfTzBWR0dsNVA0cXZr?oc=5",
+            "published_at": "2026-11-15T08:00:00+00:00",
             "tier": "media"
           }
         ]
