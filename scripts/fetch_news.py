@@ -296,6 +296,7 @@ def geocode_hk_als(location_name: str, full_text: str = "", corrections: Optiona
                 "lon": lon,
                 "hk80_northing": int(round(float(geo.get("Northing", 0)))) or None,
                 "hk80_easting": int(round(float(geo.get("Easting", 0)))) or None,
+                "loc_precision": "district" if (location_name or "").strip() in HK_DISTRICT_CENTROIDS else "exact",
             }
             if expected_center:
                 dist_m = haversine_m(lat, lon, expected_center[0], expected_center[1])
@@ -304,14 +305,14 @@ def geocode_hk_als(location_name: str, full_text: str = "", corrections: Optiona
             elif best_valid is None:
                 best_valid = cand
         if best_valid:
-            best_valid.setdefault("loc_precision", "district" if (loc_name or "").strip() in HK_DISTRICT_CENTROIDS else "exact")
+            best_valid.setdefault("loc_precision", "district" if (location_name or "").strip() in HK_DISTRICT_CENTROIDS else "exact")
             return best_valid
     except Exception:
         pass
 
     # Landmark table fallback before district centroid
     for k, lm in sorted(HK_LANDMARKS.items(), key=lambda kv: -len(kv[0])):
-        if k in f"{loc_name or ''} {full_text or ''}":
+        if k in f"{location_name or ''} {full_text or ''}":
             return {"lat": lm[0], "lon": lm[1], "hk80_northing": None, "hk80_easting": None, "loc_precision": "exact"}
 
     # Safe fallback to district centroid instead of flying to the wrong side of HK!
