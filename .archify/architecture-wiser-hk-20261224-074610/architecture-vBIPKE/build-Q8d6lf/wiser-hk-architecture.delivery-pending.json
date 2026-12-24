@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "command": "deliver",
+  "status": "pending",
+  "receiptId": "f0dc6f4d-97c6-4bcf-bcb4-3de0a43de507",
+  "input": "C:\\Users\\User\\Documents\\wiser\\.archify\\architecture-wiser-hk-20261224-074610\\architecture-vBIPKE\\build-Q8d6lf\\candidate.json",
+  "output": "C:\\Users\\User\\Documents\\wiser\\.archify\\architecture-wiser-hk-20261224-074610\\architecture-vBIPKE\\build-Q8d6lf\\wiser-hk-architecture.html"
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "command": "browser-check",
+  "evidenceKind": "automated-browser",
+  "visualReview": "not-requested",
+  "artifact": {
+    "path": "C:\\Users\\User\\Documents\\wiser\\.archify\\wiser-hk-architecture\\wiser-hk-architecture.html",
+    "sha256": "6867d410b94d8da262cb4e74123911f4a84988bce191fa399c30f58e4adb3f7d",
+    "bytes": 1258009
+  },
+  "provenance": "mismatch",
+  "error": "The artifact changed while delivery provenance was being inspected.",
+  "diagnostics": [
+    {
+      "code": "delivery/provenance-mismatch",
+      "severity": "error",
+      "message": "The artifact changed while delivery provenance was being inspected.",
+      "subject": {
+        "artifact": "C:\\Users\\User\\Documents\\wiser\\.archify\\wiser-hk-architecture\\wiser-hk-architecture.html"
+      },
+      "evidence": {
+        "artifactState": {
+          "code": "delivery-artifact-hardlinked",
+          "filePath": "C:\\Users\\User\\Documents\\wiser\\.archify\\wiser-hk-architecture\\wiser-hk-architecture.html",
+          "links": "2"
+        }
+      },
+      "supportedFixes": [
+        "finish delivery and other writes before rerunning the checker"
+      ]
+    }
+  ],
+  "ok": false,
+  "status": "fail",
+  "containment": {
+    "status": "fail",
+    "policy": "fit-or-reader-declared-readable-vertical-scroll",
+    "viewports": []
+  },
+  "captures": {
+    "status": "not-requested",
+    "screenshots": [],
+    "contactSheet": null
+  },
+  "sidecars": {
+    "directory": "C:\\Users\\User\\Documents\\wiser\\.archify\\wiser-hk-architecture\\browser-check",
+    "receipt": "wiser-hk-architecture.browser-check.json",
+    "files": []
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "visual-check",
+  "evidenceKind": "automated-browser",
+  "status": "fail",
+  "visualReview": "pending",
+  "provenance": "failed",
+  "artifact": {
+    "path": "C:\\Users\\User\\Documents\\wiser\\.archify\\architecture-wiser-hk-20261224-074610\\wiser-hk-architecture.html",
+    "sha256": "6867d410b94d8da262cb4e74123911f4a84988bce191fa399c30f58e4adb3f7d",
+    "bytes": 1258009
+  },
+  "error": "A delivery attempt is unfinished or failed; complete a successful deliver before trusting this artifact.",
+  "diagnostics": [
+    {
+      "code": "delivery/provenance-failed",
+      "severity": "error",
+      "message": "A delivery attempt is unfinished or failed; complete a successful deliver before trusting this artifact.",
+      "subject": {
+        "artifact": "C:\\Users\\User\\Documents\\wiser\\.archify\\architecture-wiser-hk-20261224-074610\\wiser-hk-architecture.html",
+        "provenance": "C:\\Users\\User\\Documents\\wiser\\.archify\\architecture-wiser-hk-20261224-074610\\wiser-hk-architecture.delivery.json"
+      },
+      "evidence": {
+        "pendingJournal": "C:\\Users\\User\\Documents\\wiser\\.archify\\architecture-wiser-hk-20261224-074610\\wiser-hk-architecture.delivery-pending.json",
+        "found": true
+      },
+      "supportedFixes": [
+        "finish any active delivery, then rerun deliver successfully; retain the pending journal until recovery succeeds"
+      ]
+    }
+  ],
+  "containment": {
+    "status": "fail",
+    "policy": "fit-or-reader-declared-readable-vertical-scroll",
+    "viewports": []
+  },
+  "captures": {
+    "status": "fail",
+    "screenshots": [],
+    "contactSheet": null
+  },
+  "sidecars": {
+    "directory": "C:\\Users\\User\\Documents\\wiser\\.archify\\architecture-wiser-hk-20261224-074610\\visual-check",
+    "receipt": "wiser-hk-architecture.visual-check.json",
+    "contactSheet": "wiser-hk-architecture.visual-check.html",
+    "files": []
+  }
+}

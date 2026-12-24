@@ -1,0 +1,593 @@
+{
+  "meta": {
+    "repository": {
+      "url": "https://github.com/ronald1015-dev/wiser",
+      "revision": "c8ef4901e42f7f62ef86ca9ff8b26db59141433e"
+    },
+    "locale": "zh-TW",
+    "output": "wiser-hk-architecture.html",
+    "quality_profile": "showcase",
+    "title": "Wiser HK — System Architecture"
+  },
+  "components": [
+    {
+      "id": "pwa",
+      "type": "frontend",
+      "icon": "mobile",
+      "label": "Wiser HK Web / PWA",
+      "sublabel": "MapLibre 2D HUD · 1/5 底艙",
+      "tag": "client",
+      "sources": [
+        {
+          "path": "js/app.js",
+          "line": 148,
+          "end_line": 242
+        },
+        {
+          "path": "js/app.js",
+          "line": 444,
+          "end_line": 465
+        },
+        {
+          "path": "js/app.js",
+          "line": 1265,
+          "end_line": 1279
+        }
+      ]
+    },
+    {
+      "id": "consolidate",
+      "type": "frontend",
+      "icon": "filter",
+      "label": "Client Merger & Feed",
+      "sublabel": "HTML 清洗 · P1 排序 · 合併",
+      "sources": [
+        {
+          "path": "js/live-feeds.js",
+          "line": 27,
+          "end_line": 63
+        },
+        {
+          "path": "js/consolidate.js",
+          "line": 456,
+          "end_line": 495
+        }
+      ]
+    },
+    {
+      "id": "local_store",
+      "type": "database",
+      "icon": "bookmark",
+      "label": "LocalStorage",
+      "sublabel": "修正座標 · 手動報料 · 隱藏項",
+      "sources": [
+        {
+          "path": "js/app.js",
+          "line": 50,
+          "end_line": 62
+        },
+        {
+          "path": "js/app.js",
+          "line": 1213,
+          "end_line": 1217
+        }
+      ]
+    },
+    {
+      "id": "edge_worker",
+      "type": "backend",
+      "icon": "server",
+      "label": "Cloudflare Worker",
+      "sublabel": "wiser-realtime · 3m Cron",
+      "tag": "edge",
+      "sources": [
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 906,
+          "end_line": 942
+        },
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 700,
+          "end_line": 730
+        },
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 899,
+          "end_line": 904
+        }
+      ]
+    },
+    {
+      "id": "kv",
+      "type": "database",
+      "icon": "cache",
+      "label": "WISER_KV",
+      "sublabel": "wiser_news_geojson · 上限 400",
+      "tag": "kv",
+      "sources": [
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 914,
+          "end_line": 920
+        },
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 869,
+          "end_line": 890
+        }
+      ]
+    },
+    {
+      "id": "gemini",
+      "type": "cloud",
+      "icon": "ai",
+      "label": "Gemini 2.5 Flash",
+      "sublabel": "可選 AI 分類與電報摘要",
+      "sources": [
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 470,
+          "end_line": 509
+        }
+      ]
+    },
+    {
+      "id": "telegram",
+      "type": "external",
+      "icon": "bell",
+      "label": "Telegram Bot",
+      "sublabel": "可選 P1 緊急推播警報",
+      "sources": [
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 673,
+          "end_line": 697
+        }
+      ]
+    },
+    {
+      "id": "gh_news",
+      "type": "backend",
+      "icon": "sync",
+      "label": "News Scraper (Py)",
+      "sublabel": "GitHub Actions · 每 2 小時",
+      "sources": [
+        {
+          "path": ".github/workflows/update-news.yml",
+          "line": 1,
+          "end_line": 38
+        },
+        {
+          "path": "scripts/fetch_news.py",
+          "line": 565,
+          "end_line": 577
+        },
+        {
+          "path": "scripts/fetch_news.py",
+          "line": 730,
+          "end_line": 741
+        }
+      ]
+    },
+    {
+      "id": "gh_layers",
+      "type": "backend",
+      "icon": "download",
+      "label": "CSDI Layer Sync",
+      "sublabel": "每月同步圖層元數據",
+      "sources": [
+        {
+          "path": "scripts/sync_layers.py",
+          "line": 35,
+          "end_line": 56
+        },
+        {
+          "path": "scripts/sync_layers.py",
+          "line": 78,
+          "end_line": 89
+        }
+      ]
+    },
+    {
+      "id": "static_data",
+      "type": "database",
+      "icon": "doc",
+      "label": "Static Fallback JSON",
+      "sublabel": "news.geojson · layers_meta",
+      "sources": [
+        {
+          "path": "scripts/fetch_news.py",
+          "line": 733,
+          "end_line": 736
+        },
+        {
+          "path": "scripts/sync_layers.py",
+          "line": 82,
+          "end_line": 84
+        }
+      ]
+    },
+    {
+      "id": "hk_media",
+      "type": "external",
+      "icon": "globe",
+      "label": "HK Media & Social",
+      "sublabel": "HK01 · Now · RTHK · RSS",
+      "sources": [
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 774,
+          "end_line": 774
+        },
+        {
+          "path": "scripts/fetch_news.py",
+          "line": 616,
+          "end_line": 637
+        }
+      ]
+    },
+    {
+      "id": "als",
+      "type": "external",
+      "icon": "search",
+      "label": "LandsD ALS Lookup",
+      "sublabel": "Top-5 地址地理編碼 API",
+      "sources": [
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 535,
+          "end_line": 569
+        },
+        {
+          "path": "scripts/fetch_news.py",
+          "line": 280,
+          "end_line": 308
+        }
+      ]
+    },
+    {
+      "id": "csdi_hko",
+      "type": "external",
+      "icon": "cloud",
+      "label": "CSDI / Maps / HKO",
+      "sublabel": "地形圖 · 燈柱渠務 · 實時天氣",
+      "sources": [
+        {
+          "path": "js/app.js",
+          "line": 123,
+          "end_line": 146
+        },
+        {
+          "path": "js/app.js",
+          "line": 1180,
+          "end_line": 1197
+        },
+        {
+          "path": "js/live-feeds.js",
+          "line": 92,
+          "end_line": 129
+        }
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Browser / GitHub Pages PWA",
+      "wraps": [
+        "pwa",
+        "consolidate",
+        "local_store"
+      ]
+    },
+    {
+      "kind": "region",
+      "label": "Cloudflare Edge (wiser-realtime)",
+      "wraps": [
+        "edge_worker",
+        "kv"
+      ]
+    },
+    {
+      "kind": "region",
+      "label": "GitHub Actions & Repo Data",
+      "wraps": [
+        "gh_news",
+        "gh_layers",
+        "static_data"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "pwa",
+      "to": "consolidate",
+      "label": "合併與清洗新聞",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "js/app.js",
+          "line": 1203,
+          "end_line": 1224
+        }
+      ],
+      "id": "edge1"
+    },
+    {
+      "from": "pwa",
+      "to": "local_store",
+      "label": "本地修正與報料",
+      "citations": [
+        {
+          "path": "js/app.js",
+          "line": 50,
+          "end_line": 62
+        },
+        {
+          "path": "js/app.js",
+          "line": 1213,
+          "end_line": 1217
+        }
+      ],
+      "id": "edge2"
+    },
+    {
+      "from": "consolidate",
+      "to": "edge_worker",
+      "label": "/api/news 30s · /scrape-now",
+      "variant": "emphasis",
+      "detail": "Reads Edge KV every 30s via /api/news; manual refresh posts to /api/scrape-now with an 18s cooldown guard.",
+      "citations": [
+        {
+          "path": "js/live-feeds.js",
+          "line": 27,
+          "end_line": 34
+        },
+        {
+          "path": "js/live-feeds.js",
+          "line": 68,
+          "end_line": 81
+        },
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 716,
+          "end_line": 729
+        }
+      ],
+      "id": "edge3"
+    },
+    {
+      "from": "edge_worker",
+      "to": "kv",
+      "label": "讀寫 GeoJSON",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 915,
+          "end_line": 918
+        },
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 888,
+          "end_line": 890
+        }
+      ],
+      "id": "edge4"
+    },
+    {
+      "from": "edge_worker",
+      "to": "hk_media",
+      "label": "每 3 分鐘並行抓取",
+      "citations": [
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 774,
+          "end_line": 774
+        },
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 899,
+          "end_line": 903
+        }
+      ],
+      "id": "edge5"
+    },
+    {
+      "from": "edge_worker",
+      "to": "als",
+      "label": "JSON 查詢 + 4.8km Fence",
+      "detail": "Sends Accept: application/json and filters Top-5 ALS candidates inside 4.8 km of expected district centroid; falls back to district centroid when needed.",
+      "citations": [
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 536,
+          "end_line": 570
+        }
+      ],
+      "id": "edge6"
+    },
+    {
+      "from": "edge_worker",
+      "to": "gemini",
+      "label": "可選 AI 提取",
+      "variant": "dashed",
+      "citations": [
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 795,
+          "end_line": 795
+        },
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 470,
+          "end_line": 509
+        }
+      ],
+      "id": "edge7"
+    },
+    {
+      "from": "edge_worker",
+      "to": "telegram",
+      "label": "可選 P1 推播",
+      "variant": "dashed",
+      "citations": [
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 892,
+          "end_line": 894
+        },
+        {
+          "path": "worker/cloudflare-worker.js",
+          "line": 673,
+          "end_line": 697
+        }
+      ],
+      "id": "edge8"
+    },
+    {
+      "from": "consolidate",
+      "to": "static_data",
+      "label": "Edge 離線時退回靜態檔",
+      "variant": "dashed",
+      "detail": "When the Worker request fails or returns empty, fetchNewsGeoJSON falls back to static data/news.geojson and still runs consolidateFeatures.",
+      "citations": [
+        {
+          "path": "js/live-feeds.js",
+          "line": 39,
+          "end_line": 46
+        }
+      ],
+      "id": "edge9"
+    },
+    {
+      "from": "gh_news",
+      "to": "static_data",
+      "label": "每 2 小時提交更新",
+      "citations": [
+        {
+          "path": ".github/workflows/update-news.yml",
+          "line": 32,
+          "end_line": 38
+        },
+        {
+          "path": "scripts/fetch_news.py",
+          "line": 733,
+          "end_line": 736
+        }
+      ],
+      "id": "edge10"
+    },
+    {
+      "from": "gh_news",
+      "to": "hk_media",
+      "label": "RSS / HTML 備援抓取",
+      "citations": [
+        {
+          "path": "scripts/fetch_news.py",
+          "line": 571,
+          "end_line": 576
+        },
+        {
+          "path": "scripts/fetch_news.py",
+          "line": 616,
+          "end_line": 637
+        }
+      ],
+      "id": "edge11"
+    },
+    {
+      "from": "gh_news",
+      "to": "als",
+      "label": "Top-5 地理編碼",
+      "citations": [
+        {
+          "path": "scripts/fetch_news.py",
+          "line": 280,
+          "end_line": 308
+        }
+      ],
+      "id": "edge12"
+    },
+    {
+      "from": "gh_layers",
+      "to": "csdi_hko",
+      "label": "每月 WFS 同步",
+      "citations": [
+        {
+          "path": "scripts/sync_layers.py",
+          "line": 35,
+          "end_line": 56
+        }
+      ],
+      "id": "edge13"
+    },
+    {
+      "from": "gh_layers",
+      "to": "static_data",
+      "label": "寫入 layers_meta",
+      "citations": [
+        {
+          "path": "scripts/sync_layers.py",
+          "line": 78,
+          "end_line": 89
+        }
+      ],
+      "id": "edge14"
+    },
+    {
+      "from": "pwa",
+      "to": "csdi_hko",
+      "label": "底圖 · WFS · HKO 實時",
+      "citations": [
+        {
+          "path": "js/app.js",
+          "line": 123,
+          "end_line": 146
+        },
+        {
+          "path": "js/app.js",
+          "line": 1180,
+          "end_line": 1197
+        },
+        {
+          "path": "js/live-feeds.js",
+          "line": 92,
+          "end_line": 129
+        }
+      ],
+      "id": "edge15"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "amber",
+      "title": "容錯與防濫用保護",
+      "items": [
+        "Cloudflare Worker 無法連線時，前端自動退回 GitHub 靜態 news.geojson 並繼續執行清洗合併。",
+        "手動 /api/scrape-now 設有 18 秒冷卻保護，避免公開端點重複觸發即時爬蟲。"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "定位與分類鐵律",
+      "items": [
+        "Worker 與 Python 爬蟲呼叫 ALS 均強制 Accept: application/json 與 4.8km District Fence，減少跨區飛釘。",
+        "雙端均先剔除「關上水掣」防止誤配「上水」，無地盤語境之輕生新聞強制歸類 other / P3，並清除 HTML 標籤與火警／水浸假陽性。"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "版本備註",
+      "items": [
+        "本圖引用固定於 HEAD commit c8ef490；本機 scripts/fetch_news.py 已另行修正 geocode_hk_als 內未定義 loc_name（尚未 Push）。"
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "layout": {
+    "mode": "auto"
+  }
+}

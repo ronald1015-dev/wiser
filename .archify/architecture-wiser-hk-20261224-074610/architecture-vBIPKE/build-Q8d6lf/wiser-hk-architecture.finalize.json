@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "running",
+  "type": "architecture",
+  "quality": "showcase",
+  "startedAt": "2026-12-23T23:48:37.499Z",
+  "specification": {
+    "path": "C:\\Users\\User\\Documents\\wiser\\.archify\\architecture-wiser-hk-20261224-074610\\architecture-vBIPKE\\build-Q8d6lf\\candidate.json",
+    "sha256": "af9b6b4eb19daf2c5911cc474ebadee7b5f86897e9968184edc44c987dcf69f5",
+    "bytes": 13589
+  },
+  "artifact": {
+    "path": "C:\\Users\\User\\Documents\\wiser\\.archify\\architecture-wiser-hk-20261224-074610\\architecture-vBIPKE\\build-Q8d6lf\\wiser-hk-architecture.html"
+  },
+  "stages": {},
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "diagnostics": [],
+  "evidence": {
+    "receipt": "C:\\Users\\User\\Documents\\wiser\\.archify\\architecture-wiser-hk-20261224-074610\\architecture-vBIPKE\\build-Q8d6lf\\wiser-hk-architecture.finalize.json",
+    "summaryReceipt": "C:\\Users\\User\\Documents\\wiser\\.archify\\architecture-wiser-hk-20261224-074610\\architecture-vBIPKE\\build-Q8d6lf\\wiser-hk-architecture.finalize-summary.json"
+  },
+  "visualReview": "not-requested"
+}

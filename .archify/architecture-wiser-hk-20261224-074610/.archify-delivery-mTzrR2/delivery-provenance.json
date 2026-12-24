@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "bf1ec103-6ec3-4aae-b301-117cdcccf62a",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "C:\\Users\\User\\Documents\\wiser\\.archify\\architecture-wiser-hk-20261224-074610\\architecture-vBIPKE\\build-Q8d6lf\\candidate.json",
+  "output": "C:\\Users\\User\\Documents\\wiser\\.archify\\architecture-wiser-hk-20261224-074610\\wiser-hk-architecture.html",
+  "specification": {
+    "sha256": "af9b6b4eb19daf2c5911cc474ebadee7b5f86897e9968184edc44c987dcf69f5",
+    "bytes": 13589
+  },
+  "artifact": {
+    "sha256": "6867d410b94d8da262cb4e74123911f4a84988bce191fa399c30f58e4adb3f7d",
+    "bytes": 1258009
+  }
+}
