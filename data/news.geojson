@@ -1,9 +1,9 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-24T20:31:39.920126+00:00",
-    "total_records": 118,
-    "mapped_records": 81,
+    "generated_at": "2026-12-24T22:31:29.248706+00:00",
+    "total_records": 122,
+    "mapped_records": 85,
     "unmapped_records": 37,
     "new_events": 4,
     "merged_reports": 18,
@@ -264,6 +264,50 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "cac9a82b41a70200",
+        "title": "根據《北部都會區發展條例》訂立的附屬法例刊憲",
+        "summary": "根據《北部都會區發展條例》（第660章）（《條例》）訂立的附屬法例今日（十二月二十四日）刊憲。 立法會今年十一月十二日通過條例草案，《條例》部分條文十一月二十日起生效，以公布北部都會區的範圍。發展局和",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400434.htm",
+        "published_at": "2026-12-24T15:12:13+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "根據《北部都會區發展條例》訂立的附屬法例刊憲",
+            "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400434.htm",
+            "published_at": "2026-12-24T09:30:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "香港基建工程新聞",
+            "title": "《北部都會區發展條例》首批附屬法例刊憲 - 香港商报",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rcm51Qm5BLVUwUW1odmRxTlBGTGRCMHM0RkVpa2wtbk5qUnhiNXJIYUFMMmdrVGh6YVVuNW5QN3RxSHlLLTZPM1BEb0dySDVYQ0RvRENObUJmeklEYU1rZ2Zvcl9Pd3N0cGZlNzhKYVIyam1BbVE?oc=5",
+            "published_at": "2026-12-24T15:12:13+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "政府新聞公報",
+          "香港基建工程新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -309,6 +353,45 @@
         "sources_list": [
           "on.cc 東網",
           "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "80a1bb73f00337cd",
+        "title": "平安夜｜尖沙咀逼爆實施封路 市民留港賞聖誕燈飾 讚10年來最靚 - 香港01",
+        "summary": "平安夜｜尖沙咀逼爆實施封路 市民留港賞聖誕燈飾 讚10年來最靚 &nbsp;&nbsp; 香港01",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "尖沙咀逼爆實施封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQb1BQVE1iY3R0RUF5Zmk2VmFoVURfWkRQWl9CeHh2RzlVaThaM29uSzRQUTRaTjF0bGFIYjl3dFhoRVFlWkxqNmdHeWhSV3dRZE56ZHRUS3lDLXA5NWQwQkJUWUNUekFYNDlIZ3RzSFFzbmxMRzFTVkxqR2RkZmFkTGRfV2ZrVjlnXy1UU2xBaXRkV1liZ192a05yRnpBcF80a3YwMjBxWHZLNkVTT25kanNEQVhPSXlaOS01QU1ZWm5Ob3g3Z0xCaEhmTHhZSVdOSV9vZmZjZkF2UEVObmVDU2JKMFJ3QS1yWFJNYV9YNFdoX0h2dzVrLW9VRk9iWnowZVJ0eXBMbl90RjNqRll4VWlmdk1CUDNaRTJjdUJrWmJTVFRkX1A0SXp2YkFCZGVoSm40WklPaFVOTHVjNGlmbE41WTZERmlrQkl1dURhLXFxbnpvOFlrYmVfOS14YU44Y3BFckR3Rkx5T1FHZ3l4Sm5VUEtVU29ZVGo4UzVDN1FCM0F0c2ctNElSUm9GQkM1YWJ1RnEzcnpiaGRCbTBWWm4xRDJRYWNBcy1MZ0RROEFYbk81?oc=5",
+        "published_at": "2026-12-24T14:07:36+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "平安夜｜尖沙咀逼爆實施封路 市民留港賞聖誕燈飾 讚10年來最靚 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQb1BQVE1iY3R0RUF5Zmk2VmFoVURfWkRQWl9CeHh2RzlVaThaM29uSzRQUTRaTjF0bGFIYjl3dFhoRVFlWkxqNmdHeWhSV3dRZE56ZHRUS3lDLXA5NWQwQkJUWUNUekFYNDlIZ3RzSFFzbmxMRzFTVkxqR2RkZmFkTGRfV2ZrVjlnXy1UU2xBaXRkV1liZ192a05yRnpBcF80a3YwMjBxWHZLNkVTT25kanNEQVhPSXlaOS01QU1ZWm5Ob3g3Z0xCaEhmTHhZSVdOSV9vZmZjZkF2UEVObmVDU2JKMFJ3QS1yWFJNYV9YNFdoX0h2dzVrLW9VRk9iWnowZVJ0eXBMbl90RjNqRll4VWlmdk1CUDNaRTJjdUJrWmJTVFRkX1A0SXp2YkFCZGVoSm40WklPaFVOTHVjNGlmbE41WTZERmlrQkl1dURhLXFxbnpvOFlrYmVfOS14YU44Y3BFckR3Rkx5T1FHZ3l4Sm5VUEtVU29ZVGo4UzVDN1FCM0F0c2ctNElSUm9GQkM1YWJ1RnEzcnpiaGRCbTBWWm4xRDJRYWNBcy1MZ0RROEFYbk81?oc=5",
+            "published_at": "2026-12-24T14:07:36+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -659,39 +742,6 @@
             "title": "基建紅利釋放地區換樓動能聰明錢提早「落子」搶佔2027先機- 樓市資訊 - 美聯物業 Midland Realty",
             "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNSjV5VDd2Z0pSZVR2WUgzWWVUclNhb1hyelZSeDd2VFhuLURDd3k3bmFtOUFKdFJOdkxQWktxc2FKY1hlQmdxYWoyckpuWGYzQldLM0wwZ2REZXNIZ3NBYTdGOHdnLUxGdGNCM3J3Q1VqMW1VRFNjQWpwc3FleWZLTlNSZG5TZXZIZTZOemgyTFl4cVVGWlJwRm4zNGlKaDhZYnlfaUY2ZUJ2Zk9DbzVoOFJ4bkgydmFqX1hLMms4MnF6bHhIVURoS3JNQmxoaHB4LXhmSDVtRnNVVnVZdE9qa2RGQTd5S0RYNW42Vmo0WmxDbGZiNjBuX21yNHREaHNEQWlydUJyOEF1NkN3VUxUMENYN1V3WExXVWZza3htNEg4aXY5WldRaE5FaG5kRXN4VkJJTzdyT0xBWmJpazc4aEFNd2Z1S3c5NHJfZE1qQ0x6c3M2UFJKZHVSSEV0SVVTYWhOellmY0xYZDh0Z1IxdkRCdjlxYWtJWk1hYTlrcGJhSEh6aS1EZUxTNkdmM0E3RWpkUDJnR1Z4c0NDQzd5WFduQkJuWU40SmhwbHBBRkVCa3VSdllpNU5DYlBlOF9oSTJ4TjBya0o?oc=5",
             "published_at": "2026-12-24T09:31:22+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "cac9a82b41a70200",
-        "title": "根據《北部都會區發展條例》訂立的附屬法例刊憲",
-        "summary": "根據《北部都會區發展條例》（第660章）（《條例》）訂立的附屬法例今日（十二月二十四日）刊憲。 立法會今年十一月十二日通過條例草案，《條例》部分條文十一月二十日起生效，以公布北部都會區的範圍。發展局和",
-        "category": "construction",
-        "priority": "P3",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400434.htm",
-        "published_at": "2026-12-24T09:30:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "根據《北部都會區發展條例》訂立的附屬法例刊憲",
-            "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400434.htm",
-            "published_at": "2026-12-24T09:30:00+00:00",
             "tier": "media"
           }
         ]
@@ -1472,6 +1522,45 @@
             "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpTEgwbkpmRTRCcV9TeHh2OVRub2prZlJjLXp5RlpNWkMzbmhaNW9fMUd1eFJzVS0xSkhoTmpDUkhrcmNHcDhQQTFuWHMzbG41?oc=5",
             "published_at": "2026-12-23T16:20:18+00:00",
             "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.24943,
+          22.32685
+        ]
+      },
+      "properties": {
+        "id": "c1a700d81d59d114",
+        "title": "將軍澳工業意外據悉死者首日於涉事地盤工作 勞工處發暫時停工通知書 - TVB",
+        "summary": "將軍澳工業意外據悉死者首日於涉事地盤工作 勞工處發暫時停工通知書 &nbsp;&nbsp; TVB",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "將軍澳",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 820871,
+        "hk80_easting": 843743,
+        "nearest_lamppost": "EA1062 (136m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQTnB6RDI0V0Naby1JSkhISTNid2ZEZEpmcGx6VW9nSENTOFcyVHFHYU5yUzVqcmZocHlnZmVacE93cm5GRWtvd2ZLd1RJSVhUb1o3YlVHOUN1OFRBNzJqWmg3WS1WYnE3aUE3MGZITVJ0aldiSHhtNHM0dW9EUmc4WTZ3c1FOc2t1TUdWekRHM3MtZ2xzWVlUNnFfa3ZGRUxRLUV2Zy0wZjdkdWpUaGZ3cFhaOEJ2cVVFM1V0b0ttNnhoTlgxc3MwaXJkWWJLZUMtVHJSVUs3MjdSWDZ3VjBiU3RtdnY2b3paTDQ2SXdsQldudkZlWC1iLVUxS0ZORVlNWE9TOTBYV3FvR20tZGpWM2h3ZUwwc0otSW5vQjRHNzNMLW04eklpT2FFSWZMMTFnX1dYWmQ0Yjl2ZGFwVWRfWU9OdmRLemVZeDM4YnA4a3NEY1Z1cUh4dWxPZlpBQmg2S3VXb3dNRHczUFZqTnNIUXVWMm0yMl85dkRDZUpvTGpBaTc1MWZJY2pGNlN5SzNsYnl1T0s4a1Y0enlLay15Z0dvbWpsbkpQMzM5UUJYNXowMGk1dlUyR3czOA?oc=5",
+        "published_at": "2026-12-23T15:44:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "將軍澳工業意外據悉死者首日於涉事地盤工作 勞工處發暫時停工通知書 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQTnB6RDI0V0Naby1JSkhISTNid2ZEZEpmcGx6VW9nSENTOFcyVHFHYU5yUzVqcmZocHlnZmVacE93cm5GRWtvd2ZLd1RJSVhUb1o3YlVHOUN1OFRBNzJqWmg3WS1WYnE3aUE3MGZITVJ0aldiSHhtNHM0dW9EUmc4WTZ3c1FOc2t1TUdWekRHM3MtZ2xzWVlUNnFfa3ZGRUxRLUV2Zy0wZjdkdWpUaGZ3cFhaOEJ2cVVFM1V0b0ttNnhoTlgxc3MwaXJkWWJLZUMtVHJSVUs3MjdSWDZ3VjBiU3RtdnY2b3paTDQ2SXdsQldudkZlWC1iLVUxS0ZORVlNWE9TOTBYV3FvR20tZGpWM2h3ZUwwc0otSW5vQjRHNzNMLW04eklpT2FFSWZMMTFnX1dYWmQ0Yjl2ZGFwVWRfWU9OdmRLemVZeDM4YnA4a3NEY1Z1cUh4dWxPZlpBQmg2S3VXb3dNRHczUFZqTnNIUXVWMm0yMl85dkRDZUpvTGpBaTc1MWZJY2pGNlN5SzNsYnl1T0s4a1Y0enlLay15Z0dvbWpsbkpQMzM5UUJYNXowMGk1dlUyR3czOA?oc=5",
+            "published_at": "2026-12-23T15:44:00+00:00",
+            "tier": "media"
           }
         ]
       }
@@ -2606,6 +2695,45 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.14039,
+          22.49601
+        ]
+      },
+      "properties": {
+        "id": "26adda0b50c1d1be",
+        "title": "大公報 | 2026-12-20 | A05 | 要聞 | 五中全會精神宣講會 北都提速體現香港自我革新謀發展 政界：要將治理效能轉化為民生效益 //港區全國人大代表、立法會議員梁美芬從制度建設層面指出，香港今年通過了《北部都會區發展條例》，將部分城市規劃程序由至少九個月縮短至約兩個月，體現治理思維「由程序主導轉向目標及成果導向」。但她提醒，立法只是第一步，接下來更要逐一打開「小門」，促進人流、物流、資金流及數據流的跨境便捷流動，這不僅涉及香港跨部門協調，更涉及深港兩地的制度銜接與政策協同。 梁美芬指出，香港要搭上國家發展的高速快車，必須以首個五年規劃為起點，進行自我完善、自我淨化、實事求是，集中精力做大事，將北都做大做強。譚鎮國也補充說，北都交通基建的效益已逐步浮現──粉嶺繞道通車後，繁忙時段可節省約十分鐘車程，居民往來更便捷。但這些「看得見的提速」最終要與產業落地、就業機會和社區配套同步兌現，才能把制度優勢轉化為市民真切感受到的獲得感。// - Facebook",
+        "summary": "大公報 | 2026-12-20 | A05 | 要聞 | 五中全會精神宣講會 北都提速體現香港自我革新謀發展 政界：要將治理效能轉化為民生效益 //港區全國人大代表、立法會議員梁美芬從制度建設層面指",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "粉嶺繞道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 839602,
+        "hk80_easting": 832514,
+        "nearest_lamppost": "EA9363 (30m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMi2AZBVV95cUxNbk1OeHpzQmhCaGRWN0daWHdKZ0dMdWJCYk9adWdXRTM5UTdKeGwxM3pvZVJqYlpWZXZ1dUE2cGZUTmphakc2bWtMbjRMemMtYU14NlVZYkNEWUxwZm0xWURaVTlmeTE1MmMtN0diWXFmQXRiRUdYSzJTUG9NZ2xSTUlMZUlqeXc2TVBlUTJzSERMN01fV2pua1ZvTWhGT1NWdl9GVEwwM1dkaTlPd1pyTk8xQ1JyOEp4a1FEVjlkUllSX1ZydlhWMDFfZWZ4NGlMREt5RXNuaDNtRnNXYTZ5OUlORkg4V3JxNUFRQ013cDZUZ0RxOE1kcnMwX2tYMlozT3lCSjVkUGw1SWQ0Y2NOdUdJci1KRGxBa1ZuN2RZU196RjRhY2gxMzRyNmlPR2NEZ3pZTnNMM0tIVGc4NlN3SHIyelpFMURKYmNCdzFreFpkWWNaQTFXMEZZUkplbHE1cUlCV3daZGxMMVE2anpNc0NFeFdaUnhKY19OTVBnUC12bWo2azVyd05iUS0wSE5qXy01QVRQdDdteEladnpmeGNIbG5Mams1WUdMZzhEQnZ6ZlJoZXo2bFg0ZGMwTG5rV1RGd1MwUy1XaHJQM1BoZERyZFBQa0t1ZHg1dFBEV21zYUtkbDdTdVZCcFo5S0QwY253eHVITF9mc19xQlFtTVVWV1hHelZIbHlRLUdBeXlaX2E5UmdwVWlHaHp3alFSWEtSTmRFVlZJY3lvMWFDRTRqWmZ0T19acEN3MVY3cUlIS0t3WUVtdmlFMUlFMkdPVTFUMWptczRaTlYwQm9oMEJ6aXg4NEUxYXB6cVVMMzBlY0tuRkFDcFJwT0pTMzVGOHRTTUJCRm5maVZDTUVESVI1S2VkckpfSmJPZ2FJTmVVTmgxcnRmaFZpYVdOLWlTek4yd3h5UGZZZjhMa2J0VmNLeHAxR0ppejVGQzNvbzN2YWd5SkNVVXhTckJUOGNhd2YwVTNVRmFrbzFKdVZ6RHdNc09CWXpTMmNUZVVuN3pjckEzcmNKY2U5UkhvZDBreFhpcTlLUzB2azdjOTEyYXQyTG1ZQ0VIeWlPZ0hYSG9XTGhBX0R0d245bEdScFB0dmh1SGdldVJwOU5ua196Q3FEVUZRajJz?oc=5",
+        "published_at": "2026-12-22T02:24:29+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "大公報 | 2026-12-20 | A05 | 要聞 | 五中全會精神宣講會 北都提速體現香港自我革新謀發展 政界：要將治理效能轉化為民生效益 //港區全國人大代表、立法會議員梁美芬從制度建設層面指出，香港今年通過了《北部都會區發展條例》，將部分城市規劃程序由至少九個月縮短至約兩個月，體現治理思維「由程序主導轉向目標及成果導向」。但她提醒，立法只是第一步，接下來更要逐一打開「小門」，促進人流、物流、資金流及數據流的跨境便捷流動，這不僅涉及香港跨部門協調，更涉及深港兩地的制度銜接與政策協同。 梁美芬指出，香港要搭上國家發展的高速快車，必須以首個五年規劃為起點，進行自我完善、自我淨化、實事求是，集中精力做大事，將北都做大做強。譚鎮國也補充說，北都交通基建的效益已逐步浮現──粉嶺繞道通車後，繁忙時段可節省約十分鐘車程，居民往來更便捷。但這些「看得見的提速」最終要與產業落地、就業機會和社區配套同步兌現，才能把制度優勢轉化為市民真切感受到的獲得感。// - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi2AZBVV95cUxNbk1OeHpzQmhCaGRWN0daWHdKZ0dMdWJCYk9adWdXRTM5UTdKeGwxM3pvZVJqYlpWZXZ1dUE2cGZUTmphakc2bWtMbjRMemMtYU14NlVZYkNEWUxwZm0xWURaVTlmeTE1MmMtN0diWXFmQXRiRUdYSzJTUG9NZ2xSTUlMZUlqeXc2TVBlUTJzSERMN01fV2pua1ZvTWhGT1NWdl9GVEwwM1dkaTlPd1pyTk8xQ1JyOEp4a1FEVjlkUllSX1ZydlhWMDFfZWZ4NGlMREt5RXNuaDNtRnNXYTZ5OUlORkg4V3JxNUFRQ013cDZUZ0RxOE1kcnMwX2tYMlozT3lCSjVkUGw1SWQ0Y2NOdUdJci1KRGxBa1ZuN2RZU196RjRhY2gxMzRyNmlPR2NEZ3pZTnNMM0tIVGc4NlN3SHIyelpFMURKYmNCdzFreFpkWWNaQTFXMEZZUkplbHE1cUlCV3daZGxMMVE2anpNc0NFeFdaUnhKY19OTVBnUC12bWo2azVyd05iUS0wSE5qXy01QVRQdDdteEladnpmeGNIbG5Mams1WUdMZzhEQnZ6ZlJoZXo2bFg0ZGMwTG5rV1RGd1MwUy1XaHJQM1BoZERyZFBQa0t1ZHg1dFBEV21zYUtkbDdTdVZCcFo5S0QwY253eHVITF9mc19xQlFtTVVWV1hHelZIbHlRLUdBeXlaX2E5UmdwVWlHaHp3alFSWEtSTmRFVlZJY3lvMWFDRTRqWmZ0T19acEN3MVY3cUlIS0t3WUVtdmlFMUlFMkdPVTFUMWptczRaTlYwQm9oMEJ6aXg4NEUxYXB6cVVMMzBlY0tuRkFDcFJwT0pTMzVGOHRTTUJCRm5maVZDTUVESVI1S2VkckpfSmJPZ2FJTmVVTmgxcnRmaFZpYVdOLWlTek4yd3h5UGZZZjhMa2J0VmNLeHAxR0ppejVGQzNvbzN2YWd5SkNVVXhTckJUOGNhd2YwVTNVRmFrbzFKdVZ6RHdNc09CWXpTMmNUZVVuN3pjckEzcmNKY2U5UkhvZDBreFhpcTlLUzB2azdjOTEyYXQyTG1ZQ0VIeWlPZ0hYSG9XTGhBX0R0d245bEdScFB0dmh1SGdldVJwOU5ua196Q3FEVUZRajJz?oc=5",
+            "published_at": "2026-12-22T02:24:29+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.14979,
           22.27053
         ]
@@ -2807,6 +2935,45 @@
             "title": "小蠔灣O·PARK1堆肥大樓機房火警 原因有待調查 - on.cc東網",
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYnhJZm9VWUlFVTRON3RITU45QVNaazM0Tk9mOVUwRjNBTDVNN2VfRkJ2c2RFN2JKYzNjNmV5UTMzRjNPaExwWk5kRmgwNDRJZE5PYlZjUmpPaUIyZ2t6VE4xUlo1clA4ZFpPS2ZkbDl6dFRmbVY3VWdTVDlQNjVrN3E4QTNUZ20wWlUw?oc=5",
             "published_at": "2026-12-21T16:08:38+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0631,
+          22.4176
+        ]
+      },
+      "properties": {
+        "id": "2d79463caadb864c",
+        "title": "大欖隧道私家車車頭冒煙 疑引擎過熱肇禍 - on.cc東網",
+        "summary": "大欖隧道私家車車頭冒煙 疑引擎過熱肇禍 &nbsp;&nbsp; on.cc東網",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "大欖隧道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTzhTTGxsWUJNbVY2dERObGlhN2d3aUp5czZmQWhoLUk0TWVybzY5RF8tbktSUXNvV2RvQWI1TFcxWDllbXJPekI5OHFzY2M3U01ZUmtfUGZ0cGNSQVBOd0xwWHExZHRab2VUMUtWYTNzaEs5SF9wZlgxMkNCUEd4V011dkdGb3pKTmhkMjRQMA?oc=5",
+        "published_at": "2026-12-21T14:32:30+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "大欖隧道私家車車頭冒煙 疑引擎過熱肇禍 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTzhTTGxsWUJNbVY2dERObGlhN2d3aUp5czZmQWhoLUk0TWVybzY5RF8tbktSUXNvV2RvQWI1TFcxWDllbXJPekI5OHFzY2M3U01ZUmtfUGZ0cGNSQVBOd0xwWHExZHRab2VUMUtWYTNzaEs5SF9wZlgxMkNCUEd4V011dkdGb3pKTmhkMjRQMA?oc=5",
+            "published_at": "2026-12-21T14:32:30+00:00",
             "tier": "media"
           }
         ]
@@ -3361,7 +3528,7 @@
         "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMiwwZBVV95cUxQTnRZZDBHaXppODBWSmZkRVR5OHpMUlY3UU4zLTA4Ni1qZjZ5Q2pQYXVJcE4zcEMxeEJzRWJWbU5DbWtrNE9XcDFuVHBOSVlUQVJUTlZlYXVRQlhvWnFhbXAxbkV0dVB4aTZkOHU3M0dsMW95Wi1ZUmNKZndDdlp1R19HaVVFdXYtWXhPZWUwUXZuNWRTUlNVd0d4bHc1M19qMjlpYk9PV2dwdG5qckJtUGJVZW40UG9sdWJUdXJ1aXRteGJneWpHSFVLZU9EN3NVLTlpUHRKNG8wTDhMY3Z5Tmw1NVpVZ2Z5a3I2LVNzcUpXcVVxcjZkQ2hxcWhBdGFvTkExbTZkS2xZczhWekF5OTYzd1kxNVFUT1JMbWZHRXhWc040SkJoVXZPWTVRRHBSZDRhOHpRb3prbWZxdHlRWFFncjJJYkh3cHhUZmNWN1J3ZEl5YTNhUlNscWtKenJtdWdXd1RDbm5jZU9aRnBicExtMEZoellsbFZpcklyZFQtTlE1bFljbGpSb2RZazhVbzJacWJHNlNFSDVORUwzMDJwSkg2RTFJcVN4NnBRcFcxT2NISTBtbHp0RUNEdV8yTTczNGVLcWZDeDRkb3FYWlVfOTRxWmVRSzBsWEQ4MTc0d09IVkRtUjhKanlFYy1LN0VmdDFEdEkzNC1xNTZURlVleHNGYVpEc1l2QklpcTdOcm5IQV9iU0JiSEJ5dTFvVGU0MnZTaEp4YnB0SUhwQVQwSlowOHc3X3E4NVZjb0ZZM3NvRi10aFJqeS1pdUpjSU4tZ0NuelBadGR0cDRVdTA3YW02eWU5TmlyOG8tckpmeThidHAwNnR2cDJVSGhXSXlHcTJ0Umx3TEFjNkhTSWVqZDZmNmtyR2lfaGY3cm1iWC1WX1dBQzZrZ1JPaDBaTklPQUJzMjJwUG0yM0hUZU9iRHVrLUxWUFl0OUNmbzZpWF9IWnJpZ1VId3UwWlZCNWZUNlhxc2FhLWZ4NkxhTEFCTUJiVHNiSWZmVzlVYTZqUFZHNkp5NXB6U3U2Y0VNa0w3RG5UQXJWdVk5dDZaYUZtOEUtQ0pJUEFqUFdRMDc0ZjRjZlo3Q1BOMjRXcGtSOXBV?oc=5",
         "published_at": "2026-12-19T08:15:49+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "Facebook 公開貼文",
@@ -3376,11 +3543,19 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ3ZySTdWMTdxZnA4eDExcHJpTjlCV3JjZEl4S1U4ZmRFTmVRdGdxQXNIaGFQWFUtWDRUZXZuQXo1di1uUmJJVnNNRS15Unphci1kR2JHSGZpTXFZUW1ob1paeVFTRExtZjdoelJheE5lQmNoOU1jYWREVkVyV3pOOVh2MDRjbnBqaUhr?oc=5",
             "published_at": "2026-12-19T04:09:16+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "香港仔華貴邨抽濕機疑故障起火 一度傳出爆炸聲居民疏散 今日（19日）早上10時許，華貴邨華孝樓一單位發生火警，不斷冒出濃煙及傳出爆炸聲，驚動鄰居報警，約10名居民自行疏散到安全地方。消防員接報趕至射水灌救，10多分鐘成功將火救熄，初步調查懷疑單位內 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3SlgxR0tmcHBKOENtQ3hZaGVhX1YyeU1CU2ZfT0VnLWRoei1qS2JkbnN5aURvNkdWUDdLUUhSZHBXbVd5M2QzSThtM3ZaaTNudlE?oc=5",
+            "published_at": "2026-12-19T04:00:05+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "Facebook 公開貼文",
-          "on.cc 東網"
+          "on.cc 東網",
+          "Instagram 公開貼文"
         ]
       }
     },
