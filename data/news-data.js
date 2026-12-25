@@ -1,15 +1,90 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-25T10:39:07.190529+00:00",
-    "total_records": 140,
+    "generated_at": "2026-12-25T12:40:34.875609+00:00",
+    "total_records": 141,
     "mapped_records": 97,
-    "unmapped_records": 43,
-    "new_events": 4,
+    "unmapped_records": 44,
+    "new_events": 1,
     "merged_reports": 15,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0757,
+          22.5023
+        ]
+      },
+      "properties": {
+        "id": "9d1bc254f02eefd8",
+        "title": "金澤培：北環綫每個站點都是北都重要位置 配合規劃發展",
+        "summary": "港鐵公司主席金澤培表示，北環綫基本上每個站點的位置都是北都發展區內的重要位置，希望令新田科技城、新田大學城或宿舍等站點的設計都配合當區的規劃發展。 金澤培接受本台電視節目《廣播道會客室》訪問時表示，當",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "北環綫每個站",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "AD0895 (71m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm",
+        "published_at": "2026-12-25T11:44:57+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "金澤培：北環綫每個站點都是北都重要位置 配合規劃發展",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm",
+            "published_at": "2026-12-25T01:29:21+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "885d95e1f51575e6",
+        "title": "根據《北部都會區發展條例》訂立的附屬法例刊憲 - 風火輪傳媒有限公司",
+        "summary": "根據《北部都會區發展條例》訂立的附屬法例刊憲 &nbsp;&nbsp; 風火輪傳媒有限公司",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SRDlmWEFFcE9uc2dVT2JZMTg3Ylc1Y2pXck5aSUtwRDhtb3RlZ1BmMTM2bjhOMzVrZXR4RkczSjhLb2t6a01DeDNza05GQ1ZtS0x0Wm1WbmVIS3NiZnJhWmR5V3R4a1FVMmU1SXY2VDJGdS14?oc=5",
+        "published_at": "2026-12-25T11:26:22+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "根據《北部都會區發展條例》訂立的附屬法例刊憲 - 風火輪傳媒有限公司",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SRDlmWEFFcE9uc2dVT2JZMTg3Ylc1Y2pXck5aSUtwRDhtb3RlZ1BmMTM2bjhOMzVrZXR4RkczSjhLb2t6a01DeDNza05GQ1ZtS0x0Wm1WbmVIS3NiZnJhWmR5V3R4a1FVMmU1SXY2VDJGdS14?oc=5",
+            "published_at": "2026-12-25T11:26:22+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -438,45 +513,6 @@ window.WISER_NEWS_DATA = {
             "title": "香港交通消息實時更新 | 隧道實時路面情況+主要幹道估計行車時間 - ezone.hk",
             "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPdkI1X1JrcVREcTJ1b0w3bWloeXFiV0FnUk4tY3Q2cGtKdzV3Z1hpZlpodXF3ZkhDYnpzMXgxQmhsZEJLVXB2MWV6dEJRTEdLUWJzSXg3MDNOZHBCaXZCYWZmeGlBNkYtSDBhbkRCNWQ3eVNrZ2E5bmVDTWI0Mk00OVFDUVk3cXZ6UHJhb0tHMk81OWpMdlZFd1dfampkb2I0MDViMVBEcE9BTDVCYXd2MmRoa21kTFA0YndfeFhacmZGdVE4SWFiRDVkeElqcF9LdnYyandEcWFyMXRqbWkxQ1A1bXRhX2ZlbW1XX2hIWUVIb1RuWG91VVNjUnU2Y3o2ZFh1dUh4SmR3blVXSlZ2UkNvOEJYcDdWMjJ3NE9LQmRNUXVmcVF5UGtVTWs5Z09VUUhicF9fQS12RTJCQTV3M1picm54OVJVcXRHdkFhb1A0VV9rSWhFVnZIM05FWU94Y0xqZWpoTkJ0UTlwNGFqTVlZd2pYRW42R3BfQVZvRUJJNmJa?oc=5",
             "published_at": "2026-12-25T02:25:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.0757,
-          22.5023
-        ]
-      },
-      "properties": {
-        "id": "9d1bc254f02eefd8",
-        "title": "金澤培：北環綫每個站點都是北都重要位置 配合規劃發展",
-        "summary": "港鐵公司主席金澤培表示，北環綫基本上每個站點的位置都是北都發展區內的重要位置，希望令新田科技城、新田大學城或宿舍等站點的設計都配合當區的規劃發展。 金澤培接受本台電視節目《廣播道會客室》訪問時表示，當",
-        "category": "construction",
-        "priority": "P3",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "北環綫每個站",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "AD0895 (71m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm",
-        "published_at": "2026-12-25T01:29:21+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "金澤培：北環綫每個站點都是北都重要位置 配合規劃發展",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm",
-            "published_at": "2026-12-25T01:29:21+00:00",
             "tier": "media"
           }
         ]
@@ -955,8 +991,8 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.14039,
-          22.49601
+          114.14014,
+          22.49183
         ]
       },
       "properties": {
@@ -966,18 +1002,18 @@ window.WISER_NEWS_DATA = {
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "粉嶺",
+        "location_name": "粉嶺有電動車充電站",
         "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 839602,
-        "hk80_easting": 832514,
+        "loc_precision": "exact",
+        "hk80_northing": 839139,
+        "hk80_easting": 832488,
         "nearest_lamppost": "EA9363 (30m)",
         "source": "RTHK 本地新聞",
         "source_tier": "media",
         "has_social": false,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1882761-20261224.htm",
         "published_at": "2026-12-24T14:02:59+00:00",
-        "report_count": 1,
+        "report_count": 3,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -985,7 +1021,26 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1882761-20261224.htm",
             "published_at": "2026-12-24T14:02:59+00:00",
             "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "粉嶺有電動車充電站冒煙 無人受傷 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWjR6anc3Sjd5a094NVhUampYZGZkdjhteGQ1V0NOVjBGdzhkQ2JtUURYLVh6NGdvb2lkREJBMGFGUVRXemdTdjBKVEctOTBxYVRZdURIcWlkY24zaTIwc1JlTVpGS1ItZWhkcFBEbld1dC1EQXRLQTJfd3FWWXhxcTlEU2RrZkRZeEpaTFUxX3ZRR2NxYmJmT1F4LTFIYl9KdHhKZm9waU4wUHRSOEZTSWdmSEJzX0lYaUxsd25nNUJabWVzenFNQV8zQzF1akdlTl9ZdWdGc19HQTNmOG4xSXgxRHV0MGtiS3ZMcEJBR21yVGVCYVlYUFdpaw?oc=5",
+            "published_at": "2026-12-24T10:01:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "粉嶺電動車充電站起火冒濃煙 消防開喉救熄查原因 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY0Jma2lZd0tPY01DdVU1NThsWnB0ZG00VjBBSU5jalRIT2xMM25qMHpLNlUtdTVKTkxWYnhSRGlLUDJVLXl5MkZ2aVBjX2o1eVQzSGxMaHJmVEpkQlpNZy10bDVpankyM3I2SVdoX2l6aTk4MDJaNzFRTzlIVGRPWnRLYlZHMWhHU3hV?oc=5",
+            "published_at": "2026-12-24T09:04:20+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "TVB 無綫新聞",
+          "on.cc 東網"
         ]
       }
     },
