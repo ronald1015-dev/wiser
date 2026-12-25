@@ -1,15 +1,132 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-25T04:48:44.709404+00:00",
-    "total_records": 130,
-    "mapped_records": 89,
+    "generated_at": "2026-12-25T06:54:05.097890+00:00",
+    "total_records": 134,
+    "mapped_records": 93,
     "unmapped_records": 41,
-    "new_events": 3,
-    "merged_reports": 17,
+    "new_events": 4,
+    "merged_reports": 15,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.92035,
+          22.31356
+        ]
+      },
+      "properties": {
+        "id": "038c5a7b85237b06",
+        "title": "香港機場停機坪接駁小巴與拖車相撞　1男8女輕傷　其中一人頭流血",
+        "summary": "今日（25日）下午1時15分，警方接報一輛接駁小巴在香港國際機場停機坪內與拖車相撞，導致1男8女受傷。大部份傷者輕傷，其中一人頭流血。多部救護車 在Google 追蹤《香港01》 港聞 突發 香港機場",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "機場",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819420,
+        "hk80_easting": 809837,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60425775/香港機場停機坪接駁小巴與拖車相撞-1男8女輕傷-其中一人頭流血",
+        "published_at": "2026-12-25T05:59:33+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "香港機場停機坪接駁小巴與拖車相撞　1男8女輕傷　其中一人頭流血",
+            "url": "https://www.hk01.com/突發/60425775/香港機場停機坪接駁小巴與拖車相撞-1男8女輕傷-其中一人頭流血",
+            "published_at": "2026-12-25T05:59:33+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2071,
+          22.32863
+        ]
+      },
+      "properties": {
+        "id": "acc9d0b407cdac08",
+        "title": "發展局與建造業議會於九龍灣設「聖誕精靈村」供市民打卡",
+        "summary": "今日是聖誕節，發展局在社交網頁表示，局方與建造業議會在九龍灣的建造業零碳天地合辦「聖誕精靈村」，即日起至下月3日，市民可到場「打卡」，了解建造業工藝與創新科技。 發展局常任秘書長劉俊傑日前聯同建造業議",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "九龍灣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 821066,
+        "hk80_easting": 839382,
+        "nearest_lamppost": "AF2169 (34m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882825-20261225.htm",
+        "published_at": "2026-12-25T05:33:37+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "發展局與建造業議會於九龍灣設「聖誕精靈村」供市民打卡",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882825-20261225.htm",
+            "published_at": "2026-12-25T05:33:37+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.14014,
+          22.49183
+        ]
+      },
+      "properties": {
+        "id": "c196cca7a5b2458b",
+        "title": "粉嶺充電站冒煙｜環境及生態局：個別事件　本港充電樁符合安全",
+        "summary": "粉嶺安居街一間汽車充電站，昨日（24日）下午有汽車冒煙。大量黑煙湧出街頭，要出動消防撲救。幸事故中無人受傷，經調查相信是車輛底部冒煙，與充 在Google 追蹤《香港01》 港聞 突發 粉嶺充電站冒煙",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "粉嶺充電站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 839139,
+        "hk80_easting": 832488,
+        "nearest_lamppost": "DD0586 (40m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60425751/粉嶺充電站冒煙-環境及生態局-個別事件-本港充電樁符合安全",
+        "published_at": "2026-12-25T05:05:49+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "粉嶺充電站冒煙｜環境及生態局：個別事件　本港充電樁符合安全",
+            "url": "https://www.hk01.com/突發/60425751/粉嶺充電站冒煙-環境及生態局-個別事件-本港充電樁符合安全",
+            "published_at": "2026-12-25T05:05:49+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -77,6 +194,45 @@
             "title": "古董三輪車疑電池過熱　西環行駛途中冒煙",
             "url": "https://www.hk01.com/突發/60425725/古董三輪車疑電池過熱-西環行駛途中冒煙",
             "published_at": "2026-12-25T03:15:53+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17279,
+          22.35636
+        ]
+      },
+      "properties": {
+        "id": "f1f93b0acbad804f",
+        "title": "香港交通消息實時更新 | 隧道實時路面情況+主要幹道估計行車時間 - ezone.hk",
+        "summary": "香港交通消息實時更新 | 隧道實時路面情況+主要幹道估計行車時間 &nbsp;&nbsp; ezone.hk",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "隧道實時路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 824137,
+        "hk80_easting": 835847,
+        "nearest_lamppost": "EB2700 (5m)",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPdkI1X1JrcVREcTJ1b0w3bWloeXFiV0FnUk4tY3Q2cGtKdzV3Z1hpZlpodXF3ZkhDYnpzMXgxQmhsZEJLVXB2MWV6dEJRTEdLUWJzSXg3MDNOZHBCaXZCYWZmeGlBNkYtSDBhbkRCNWQ3eVNrZ2E5bmVDTWI0Mk00OVFDUVk3cXZ6UHJhb0tHMk81OWpMdlZFd1dfampkb2I0MDViMVBEcE9BTDVCYXd2MmRoa21kTFA0YndfeFhacmZGdVE4SWFiRDVkeElqcF9LdnYyandEcWFyMXRqbWkxQ1A1bXRhX2ZlbW1XX2hIWUVIb1RuWG91VVNjUnU2Y3o2ZFh1dUh4SmR3blVXSlZ2UkNvOEJYcDdWMjJ3NE9LQmRNUXVmcVF5UGtVTWs5Z09VUUhicF9fQS12RTJCQTV3M1picm54OVJVcXRHdkFhb1A0VV9rSWhFVnZIM05FWU94Y0xqZWpoTkJ0UTlwNGFqTVlZd2pYRW42R3BfQVZvRUJJNmJa?oc=5",
+        "published_at": "2026-12-25T02:25:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "香港交通消息實時更新 | 隧道實時路面情況+主要幹道估計行車時間 - ezone.hk",
+            "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPdkI1X1JrcVREcTJ1b0w3bWloeXFiV0FnUk4tY3Q2cGtKdzV3Z1hpZlpodXF3ZkhDYnpzMXgxQmhsZEJLVXB2MWV6dEJRTEdLUWJzSXg3MDNOZHBCaXZCYWZmeGlBNkYtSDBhbkRCNWQ3eVNrZ2E5bmVDTWI0Mk00OVFDUVk3cXZ6UHJhb0tHMk81OWpMdlZFd1dfampkb2I0MDViMVBEcE9BTDVCYXd2MmRoa21kTFA0YndfeFhacmZGdVE4SWFiRDVkeElqcF9LdnYyandEcWFyMXRqbWkxQ1A1bXRhX2ZlbW1XX2hIWUVIb1RuWG91VVNjUnU2Y3o2ZFh1dUh4SmR3blVXSlZ2UkNvOEJYcDdWMjJ3NE9LQmRNUXVmcVF5UGtVTWs5Z09VUUhicF9fQS12RTJCQTV3M1picm54OVJVcXRHdkFhb1A0VV9rSWhFVnZIM05FWU94Y0xqZWpoTkJ0UTlwNGFqTVlZd2pYRW42R3BfQVZvRUJJNmJa?oc=5",
+            "published_at": "2026-12-25T02:25:00+00:00",
             "tier": "media"
           }
         ]
