@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-24T22:31:29.248706+00:00",
+    "generated_at": "2026-12-25T00:42:47.561380+00:00",
     "total_records": 122,
     "mapped_records": 85,
     "unmapped_records": 37,
-    "new_events": 4,
-    "merged_reports": 18,
+    "new_events": 0,
+    "merged_reports": 17,
     "ai_enabled": true
   },
   "features": [
@@ -744,6 +744,48 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-24T09:31:22+00:00",
             "tier": "media"
           }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1502,
+          22.2782
+        ]
+      },
+      "properties": {
+        "id": "76d3c73ceea66c7b",
+        "title": "【多支的士車隊用MIFA 7 據悉屢接「收慢飆前」投訴】 港島半山昨日發生奪命車禍，肇事車款是上汽大通Maxus MIFA 7電動七人車。當時撞穿停車場圍牆，直墮約20米下的羅便臣道反轉起火，司機身亡。涉事車款至少獲4支的士車隊採用。《香港01》獲悉，肇事車款屢被投訴 - Instagram",
+        "summary": "【多支的士車隊用MIFA 7 據悉屢接「收慢飆前」投訴】 港島半山昨日發生奪命車禍，肇事車款是上汽大通Maxus MIFA 7電動七人車。當時撞穿停車場圍牆，直墮約20米下的羅便臣道反轉起火，司機身亡",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "半山",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "22944 (75m)",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwWWRYS1lzZlh0V0hlTEdzQ3ZpclpuV3E0MW1lc2pyWnpyWmw3OURuR2xTY3pRZG50S09jT1R3LWlDRnNFSEVFQnVWRy1rZ1VSTGc?oc=5",
+        "published_at": "2026-12-24T08:00:28+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【多支的士車隊用MIFA 7 據悉屢接「收慢飆前」投訴】 港島半山昨日發生奪命車禍，肇事車款是上汽大通Maxus MIFA 7電動七人車。當時撞穿停車場圍牆，直墮約20米下的羅便臣道反轉起火，司機身亡。涉事車款至少獲4支的士車隊採用。《香港01》獲悉，肇事車款屢被投訴 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwWWRYS1lzZlh0V0hlTEdzQ3ZpclpuV3E0MW1lc2pyWnpyWmw3OURuR2xTY3pRZG50S09jT1R3LWlDRnNFSEVFQnVWRy1rZ1VSTGc?oc=5",
+            "published_at": "2026-12-23T14:34:33+00:00",
+            "tier": "social"
+          }
+        ],
+        "sources_list": [
+          "Instagram 公開貼文"
         ]
       }
     },
@@ -1600,45 +1642,6 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300790.htm",
             "published_at": "2026-12-23T15:06:29+00:00",
             "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1502,
-          22.2782
-        ]
-      },
-      "properties": {
-        "id": "76d3c73ceea66c7b",
-        "title": "【多支的士車隊用MIFA 7 據悉屢接「收慢飆前」投訴】 港島半山昨日發生奪命車禍，肇事車款是上汽大通Maxus MIFA 7電動七人車。當時撞穿停車場圍牆，直墮約20米下的羅便臣道反轉起火，司機身亡。涉事車款至少獲4支的士車隊採用。《香港01》獲悉，肇事車款屢被投訴 - Instagram",
-        "summary": "【多支的士車隊用MIFA 7 據悉屢接「收慢飆前」投訴】 港島半山昨日發生奪命車禍，肇事車款是上汽大通Maxus MIFA 7電動七人車。當時撞穿停車場圍牆，直墮約20米下的羅便臣道反轉起火，司機身亡",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "半山",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "22944 (75m)",
-        "source": "Instagram 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwWWRYS1lzZlh0V0hlTEdzQ3ZpclpuV3E0MW1lc2pyWnpyWmw3OURuR2xTY3pRZG50S09jT1R3LWlDRnNFSEVFQnVWRy1rZ1VSTGc?oc=5",
-        "published_at": "2026-12-23T14:34:33+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Instagram 公開貼文",
-            "title": "【多支的士車隊用MIFA 7 據悉屢接「收慢飆前」投訴】 港島半山昨日發生奪命車禍，肇事車款是上汽大通Maxus MIFA 7電動七人車。當時撞穿停車場圍牆，直墮約20米下的羅便臣道反轉起火，司機身亡。涉事車款至少獲4支的士車隊採用。《香港01》獲悉，肇事車款屢被投訴 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwWWRYS1lzZlh0V0hlTEdzQ3ZpclpuV3E0MW1lc2pyWnpyWmw3OURuR2xTY3pRZG50S09jT1R3LWlDRnNFSEVFQnVWRy1rZ1VSTGc?oc=5",
-            "published_at": "2026-12-23T14:34:33+00:00",
-            "tier": "social"
           }
         ]
       }
