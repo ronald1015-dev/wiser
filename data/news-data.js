@@ -1,15 +1,73 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-25T16:37:39.195122+00:00",
-    "total_records": 147,
+    "generated_at": "2026-12-25T18:36:44.376541+00:00",
+    "total_records": 148,
     "mapped_records": 101,
-    "unmapped_records": 46,
-    "new_events": 5,
-    "merged_reports": 12,
+    "unmapped_records": 47,
+    "new_events": 1,
+    "merged_reports": 13,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17129,
+          22.31288
+        ]
+      },
+      "properties": {
+        "id": "911dd68deeffd30b",
+        "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
+        "summary": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 &nbsp;&nbsp; 星島頭條",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "油麻地",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819322,
+        "hk80_easting": 835693,
+        "nearest_lamppost": "BF0449 (56m)",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
+        "published_at": "2026-12-25T16:18:00+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
+            "published_at": "2026-12-25T15:23:20+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "油麻地果欄聖誕夜爆鹹水管　黃泥水浸小腿淹貨　檔主料損失約$2萬",
+            "url": "https://www.hk01.com/突發/60425904/油麻地果欄聖誕夜爆鹹水管-黃泥水浸小腿淹貨-檔主料損失約-2萬",
+            "published_at": "2026-12-25T14:41:13+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "油麻地果欄對出鹹水管爆裂 有生果紙箱被浸 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORms3Q1NxVk0zS2NyVnRiUndVb1FCU3pKc21BUmtuS1Zqdk9nd0psREhDczM1TUFoakFRN1ZrcDNweWFwT2t6T09RRk1EUTdLSU1WbmR5SHQ0ekVuRXB6VDdCWnhQcXFBa1NPTXNRQ3hRNVJLeWVaMVg5RDUtZGxxOVlFUGVCSVduWGdROVYzTG1aUmdnOGszUVJERVdsbmlYR0VZUVdnb2Y0UEhaZGFtcHlyV21qNTJHN0xwMmdpeklMNkQ2aExzY25YNW1qVE5Db1NmeXU2Q2Q5MmdDRi1QWmZuREtvVzUxVTRwWTJlUkN0d1Q5UmdiZnpKWVFPbHVhMl9Yd3MwNFdQOU52dzY2VFdCdW5mcWdjM1IyV2RfSmp0RVJXRXptd0ZZNA?oc=5",
+            "published_at": "2026-12-25T16:18:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "星島頭條",
+          "HK01 香港01",
+          "TVB 無綫新聞"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -85,56 +143,6 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-25T15:34:29+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.17129,
-          22.31288
-        ]
-      },
-      "properties": {
-        "id": "911dd68deeffd30b",
-        "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
-        "summary": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 &nbsp;&nbsp; 星島頭條",
-        "category": "water",
-        "priority": "P1",
-        "department": "水務署 (WSD)",
-        "location_name": "油麻地",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 819322,
-        "hk80_easting": 835693,
-        "nearest_lamppost": "BF0449 (56m)",
-        "source": "星島頭條",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
-        "published_at": "2026-12-25T15:23:20+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "星島頭條",
-            "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
-            "published_at": "2026-12-25T15:23:20+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "油麻地果欄聖誕夜爆鹹水管　黃泥水浸小腿淹貨　檔主料損失約$2萬",
-            "url": "https://www.hk01.com/突發/60425904/油麻地果欄聖誕夜爆鹹水管-黃泥水浸小腿淹貨-檔主料損失約-2萬",
-            "published_at": "2026-12-25T14:41:13+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "星島頭條",
-          "HK01 香港01"
         ]
       }
     },
@@ -3150,6 +3158,39 @@ window.WISER_NEWS_DATA = {
           "Yahoo 香港新聞",
           "on.cc 東網",
           "星島頭條"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "da14140b84ad5a0d",
+        "title": "昨日（22日）正值 #冬至，許多市民選擇和家人外出用膳，同時亦是酒樓賺錢商機。Threads昨日卻流傳兩段影片，顯示酒樓全場突然停電，多名食客被迫用手機閃燈照明，「享受」燭光晚餐，經理正用手機通知其他人解決停電問題，在場食客體諒酒樓職員，不但沒有鼓譟，反 - Instagram",
+        "summary": "昨日（22日）正值 #冬至，許多市民選擇和家人外出用膳，同時亦是酒樓賺錢商機。Threads昨日卻流傳兩段影片，顯示酒樓全場突然停電，多名食客被迫用手機閃燈照明，「享受」燭光晚餐，經理正用手機通知其他",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jQk5LYXFpLVJvbzlSbkJvaGlZRC1EV2ZLdHRBakJhWG5IR1BKc1dwUFZwYTZQYkJWZFZUVjhHRjhGUVJvdWpNTlZpMEowOUVmbVE?oc=5",
+        "published_at": "2026-12-23T04:10:07+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "昨日（22日）正值 #冬至，許多市民選擇和家人外出用膳，同時亦是酒樓賺錢商機。Threads昨日卻流傳兩段影片，顯示酒樓全場突然停電，多名食客被迫用手機閃燈照明，「享受」燭光晚餐，經理正用手機通知其他人解決停電問題，在場食客體諒酒樓職員，不但沒有鼓譟，反 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jQk5LYXFpLVJvbzlSbkJvaGlZRC1EV2ZLdHRBakJhWG5IR1BKc1dwUFZwYTZQYkJWZFZUVjhHRjhGUVJvdWpNTlZpMEowOUVmbVE?oc=5",
+            "published_at": "2026-12-23T04:10:07+00:00",
+            "tier": "social"
+          }
         ]
       }
     },
