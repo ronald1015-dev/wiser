@@ -1,15 +1,143 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-25T14:40:36.478431+00:00",
-    "total_records": 142,
-    "mapped_records": 97,
-    "unmapped_records": 45,
-    "new_events": 1,
-    "merged_reports": 13,
+    "generated_at": "2026-12-25T16:37:39.195122+00:00",
+    "total_records": 147,
+    "mapped_records": 101,
+    "unmapped_records": 46,
+    "new_events": 5,
+    "merged_reports": 12,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.20303,
+          22.3307
+        ]
+      },
+      "properties": {
+        "id": "55305e8857f2c6cf",
+        "title": "珍惜生命｜啟德德朗邨68歲翁墮樓　兒子發現惜太遲",
+        "summary": "昨（25日）日晚上10時許，警方接獲啟德德朗邨德瑩樓一名男子報案，指懷疑其父親墮樓。救援人員接報到場，發現一名男子倒臥在上址對開，該名姓劉（6 在Google 追蹤《香港01》 港聞 突發 珍惜生命｜",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "啟德德朗邨",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821295,
+        "hk80_easting": 838963,
+        "nearest_lamppost": "DF3160 (71m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60425914/珍惜生命-啟德德朗邨68歲翁墮樓-兒子發現惜太遲",
+        "published_at": "2026-12-25T16:08:11+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "珍惜生命｜啟德德朗邨68歲翁墮樓　兒子發現惜太遲",
+            "url": "https://www.hk01.com/突發/60425914/珍惜生命-啟德德朗邨68歲翁墮樓-兒子發現惜太遲",
+            "published_at": "2026-12-25T16:08:11+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17129,
+          22.31288
+        ]
+      },
+      "properties": {
+        "id": "a882470b0c97ee74",
+        "title": "油麻地爆水管變黃河 車輛涉水行 水浸果欄商戶叫苦連天 - on.cc東網",
+        "summary": "油麻地爆水管變黃河 車輛涉水行 水浸果欄商戶叫苦連天 &nbsp;&nbsp; on.cc東網",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "油麻地",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819322,
+        "hk80_easting": 835693,
+        "nearest_lamppost": "BF0449 (56m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQWotczRRZVgweHVhTnZPcnJ5S2MxVmZWVGRaWmo2VFBKSW9meXZzNW9YdlBkTER3SmlHVnpxSHlMQjR2T0ttUm4yc0NDSktYb3A3TTlQVG1ocVRKeHlKMjk5aVhsR2R6SzQ0OV9TNG8xRnhEYUJaYlRlbkplY1lpcy1WempnYjhoamRB?oc=5",
+        "published_at": "2026-12-25T15:34:29+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "油麻地爆水管變黃河 車輛涉水行 水浸果欄商戶叫苦連天 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQWotczRRZVgweHVhTnZPcnJ5S2MxVmZWVGRaWmo2VFBKSW9meXZzNW9YdlBkTER3SmlHVnpxSHlMQjR2T0ttUm4yc0NDSktYb3A3TTlQVG1ocVRKeHlKMjk5aVhsR2R6SzQ0OV9TNG8xRnhEYUJaYlRlbkplY1lpcy1WempnYjhoamRB?oc=5",
+            "published_at": "2026-12-25T15:34:29+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17129,
+          22.31288
+        ]
+      },
+      "properties": {
+        "id": "911dd68deeffd30b",
+        "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
+        "summary": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 &nbsp;&nbsp; 星島頭條",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "油麻地",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819322,
+        "hk80_easting": 835693,
+        "nearest_lamppost": "BF0449 (56m)",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
+        "published_at": "2026-12-25T15:23:20+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
+            "published_at": "2026-12-25T15:23:20+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "油麻地果欄聖誕夜爆鹹水管　黃泥水浸小腿淹貨　檔主料損失約$2萬",
+            "url": "https://www.hk01.com/突發/60425904/油麻地果欄聖誕夜爆鹹水管-黃泥水浸小腿淹貨-檔主料損失約-2萬",
+            "published_at": "2026-12-25T14:41:13+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "星島頭條",
+          "HK01 香港01"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -1490,6 +1618,39 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b8d6f586a905f3b3",
+        "title": "有片｜青嶼幹線驚現輪胎 鐵騎士冒險下車搬走 Cam車護航齊獲讚 - singtao.ca",
+        "summary": "有片｜青嶼幹線驚現輪胎 鐵騎士冒險下車搬走 Cam車護航齊獲讚 &nbsp;&nbsp; singtao.ca",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNU3VpZ2p0ZWFkQ1Y0UkJEajdZVzVjc1UyMFNyVXF1UjlvTHpyM0xwaXA2UjUxYi1Rbno5U0xzODltWFNUcW1UZ2hEak9LSTEyd05ZcjdVano4cC1oWmptVEoxMU1ncVl2cUF1WC01al9JcTdwLUVsMjlGNXpSODJYYTF5NXMtR2NDT1QzRWVLMGh4NGJuMlpocjNGNjZWOU56bEcwR1Rwck9YcXZ4S21RX0tQRTNVZll0WU1Jam1nNzRMYW9zbk5rMFU0RXJ4UWRGcEpJMlhrQXpHd2NjcFlOOU1pci1naFpLNUZHRG9kRWpJdjFjUkZ1b3RQQVV6MzVWM3UtNGc3YzNlNE9TSjRsYmZHRTRYamZ1cFV1SDJ3YkFZRDBWVTR2UTM3Y1BybkVnTnlNbG1zUjBFR29YcU9UclIxTzNwaExmN2VEaGJNLUVyZWtuNnYzZmpMOFVBLUtuUk1rSTlWX0lKUHlha09DbWV1RmpFdFR6WnAzUHhlcUJibGlaOUhDVFhnTGRuZ21WVHVTNmtMcF9tUWdmWUk0OXBtTUluS24yZzR5c2d3Yk_SAYwBQVVfeXFMTmxaeTZacTlLWmQ0VVBqU21CU2xDZWRvTS12cnducEpZTTV6MnlnVTlrUVpkS1M5NFBTWks3V2xOZ0FwbUZKREV0N2hxX29yZERFOHgtZjNhdG9YMjVQVjYxT21YWldKTG9GRHQ2Q0s3eW9GVFhqblpDbWZtUjZjQnF6d2RPY0FlVWJYelQ?oc=5",
+        "published_at": "2026-12-24T05:37:30+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "有片｜青嶼幹線驚現輪胎 鐵騎士冒險下車搬走 Cam車護航齊獲讚 - singtao.ca",
+            "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNU3VpZ2p0ZWFkQ1Y0UkJEajdZVzVjc1UyMFNyVXF1UjlvTHpyM0xwaXA2UjUxYi1Rbno5U0xzODltWFNUcW1UZ2hEak9LSTEyd05ZcjdVano4cC1oWmptVEoxMU1ncVl2cUF1WC01al9JcTdwLUVsMjlGNXpSODJYYTF5NXMtR2NDT1QzRWVLMGh4NGJuMlpocjNGNjZWOU56bEcwR1Rwck9YcXZ4S21RX0tQRTNVZll0WU1Jam1nNzRMYW9zbk5rMFU0RXJ4UWRGcEpJMlhrQXpHd2NjcFlOOU1pci1naFpLNUZHRG9kRWpJdjFjUkZ1b3RQQVV6MzVWM3UtNGc3YzNlNE9TSjRsYmZHRTRYamZ1cFV1SDJ3YkFZRDBWVTR2UTM3Y1BybkVnTnlNbG1zUjBFR29YcU9UclIxTzNwaExmN2VEaGJNLUVyZWtuNnYzZmpMOFVBLUtuUk1rSTlWX0lKUHlha09DbWV1RmpFdFR6WnAzUHhlcUJibGlaOUhDVFhnTGRuZ21WVHVTNmtMcF9tUWdmWUk0OXBtTUluS24yZzR5c2d3Yk_SAYwBQVVfeXFMTmxaeTZacTlLWmQ0VVBqU21CU2xDZWRvTS12cnducEpZTTV6MnlnVTlrUVpkS1M5NFBTWks3V2xOZ0FwbUZKREV0N2hxX29yZERFOHgtZjNhdG9YMjVQVjYxT21YWldKTG9GRHQ2Q0s3eW9GVFhqblpDbWZtUjZjQnF6d2RPY0FlVWJYelQ?oc=5",
+            "published_at": "2026-12-24T05:37:30+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1750,6 +1911,45 @@
             "title": "外賣煲仔飯起火｜大快活：個別分店未妥善降溫　要求全線加強把關",
             "url": "https://www.hk01.com/突發/60425357/外賣煲仔飯起火-大快活-個別分店未妥善降溫-要求全線加強把關",
             "published_at": "2026-12-24T02:51:38+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99203,
+          22.30998
+        ]
+      },
+      "properties": {
+        "id": "b81797d6a7225f9f",
+        "title": "6號幹線下周增兩巴士線取道繞道 路線總數達20條每日約300班車 - 巴士的報",
+        "summary": "6號幹線下周增兩巴士線取道繞道 路線總數達20條每日約300班車 &nbsp;&nbsp; 巴士的報",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "下周增兩巴士線取道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819012,
+        "hk80_easting": 817222,
+        "nearest_lamppost": "AC0630 (81m)",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQS3hfNU9TUjBpUm1OTU5uRTJtYTFlV2ttNldBVmxmU0w3SnhLSXA3ZjVPVC1BRDctak1HSDJUdW1Nd3FqSmo0MklOdVJTcndreDhaVGU2OVlsRU04RTRTMlBtaXVsVWRIY3ZKeExiTHo0eUdrTnZvQjVOSjNqaVl4ZWFqS2dWbFJVbjVrZmkxRm5NdFdXODdzZFRab0VXdjd5TVl6R2NmemlCNW1TOWxwa0VHOE9ubUJhN2ZHNkdfelpSRUUxSzdmbmo4MFNyMTM2X2JtaGlmbU9TZjltQldJQ2hqRzlXWHBYWHpuWTBGVVp4QU1vanRFdzAxd0FKTllMRkhSV2RXYnNUVzQyaW1xdFItYmFkTlByNTY0UFpUd1M5M05CWkliNU9nYWRhVmpxdDk5ZERwd1p0bjc1YVFTelZRMTBCOUtjWEZJZ1I1VFd0MjNieURFa2hDMlJ0aElCRVRHNC1MZw?oc=5",
+        "published_at": "2026-12-24T02:34:51+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "6號幹線下周增兩巴士線取道繞道 路線總數達20條每日約300班車 - 巴士的報",
+            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQS3hfNU9TUjBpUm1OTU5uRTJtYTFlV2ttNldBVmxmU0w3SnhLSXA3ZjVPVC1BRDctak1HSDJUdW1Nd3FqSmo0MklOdVJTcndreDhaVGU2OVlsRU04RTRTMlBtaXVsVWRIY3ZKeExiTHo0eUdrTnZvQjVOSjNqaVl4ZWFqS2dWbFJVbjVrZmkxRm5NdFdXODdzZFRab0VXdjd5TVl6R2NmemlCNW1TOWxwa0VHOE9ubUJhN2ZHNkdfelpSRUUxSzdmbmo4MFNyMTM2X2JtaGlmbU9TZjltQldJQ2hqRzlXWHBYWHpuWTBGVVp4QU1vanRFdzAxd0FKTllMRkhSV2RXYnNUVzQyaW1xdFItYmFkTlByNTY0UFpUd1M5M05CWkliNU9nYWRhVmpxdDk5ZERwd1p0bjc1YVFTelZRMTBCOUtjWEZJZ1I1VFd0MjNieURFa2hDMlJ0aElCRVRHNC1MZw?oc=5",
+            "published_at": "2026-12-24T02:34:51+00:00",
             "tier": "media"
           }
         ]
