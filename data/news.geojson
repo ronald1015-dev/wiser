@@ -1,15 +1,87 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-25T02:44:22.313504+00:00",
-    "total_records": 127,
-    "mapped_records": 87,
-    "unmapped_records": 40,
-    "new_events": 5,
-    "merged_reports": 16,
+    "generated_at": "2026-12-25T04:48:44.709404+00:00",
+    "total_records": 130,
+    "mapped_records": 89,
+    "unmapped_records": 41,
+    "new_events": 3,
+    "merged_reports": 17,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "fad94c6292c18911",
+        "title": "天文台稱北風增強天氣轉冷 今明兩晚沿岸水位較正常稍高",
+        "summary": "強烈季候風信號生效。天文台說，受冷鋒相關的強烈冬季季候風影響，本港北風增強，天氣轉冷，星期日市區最低氣溫9度左右，新界及高地嚴寒，星期一早上輻射冷卻較明顯，天氣仍然寒冷，提醒市民注意保暖，並關顧長者及",
+        "category": "flooding",
+        "priority": "P1",
+        "department": "渠務署 (DSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882816-20261225.htm",
+        "published_at": "2026-12-25T03:43:51+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "天文台稱北風增強天氣轉冷 今明兩晚沿岸水位較正常稍高",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882816-20261225.htm",
+            "published_at": "2026-12-25T03:43:51+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13122,
+          22.28407
+        ]
+      },
+      "properties": {
+        "id": "067ee1f23b655b22",
+        "title": "古董三輪車疑電池過熱　西環行駛途中冒煙",
+        "summary": "今日（25日）上午8時43分，一輛掛上自訂車牌的古董三輪車，在西環卑路乍街83號對開冒煙，58歲男司機報警求助。消防員到場經檢視，初步相信是車輛的 在Google 追蹤《香港01》 港聞 突發 古董三",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "西環卑路乍街",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 816132,
+        "hk80_easting": 831563,
+        "nearest_lamppost": "22890 (4m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60425725/古董三輪車疑電池過熱-西環行駛途中冒煙",
+        "published_at": "2026-12-25T03:15:53+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "古董三輪車疑電池過熱　西環行駛途中冒煙",
+            "url": "https://www.hk01.com/突發/60425725/古董三輪車疑電池過熱-西環行駛途中冒煙",
+            "published_at": "2026-12-25T03:15:53+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -151,6 +223,56 @@
             "published_at": "2026-12-24T18:34:42.351238+00:00",
             "tier": "media"
           }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19493,
+          22.33631
+        ]
+      },
+      "properties": {
+        "id": "c6dd3f4eac314133",
+        "title": "珍惜生命｜新蒲崗工廈17歲少女疑服藥輕生殞命　警網上巡邏揭發",
+        "summary": "警方網上巡邏期間，意外發現一宗少女懷疑自殺案，遂立即派員前往營救，惜為時已晚。今日（24日）中午12時01分，警方進行網上巡邏期間，懷疑有人在",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "新蒲崗",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 821917,
+        "hk80_easting": 838128,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60425598/珍惜生命-新蒲崗工廈17歲少女疑服藥輕生殞命-警網上巡邏揭發",
+        "published_at": "2026-12-24T18:33:42+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "珍惜生命｜新蒲崗工廈17歲少女疑服藥輕生殞命　警網上巡邏揭發",
+            "url": "https://www.hk01.com/突發/60425598/珍惜生命-新蒲崗工廈17歲少女疑服藥輕生殞命-警網上巡邏揭發",
+            "published_at": "2026-12-24T09:51:06+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "珍惜生命｜新蒲崗工廈17歲女租戶疑仰藥殞命 警網上巡邏揭發惜太遲",
+            "url": "https://hk.news.yahoo.com/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E6%96%B0%E8%92%B2%E5%B4%97%E5%B7%A5%E5%BB%8817%E6%AD%B2%E5%A5%B3%E7%A7%9F%E6%88%B6%E7%96%91%E4%BB%B0%E8%97%A5%E6%AE%9E%E5%91%BD-%E8%AD%A6%E7%B6%B2%E4%B8%8A%E5%B7%A1%E9%82%8F%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2-023342273.html",
+            "published_at": "2026-12-24T18:33:42+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "Yahoo 香港新聞"
         ]
       }
     },
@@ -710,45 +832,6 @@
             "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QdEg1YVMydmJhZUJ1dWdBYW5Jb3o2VFlTQzlLODA2bnpGdmNUd2lyNGhTZnp2LTlWdHBFVGh6RDg2a3ZOUlpERkxhNjVwaVJvUklWWGN3?oc=5",
             "published_at": "2026-12-24T10:01:19+00:00",
             "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.19493,
-          22.33631
-        ]
-      },
-      "properties": {
-        "id": "c6dd3f4eac314133",
-        "title": "珍惜生命｜新蒲崗工廈17歲少女疑服藥輕生殞命　警網上巡邏揭發",
-        "summary": "警方網上巡邏期間，意外發現一宗少女懷疑自殺案，遂立即派員前往營救，惜為時已晚。今日（24日）中午12時01分，警方進行網上巡邏期間，懷疑有人在",
-        "category": "other",
-        "priority": "P3",
-        "department": "警務處 / 救護",
-        "location_name": "新蒲崗",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 821917,
-        "hk80_easting": 838128,
-        "nearest_lamppost": "",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60425598/珍惜生命-新蒲崗工廈17歲少女疑服藥輕生殞命-警網上巡邏揭發",
-        "published_at": "2026-12-24T09:51:06+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "珍惜生命｜新蒲崗工廈17歲少女疑服藥輕生殞命　警網上巡邏揭發",
-            "url": "https://www.hk01.com/突發/60425598/珍惜生命-新蒲崗工廈17歲少女疑服藥輕生殞命-警網上巡邏揭發",
-            "published_at": "2026-12-24T09:51:06+00:00",
-            "tier": "media"
           }
         ]
       }
@@ -2227,6 +2310,45 @@
             "title": "債券通「南向通」擴容至澳門債市 迅清結算：滬港澳三地金融基建深化互聯互通 - 香港商报",
             "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xaXJZTENqdzZuVTJLR0hWc05jdFRUUEd3ZDJBQlpzV0NDNC1FQTlwSUo4QzN1UnVtOU5LWDA3T3FGOFp5MnNGOFpucmotZ2xWMkN5ci1uZmFNX2pPSkhubTNLQWN1QUJlNFVLR19zNjJ5WlQ1d1d6a2VGVQ?oc=5",
             "published_at": "2026-12-23T08:30:38+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.14979,
+          22.27053
+        ]
+      },
+      "properties": {
+        "id": "01248d924f6fb8fa",
+        "title": "山頂廣場停車場私家車起火冒煙 司機乘客及時逃生 - on.cc東網",
+        "summary": "山頂廣場停車場私家車起火冒煙 司機乘客及時逃生 &nbsp;&nbsp; on.cc東網",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "山頂廣場",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 814633,
+        "hk80_easting": 833477,
+        "nearest_lamppost": "41597 (56m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbmVWcXM0RF9mUnZ5alU0TUZia1prYVRTZGFDRU5UbjVLbXY0VDBCWWV2ZjBHaklvdTFBZXBYWU1BUkRzWWZ0U2hkejFnRllvN00zay0tdjBNMGg2VnZGVl9HMU1DTUtaS0dNRVctQm11RFQ3RGJJelItUGI5ODJJY29fLU5PZzZTMkFz?oc=5",
+        "published_at": "2026-12-23T06:38:24+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "山頂廣場停車場私家車起火冒煙 司機乘客及時逃生 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbmVWcXM0RF9mUnZ5alU0TUZia1prYVRTZGFDRU5UbjVLbXY0VDBCWWV2ZjBHaklvdTFBZXBYWU1BUkRzWWZ0U2hkejFnRllvN00zay0tdjBNMGg2VnZGVl9HMU1DTUtaS0dNRVctQm11RFQ3RGJJelItUGI5ODJJY29fLU5PZzZTMkFz?oc=5",
+            "published_at": "2026-12-23T06:38:24+00:00",
             "tier": "media"
           }
         ]
