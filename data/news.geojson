@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-25T12:40:34.875609+00:00",
-    "total_records": 141,
+    "generated_at": "2026-12-25T14:40:36.478431+00:00",
+    "total_records": 142,
     "mapped_records": 97,
-    "unmapped_records": 44,
+    "unmapped_records": 45,
     "new_events": 1,
-    "merged_reports": 15,
+    "merged_reports": 13,
     "ai_enabled": true
   },
   "features": [
@@ -3934,6 +3934,39 @@
             "title": "秀茂坪秀豐街爆水管 噴出巨大水柱 - 星島頭條",
             "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWG1kMDltaG5KcUQyekRZU1ZOdEdOaE5yZlh6SXdMT19nR0l4V082azJfaVRySFhZZjZEMjJxa2xCR0wxbGQ4T2lVa1hmNnA3QktrcnN4bndwcXRFUHJoLU1jWmVyU29KcUVFVDV0SnRsVV9EZ2U5dEZhek9maTNEcFFCSEtOQlRJZEtwUURMLWJMQkhHR3Z4cXFKVW96UFlCbDdzTWY0dllWMFY5T0hJNkdQNXR3YmlvNE51TnhrTDBGdUVWM0JxLW4tMXZpQVViUlFRdU1Na1NkZXpEU0xSNTR4dHdHYTJ1WXAyTVNfaHN6enNleG85dE9CVHQ5dk0tMTNhRUtGVDJrXzFVT1BpREpzUQ?oc=5",
             "published_at": "2026-12-21T04:17:04+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "5f711ab8ceb5007d",
+        "title": "水務署署長出席聯合國水大會 推廣香港國際水務科技樞紐角色 - 巴士的報",
+        "summary": "水務署署長出席聯合國水大會 推廣香港國際水務科技樞紐角色 &nbsp;&nbsp; 巴士的報",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOel8xemlxZjVQYTRmd2xDcGtaQk0yR3JIM1A0cFpsb09vN1RDbUhfVzJ1UjVjOU9aZktfVnlpcjdXN0VDd0dtZGp3ZmdzTTVoeTlaU1ZMdERnUC11ZWEtRFJaMkdqYVp4M3dNRGlLVGh5N3NNZm13WFA2aFVnUU41NWRtZnFYNF9WOElvVkczQzJoUDlkTk4yUno3dUs2eWV4OTFZZHV4RlNEeDRzQTF4SFlUSkRBckp1MWlNTXVOLVdNaG95Skt1OFM5eGxCWEVXVTU0US1GN1ExOWZEZ0VjVDJzQmtsUnQ3MmF1R3hXRlhBN1BCNlVfUERnRDBJZnRlVVZwdEwzbkJQWEI4cDg0UDZYd2RsOFk3d3I3Z040TFQzRDJ6MnhFcndnS2lqSFRnLUtlUHZBT1BrYkdhZkZ4cXNIZWN2VzE4bTVQUUc0eUhYWG5zN21Gd0h2US1ocjhVMHJId2hRUThscEd3U0lZ?oc=5",
+        "published_at": "2026-12-21T02:42:49+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "水務署署長出席聯合國水大會 推廣香港國際水務科技樞紐角色 - 巴士的報",
+            "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOel8xemlxZjVQYTRmd2xDcGtaQk0yR3JIM1A0cFpsb09vN1RDbUhfVzJ1UjVjOU9aZktfVnlpcjdXN0VDd0dtZGp3ZmdzTTVoeTlaU1ZMdERnUC11ZWEtRFJaMkdqYVp4M3dNRGlLVGh5N3NNZm13WFA2aFVnUU41NWRtZnFYNF9WOElvVkczQzJoUDlkTk4yUno3dUs2eWV4OTFZZHV4RlNEeDRzQTF4SFlUSkRBckp1MWlNTXVOLVdNaG95Skt1OFM5eGxCWEVXVTU0US1GN1ExOWZEZ0VjVDJzQmtsUnQ3MmF1R3hXRlhBN1BCNlVfUERnRDBJZnRlVVZwdEwzbkJQWEI4cDg0UDZYd2RsOFk3d3I3Z040TFQzRDJ6MnhFcndnS2lqSFRnLUtlUHZBT1BrYkdhZkZ4cXNIZWN2VzE4bTVQUUc0eUhYWG5zN21Gd0h2US1ocjhVMHJId2hRUThscEd3U0lZ?oc=5",
+            "published_at": "2026-12-21T02:42:49+00:00",
             "tier": "media"
           }
         ]
