@@ -1,15 +1,176 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-25T08:47:27.622072+00:00",
-    "total_records": 136,
-    "mapped_records": 94,
-    "unmapped_records": 42,
-    "new_events": 2,
+    "generated_at": "2026-12-25T10:39:07.190529+00:00",
+    "total_records": 140,
+    "mapped_records": 97,
+    "unmapped_records": 43,
+    "new_events": 4,
     "merged_reports": 15,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.10589,
+          22.34243
+        ]
+      },
+      "properties": {
+        "id": "5d8b8acbf1ec11d9",
+        "title": "青衣混能私家車行駛途中起火 狂噴白煙濃罩街道",
+        "summary": "青衣混能私家車行駛途中起火 狂噴白煙濃罩街道",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "青衣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822596,
+        "hk80_easting": 828956,
+        "nearest_lamppost": "GC1268 (129m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225173832362-1225_00822_001.html",
+        "published_at": "2026-12-25T10:38:26.436658+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "青衣混能私家車行駛途中起火 狂噴白煙濃罩街道",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225173832362-1225_00822_001.html",
+            "published_at": "2026-12-25T10:38:26.436658+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.10695,
+          22.36005
+        ]
+      },
+      "properties": {
+        "id": "16db42f729f21e8d",
+        "title": "有片｜青衣青敬路Benz私家車起火　煙霧籠罩行人路　消防拖喉救熄",
+        "summary": "青衣有私家車起火。今午（25日）約5時04分，一輛Benz私家車在青敬路近保良局世德小學對開冒煙起火，男司機見狀立即報警求助；有途人見到私家車起火 在Google 追蹤《香港01》 港聞 突發 有片｜",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "青衣青敬路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 824547,
+        "hk80_easting": 829066,
+        "nearest_lamppost": "GC1209 (34m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60425876/有片-青衣青敬路benz私家車起火-煙霧籠罩行人路-消防拖喉救熄",
+        "published_at": "2026-12-25T10:09:18+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜青衣青敬路Benz私家車起火　煙霧籠罩行人路　消防拖喉救熄",
+            "url": "https://www.hk01.com/突發/60425876/有片-青衣青敬路benz私家車起火-煙霧籠罩行人路-消防拖喉救熄",
+            "published_at": "2026-12-25T10:09:18+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.14014,
+          22.49183
+        ]
+      },
+      "properties": {
+        "id": "c196cca7a5b2458b",
+        "title": "粉嶺充電站冒煙｜環境及生態局：個別事件　本港充電樁符合安全",
+        "summary": "粉嶺安居街一間汽車充電站，昨日（24日）下午有汽車冒煙。大量黑煙湧出街頭，要出動消防撲救。幸事故中無人受傷，經調查相信是車輛底部冒煙，與充 在Google 追蹤《香港01》 港聞 突發 粉嶺充電站冒煙",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "粉嶺電動車充電站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 839139,
+        "hk80_easting": 832488,
+        "nearest_lamppost": "DD0586 (40m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60425751/粉嶺充電站冒煙-環境及生態局-個別事件-本港充電樁符合安全",
+        "published_at": "2026-12-25T09:15:39+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "粉嶺充電站冒煙｜環境及生態局：個別事件　本港充電樁符合安全",
+            "url": "https://www.hk01.com/突發/60425751/粉嶺充電站冒煙-環境及生態局-個別事件-本港充電樁符合安全",
+            "published_at": "2026-12-25T05:05:49+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "粉嶺電動車充電站周四冒煙　環境及生態局：不涉充電樁問題",
+            "url": "https://news.now.com/home/local/player?newsId=674532",
+            "published_at": "2026-12-25T09:15:39+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "Now 新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "040add56b21b215f",
+        "title": "天氣轉冷 當局呼籲多關心體弱長者身體狀況尤其獨居長者",
+        "summary": "寒冷天氣警告現正生效。 衞生署表示，由於天氣寒冷，市民特別是重點人群包括長者、長期病患者、戶外工作人士、孕婦、嬰幼兒和兒童應採取適當措施，保障健康。 社署特別提醒長者注意保重身體，呼籲其親友和鄰居多關",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882840-20261225.htm",
+        "published_at": "2026-12-25T08:41:52+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "天氣轉冷 當局呼籲多關心體弱長者身體狀況尤其獨居長者",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882840-20261225.htm",
+            "published_at": "2026-12-25T08:41:52+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -166,45 +327,6 @@
             "title": "發展局與建造業議會於九龍灣設「聖誕精靈村」供市民打卡",
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1882825-20261225.htm",
             "published_at": "2026-12-25T05:33:37+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.14014,
-          22.49183
-        ]
-      },
-      "properties": {
-        "id": "c196cca7a5b2458b",
-        "title": "粉嶺充電站冒煙｜環境及生態局：個別事件　本港充電樁符合安全",
-        "summary": "粉嶺安居街一間汽車充電站，昨日（24日）下午有汽車冒煙。大量黑煙湧出街頭，要出動消防撲救。幸事故中無人受傷，經調查相信是車輛底部冒煙，與充 在Google 追蹤《香港01》 港聞 突發 粉嶺充電站冒煙",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "粉嶺充電站",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 839139,
-        "hk80_easting": 832488,
-        "nearest_lamppost": "DD0586 (40m)",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60425751/粉嶺充電站冒煙-環境及生態局-個別事件-本港充電樁符合安全",
-        "published_at": "2026-12-25T05:05:49+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "粉嶺充電站冒煙｜環境及生態局：個別事件　本港充電樁符合安全",
-            "url": "https://www.hk01.com/突發/60425751/粉嶺充電站冒煙-環境及生態局-個別事件-本港充電樁符合安全",
-            "published_at": "2026-12-25T05:05:49+00:00",
             "tier": "media"
           }
         ]
@@ -2440,6 +2562,45 @@
             "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOTm5jclhSVEJtdURYYlo0V3IzcmQ1dzM5NDRzbWp1d0Y4YXVmM1g2SVlnQkREMVB1aFlrSUdTNFdFVlhZTWpOQTNuSk1BY2JhSk9naGFVcGVGYklSZXNpaktoMzduY1JSOE1kRUNfVzZzbjdpN2w1bnJ2aWlCT090NTFmZDJjZUw4RTBIUlUzc2ZJWVN6U2R4elpFRGdVbFAzT01XVlJrTGtJcDIxYUYyTFBIUndzYjIxOEg0TE44aVVIWVg1eFJlRFd0UWNkMXpja2N6aGJNX0RVUHBWelFGd05lRktFYWtla0dodU93Q2w2Y3lfRkUyUzhZZmRUT0x0YUdNWWplU2pCN2FPemRzaWhGc0ZNb19PSk54VVE1MEVPX0gzLXIxb09tTXVlZEY3YUhMQS0ySEw4eVZzODlYX1ZqVFVDcnNoSUJZMHpxcTdxVjU3WEVITUh6ZjB6R3Yza0FTX0FYMU5ZclJtVTNXd3Q1anNjMjhzMjJvaXlfc2dNaTJBbDJlbTMxN2pyc1h1RklIQ3dLcm11a3JCTFpuTk1CeHN4TGE1MUNwUnJTU2FodkE?oc=5",
             "published_at": "2026-12-23T10:38:19+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.11509,
+          22.37464
+        ]
+      },
+      "properties": {
+        "id": "427dec32ea597784",
+        "title": "路政署簽署港深西部鐵路南向延伸勘查研究顧問合約 目標明年提出初步方案 路政署今日與艾奕康簽署港深西部鐵路南向延伸的勘查研究顧問合約。顧問成員包括工程設計顧問阿特金斯睿萊亞洲及深圳市市政設計研究院、鐵路及交通運輸顧問弘達交通顧問、國際航空運 - Instagram",
+        "summary": "路政署簽署港深西部鐵路南向延伸勘查研究顧問合約 目標明年提出初步方案 路政署今日與艾奕康簽署港深西部鐵路南向延伸的勘查研究顧問合約。顧問成員包括工程設計顧問阿特金斯睿萊亞洲及深圳市市政設計研究院、鐵路",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "署簽署港深西部鐵路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 826162,
+        "hk80_easting": 829905,
+        "nearest_lamppost": "DC2220 (59m)",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rT012T3FJSjZDQ1FkZjNNYkwzejUwTTJPSHJtYm82emQ1eUJZLTVYSVRVS004VjVLWThveFgzdVlKVkZSTjFBTE9uZTNpLUZBN2c?oc=5",
+        "published_at": "2026-12-23T09:55:50+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "路政署簽署港深西部鐵路南向延伸勘查研究顧問合約 目標明年提出初步方案 路政署今日與艾奕康簽署港深西部鐵路南向延伸的勘查研究顧問合約。顧問成員包括工程設計顧問阿特金斯睿萊亞洲及深圳市市政設計研究院、鐵路及交通運輸顧問弘達交通顧問、國際航空運 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rT012T3FJSjZDQ1FkZjNNYkwzejUwTTJPSHJtYm82emQ1eUJZLTVYSVRVS004VjVLWThveFgzdVlKVkZSTjFBTE9uZTNpLUZBN2c?oc=5",
+            "published_at": "2026-12-23T09:55:50+00:00",
+            "tier": "social"
           }
         ]
       }
