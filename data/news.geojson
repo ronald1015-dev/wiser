@@ -1,11 +1,11 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-25T20:30:04.266023+00:00",
-    "total_records": 150,
+    "generated_at": "2026-12-25T22:31:56.212052+00:00",
+    "total_records": 151,
     "mapped_records": 102,
-    "unmapped_records": 48,
-    "new_events": 2,
+    "unmapped_records": 49,
+    "new_events": 1,
     "merged_reports": 13,
     "ai_enabled": true
   },
@@ -5920,6 +5920,39 @@
             "title": "名模蔣怡獨立屋驚變「游泳池」？ 受紅色暴雨影響成水浸災區 - 東周刊",
             "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQUUNZZ1NLb3IwWS1udzl1dUN1aW95Z094VWxZNjZJSjFBeFJrZnJESkttWTFFYTZXYmNkbWk1MHBPQm9vS1RDZkpnMFFrMHNnaWJ2WDk3NlZVTEpjajdnalFCMUVJQ0ZiVGpPRlpuMExiN2g4NXhDTWx6Z3hSWUpYQVBsNnJLalFIamptYmswZFJjMmhxM3dPY2xnOEtFS1JLbHVjSnhoRURpaXZLcGlFRUtWeVMyRFVwYWE5LVpPMUZvZ3ZIbm4xTGMyX29vYUE2d0xGQ2FSekxvUDdobnVyczIyc2Q4SzljWTYzQmlPNXFrOUFSZXRIVVhtLXJGdVBVREExREJzSWo4Zm9KT21TOHQydHlHX2t1cTUtVzZtdzdCWUpwZEdzNEtCcHFIdG8tcWVEaTZpTm04anhBWHBna2ZlR1ZkVXNzVXJiTVNZRS1ZazhJellic1BZZ1Y4NXdWSFp6R2w1WG9TR1ViVm5Pd1UxNU1KeUV6d180YmdkNlFyRUlNV0NIOFVHOWdiWEk?oc=5",
             "published_at": "2024-05-04T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "ac03a72f4af355bb",
+        "title": "山泥傾瀉｜紅山僭建問題嚴重 30間洋房只1間「原則」保留 - 東周刊",
+        "summary": "山泥傾瀉｜紅山僭建問題嚴重 30間洋房只1間「原則」保留 &nbsp;&nbsp; 東周刊",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNSmM4b0h4OFQ1VGlSWXVFVlk5TEZSRUM0VTYtanZxYndneTh4UHVGVndhSXZ4SFYwMWFTeXpnTHRCT1VPMEVJejRlc2tXWThoMlJXZmpXTzhGalZHTWRLSW95YmVkQU15ODdPYUhjdE5NcnBRMFJIUjI4R2NLUmRuRUlOUlNkMWZtR1hPRS1VYzBoZTFNZ09GZkJ6dFVtVFpTNlpsczZVUlZibmE5R2szZmJwWjJrM2U1OXpCZ3hOMFdTUG50UFRndUU5enM2RUd3aFRlZWo5ZDF1cG95aXBIaVZEd2ozUHduNUQ4cEgyd3hCRzVfOFppTFlOemRXUEgxaDVfc1dqcENJV0k4RzlhSW90YU5jYnBDelljVHFXdDRZZWJWcmNQNnNqWk5MZUdDVzlPVGg3a21ULXo4eGhYTU5zV1lGV1hQWkg2aV9jOWYwTzJDZTU0ZGdYSVVJdnM0NTQzOTJsLTN0VGNZZVJEcjVB?oc=5",
+        "published_at": "2023-09-12T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "山泥傾瀉｜紅山僭建問題嚴重 30間洋房只1間「原則」保留 - 東周刊",
+            "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNSmM4b0h4OFQ1VGlSWXVFVlk5TEZSRUM0VTYtanZxYndneTh4UHVGVndhSXZ4SFYwMWFTeXpnTHRCT1VPMEVJejRlc2tXWThoMlJXZmpXTzhGalZHTWRLSW95YmVkQU15ODdPYUhjdE5NcnBRMFJIUjI4R2NLUmRuRUlOUlNkMWZtR1hPRS1VYzBoZTFNZ09GZkJ6dFVtVFpTNlpsczZVUlZibmE5R2szZmJwWjJrM2U1OXpCZ3hOMFdTUG50UFRndUU5enM2RUd3aFRlZWo5ZDF1cG95aXBIaVZEd2ozUHduNUQ4cEgyd3hCRzVfOFppTFlOemRXUEgxaDVfc1dqcENJV0k4RzlhSW90YU5jYnBDelljVHFXdDRZZWJWcmNQNnNqWk5MZUdDVzlPVGg3a21ULXo4eGhYTU5zV1lGV1hQWkg2aV9jOWYwTzJDZTU0ZGdYSVVJdnM0NTQzOTJsLTN0VGNZZVJEcjVB?oc=5",
+            "published_at": "2023-09-12T07:00:00+00:00",
             "tier": "media"
           }
         ]
