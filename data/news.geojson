@@ -1,15 +1,98 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-25T06:54:05.097890+00:00",
-    "total_records": 134,
-    "mapped_records": 93,
-    "unmapped_records": 41,
-    "new_events": 4,
+    "generated_at": "2026-12-25T08:47:27.622072+00:00",
+    "total_records": 136,
+    "mapped_records": 94,
+    "unmapped_records": 42,
+    "new_events": 2,
     "merged_reports": 15,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "fe99250f19631225",
+        "title": "僱主及僱員在寒冷天氣應採取預防措施",
+        "summary": "電台及電視台當值宣布員注意： 請立即播出下列特別報告，並在寒冷天氣警告生效時多次重播： 勞工處提醒僱主，由於寒冷天氣警告生效，僱主應採取適當的預防措施，例如提醒須在戶外或偏遠地方工作的僱員穿着合適的禦",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500438.htm",
+        "published_at": "2026-12-25T08:26:29+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "僱主及僱員在寒冷天氣應採取預防措施",
+            "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500438.htm",
+            "published_at": "2026-12-25T08:26:29+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.92035,
+          22.31356
+        ]
+      },
+      "properties": {
+        "id": "e3dd75c670297c45",
+        "title": "機場南停機坪交通意外 載維修工小巴疑與拖頭相撞致9人傷",
+        "summary": "機場禁區內發生交通意外，9人受傷。 事發在下午1時許，一輛載有維修工人的小巴在機場南停機坪位置，懷疑撞到拖頭，車上1男8女受傷，送往北大嶼山醫院治理。 編輯：任順熙",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "機場",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819420,
+        "hk80_easting": 809837,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882830-20261225.htm",
+        "published_at": "2026-12-25T07:12:09+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "機場南停機坪交通意外 載維修工小巴疑與拖頭相撞致9人傷",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882830-20261225.htm",
+            "published_at": "2026-12-25T07:12:09+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "機場南停機坪交通意外 載維修工小巴疑與拖頭相撞9傷",
+            "url": "https://hk.news.yahoo.com/%E6%A9%9F%E5%A0%B4%E5%8D%97%E5%81%9C%E6%A9%9F%E5%9D%AA%E4%BA%A4%E9%80%9A%E6%84%8F%E5%A4%96-%E8%BC%89%E7%B6%AD%E4%BF%AE%E5%B7%A5%E5%B0%8F%E5%B7%B4%E7%96%91%E8%88%87%E6%8B%96%E9%A0%AD%E7%9B%B8%E6%92%9E9%E5%82%B7-072724776.html",
+            "published_at": "2026-12-24T23:27:24+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "Yahoo 香港新聞"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -853,6 +936,9 @@
             "published_at": "2026-12-24T11:24:08+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "香港基建工程新聞"
         ]
       }
     },
@@ -2238,6 +2324,9 @@
             "published_at": "2026-12-23T11:45:59+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "香港基建工程新聞"
         ]
       }
     },
