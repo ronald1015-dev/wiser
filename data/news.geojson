@@ -1,15 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-25T18:36:44.376541+00:00",
-    "total_records": 148,
-    "mapped_records": 101,
-    "unmapped_records": 47,
-    "new_events": 1,
+    "generated_at": "2026-12-25T20:30:04.266023+00:00",
+    "total_records": 150,
+    "mapped_records": 102,
+    "unmapped_records": 48,
+    "new_events": 2,
     "merged_reports": 13,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.89714,
+          22.30462
+        ]
+      },
+      "properties": {
+        "id": "79ae1d47307070a9",
+        "title": "港鐵：北環綫站點均配合北都重點發展- 港聞 - 大公文匯網",
+        "summary": "港鐵：北環綫站點均配合北都重點發展- 港聞 &nbsp;&nbsp; 大公文匯網",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "北環綫站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 818434,
+        "hk80_easting": 807444,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pUjdqcnVTeGJoc1RqYTFPWmJfVC1HYldNa0xhSFdRWXd0NWQwYkJISkt6NzZCdjBpd0IwMmN3ZzU0bENJeF9HaTJKRXd6VmhQemlBeTlVcVhpZEd2VTdoS3owSDhDY05fS21GSTNNNWx6NExR?oc=5",
+        "published_at": "2026-12-25T20:25:43+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "港鐵：北環綫站點均配合北都重點發展- 港聞 - 大公文匯網",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pUjdqcnVTeGJoc1RqYTFPWmJfVC1HYldNa0xhSFdRWXd0NWQwYkJISkt6NzZCdjBpd0IwMmN3ZzU0bENJeF9HaTJKRXd6VmhQemlBeTlVcVhpZEd2VTdoS3owSDhDY05fS21GSTNNNWx6NExR?oc=5",
+            "published_at": "2026-12-25T20:25:43+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -1991,6 +2030,39 @@
             "title": "延長《安全使用移動式升降工作平台指引》中對操作員訓練要求的寬限期",
             "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122300228.htm",
             "published_at": "2026-12-24T02:30:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "64baa3ebaa6133d6",
+        "title": "「便宜到難以忽視」！科技基金大咖減碼AI基建股半年後 回頭買輝達與CoreWeave - Yahoo 財經",
+        "summary": "「便宜到難以忽視」！科技基金大咖減碼AI基建股半年後 回頭買輝達與CoreWeave &nbsp;&nbsp; Yahoo 財經",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOdXFFQjlyMnZBZjJkNjBOSDNXMnJGMkxUc0pNSVB1VURSYzdFNUg5SXVBbDl5NkdyalM4Rlk3clI4YURnMUFVX0s1aW84MWpUSXl6ZkZmd2lfR29NNEZwdEVCdGZkRV9SU25fYUh4Y0txV0VOYnhaQjNfYklaSHhBQVFMeWp2TkNYczNweDlKa1hkX2JheDVabkRVeTFYVU5IbGpRYXg3VHJTU05OOFRmYlREczVzMlprTTlQRzFIeV9iWHE4azFMVmNXdWdna3NVN0Z3VFd5cVp3ZjhGd2hWTGJNcWdzcGlwSmM1cHMzX25aWmgwajMxRm9xTXZEYmFRMXJyeEhnTTZNY2oxZlhGa25lQXBGNlYwcVEyRVMzcFR2Szk0NEJCMEVmVU9ucmNNWGU1bVFHcE1YTWtPcEFra2NtOEt4cVpQeGNoQ1pjUnRZWlh6ZkZKa2Z0QzVTeUd4bERjdUxYcG4tZWZoSjd1bGJ1ZnVySVQxVkNnQjAwdGxuZ2pka1pnVFNpVVJhXzBGbVJxbmpqUTVsMHBQNlRkUFpkdE9GbXJnaDN5U2tBb2VlaGs?oc=5",
+        "published_at": "2026-12-24T02:29:27+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "「便宜到難以忽視」！科技基金大咖減碼AI基建股半年後 回頭買輝達與CoreWeave - Yahoo 財經",
+            "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOdXFFQjlyMnZBZjJkNjBOSDNXMnJGMkxUc0pNSVB1VURSYzdFNUg5SXVBbDl5NkdyalM4Rlk3clI4YURnMUFVX0s1aW84MWpUSXl6ZkZmd2lfR29NNEZwdEVCdGZkRV9SU25fYUh4Y0txV0VOYnhaQjNfYklaSHhBQVFMeWp2TkNYczNweDlKa1hkX2JheDVabkRVeTFYVU5IbGpRYXg3VHJTU05OOFRmYlREczVzMlprTTlQRzFIeV9iWHE4azFMVmNXdWdna3NVN0Z3VFd5cVp3ZjhGd2hWTGJNcWdzcGlwSmM1cHMzX25aWmgwajMxRm9xTXZEYmFRMXJyeEhnTTZNY2oxZlhGa25lQXBGNlYwcVEyRVMzcFR2Szk0NEJCMEVmVU9ucmNNWGU1bVFHcE1YTWtPcEFra2NtOEt4cVpQeGNoQ1pjUnRZWlh6ZkZKa2Z0QzVTeUd4bERjdUxYcG4tZWZoSjd1bGJ1ZnVySVQxVkNnQjAwdGxuZ2pka1pnVFNpVVJhXzBGbVJxbmpqUTVsMHBQNlRkUFpkdE9GbXJnaDN5U2tBb2VlaGs?oc=5",
+            "published_at": "2026-12-24T02:29:27+00:00",
             "tier": "media"
           }
         ]
