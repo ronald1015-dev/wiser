@@ -1,15 +1,87 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-25T00:42:47.561380+00:00",
-    "total_records": 122,
-    "mapped_records": 85,
-    "unmapped_records": 37,
-    "new_events": 0,
-    "merged_reports": 17,
+    "generated_at": "2026-12-25T02:44:22.313504+00:00",
+    "total_records": 127,
+    "mapped_records": 87,
+    "unmapped_records": 40,
+    "new_events": 5,
+    "merged_reports": 16,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0757,
+          22.5023
+        ]
+      },
+      "properties": {
+        "id": "9d1bc254f02eefd8",
+        "title": "金澤培：北環綫每個站點都是北都重要位置 配合規劃發展",
+        "summary": "港鐵公司主席金澤培表示，北環綫基本上每個站點的位置都是北都發展區內的重要位置，希望令新田科技城、新田大學城或宿舍等站點的設計都配合當區的規劃發展。 金澤培接受本台電視節目《廣播道會客室》訪問時表示，當",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "北環綫每個站",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "AD0895 (71m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm",
+        "published_at": "2026-12-25T01:29:21+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "金澤培：北環綫每個站點都是北都重要位置 配合規劃發展",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm",
+            "published_at": "2026-12-25T01:29:21+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "6f1f6babb365b52d",
+        "title": "報章要聞｜文匯：民政署搜112酒店賓館揭五違規／東方：巡查8商廈火警隱患 - TVB",
+        "summary": "報章要聞｜文匯：民政署搜112酒店賓館揭五違規／東方：巡查8商廈火警隱患 &nbsp;&nbsp; TVB",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxOMkx6eDV4YmFaOWZPaVRCYzFJZDY2eTJ0Ymd6QVdtRmlfM3JqUVJaYWJhdnlrZTJabnJHdEhsTEhTS1k3NVBvQ1RLd3ZQOUQ3OFQtTHA2Qk5RT09nT29BQ1BlaWJ5azE0WHdDWDQ5RW4xaWRRb2VkYkpGZUNVUWpTTk9NbUxuUDZSVWNWYklUSDE2QVZxcXZsTTliNUV6T3RLYlJsNjdKQk14ZmxIZG5jQ3psMWdpOG92dEpjQU1CdE1yamx2WURQWjRpdF9MWWF1MDNZQkUzYVZzY3pUbDdmVjRSUmF0cWY2UFRob3hOMk1BTjFrb0ctX3JXVnZBbUl1eW84bVNleXlGaXdaVkVmeElKNUt0c3ZPaGt1MFp2eDE0SHdoM041bldVdVIxVGhWSmlBWDF4cFRwbFFlOHZ0djVScUxOazF5cFJHU2VnNVlORlVqdjVKRkUtRUxxendfQW5vRVEzVEhMTjVsd0pCTmMzbXVZX2F2TDdUeFFORVBuVWNSUFlqc2V2aF83T1ZmVV9EV0owRVc1c1NC?oc=5",
+        "published_at": "2026-12-25T00:46:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "報章要聞｜文匯：民政署搜112酒店賓館揭五違規／東方：巡查8商廈火警隱患 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxOMkx6eDV4YmFaOWZPaVRCYzFJZDY2eTJ0Ymd6QVdtRmlfM3JqUVJaYWJhdnlrZTJabnJHdEhsTEhTS1k3NVBvQ1RLd3ZQOUQ3OFQtTHA2Qk5RT09nT29BQ1BlaWJ5azE0WHdDWDQ5RW4xaWRRb2VkYkpGZUNVUWpTTk9NbUxuUDZSVWNWYklUSDE2QVZxcXZsTTliNUV6T3RLYlJsNjdKQk14ZmxIZG5jQ3psMWdpOG92dEpjQU1CdE1yamx2WURQWjRpdF9MWWF1MDNZQkUzYVZzY3pUbDdmVjRSUmF0cWY2UFRob3hOMk1BTjFrb0ctX3JXVnZBbUl1eW84bVNleXlGaXdaVkVmeElKNUt0c3ZPaGt1MFp2eDE0SHdoM041bldVdVIxVGhWSmlBWDF4cFRwbFFlOHZ0djVScUxOazF5cFJHU2VnNVlORlVqdjVKRkUtRUxxendfQW5vRVEzVEhMTjVsd0pCTmMzbXVZX2F2TDdUeFFORVBuVWNSUFlqc2V2aF83T1ZmVV9EV0owRVc1c1NC?oc=5",
+            "published_at": "2026-12-25T00:46:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -1283,6 +1355,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-23T23:37:28+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "香港基建工程新聞"
         ]
       }
     },
@@ -2121,6 +2196,39 @@ window.WISER_NEWS_DATA = {
         "sources_list": [
           "Facebook 公開貼文",
           "香港基建工程新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "7eaab9f07f2b439b",
+        "title": "債券通「南向通」擴容至澳門債市 迅清結算：滬港澳三地金融基建深化互聯互通 - 香港商报",
+        "summary": "債券通「南向通」擴容至澳門債市 迅清結算：滬港澳三地金融基建深化互聯互通 &nbsp;&nbsp; 香港商报",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xaXJZTENqdzZuVTJLR0hWc05jdFRUUEd3ZDJBQlpzV0NDNC1FQTlwSUo4QzN1UnVtOU5LWDA3T3FGOFp5MnNGOFpucmotZ2xWMkN5ci1uZmFNX2pPSkhubTNLQWN1QUJlNFVLR19zNjJ5WlQ1d1d6a2VGVQ?oc=5",
+        "published_at": "2026-12-23T08:30:38+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "債券通「南向通」擴容至澳門債市 迅清結算：滬港澳三地金融基建深化互聯互通 - 香港商报",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xaXJZTENqdzZuVTJLR0hWc05jdFRUUEd3ZDJBQlpzV0NDNC1FQTlwSUo4QzN1UnVtOU5LWDA3T3FGOFp5MnNGOFpucmotZ2xWMkN5ci1uZmFNX2pPSkhubTNLQWN1QUJlNFVLR19zNjJ5WlQ1d1d6a2VGVQ?oc=5",
+            "published_at": "2026-12-23T08:30:38+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -3792,6 +3900,39 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "4f1842321a47d025",
+        "title": "香港多宗起火事件｜屋企放邊款滅火器好？乾粉 vs 水性滅火噴霧 火警逃生後喉嚨痛即睇急症科！醫生教護肺防毒＋火警被困自救貼士 - am730",
+        "summary": "香港多宗起火事件｜屋企放邊款滅火器好？乾粉 vs 水性滅火噴霧 火警逃生後喉嚨痛即睇急症科！醫生教護肺防毒＋火警被困自救貼士 &nbsp;&nbsp; am730",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqSUFJRUlwZkdKR2lPNGllX0owOGRVRjJ6ZjhuVlJEUmRYc2VxVkZ0OU5ITmMxR0NkTldfVnVDVDU3N3MwQU1fdTdfdTVEcDdGalZuTg?oc=5",
+        "published_at": "2026-12-17T13:00:13+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "香港多宗起火事件｜屋企放邊款滅火器好？乾粉 vs 水性滅火噴霧 火警逃生後喉嚨痛即睇急症科！醫生教護肺防毒＋火警被困自救貼士 - am730",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqSUFJRUlwZkdKR2lPNGllX0owOGRVRjJ6ZjhuVlJEUmRYc2VxVkZ0OU5ITmMxR0NkTldfVnVDVDU3N3MwQU1fdTdfdTVEcDdGalZuTg?oc=5",
+            "published_at": "2026-12-17T13:00:13+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -4120,6 +4261,45 @@ window.WISER_NEWS_DATA = {
             "source": "Google News HK",
             "title": "青衣鐵皮貨倉三級火大致救熄 - 香港電台新聞網",
             "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BUVZqdjhGU1pPRnJRallGMGpaTE03MXUyMk9LRFFPLUhaUTlFdVBrdm10MVlsM1k0QU5jVm9vRk1xTjloTXFEcmRfa0Z2WnJFN2VscXNNZmdNYmJRNEFQeDIwM3lldmppNzZHYTBENA?oc=5",
+            "published_at": "2026-11-29T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.97482,
+          22.39848
+        ]
+      },
+      "properties": {
+        "id": "d106e06ebe13c047",
+        "title": "屯門工廈棚架火警料由煙頭造成 鄧炳強重申法例不容許地盤吸煙 - 香港電台新聞網",
+        "summary": "屯門工廈棚架火警料由煙頭造成 鄧炳強重申法例不容許地盤吸煙 &nbsp;&nbsp; 香港電台新聞網",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "屯門",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 828815,
+        "hk80_easting": 815462,
+        "nearest_lamppost": "FB2734 (56m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hOG5UNERBSndha1VLQ000UzAyUTVtWVBsclAtSmVFM0NKM2NCWmJwNmhBZ2xmaUNmdkstQ085cjVkT0FQbnlVanc1SVc5UFgtUllfRVlyRnV3ZEYxb2Z3NXhkNVpQeF82YkNOVE5raw?oc=5",
+        "published_at": "2026-11-29T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "屯門工廈棚架火警料由煙頭造成 鄧炳強重申法例不容許地盤吸煙 - 香港電台新聞網",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hOG5UNERBSndha1VLQ000UzAyUTVtWVBsclAtSmVFM0NKM2NCWmJwNmhBZ2xmaUNmdkstQ085cjVkT0FQbnlVanc1SVc5UFgtUllfRVlyRnV3ZEYxb2Z3NXhkNVpQeF82YkNOVE5raw?oc=5",
             "published_at": "2026-11-29T08:00:00+00:00",
             "tier": "media"
           }
