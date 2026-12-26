@@ -1,15 +1,126 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-26T06:40:04.067710+00:00",
-    "total_records": 163,
-    "mapped_records": 108,
-    "unmapped_records": 55,
-    "new_events": 3,
-    "merged_reports": 14,
+    "generated_at": "2026-12-26T08:36:26.232848+00:00",
+    "total_records": 169,
+    "mapped_records": 112,
+    "unmapped_records": 57,
+    "new_events": 6,
+    "merged_reports": 12,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "9919c2682337350b",
+        "title": "中大深圳應屆畢業生墮樓亡 警排除刑事可能",
+        "summary": "中大深圳應屆畢業生墮樓亡 警排除刑事可能",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226150449745-1226_00822_001.html",
+        "published_at": "2026-12-26T08:35:50.042192+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "中大深圳應屆畢業生墮樓亡 警排除刑事可能",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226150449745-1226_00822_001.html",
+            "published_at": "2026-12-26T08:35:50.042192+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "bda4d5218f7b7850",
+        "title": "尖沙咀豪華房車與Tesla首尾相撞 4人輕傷送院",
+        "summary": "尖沙咀豪華房車與Tesla首尾相撞 4人輕傷送院",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "尖沙咀",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226155728518-1226_00822_001.html",
+        "published_at": "2026-12-26T08:35:50.042134+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "尖沙咀豪華房車與Tesla首尾相撞 4人輕傷送院",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226155728518-1226_00822_001.html",
+            "published_at": "2026-12-26T08:35:50.042134+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12864,
+          22.28194
+        ]
+      },
+      "properties": {
+        "id": "3506fc50e6bb36e8",
+        "title": "有片｜馬己仙峽道的士疑失控撞路邊石壆　七旬司機清醒送院",
+        "summary": "今日（26日）下午1時許，中環半山馬己仙峽道近梅道一個彎位發生交通意外。一輛的士沿馬己仙峽道往中環方向落斜，當駛至上址時，懷疑撞向附近石壆。 在Google 追蹤《香港01》 港聞 突發 有片｜馬己仙",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "的士疑失控撞路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 815897,
+        "hk80_easting": 831297,
+        "nearest_lamppost": "22900 (87m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60425994/有片-馬己仙峽道的士疑失控撞路邊石壆-七旬司機清醒送院",
+        "published_at": "2026-12-26T07:21:49+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜馬己仙峽道的士疑失控撞路邊石壆　七旬司機清醒送院",
+            "url": "https://www.hk01.com/突發/60425994/有片-馬己仙峽道的士疑失控撞路邊石壆-七旬司機清醒送院",
+            "published_at": "2026-12-26T07:21:49+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -540,6 +651,45 @@ window.WISER_NEWS_DATA = {
         ],
         "sources_list": [
           "政府新聞公報"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1178,
+          22.3707
+        ]
+      },
+      "properties": {
+        "id": "863d965f61446497",
+        "title": "青朗公路五旬漢駕車撞壆昏迷 送院搶救不治",
+        "summary": "昨日(25日)晚上8時22分，荃灣發生的一宗致命交通意外。一名男子駕駛一輛私家車沿青朗公路往元朗方向行駛，其間懷疑失控撞壆。該名52歲司機沒有表面傷痕，昏迷被送往仁濟醫院治理，於晚上9時33分被證實死",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "青朗公路",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "AC1497 (126m)",
+        "source": "Yahoo 香港新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.news.yahoo.com/%E9%9D%92%E6%9C%97%E5%85%AC%E8%B7%AF%E4%BA%94%E6%97%AC%E6%BC%A2%E9%A7%95%E8%BB%8A%E6%92%9E%E5%A3%86%E6%98%8F%E8%BF%B7-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB-061315230.html",
+        "published_at": "2026-12-25T22:13:15+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "青朗公路五旬漢駕車撞壆昏迷 送院搶救不治",
+            "url": "https://hk.news.yahoo.com/%E9%9D%92%E6%9C%97%E5%85%AC%E8%B7%AF%E4%BA%94%E6%97%AC%E6%BC%A2%E9%A7%95%E8%BB%8A%E6%92%9E%E5%A3%86%E6%98%8F%E8%BF%B7-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB-061315230.html",
+            "published_at": "2026-12-25T22:13:15+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -3458,6 +3608,45 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9586,
+          22.23495
+        ]
+      },
+      "properties": {
+        "id": "810d698b6a2d687c",
+        "title": "#大嶼山 東涌道昨日（22日）發生一死五傷致命車禍，一輛客貨車疑失控越線與一輛Tesla相撞。59歲女死者是客貨車乘客，當時上班途中。死者早年與丈夫離婚，胼手胝足養大一對子女，今年底才入伙新居屋單位，不料飛來橫禍，女兒痛心泣訴：「佢都未享福.......」 全文按st - Instagram",
+        "summary": "#大嶼山 東涌道昨日（22日）發生一死五傷致命車禍，一輛客貨車疑失控越線與一輛Tesla相撞。59歲女死者是客貨車乘客，當時上班途中。死者早年與丈夫離婚，胼手胝足養大一對子女，今年底才入伙新居屋單位，",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "大嶼山",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 810709,
+        "hk80_easting": 813766,
+        "nearest_lamppost": "VC0167 (16m)",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LQS1xc0U4WkhfYmdaLUhOaFFlMTd1ZGRvRXh6NVcydEdQZzdoczQ3djUyUm80QjZFbDM0NWp6YXRmU0xGNDhPMndsYUtwRXRWMlE?oc=5",
+        "published_at": "2026-12-23T08:45:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "#大嶼山 東涌道昨日（22日）發生一死五傷致命車禍，一輛客貨車疑失控越線與一輛Tesla相撞。59歲女死者是客貨車乘客，當時上班途中。死者早年與丈夫離婚，胼手胝足養大一對子女，今年底才入伙新居屋單位，不料飛來橫禍，女兒痛心泣訴：「佢都未享福.......」 全文按st - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LQS1xc0U4WkhfYmdaLUhOaFFlMTd1ZGRvRXh6NVcydEdQZzdoczQ3djUyUm80QjZFbDM0NWp6YXRmU0xGNDhPMndsYUtwRXRWMlE?oc=5",
+            "published_at": "2026-12-23T08:45:00+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "7eaab9f07f2b439b",
@@ -3811,6 +4000,39 @@ window.WISER_NEWS_DATA = {
       "type": "Feature",
       "geometry": null,
       "properties": {
+        "id": "e2dc4aecdbe9b0d9",
+        "title": "香港的價值在於它能讓「共識」變成「合同」，讓「合同」變成「現金流」，讓「現金流」變成亞太民眾看得見的就業與收入。作為立法會議員，我期望特區政府主動對接聯盟秘書處與各灣區城市，把金融、科創、專業服務的優勢寫成可跟進的項目清單、可量化的績效指標，並在北部都會區、河套等平台先行先試。灣區潮起，香港不做旁觀者，要做那個把橋搭好、把路走通的人。 詳情即睇： - Facebook",
+        "summary": "香港的價值在於它能讓「共識」變成「合同」，讓「合同」變成「現金流」，讓「現金流」變成亞太民眾看得見的就業與收入。作為立法會議員，我期望特區政府主動對接聯盟秘書處與各灣區城市，把金融、科創、專業服務的優",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiqwhBVV95cUxOS0V0NHZoczNldWRaTGMwaldlQnk5LV85VG5DOEFzUWdtMzlSd1Z0ZzRibmduVzZ1ZWRVV2ZpUU1HMzYyY3R3djBmYXFIRjQ3VEV6S0NzNXBPQ25yZmk1dzlEa3gzWWp2bjlYZEVoWjFTNnpMSUwxSUhQb1ptZUJnZzN0c1Bfb2dHVW9fQV9aV1lqR1hJakxUaXNTd1VzMUd6Y0RxRHFNbjNBaDR1d1pOQVhtUDBwOWpsRnhuMDJlMGp5R3BLd1pqRjlZSE5mSjlITGhBeFRaMW5FTC1NZm96Nk9mRS1sbEV0Z2lDR2VrYmdzZlBzeVpESU5jdnRhR0ZlLThzNW1BOEVJNDRUUzJ4ZElKM3JwNHhwMzNqNUxOWlVCVnc5bndLeS1OaXNjdDl3RGRnVzZZVmJPU2FaUzlGREdCazhqZTVUVFAxRGNvUnoxdTV0a3haMTBMYWhlR2pFN1QzWEtINHhXOGprdXVncGkwcDBPVXZhRWcwWXJtVkdBeF82Z255S3VyTWdFX3JFcTFfTUVlMFFPVEFvX2t0aXpueGNGMDRJNU9zMHVJd3M1YXBhZG92SDduVTMzcU5zRWliczN4aGJtNUxuRERJTWpBZFd6SEdSTEZONGp4bTlkZ2R1bFBHcFFzcTFFZ1U3V19YS3kzb2xralFqS3gyU1RSaFphN1VxN0ZybHpOdWdHZmt2YzgxWm53SG9WTFFvVkRlRkdCWWwteVdUMGpwSUxPbUNNTENiR2lGT0VGWUVXM0p1M3NqRTlULXBjamtMYk5Bdjg0dV9yLTV3aThFME9QZTgyWlp1VU9wWGM1bkhhNnJERmtHbExwN3JlOXZCT3UybmZjWUJQdy1ncy1PU2txYW14MS1XT29FbUk4ZFdvRnBSTWJ4UElCaDgtcXVycnI0VTNsSUJUXy02cG5oSlhadGc2cU1VZ0s1aGZzWVp6RTB4bC1WNC1kTW9VcGx0cVpsY1VZRUZ3dFlrcHJ6VVZ3a193amxwdE5tX1d6MEtyYnJYbkpYS1YyQWF3aHh2WGhEVDNYT1o1anFsYVBTWHpBcHZaTkdCQ2I3dzI2SklCUkFleDRrSTM3eHlwNFItMDluQnlmZ3FQSHZWbk96YjZkcWNKMlMybGM5dGlSZXE0QW5rNVRUWG1VMm05Z2Z5dGtSRENHMmVRb0dsT2hNM1lHcmFIcGV2RXd3b2xiY29vdmo2MUVCNlhSWGtIUnpFelVQc1d3alJQY2t4MHdrNUFkZWZRalA0b0pIa19WMHQzSjVIbVE3VHRHazh0MFJUa0VxTC1VMGFkQ3hleElwd21wM2ZuUjRnbVdmSy1reDNFUVpfVE92OFpSd3IwRDlaaU1LX25Va1dRSXp3cC16WUVGSUNoNm1YcjYwdGFQbWgyMDJSZEl3TFZWQQ?oc=5",
+        "published_at": "2026-12-23T02:42:49+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "香港的價值在於它能讓「共識」變成「合同」，讓「合同」變成「現金流」，讓「現金流」變成亞太民眾看得見的就業與收入。作為立法會議員，我期望特區政府主動對接聯盟秘書處與各灣區城市，把金融、科創、專業服務的優勢寫成可跟進的項目清單、可量化的績效指標，並在北部都會區、河套等平台先行先試。灣區潮起，香港不做旁觀者，要做那個把橋搭好、把路走通的人。 詳情即睇： - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiqwhBVV95cUxOS0V0NHZoczNldWRaTGMwaldlQnk5LV85VG5DOEFzUWdtMzlSd1Z0ZzRibmduVzZ1ZWRVV2ZpUU1HMzYyY3R3djBmYXFIRjQ3VEV6S0NzNXBPQ25yZmk1dzlEa3gzWWp2bjlYZEVoWjFTNnpMSUwxSUhQb1ptZUJnZzN0c1Bfb2dHVW9fQV9aV1lqR1hJakxUaXNTd1VzMUd6Y0RxRHFNbjNBaDR1d1pOQVhtUDBwOWpsRnhuMDJlMGp5R3BLd1pqRjlZSE5mSjlITGhBeFRaMW5FTC1NZm96Nk9mRS1sbEV0Z2lDR2VrYmdzZlBzeVpESU5jdnRhR0ZlLThzNW1BOEVJNDRUUzJ4ZElKM3JwNHhwMzNqNUxOWlVCVnc5bndLeS1OaXNjdDl3RGRnVzZZVmJPU2FaUzlGREdCazhqZTVUVFAxRGNvUnoxdTV0a3haMTBMYWhlR2pFN1QzWEtINHhXOGprdXVncGkwcDBPVXZhRWcwWXJtVkdBeF82Z255S3VyTWdFX3JFcTFfTUVlMFFPVEFvX2t0aXpueGNGMDRJNU9zMHVJd3M1YXBhZG92SDduVTMzcU5zRWliczN4aGJtNUxuRERJTWpBZFd6SEdSTEZONGp4bTlkZ2R1bFBHcFFzcTFFZ1U3V19YS3kzb2xralFqS3gyU1RSaFphN1VxN0ZybHpOdWdHZmt2YzgxWm53SG9WTFFvVkRlRkdCWWwteVdUMGpwSUxPbUNNTENiR2lGT0VGWUVXM0p1M3NqRTlULXBjamtMYk5Bdjg0dV9yLTV3aThFME9QZTgyWlp1VU9wWGM1bkhhNnJERmtHbExwN3JlOXZCT3UybmZjWUJQdy1ncy1PU2txYW14MS1XT29FbUk4ZFdvRnBSTWJ4UElCaDgtcXVycnI0VTNsSUJUXy02cG5oSlhadGc2cU1VZ0s1aGZzWVp6RTB4bC1WNC1kTW9VcGx0cVpsY1VZRUZ3dFlrcHJ6VVZ3a193amxwdE5tX1d6MEtyYnJYbkpYS1YyQWF3aHh2WGhEVDNYT1o1anFsYVBTWHpBcHZaTkdCQ2I3dzI2SklCUkFleDRrSTM3eHlwNFItMDluQnlmZ3FQSHZWbk96YjZkcWNKMlMybGM5dGlSZXE0QW5rNVRUWG1VMm05Z2Z5dGtSRENHMmVRb0dsT2hNM1lHcmFIcGV2RXd3b2xiY29vdmo2MUVCNlhSWGtIUnpFelVQc1d3alJQY2t4MHdrNUFkZWZRalA0b0pIa19WMHQzSjVIbVE3VHRHazh0MFJUa0VxTC1VMGFkQ3hleElwd21wM2ZuUjRnbVdmSy1reDNFUVpfVE92OFpSd3IwRDlaaU1LX25Va1dRSXp3cC16WUVGSUNoNm1YcjYwdGFQbWgyMDJSZEl3TFZWQQ?oc=5",
+            "published_at": "2026-12-23T02:42:49+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
         "id": "52aab154c92b80ba",
         "title": "科技園首辦智慧基建場景對接日 科企搶佔北都龐大商機 - 星島頭條",
         "summary": "科技園首辦智慧基建場景對接日 科企搶佔北都龐大商機 &nbsp;&nbsp; 星島頭條",
@@ -3993,6 +4215,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-22T10:51:56+00:00",
             "tier": "social"
           }
+        ],
+        "sources_list": [
+          "Instagram 公開貼文"
         ]
       }
     },
