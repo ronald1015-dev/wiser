@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-26T16:28:29.756615+00:00",
-    "total_records": 188,
-    "mapped_records": 123,
+    "generated_at": "2026-12-26T18:30:07.351671+00:00",
+    "total_records": 189,
+    "mapped_records": 124,
     "unmapped_records": 65,
-    "new_events": 4,
-    "merged_reports": 11,
+    "new_events": 1,
+    "merged_reports": 13,
     "ai_enabled": true
   },
   "features": [
@@ -221,6 +221,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-26T13:27:14+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01"
         ]
       }
     },
@@ -986,10 +989,10 @@ window.WISER_NEWS_DATA = {
         "nearest_lamppost": "AC1497 (126m)",
         "source": "RTHK 本地新聞",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1882885-20261226.htm",
-        "published_at": "2026-12-26T01:33:09+00:00",
-        "report_count": 2,
+        "published_at": "2026-12-26T02:03:15+00:00",
+        "report_count": 3,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -1004,11 +1007,19 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.hk01.com/突發/60425931/荃灣青朗公路52歲男司機撞壆昏迷-送院搶救不治",
             "published_at": "2026-12-26T00:52:10+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "荃灣昨晚發生致命交通意外，意外中一名男子死亡。昨晚約8時半，一名男子駕駛一輛私家車沿青朗公路往元朗方向行駛，期間懷疑失控撞壆。52歲男司機沒有表面傷痕，昏迷被送往仁濟醫院治理，於晚上9時33分被證實死亡。新界南總區交通部特別調查隊正跟進調查案件。 👇詳情見內文 https://portal.sina.com.hk/?p=2025849 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMijwhBVV95cUxQYmY1aE4xRG0tN19nVkhha1g4MXBwWVFOa2xjSUNkZXhHemVRMWJIRXJkMV95R0Z3WFdqQnp2R3BpZDZteVpxLWYtMkIwSXFmUVRkN2lFMm9TdEVhVDVINV8tMmhiTGl5dnRTc3pjWnl5bGUzM25nZ1lLOF9QOWp3d2FucUs1LWZVNnFtWVZQaFAzS2pBd0ROaFhvYi1EOFF2U3c0YUZRdjR3SE81ODlrTy00ajg2bFRsVEIwdS1rUHZpWTM1UUdKRnNqZ3gwOEpJOVhkUTRYNWxqdTRZNnZnR2lzek1sTV9DVWo0NnR4MWxfSXhoVUxOY2ZWdjlOVFlUQXRIb3hEVEh0RDBaU0dsNTNwSmJmTHZjNC02ZzRWcENuTG5icDdydGl0d0gyLVQ1RUFOUUsweHdqMWVObmc0TzFrZ2c0M2JNekwxOGZRbGRybW9ocG1ERzJmMnUxOWJvSDFXTEJaUW9VLUhvR2hXLUg2THZya0NuQTNDRmRBdVpzOXF1ektRMTFzckV2ZzBSTXVBWTVtN1l1VFZSRWpfM3Vkbk04d1NvSG5GRnNIVm53M2R3VWZ0b1R0U3oxRzdEYnluaGc3YW9SUjFlMGpEaUhJZHF1dVlTd0wwM3lnX2JnZ3p1blZHQ2MxMFR6b3R4TTBIQkdZOU5IQ1AyRzZZUWt6UDNTelp5cU5NeUtHNkMtU0ZIaVJBUmJEcGljVmIxVkU5QTg2Wl9nemtTSTExaHVsZ1lKY2FyN3V2b1ZacmlqcmpRV25WN29lSzk1UWx5RS1zZTJPY3dTVjN3VS10LWNWTVlkRWI2czV3RlRyMklBcGRBYTFrNjlyYXNxZC1rMFZHWVRaSWlTNFJPVkJYLW1Gb1prY1g4UmxLYXFqclNTRU92N0lLcDhDUThFN3EyMk9BeTBIVklRRy1DMjd5TGhnUmNVbFJCTEN1Q2p1Zm1EZEhTdmJydkVvSVhobUtIcU5SdkROTURRbk96X3J6ZkJ3QU1kcnJUTzBaR3JrS0swUTlCQy1GaWZ0X2ZfWGRlcnV2QndDOTJxMlVtcEZUeXloblhjTlhpcHBJWmwxUGFjb1Uta29FQTZQaHd3VFYtS1hwVmoxclNFWWdsMEt6ZlE2TF9yVHVQcUc1S3BxSGFpNzJQUE9UZXN5dFE1UjdkaE5aTmJPYk5uZlZfbGJvTmFVNmRhUXdCZU1KYjVfclRKSXJNX1JUUnVyMU9ENmliaTZXN1p6Z3V5a1hsT1Z1WjNMcEpEWWQtaFJPa3A3M3hqdGJoYmE5aEp5WXNfaXdrRlA5emFWQktRV2ZkczF6UnJMTGI5MjI2RWpjd0JZNjlXMV9ESnZjU0VxclN1ejY1LThKamw3OS1kTTIzZkJJ?oc=5",
+            "published_at": "2026-12-26T02:03:15+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "RTHK 本地新聞",
-          "HK01 香港01"
+          "HK01 香港01",
+          "Facebook 公開貼文"
         ]
       }
     },
@@ -4946,6 +4957,45 @@ window.WISER_NEWS_DATA = {
         "sources_list": [
           "Instagram 公開貼文",
           "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.94031,
+          22.28078
+        ]
+      },
+      "properties": {
+        "id": "4c75bba98bb4c904",
+        "title": "東涌道兩車迎頭相撞一死五傷 據悉死者為維修工人正乘公司車上班 - TVB",
+        "summary": "東涌道兩車迎頭相撞一死五傷 據悉死者為維修工人正乘公司車上班 &nbsp;&nbsp; TVB",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "東涌道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 815786,
+        "hk80_easting": 811888,
+        "nearest_lamppost": "FC2548 (63m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQZjRzejlicUgxQWF5bE1zWEs4OHYwYmg2RU5uUE9FSm5CcWU0TVdLdVA0WXJJMHdyRDBVekdGMWdwUWtraWVlVlk3MjQwZTZZRDJRZDRwV2ozYWFZTkg0aG5VTUNYZU1tZThaTDVyYUFVbmdjdFhnSTFLUHRudjBVaU9GZEVraXZkSUpMM1FrdVcySnhxS1JFNzZuVmo1RFZiSUhrMWtWYmIwYmdFdExRNzRRRC1xR3ZsY1NqWGFvS0N6OVd1clM0aVdBOXNhWUNlTHJpTUZsdXduMm1RWExHUng5ZnRMOTRJQWdianNUcS1mcHZyX1ZyZWIxUGtjZjY0M0stRWg4T1pWYU5uVTVablRrX1NUbVF2bXlNSkNnQWRhSzFjelNmS2Rwa0dyNEFDVmxMYndRalBGQm50el9OSlFaNmxraGhuVEVOdGtNNXhneVQtTEJzWWZEejdNRFVhdHZVM0U3OXdKc1BuUmx0UnVyOXdmbHZnVDFiakVpWnJnejlwRmMyMmhnOGIwLWk1YkdLZjU4UFAzSS1SeUdBMy1rQQ?oc=5",
+        "published_at": "2026-12-22T10:39:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "東涌道兩車迎頭相撞一死五傷 據悉死者為維修工人正乘公司車上班 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQZjRzejlicUgxQWF5bE1zWEs4OHYwYmg2RU5uUE9FSm5CcWU0TVdLdVA0WXJJMHdyRDBVekdGMWdwUWtraWVlVlk3MjQwZTZZRDJRZDRwV2ozYWFZTkg0aG5VTUNYZU1tZThaTDVyYUFVbmdjdFhnSTFLUHRudjBVaU9GZEVraXZkSUpMM1FrdVcySnhxS1JFNzZuVmo1RFZiSUhrMWtWYmIwYmdFdExRNzRRRC1xR3ZsY1NqWGFvS0N6OVd1clM0aVdBOXNhWUNlTHJpTUZsdXduMm1RWExHUng5ZnRMOTRJQWdianNUcS1mcHZyX1ZyZWIxUGtjZjY0M0stRWg4T1pWYU5uVTVablRrX1NUbVF2bXlNSkNnQWRhSzFjelNmS2Rwa0dyNEFDVmxMYndRalBGQm50el9OSlFaNmxraGhuVEVOdGtNNXhneVQtTEJzWWZEejdNRFVhdHZVM0U3OXdKc1BuUmx0UnVyOXdmbHZnVDFiakVpWnJnejlwRmMyMmhnOGIwLWk1YkdLZjU4UFAzSS1SeUdBMy1rQQ?oc=5",
+            "published_at": "2026-12-22T10:39:00+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
