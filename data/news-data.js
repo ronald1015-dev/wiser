@@ -1,15 +1,106 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-26T08:36:26.232848+00:00",
-    "total_records": 169,
+    "generated_at": "2026-12-26T10:27:54.286880+00:00",
+    "total_records": 172,
     "mapped_records": 112,
-    "unmapped_records": 57,
-    "new_events": 6,
+    "unmapped_records": 60,
+    "new_events": 3,
     "merged_reports": 12,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "a019ab4833d22475",
+        "title": "銅陵廠房起火4死 事故原因調查中",
+        "summary": "銅陵廠房起火4死 事故原因調查中",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226170120680-1226_00822_001.html",
+        "published_at": "2026-12-26T10:27:30.281684+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "銅陵廠房起火4死 事故原因調查中",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226170120680-1226_00822_001.html",
+            "published_at": "2026-12-26T10:27:30.281684+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "bda4d5218f7b7850",
+        "title": "尖沙咀豪華房車與Tesla首尾相撞 4人輕傷送院",
+        "summary": "尖沙咀豪華房車與Tesla首尾相撞 4人輕傷送院",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "尖沙咀梳士巴利道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226155728518-1226_00822_001.html",
+        "published_at": "2026-12-26T10:06:30+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "尖沙咀豪華房車與Tesla首尾相撞 4人輕傷送院",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226155728518-1226_00822_001.html",
+            "published_at": "2026-12-26T08:35:50.042134+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "尖沙咀K11 Musea對開勞斯萊斯撞Tesla　一家四口輕傷送院",
+            "url": "https://www.hk01.com/突發/60426058/尖沙咀k11-musea對開勞斯萊斯撞tesla-一家四口輕傷送院",
+            "published_at": "2026-12-26T10:06:30+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "尖沙咀梳士巴利道兩車相撞　四人受輕傷送院",
+            "url": "https://news.now.com/home/local/player?newsId=674590",
+            "published_at": "2026-12-26T09:05:40+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01",
+          "Now 新聞"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -38,45 +129,6 @@ window.WISER_NEWS_DATA = {
             "title": "中大深圳應屆畢業生墮樓亡 警排除刑事可能",
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226150449745-1226_00822_001.html",
             "published_at": "2026-12-26T08:35:50.042192+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1722,
-          22.29742
-        ]
-      },
-      "properties": {
-        "id": "bda4d5218f7b7850",
-        "title": "尖沙咀豪華房車與Tesla首尾相撞 4人輕傷送院",
-        "summary": "尖沙咀豪華房車與Tesla首尾相撞 4人輕傷送院",
-        "category": "traffic",
-        "priority": "P2",
-        "department": "運輸署 (TD)",
-        "location_name": "尖沙咀",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 817609,
-        "hk80_easting": 835786,
-        "nearest_lamppost": "DF2052 (39m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226155728518-1226_00822_001.html",
-        "published_at": "2026-12-26T08:35:50.042134+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "尖沙咀豪華房車與Tesla首尾相撞 4人輕傷送院",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226155728518-1226_00822_001.html",
-            "published_at": "2026-12-26T08:35:50.042134+00:00",
             "tier": "media"
           }
         ]
@@ -3447,6 +3499,39 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "0323e87c18973994",
+        "title": "地盤男工疑捲入起重機組件被困當場死亡 房署要求承建商支援死者家屬 - TVB",
+        "summary": "地盤男工疑捲入起重機組件被困當場死亡 房署要求承建商支援死者家屬 &nbsp;&nbsp; TVB",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQZkR5WE5IMkRSbXRvZUlVSVJpS1Q4MXRUZWFrZHJmMVNuQ0d4TlBkT1EtdVNUcjFFNXhqZ2RwbmlXeWxoWjlYTzJsR3JFa3ZLaXpBT3BoR3BrNDAybUJnOGVEMkxscGk4ZXBFSGQ0N0JTQlEyWmZ6MTR1UGx1cGlwVG53SjM0VF9yME9oSm5VQUhEellON3ZpajJRM0JmbmVWUU9EeEJTLVRVQnV3d0h3UUtFMEhrSGtzR1RENkc2TG1pVUdOS1BxZlk3N1FscExlenM2VDNXMkxINDF6V1l6akVxNDdWbVF4UWxJRkRnNmYwYlVUbTRIN0psVjNuWVdCR29pbk5zTlFVdHhMN21LcEJBOXRFMF9XZ2I1SzlQVG54U2dEUVd6aHZ6N05pUndnb3ljc1NuTFhqVzJSN3dETUhnMW16MXdzeW9MUGV3V0xRbjNZb3g0SlluZk9neE1YMnRmNXREUXZfalhmUU9KX0s3YmdiQ2FJZEpGYVBsSHRoQmx1M0dFeDVwdXI0Y2VxV1lkNmZKSkotQXFhZ1Z0U1htQ2I2SW80alNfTnRuWC10aW1HdG9Zc3h3UQ?oc=5",
+        "published_at": "2026-12-23T10:46:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "地盤男工疑捲入起重機組件被困當場死亡 房署要求承建商支援死者家屬 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQZkR5WE5IMkRSbXRvZUlVSVJpS1Q4MXRUZWFrZHJmMVNuQ0d4TlBkT1EtdVNUcjFFNXhqZ2RwbmlXeWxoWjlYTzJsR3JFa3ZLaXpBT3BoR3BrNDAybUJnOGVEMkxscGk4ZXBFSGQ0N0JTQlEyWmZ6MTR1UGx1cGlwVG53SjM0VF9yME9oSm5VQUhEellON3ZpajJRM0JmbmVWUU9EeEJTLVRVQnV3d0h3UUtFMEhrSGtzR1RENkc2TG1pVUdOS1BxZlk3N1FscExlenM2VDNXMkxINDF6V1l6akVxNDdWbVF4UWxJRkRnNmYwYlVUbTRIN0psVjNuWVdCR29pbk5zTlFVdHhMN21LcEJBOXRFMF9XZ2I1SzlQVG54U2dEUVd6aHZ6N05pUndnb3ljc1NuTFhqVzJSN3dETUhnMW16MXdzeW9MUGV3V0xRbjNZb3g0SlluZk9neE1YMnRmNXREUXZfalhmUU9KX0s3YmdiQ2FJZEpGYVBsSHRoQmx1M0dFeDVwdXI0Y2VxV1lkNmZKSkotQXFhZ1Z0U1htQ2I2SW80alNfTnRuWC10aW1HdG9Zc3h3UQ?oc=5",
+            "published_at": "2026-12-23T10:46:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -6553,6 +6638,39 @@ window.WISER_NEWS_DATA = {
             "title": "水務署與華南理工大學簽署合作備忘錄（附圖） - 香港政府資訊中心",
             "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56MjA5cWYyM0RyUUxKUzhCemF1aGpWYmJLNWxlY3R0a1J0WUZxZi1laFBIUkpzemhIYzhWclAyZ1dKenl6aU1EXzEyRkl1OHVZRk9sRVdtcjhKaXVfT1VfN2RzSXc5UjUwMTJHdU1SYUZiZw?oc=5",
             "published_at": "2026-06-29T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "15564845f96f2841",
+        "title": "(多圖多片) 黑雨警告│多區水浸成澤國市民狼狽- 香港 - 香港文匯報",
+        "summary": "(多圖多片) 黑雨警告│多區水浸成澤國市民狼狽- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "flooding",
+        "priority": "P1",
+        "department": "渠務署 (DSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uMnZlc1k5R3dQcFdta1BQWDFvSk5OYWhWaU1rMzJqbTdXSjZvSU9TY09RcnZvbGZhSGFUMDBUZWFPbm1PYTJ6dGxuejVMckZPaDNBeXlNT1lyNTRYMnl3eVVRQVc0QU5zRWMwQ1FhdWJvajlVTU9z?oc=5",
+        "published_at": "2026-06-18T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "(多圖多片) 黑雨警告│多區水浸成澤國市民狼狽- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uMnZlc1k5R3dQcFdta1BQWDFvSk5OYWhWaU1rMzJqbTdXSjZvSU9TY09RcnZvbGZhSGFUMDBUZWFPbm1PYTJ6dGxuejVMckZPaDNBeXlNT1lyNTRYMnl3eVVRQVc0QU5zRWMwQ1FhdWJvajlVTU9z?oc=5",
+            "published_at": "2026-06-18T07:00:00+00:00",
             "tier": "media"
           }
         ]
