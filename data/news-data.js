@@ -1,15 +1,84 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-26T02:39:50.261908+00:00",
-    "total_records": 159,
+    "generated_at": "2026-12-26T04:40:08.116153+00:00",
+    "total_records": 160,
     "mapped_records": 106,
-    "unmapped_records": 53,
-    "new_events": 6,
-    "merged_reports": 14,
+    "unmapped_records": 54,
+    "new_events": 1,
+    "merged_reports": 13,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "02710876552aac8b",
+        "title": "天文台︰本港早上氣溫降至12度或以下 大帽山曾跌至約1.2度",
+        "summary": "寒冷天氣警告及強烈季候風信號生效。本港今早各區氣溫普遍下降至12度或以下，而高地氣溫顯著較低。 根據天文台網頁資料，大帽山早上8時許跌至約1.2度；其餘部分地區在10度左右，昂坪曾跌至5.4度，大老山",
+        "category": "flooding",
+        "priority": "P1",
+        "department": "渠務署 (DSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882887-20261226.htm",
+        "published_at": "2026-12-26T04:27:38+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "天文台︰本港早上氣溫降至12度或以下 大帽山曾跌至約1.2度",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882887-20261226.htm",
+            "published_at": "2026-12-26T01:40:51+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "10878cc6bf7b4a52",
+        "title": "受強烈冬季季候風影響 本港風勢頗大早晚寒冷",
+        "summary": "天文台表示，受到強烈冬季季候風影響，本港風勢頗大，早晚寒冷，明日市區最低氣溫在9度左右，新界及高地嚴寒，星期一早上輻射冷卻較明顯，天氣仍然寒冷。 天文台提醒市民注意保暖，並關顧長者及慢性病患者，又說由",
+        "category": "flooding",
+        "priority": "P1",
+        "department": "渠務署 (DSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882895-20261226.htm",
+        "published_at": "2026-12-26T03:34:32+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "受強烈冬季季候風影響 本港風勢頗大早晚寒冷",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882895-20261226.htm",
+            "published_at": "2026-12-26T03:34:32+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -44,39 +113,6 @@ window.WISER_NEWS_DATA = {
             "title": "將軍澳男子墮樓 倒臥平台當場身亡",
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226084121391-1226_00822_001.html",
             "published_at": "2026-12-26T02:39:02.391524+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "02710876552aac8b",
-        "title": "天文台︰本港早上氣溫降至12度或以下 大帽山曾跌至約1.2度",
-        "summary": "寒冷天氣警告及強烈季候風信號生效。本港今早各區氣溫普遍下降至12度或以下，而高地氣溫顯著較低。 根據天文台網頁資料，大帽山早上8時許跌至約1.2度；其餘部分地區在10度左右，昂坪曾跌至5.4度，大老山",
-        "category": "flooding",
-        "priority": "P1",
-        "department": "渠務署 (DSD)",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882887-20261226.htm",
-        "published_at": "2026-12-26T01:40:51+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "天文台︰本港早上氣溫降至12度或以下 大帽山曾跌至約1.2度",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882887-20261226.htm",
-            "published_at": "2026-12-26T01:40:51+00:00",
             "tier": "media"
           }
         ]
@@ -297,7 +333,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
         "published_at": "2026-12-25T23:29:34+00:00",
-        "report_count": 4,
+        "report_count": 5,
         "reports": [
           {
             "source": "星島頭條",
@@ -326,13 +362,21 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.now.com/home/local/player?newsId=674560",
             "published_at": "2026-12-25T23:29:34+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "聖誕夜油麻地果欄爆鹹水管黃泥水淹貨 檔主料損失逾2萬元",
+            "url": "https://hk.news.yahoo.com/%E8%81%96%E8%AA%95%E5%A4%9C%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%9E%9C%E6%AC%84%E7%88%86%E9%B9%B9%E6%B0%B4%E7%AE%A1%E9%BB%83%E6%B3%A5%E6%B0%B4%E6%B7%B9%E8%B2%A8-%E6%AA%94%E4%B8%BB%E6%96%99%E6%90%8D%E5%A4%B1%E9%80%BE2%E8%90%AC%E5%85%83-024848042.html",
+            "published_at": "2026-12-25T18:48:48+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "星島頭條",
           "HK01 香港01",
           "TVB 無綫新聞",
-          "Now 新聞"
+          "Now 新聞",
+          "Yahoo 香港新聞"
         ]
       }
     },
