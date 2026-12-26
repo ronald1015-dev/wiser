@@ -1,15 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-26T20:26:09.329729+00:00",
-    "total_records": 191,
-    "mapped_records": 125,
+    "generated_at": "2026-12-26T22:26:11.328892+00:00",
+    "total_records": 192,
+    "mapped_records": 126,
     "unmapped_records": 66,
-    "new_events": 2,
+    "new_events": 1,
     "merged_reports": 10,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13381,
+          22.34338
+        ]
+      },
+      "properties": {
+        "id": "8fe071d00213ac73",
+        "title": "葵涌發生交通意外 一人受傷昏迷送院搶救 - TVB",
+        "summary": "葵涌發生交通意外 一人受傷昏迷送院搶救 &nbsp;&nbsp; TVB",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "葵涌",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822700,
+        "hk80_easting": 831832,
+        "nearest_lamppost": "VC0579 (135m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWVF6alM1VUhoRnJMa1R0bGNnSmljeVNNdEVjT2tHR3VNaHloa2YzeDJyRjhSZlRDSGFHbW8wbENIQXYwV283R2UtZHlIY09DdVhKc3ZUTXdiaUFzSkJGRmpxSGFLNkNESXNiTUNkR0h3Ti01OW9rSmw3dk5TZzZVelUzbk1COFcxTElmZ0hGQXV0X3gwTm80T0hYZEJSOFVTb0xqcHlUQU1ua3o4MllxWDhYcXR5SDEwV0QzMkJBQXRLNzFEeFRiYkhzZ2pTZ3ZYRWhYTnRGN0RoNzM0UnVQcFRkUkNRLUxKbUl4RGx4ZVVOMURFWDVsemF4QWNXeFA1amM3SENBSnlPbzVQeUU4RkFtTDRIVFB1ek1yT0xqSQ?oc=5",
+        "published_at": "2026-12-26T20:20:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "葵涌發生交通意外 一人受傷昏迷送院搶救 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWVF6alM1VUhoRnJMa1R0bGNnSmljeVNNdEVjT2tHR3VNaHloa2YzeDJyRjhSZlRDSGFHbW8wbENIQXYwV283R2UtZHlIY09DdVhKc3ZUTXdiaUFzSkJGRmpxSGFLNkNESXNiTUNkR0h3Ti01OW9rSmw3dk5TZzZVelUzbk1COFcxTElmZ0hGQXV0X3gwTm80T0hYZEJSOFVTb0xqcHlUQU1ua3o4MllxWDhYcXR5SDEwV0QzMkJBQXRLNzFEeFRiYkhzZ2pTZ3ZYRWhYTnRGN0RoNzM0UnVQcFRkUkNRLUxKbUl4RGx4ZVVOMURFWDVsemF4QWNXeFA1amM3SENBSnlPbzVQeUU4RkFtTDRIVFB1ek1yT0xqSQ?oc=5",
+            "published_at": "2026-12-26T20:20:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
