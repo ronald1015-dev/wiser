@@ -1,15 +1,241 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-25T22:31:56.212052+00:00",
-    "total_records": 151,
+    "generated_at": "2026-12-26T00:42:26.068160+00:00",
+    "total_records": 153,
     "mapped_records": 102,
-    "unmapped_records": 49,
-    "new_events": 1,
-    "merged_reports": 13,
+    "unmapped_records": 51,
+    "new_events": 2,
+    "merged_reports": 16,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.92035,
+          22.31356
+        ]
+      },
+      "properties": {
+        "id": "e3dd75c670297c45",
+        "title": "機場南停機坪交通意外 載維修工小巴疑與拖頭相撞致9人傷",
+        "summary": "機場禁區內發生交通意外，9人受傷。 事發在下午1時許，一輛載有維修工人的小巴在機場南停機坪位置，懷疑撞到拖頭，車上1男8女受傷，送往北大嶼山醫院治理。 編輯：任順熙",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "機場",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819420,
+        "hk80_easting": 809837,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882830-20261225.htm",
+        "published_at": "2026-12-26T00:16:32+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "機場南停機坪交通意外 載維修工小巴疑與拖頭相撞致9人傷",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882830-20261225.htm",
+            "published_at": "2026-12-25T07:12:09+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "機場南停機坪交通意外 載維修工小巴疑與拖頭相撞9傷",
+            "url": "https://hk.news.yahoo.com/%E6%A9%9F%E5%A0%B4%E5%8D%97%E5%81%9C%E6%A9%9F%E5%9D%AA%E4%BA%A4%E9%80%9A%E6%84%8F%E5%A4%96-%E8%BC%89%E7%B6%AD%E4%BF%AE%E5%B7%A5%E5%B0%8F%E5%B7%B4%E7%96%91%E8%88%87%E6%8B%96%E9%A0%AD%E7%9B%B8%E6%92%9E9%E5%82%B7-072724776.html",
+            "published_at": "2026-12-24T23:27:24+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "政府新聞公報",
+            "title": "荃灣致命交通意外",
+            "url": "https://www.info.gov.hk/gia/general/202612/26/P2026122600196.htm",
+            "published_at": "2026-12-26T00:16:32+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "Yahoo 香港新聞",
+          "政府新聞公報"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17129,
+          22.31288
+        ]
+      },
+      "properties": {
+        "id": "911dd68deeffd30b",
+        "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
+        "summary": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 &nbsp;&nbsp; 星島頭條",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "油麻地",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819322,
+        "hk80_easting": 835693,
+        "nearest_lamppost": "BF0449 (56m)",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
+        "published_at": "2026-12-25T23:29:34+00:00",
+        "report_count": 4,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
+            "published_at": "2026-12-25T15:23:20+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "油麻地果欄聖誕夜爆鹹水管　黃泥水浸小腿淹貨　檔主料損失約$2萬",
+            "url": "https://www.hk01.com/突發/60425904/油麻地果欄聖誕夜爆鹹水管-黃泥水浸小腿淹貨-檔主料損失約-2萬",
+            "published_at": "2026-12-25T14:41:13+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "油麻地果欄對出鹹水管爆裂 有生果紙箱被浸 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORms3Q1NxVk0zS2NyVnRiUndVb1FCU3pKc21BUmtuS1Zqdk9nd0psREhDczM1TUFoakFRN1ZrcDNweWFwT2t6T09RRk1EUTdLSU1WbmR5SHQ0ekVuRXB6VDdCWnhQcXFBa1NPTXNRQ3hRNVJLeWVaMVg5RDUtZGxxOVlFUGVCSVduWGdROVYzTG1aUmdnOGszUVJERVdsbmlYR0VZUVdnb2Y0UEhaZGFtcHlyV21qNTJHN0xwMmdpeklMNkQ2aExzY25YNW1qVE5Db1NmeXU2Q2Q5MmdDRi1QWmZuREtvVzUxVTRwWTJlUkN0d1Q5UmdiZnpKWVFPbHVhMl9Yd3MwNFdQOU52dzY2VFdCdW5mcWdjM1IyV2RfSmp0RVJXRXptd0ZZNA?oc=5",
+            "published_at": "2026-12-25T16:18:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "油麻地鹹水管爆裂　果欄商戶受影響",
+            "url": "https://news.now.com/home/local/player?newsId=674560",
+            "published_at": "2026-12-25T23:29:34+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "星島頭條",
+          "HK01 香港01",
+          "TVB 無綫新聞",
+          "Now 新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "1106795fff0f669d",
+        "title": "大鳴大放｜外賣員報工傷前盡接單病假錢更多　許澤森：任何制度都不能百分百防水",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674559",
+        "published_at": "2026-12-25T23:28:34+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "大鳴大放｜外賣員報工傷前盡接單病假錢更多　許澤森：任何制度都不能百分百防水",
+            "url": "https://news.now.com/home/local/player?newsId=674559",
+            "published_at": "2026-12-25T23:28:34+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b0467ed951bcbcfc",
+        "title": "數碼平台工作者補償條例｜全職外賣員不滿工傷病假錢與其他全職落差大",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674558",
+        "published_at": "2026-12-25T23:22:34+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "數碼平台工作者補償條例｜全職外賣員不滿工傷病假錢與其他全職落差大",
+            "url": "https://news.now.com/home/local/player?newsId=674558",
+            "published_at": "2026-12-25T23:22:34+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "fe99250f19631225",
+        "title": "僱主及僱員在寒冷天氣應採取預防措施",
+        "summary": "電台及電視台當值宣布員注意： 請立即播出下列特別報告，並在寒冷天氣警告生效時多次重播： 勞工處提醒僱主，由於寒冷天氣警告生效，僱主應採取適當的預防措施，例如提醒須在戶外或偏遠地方工作的僱員穿着合適的禦",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500438.htm",
+        "published_at": "2026-12-25T22:45:48+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "僱主及僱員在寒冷天氣應採取預防措施",
+            "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500438.htm",
+            "published_at": "2026-12-25T08:26:29+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "政府新聞公報"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -46,64 +272,6 @@
             "published_at": "2026-12-25T20:25:43+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.17129,
-          22.31288
-        ]
-      },
-      "properties": {
-        "id": "911dd68deeffd30b",
-        "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
-        "summary": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 &nbsp;&nbsp; 星島頭條",
-        "category": "water",
-        "priority": "P1",
-        "department": "水務署 (WSD)",
-        "location_name": "油麻地",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 819322,
-        "hk80_easting": 835693,
-        "nearest_lamppost": "BF0449 (56m)",
-        "source": "星島頭條",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
-        "published_at": "2026-12-25T16:18:00+00:00",
-        "report_count": 3,
-        "reports": [
-          {
-            "source": "星島頭條",
-            "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
-            "published_at": "2026-12-25T15:23:20+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "油麻地果欄聖誕夜爆鹹水管　黃泥水浸小腿淹貨　檔主料損失約$2萬",
-            "url": "https://www.hk01.com/突發/60425904/油麻地果欄聖誕夜爆鹹水管-黃泥水浸小腿淹貨-檔主料損失約-2萬",
-            "published_at": "2026-12-25T14:41:13+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "TVB 無綫新聞",
-            "title": "油麻地果欄對出鹹水管爆裂 有生果紙箱被浸 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORms3Q1NxVk0zS2NyVnRiUndVb1FCU3pKc21BUmtuS1Zqdk9nd0psREhDczM1TUFoakFRN1ZrcDNweWFwT2t6T09RRk1EUTdLSU1WbmR5SHQ0ekVuRXB6VDdCWnhQcXFBa1NPTXNRQ3hRNVJLeWVaMVg5RDUtZGxxOVlFUGVCSVduWGdROVYzTG1aUmdnOGszUVJERVdsbmlYR0VZUVdnb2Y0UEhaZGFtcHlyV21qNTJHN0xwMmdpeklMNkQ2aExzY25YNW1qVE5Db1NmeXU2Q2Q5MmdDRi1QWmZuREtvVzUxVTRwWTJlUkN0d1Q5UmdiZnpKWVFPbHVhMl9Yd3MwNFdQOU52dzY2VFdCdW5mcWdjM1IyV2RfSmp0RVJXRXptd0ZZNA?oc=5",
-            "published_at": "2026-12-25T16:18:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "星島頭條",
-          "HK01 香港01",
-          "TVB 無綫新聞"
         ]
       }
     },
@@ -201,7 +369,7 @@
         "category": "construction",
         "priority": "P3",
         "department": "發展局 / 路政署 / 運流局",
-        "location_name": "北環綫每個站",
+        "location_name": "新田大學城或宿舍等站",
         "has_location": true,
         "loc_precision": "district",
         "hk80_northing": null,
@@ -209,10 +377,10 @@
         "nearest_lamppost": "AD0895 (71m)",
         "source": "RTHK 本地新聞",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm",
         "published_at": "2026-12-25T11:44:57+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -220,10 +388,18 @@
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm",
             "published_at": "2026-12-25T01:29:21+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "港鐵公司主席金澤培表示，北環綫基本上每個站點的位置都是北都發展區內的重要位置，希望令新田科技城、新田大學城或宿舍等站點的設計都配合當區的規劃發展。 金澤培接受本台電視節目《廣播道會客室》訪問時表示，當港鐵規劃一個新站時，除考慮客流及社區發展 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQMm9xNm9EOFhHaEhOWHB6T0EzdW42WTZJZ2lJUjlKLU9oWVcwSTFuSEc1R2lMNkllMXlaU0Nubjgzb0dDWTRWTi03TzZ2bmlJSWJxeXp3?oc=5",
+            "published_at": "2026-12-25T03:25:22+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
-          "RTHK 本地新聞"
+          "RTHK 本地新聞",
+          "Instagram 公開貼文"
         ]
       }
     },
@@ -418,89 +594,6 @@
             "published_at": "2026-12-25T08:41:52+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "fe99250f19631225",
-        "title": "僱主及僱員在寒冷天氣應採取預防措施",
-        "summary": "電台及電視台當值宣布員注意： 請立即播出下列特別報告，並在寒冷天氣警告生效時多次重播： 勞工處提醒僱主，由於寒冷天氣警告生效，僱主應採取適當的預防措施，例如提醒須在戶外或偏遠地方工作的僱員穿着合適的禦",
-        "category": "industrial",
-        "priority": "P1",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500438.htm",
-        "published_at": "2026-12-25T08:26:29+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "僱主及僱員在寒冷天氣應採取預防措施",
-            "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500438.htm",
-            "published_at": "2026-12-25T08:26:29+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.92035,
-          22.31356
-        ]
-      },
-      "properties": {
-        "id": "e3dd75c670297c45",
-        "title": "機場南停機坪交通意外 載維修工小巴疑與拖頭相撞致9人傷",
-        "summary": "機場禁區內發生交通意外，9人受傷。 事發在下午1時許，一輛載有維修工人的小巴在機場南停機坪位置，懷疑撞到拖頭，車上1男8女受傷，送往北大嶼山醫院治理。 編輯：任順熙",
-        "category": "traffic",
-        "priority": "P2",
-        "department": "運輸署 (TD)",
-        "location_name": "機場",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 819420,
-        "hk80_easting": 809837,
-        "nearest_lamppost": "",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882830-20261225.htm",
-        "published_at": "2026-12-25T07:12:09+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "機場南停機坪交通意外 載維修工小巴疑與拖頭相撞致9人傷",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882830-20261225.htm",
-            "published_at": "2026-12-25T07:12:09+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Yahoo 香港新聞",
-            "title": "機場南停機坪交通意外 載維修工小巴疑與拖頭相撞9傷",
-            "url": "https://hk.news.yahoo.com/%E6%A9%9F%E5%A0%B4%E5%8D%97%E5%81%9C%E6%A9%9F%E5%9D%AA%E4%BA%A4%E9%80%9A%E6%84%8F%E5%A4%96-%E8%BC%89%E7%B6%AD%E4%BF%AE%E5%B7%A5%E5%B0%8F%E5%B7%B4%E7%96%91%E8%88%87%E6%8B%96%E9%A0%AD%E7%9B%B8%E6%92%9E9%E5%82%B7-072724776.html",
-            "published_at": "2026-12-24T23:27:24+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "RTHK 本地新聞",
-          "Yahoo 香港新聞"
         ]
       }
     },
@@ -3191,10 +3284,10 @@
         "nearest_lamppost": "",
         "source": "TVB 無綫新聞",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQdXIwbDZ1MG1kREY3LWphUVYwdkxPalBVNmE0cVVtbTBNOGdQdWhhcy1RTzRLRnVLTmZ2N1EtdkVQNzFMeElnbFhMUnhYWldiSTEyc0V2Q3IwazFjSkJZd1VsU3hDMHNBNVBJaGdXdE9YQVo5MkVxWmw5eEVlS24wdUMzenk0bm9EMXFiZWd1RF8yNU9KbGhpTkRpdjJKRXpnZkJmOHI0czhPZUw2bUc4V3BEd2Fkd0h4NzZuemxESzZnam1IQWZRVzNydDFFakNUMEJXLTRlMDYwYUdMUE1Cd2tocWZhN09mV3VLSm9kbnE4dnJJSVJ3SUhoSExoZEY1SXItUDZEZ3B1NG1BR2ctMWgtWHdNWUxrQzlUWlpOajdHRm9oYW9nWnR1ZHBXcGNmRlMxMWhTR1o5V0QxSVZITnBWb004OWZaTnJ2UFpoMDdVbkxUOGMxNUtNYw?oc=5",
         "published_at": "2026-12-23T04:13:00+00:00",
-        "report_count": 4,
+        "report_count": 5,
         "reports": [
           {
             "source": "TVB 無綫新聞",
@@ -3223,13 +3316,21 @@
             "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxNclQzenRsN3V5c21ibEg1emhEbjJseUhQQ0xVaVJRaEtuUXlkZVd1a0c3bk9NSTllNDdCeVFKb3VwZ1V6b0dDVW9oazhDNmtJajdURWZTdHBUb005Um9KOC1zbVdKX1BacmhKNDN5VGpmTkFvYzhNLVEwSzhyNk1YRTJ1V2dXZGVLZFNpblVnVkp0TlNjSTBoUjQxUnRzNFNOZ0dCbTBSZkpFcWJTMF9LRlE5ZUluclRkbjdXSTFmbnhyY3BvQWloUEx1NWJwRW1ZTGx1QW1lQXVqX21jeGVPNjE5QkxqMW02eGVld2FJdGYxSnhVVXkzczdyaWd0R3JwMmpPVTltZ3Z5OW5OYnE0dVhkYnFQVTRVeUZFYVZyZTBweVBJci0xbzFTbUVmR1VwTHNEMGxlTGFZSjJjM244dmRsTkFybmVFVG13WXJtNko5U2k1TGxXTEVWbzB3dndaNEoyOWRxNDA1NzE1VUliTlFJeklHWU1rQWE2aVZxN2I0SVU0cE5WVW9ia0pMMEp1azFWMXZGb3FVRU9WNl84SkZfZ2J3aVh1eXlZdHBkS3B5ZkgzclpFRV9Ja2hBT2czU1NRdzh2ZURGSmZ6LWRuQmQwb1FMbVhhM05LLTZBSkxPdFI2YTB4YmhXS1JhYUxzZkgwX3J3V2ZoNU8yNGRxRTRPTEItNEE?oc=5",
             "published_at": "2026-12-22T15:16:17+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "冬至酒樓突然全場停電？ https://p.nmg.com.hk/hns125 22日冬至，位於牛頭角 振華道20號安基商場 一間酒樓突然全場停電。 Threads流傳兩段影片， 見到多名食客開手機燈照明。 場內不時傳出掌聲同歡呼， 期間未見有人搞事或混亂。 影片中亦見經理留在場內， 拿著手機同其他人聯絡跟進。 有人唱生日歌，亦有人大叫 「冬至快樂」，氣氛看似歡樂。 有發帖者稱自己當時在場用膳， 對冬至飯遇全場停電感難以置信。 佢形容經理態度很好， 經理向食客道歉，叫大家留低電話先走，稍後再計數。 佢又稱有一半菜未能上枱。 有網民稱停電後眾人表現開心，形容場內氣氛很好。 另有網民稱全場人多， 人人亮起手機燈感覺浪漫，會成為特別回憶。 另一網民說停電是客觀事實， 開心是選擇，又稱每年冬至 都會記起2026年。 #冬至 #酒樓停電 #牛頭角 #香港熱話 #Jetso熱話 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiggdBVV95cUxOYmktaVQwanJWYm8tdUlDQmxMR3g4d3RPdXZ2bF9IQVREck9XWFNJdndFallzNlZSMnNkMzNTbmE3Y21aMVYxSFhkLV9KUGdVMklGYWhEanNQTFpmNmNaU2ZmZzlWeDl5UjVySFp1M2tiTFpEbXVKMEhGZ0xWdUZod3EtbHhJYW5KYTBaT1R0R2stM3pKN1pLQWhxaUpFQ2xUZjZRMGZKTjdEWXFoNUpaWHV5MGczQUR5RlVPR21YNkJJZVBiaDZfcE9mZDgtOWhCVTJqZThTYUlZZ3RRZFl5RV9udkwwZm5QbUZqcDB3UUdHamNqNnRpa21Zb0oyNnZldFlTbU5USndURF8wVHFjTks2dW9PMVJNQkxpZG82dV9xN1BVY3dNUlJ4YndNSWFDc1VPb1RPbWp0NWZRYjdkTU9FMU14aG9lX2J1YkEwUG1DZFJmcnlSczFFTEpZMVFuUGczRnlRcUozRmMxSW9LSTV2d19zbnRoTEZmV0otc2I4WWFJZHpSNDFGUUVrOVF5b3lPUWdXaTM2a2pDckR6ZE9zRWdOWkRDd0RiSE5PZ20yRmE5ZTZMWEdDRDhKMWNEOVpKcC1YemlaVmpEZlNhb1doY0hjckNBZzZPaWNKMWNkaGp2Z1hqMjhnaml4MlJqNEpPeFdjSzlwak5PMU9VN3BZRG4wdEVMb2dEOV9TTW96bU1xUW9tY0lyOUh0UFNkSExzMFI5MkpSMWF2dWkwUkViZTJrWHN0WG55NTl1QzdTNzh0ZFN0MlllT2RGYTNNd2M4clM1WE9CM1o2a05zR0lxcDViLUZTRnBhQjNIcVQwT2d3Wm5tR2RiczhhaWRSc095RHI1SjhkS1V5c0VzdGQ2SkFSTVl4QmNBRmo5VjNGQWZnY1dDV2JoLUFBVmF6TmdhN1dXeWtpUnBpUm5HWWY1MGItM0RLR1VoR1VJbzl0d0c4SjlVdUo1MjgySmR0UHh1R09UME5XamtMcHp6Nkw2U3A5MjR4NUtBQlVqQUdoNGVUT1NySVlxVFk1SnJFNWZwbzJEQjNpNzNPMEo1c2xsQUN3elRPOXhLSmpQeGV6N09DMjRUYUVMMm9mOHhlR3BSTFpVdDYyOEw5djctcGRrWXNNX1hRZGprQWpOSjQxdUVtZUxfdHZOUzJibEg2eW1MSGh3X2RISGJOV0t2UW5B?oc=5",
+            "published_at": "2026-12-23T02:11:27+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "TVB 無綫新聞",
           "Yahoo 香港新聞",
           "on.cc 東網",
-          "星島頭條"
+          "星島頭條",
+          "Facebook 公開貼文"
         ]
       }
     },
