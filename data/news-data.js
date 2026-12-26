@@ -1,15 +1,98 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-26T04:40:08.116153+00:00",
-    "total_records": 160,
-    "mapped_records": 106,
-    "unmapped_records": 54,
-    "new_events": 1,
-    "merged_reports": 13,
+    "generated_at": "2026-12-26T06:40:04.067710+00:00",
+    "total_records": 163,
+    "mapped_records": 108,
+    "unmapped_records": 55,
+    "new_events": 3,
+    "merged_reports": 14,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "1106795fff0f669d",
+        "title": "大鳴大放｜外賣員報工傷前盡接單病假錢更多　許澤森：任何制度都不能百分百防水",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674559",
+        "published_at": "2026-12-26T06:26:41+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "大鳴大放｜外賣員報工傷前盡接單病假錢更多　許澤森：任何制度都不能百分百防水",
+            "url": "https://news.now.com/home/local/player?newsId=674559",
+            "published_at": "2026-12-25T23:28:34+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "平台外賣員報工傷前盡接單增病假錢？許澤森：偽造有風險籲勿取巧",
+            "url": "https://www.hk01.com/社會新聞/60425981/平台外賣員報工傷前盡接單增病假錢-許澤森-偽造有風險籲勿取巧",
+            "published_at": "2026-12-26T06:26:41+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Now 新聞",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17129,
+          22.31288
+        ]
+      },
+      "properties": {
+        "id": "b422a9d89eef8f8c",
+        "title": "油麻地果欄昨晚爆鹹水管到早上修復 有議員籲當局加快改善供水網 - TVB",
+        "summary": "油麻地果欄昨晚爆鹹水管到早上修復 有議員籲當局加快改善供水網 &nbsp;&nbsp; TVB",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "油麻地",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819322,
+        "hk80_easting": 835693,
+        "nearest_lamppost": "BF0449 (56m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQalNlLVZUZXpOckRFRFkwUXUzSDQ5WVM0MXAzcGxaTWpJU3BEaFdWdHhFREhhR0lSN3R1UTczdC03YmdCVFE2RUNGb3kydllFdE40bUE3STg1cU1RbERxTlc2VVE3cVFUMEl2cm50SFBFM0FwelJHOEZ4NDFsRHpvendaVnk0aElZUUhBc2Q2QXlUNVk1cENreXNhcDJ0ZVBIQzFWZmQzUlRpUHg3X2JXSDNaMXdzaGhGZE03al9SRk1GdWl0OTJyQ0lHaVNqWUZ4TmMtRU1weHhJSVgwWDVMZldoWUI4c2lYRDZIcmQyM0p0N0ZLRTdOdUdwU2hXSGxoUXIwYi1wakwwaFJZZU9sQkpQcTZTZXF0MzhIVTZvbmpnaHBYQXJrQ1JnbGF0Ylo5cjhXM3dJQk1hSEU4TGVteFg3VWpYdlBrVXl2SlA3VEg5STVJblZQY3ZqcUNrbExrSDEtZW8wcFpLQ2xXQ2tuSHZiY2RtQVpOb2lvRlhsYk9mZEJJSkNlZllrUEEyaEpaRlh4UEFOY2l1ZFRvd0RlaVVVQQ?oc=5",
+        "published_at": "2026-12-26T05:27:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "油麻地果欄昨晚爆鹹水管到早上修復 有議員籲當局加快改善供水網 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQalNlLVZUZXpOckRFRFkwUXUzSDQ5WVM0MXAzcGxaTWpJU3BEaFdWdHhFREhhR0lSN3R1UTczdC03YmdCVFE2RUNGb3kydllFdE40bUE3STg1cU1RbERxTlc2VVE3cVFUMEl2cm50SFBFM0FwelJHOEZ4NDFsRHpvendaVnk0aElZUUhBc2Q2QXlUNVk1cENreXNhcDJ0ZVBIQzFWZmQzUlRpUHg3X2JXSDNaMXdzaGhGZE03al9SRk1GdWl0OTJyQ0lHaVNqWUZ4TmMtRU1weHhJSVgwWDVMZldoWUI4c2lYRDZIcmQyM0p0N0ZLRTdOdUdwU2hXSGxoUXIwYi1wakwwaFJZZU9sQkpQcTZTZXF0MzhIVTZvbmpnaHBYQXJrQ1JnbGF0Ylo5cjhXM3dJQk1hSEU4TGVteFg3VWpYdlBrVXl2SlA3VEg5STVJblZQY3ZqcUNrbExrSDEtZW8wcFpLQ2xXQ2tuSHZiY2RtQVpOb2lvRlhsYk9mZEJJSkNlZllrUEEyaEpaRlh4UEFOY2l1ZFRvd0RlaVVVQQ?oc=5",
+            "published_at": "2026-12-26T05:27:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -228,7 +311,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://www.hk01.com/突發/60425929/秀茂坪七旬翁疑橫過4行車線-遭的士撞飛昏迷-司機涉危駕被捕",
         "published_at": "2026-12-26T00:52:30+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "HK01 香港01",
@@ -236,7 +319,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.hk01.com/突發/60425929/秀茂坪七旬翁疑橫過4行車線-遭的士撞飛昏迷-司機涉危駕被捕",
             "published_at": "2026-12-26T00:52:30+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "秀茂坪七旬翁疑橫過4行車線遭的士撞倒昏迷 62歲司機被捕",
+            "url": "https://hk.news.yahoo.com/%E7%A7%80%E8%8C%82%E5%9D%AA%E4%B8%83%E6%97%AC%E7%BF%81%E7%96%91%E6%A9%AB%E9%81%8E4%E8%A1%8C%E8%BB%8A%E7%B7%9A%E9%81%AD%E7%9A%84%E5%A3%AB%E6%92%9E%E5%80%92%E6%98%8F%E8%BF%B7-62%E6%AD%B2%E5%8F%B8%E6%A9%9F%E8%A2%AB%E6%8D%95-045605068.html",
+            "published_at": "2026-12-25T20:56:05+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "Yahoo 香港新聞"
         ]
       }
     },
@@ -377,39 +471,6 @@ window.WISER_NEWS_DATA = {
           "TVB 無綫新聞",
           "Now 新聞",
           "Yahoo 香港新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "1106795fff0f669d",
-        "title": "大鳴大放｜外賣員報工傷前盡接單病假錢更多　許澤森：任何制度都不能百分百防水",
-        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
-        "category": "industrial",
-        "priority": "P1",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Now 新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.now.com/home/local/player?newsId=674559",
-        "published_at": "2026-12-25T23:28:34+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Now 新聞",
-            "title": "大鳴大放｜外賣員報工傷前盡接單病假錢更多　許澤森：任何制度都不能百分百防水",
-            "url": "https://news.now.com/home/local/player?newsId=674559",
-            "published_at": "2026-12-25T23:28:34+00:00",
-            "tier": "media"
-          }
         ]
       }
     },
@@ -1831,6 +1892,39 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNSjV5VDd2Z0pSZVR2WUgzWWVUclNhb1hyelZSeDd2VFhuLURDd3k3bmFtOUFKdFJOdkxQWktxc2FKY1hlQmdxYWoyckpuWGYzQldLM0wwZ2REZXNIZ3NBYTdGOHdnLUxGdGNCM3J3Q1VqMW1VRFNjQWpwc3FleWZLTlNSZG5TZXZIZTZOemgyTFl4cVVGWlJwRm4zNGlKaDhZYnlfaUY2ZUJ2Zk9DbzVoOFJ4bkgydmFqX1hLMms4MnF6bHhIVURoS3JNQmxoaHB4LXhmSDVtRnNVVnVZdE9qa2RGQTd5S0RYNW42Vmo0WmxDbGZiNjBuX21yNHREaHNEQWlydUJyOEF1NkN3VUxUMENYN1V3WExXVWZza3htNEg4aXY5WldRaE5FaG5kRXN4VkJJTzdyT0xBWmJpazc4aEFNd2Z1S3c5NHJfZE1qQ0x6c3M2UFJKZHVSSEV0SVVTYWhOellmY0xYZDh0Z1IxdkRCdjlxYWtJWk1hYTlrcGJhSEh6aS1EZUxTNkdmM0E3RWpkUDJnR1Z4c0NDQzd5WFduQkJuWU40SmhwbHBBRkVCa3VSdllpNU5DYlBlOF9oSTJ4TjBya0o?oc=5",
             "published_at": "2026-12-24T09:31:22+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "7f838672090ab510",
+        "title": "美味假期 Yummy Holiday. . 周老闆親自踩線，距離香港最近真溫泉！玩水浸溫泉一條龍！2025年全新開業燕子山！ 《全港獨家》惠州 歎25年全新開業《惠州燕子山溫泉度假村》歎韓風甄選烤肉火鍋自助餐&大閘蟹任食逛《超大的乾貨大本營》純玩2天 團號：BG-L-LU02 團費︰$599+ https://www.yummyholiday.net/#/pages/detail/detail?id=6186 《全港獨家》下午出發 東莞惠州 燕子山真溫泉私湯客房+希爾頓花園酒店海鮮自助晚餐 任浸偏硅酸真溫泉 純玩3天 團號：BG-S-MJ03 團費︰$899+ https://www.yummyholiday.net/#/pages/detail/detail?id=6155 《全港獨家》汕尾惠州 燕子山真溫泉私湯客房+福朋喜來登酒店鐵板燒海鮮自助晚餐 任浸偏硅酸真溫泉 四大自助任食 純玩3天 團號：BG-N-MD03 團費︰$999+ https://www.yummyholiday.net/#/pages/detail/detail?id=6153 《全港獨家》燕子山真溫泉私湯客房 住47樓以上鉑爾曼Pullman 游高空泳池歎海鮮自助 惠州純玩3天 團號：BG-L-ML03 團費︰$999+ https://www.yummyholiday.net/#/pages/detail/detail?id=5715 ☎️ 報名查詢打電話俾我哋︰26501628 📲 WHATSAPP都可以架︰ wa.me/85252662435 《行程資料受條款及細則約束，一切以報團時為準》 - Facebook",
+        "summary": "美味假期 Yummy Holiday. . 周老闆親自踩線，距離香港最近真溫泉！玩水浸溫泉一條龍！2025年全新開業燕子山！ 《全港獨家》惠州 歎25年全新開業《惠州燕子山溫泉度假村》歎韓風甄選烤肉火",
+        "category": "flooding",
+        "priority": "P1",
+        "department": "渠務署 (DSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMi5gdBVV95cUxPZGdGX3FvQVh0c1M4V3NvTGJSa1B4VVdtYmZyREJ1UUdPY25vdDBRR3FKcFY0MDlFNWpSaGcxZlB4SW4wRWlON3lodEpmOGpZaFpvdmxzVng1VjE5aEdZTkxJZG9KOFRYeEpEcUEtMXlLWkd5S1NDSEFWMjB4NUM0elppTFhDQ1BlVERvUU9qQmRoMDhlNzFrNnphd2R0MnFBNkhEa25lRTV0ai1aVFppbGdWR0NGSzk3S09DcFM4UXBxejJmUXZSVnNnN3c5M05Ic3FuSE12WGI2TWJlTzdGU3IxcnNwTzdLTXVteVU5R2k1QWNQZ3dYbDVVUzlFQWFYelBxOG9DU3NTZjBoVkxibzk0WXNpUTFXb1F6WkFWeTU5b1JlSUNDaVZDcXNuV0RZbjNOcktudnZIcWVJdEM2NkdHRk42WHZ6Yng1RjltVnV3alAyZEZwSmNtTm15eVJTY0JnQjM1WnNWZVVNeFdVRGFhSUhFOHIxejk3ZEVLZWFiVFVBc2JmUmowa3IzSk96d2FDeHJQdHc2cmxLSTdFLU81eHZ6RHhGSzdWMkJxQkFvWFM3X0s5U1lkMUl0blVidDVZTTZLTFpKd1VjTGJIVnRaX0FJT3o4MzNzRXFHZXdBdkFBT0dLeGVqNlFyS3RiR2FfbVp2R1BqTTVLMU9DcUU3cWhONXQtVG1salF6M1o0TXAtR0duOTZZVlZvTjN5WVQ4RlFpNlRIcXVsZ0hLM2N4SG1tZXFWM2NicHg0VFV6SVpta2lQWlNWUE5JdjUyNDNlUlZrVzdLNjRRMnRKU0RXNXdpblM5VDc2ZEpSY0xxdjBFY2d1LVpqTUQxRlhOaDZvZXB2cDcyUjZGUFBubFJaYjduVnRBcjZZM0lqSWZCZmEtUjB1bkNzd2cydnR5UkdCUEppX0ZFUkFvM0FSUUlhSW5aU3Z5LVpiWHV2MnRqM2NQQnU3SGJybEdtY1ZzdnZVc1FoRHhGQXJ2RVd0cFBCbWlZMFo3dlcyV2loYTA3ZWhtSTlGeFYzZUZoZzNwUXM3Q3A3Ukx2d1EwZ25tUDYzQ293aU03OUI1M0Rqb2ZvczA0QXlJdFI5dUlTQnN5b1BpZDFQRGtZdnNraUZ5MlhFcFdBczJfcTUtall5TFlVQjhYV3BpUzNWQ3FpZlI5aS1uRmlUbzduUjl4bEc1eF9tN0ZnV0dFc0hncFYza2oyeWp2dlVXT2Z4UTF6ZUxRLWdaUlJNRmg4ZnFaRGJVMzlTdG90UjNDbzNVQXRGUEpXM21hYUdmalRfcU5sX2tuckwtQlJmUjJrRjFDd1VBYmtoVWJMQQ?oc=5",
+        "published_at": "2026-12-24T09:26:05+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "美味假期 Yummy Holiday. . 周老闆親自踩線，距離香港最近真溫泉！玩水浸溫泉一條龍！2025年全新開業燕子山！ 《全港獨家》惠州 歎25年全新開業《惠州燕子山溫泉度假村》歎韓風甄選烤肉火鍋自助餐&大閘蟹任食逛《超大的乾貨大本營》純玩2天 團號：BG-L-LU02 團費︰$599+ https://www.yummyholiday.net/#/pages/detail/detail?id=6186 《全港獨家》下午出發 東莞惠州 燕子山真溫泉私湯客房+希爾頓花園酒店海鮮自助晚餐 任浸偏硅酸真溫泉 純玩3天 團號：BG-S-MJ03 團費︰$899+ https://www.yummyholiday.net/#/pages/detail/detail?id=6155 《全港獨家》汕尾惠州 燕子山真溫泉私湯客房+福朋喜來登酒店鐵板燒海鮮自助晚餐 任浸偏硅酸真溫泉 四大自助任食 純玩3天 團號：BG-N-MD03 團費︰$999+ https://www.yummyholiday.net/#/pages/detail/detail?id=6153 《全港獨家》燕子山真溫泉私湯客房 住47樓以上鉑爾曼Pullman 游高空泳池歎海鮮自助 惠州純玩3天 團號：BG-L-ML03 團費︰$999+ https://www.yummyholiday.net/#/pages/detail/detail?id=5715 ☎️ 報名查詢打電話俾我哋︰26501628 📲 WHATSAPP都可以架︰ wa.me/85252662435 《行程資料受條款及細則約束，一切以報團時為準》 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi5gdBVV95cUxPZGdGX3FvQVh0c1M4V3NvTGJSa1B4VVdtYmZyREJ1UUdPY25vdDBRR3FKcFY0MDlFNWpSaGcxZlB4SW4wRWlON3lodEpmOGpZaFpvdmxzVng1VjE5aEdZTkxJZG9KOFRYeEpEcUEtMXlLWkd5S1NDSEFWMjB4NUM0elppTFhDQ1BlVERvUU9qQmRoMDhlNzFrNnphd2R0MnFBNkhEa25lRTV0ai1aVFppbGdWR0NGSzk3S09DcFM4UXBxejJmUXZSVnNnN3c5M05Ic3FuSE12WGI2TWJlTzdGU3IxcnNwTzdLTXVteVU5R2k1QWNQZ3dYbDVVUzlFQWFYelBxOG9DU3NTZjBoVkxibzk0WXNpUTFXb1F6WkFWeTU5b1JlSUNDaVZDcXNuV0RZbjNOcktudnZIcWVJdEM2NkdHRk42WHZ6Yng1RjltVnV3alAyZEZwSmNtTm15eVJTY0JnQjM1WnNWZVVNeFdVRGFhSUhFOHIxejk3ZEVLZWFiVFVBc2JmUmowa3IzSk96d2FDeHJQdHc2cmxLSTdFLU81eHZ6RHhGSzdWMkJxQkFvWFM3X0s5U1lkMUl0blVidDVZTTZLTFpKd1VjTGJIVnRaX0FJT3o4MzNzRXFHZXdBdkFBT0dLeGVqNlFyS3RiR2FfbVp2R1BqTTVLMU9DcUU3cWhONXQtVG1salF6M1o0TXAtR0duOTZZVlZvTjN5WVQ4RlFpNlRIcXVsZ0hLM2N4SG1tZXFWM2NicHg0VFV6SVpta2lQWlNWUE5JdjUyNDNlUlZrVzdLNjRRMnRKU0RXNXdpblM5VDc2ZEpSY0xxdjBFY2d1LVpqTUQxRlhOaDZvZXB2cDcyUjZGUFBubFJaYjduVnRBcjZZM0lqSWZCZmEtUjB1bkNzd2cydnR5UkdCUEppX0ZFUkFvM0FSUUlhSW5aU3Z5LVpiWHV2MnRqM2NQQnU3SGJybEdtY1ZzdnZVc1FoRHhGQXJ2RVd0cFBCbWlZMFo3dlcyV2loYTA3ZWhtSTlGeFYzZUZoZzNwUXM3Q3A3Ukx2d1EwZ25tUDYzQ293aU03OUI1M0Rqb2ZvczA0QXlJdFI5dUlTQnN5b1BpZDFQRGtZdnNraUZ5MlhFcFdBczJfcTUtall5TFlVQjhYV3BpUzNWQ3FpZlI5aS1uRmlUbzduUjl4bEc1eF9tN0ZnV0dFc0hncFYza2oyeWp2dlVXT2Z4UTF6ZUxRLWdaUlJNRmg4ZnFaRGJVMzlTdG90UjNDbzNVQXRGUEpXM21hYUdmalRfcU5sX2tuckwtQlJmUjJrRjFDd1VBYmtoVWJMQQ?oc=5",
+            "published_at": "2026-12-24T09:26:05+00:00",
+            "tier": "social"
           }
         ]
       }
@@ -5799,6 +5893,45 @@ window.WISER_NEWS_DATA = {
             "title": "坪輋波鞋倉火警死灰復燃消防射水降溫清理雜物- 香港 - 香港文匯報",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDQjBvWFRlM2Zsb09FRHdKSWd5VUZzOWpQTHFlZXJqN291UTRFMmxxbU0tZmdPaU5nMm5SekJySXk0Ry1INE9SdV85X0NjYUZYdWVla2Ryb0thZ1J5OVZ5dmZWLWNWd1dCTVBxY1dQNmlDaW1NYUtZ?oc=5",
             "published_at": "2026-11-14T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22932,
+          22.27698
+        ]
+      },
+      "properties": {
+        "id": "b8d91451439d843b",
+        "title": "筲箕灣爆水管｜逾1萬戶受影響 鑄鐵喉管裂逾米 料凌晨前復供水 - 香港01",
+        "summary": "筲箕灣爆水管｜逾1萬戶受影響 鑄鐵喉管裂逾米 料凌晨前復供水 &nbsp;&nbsp; 香港01",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "筲箕灣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 815348,
+        "hk80_easting": 841673,
+        "nearest_lamppost": "23531 (92m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOVmE5cl8tN19qMGVmMHBGY0ZvMkVuOGhhUDVGX0pzcC1yeW5Oam5MbHRwVzNwT21qRmoxdlc5c1ZLdDZUQ18zdFRBLUlYZUQwNFNMUDREc3NEZXFpcGliNU5XZTd3Q2FwRXZRbThxaEVJU1hxb1RVXzZCTXR0UUMyNUd3VFdaN2hrSnhJM1RBeUJtZXFLS0RfcFFTc1UxVVVRV2FTa3N4bi1fUW1mSDcyd1FDYVVCTWtWYk0yRHFGNlA0bWswSHNVUWhpZnJoc0ZvalhtT1pIQ2NnQWhac1lYWkhzT050R3pXdmhmY2RFUWlfOFR1enFGYURLS3lJOHRLNEJKNlJzRlgzWDM3YU1GR05SMFNyTHRjR1FxUmFhbWlLQlc5em8zc1dRWnhzbnFQaENoZjhiYXZXV1F0ODFfWnBqdXBnakRJcWFmcU9HNmV5YXJyWVFJRkFzbGVlTXcwcm9lS0FETUhiZW83M0p2VHhwaG91OHZ1Zm5kZXp5VGhBLUttZmJzUi1oaEhHV1ZPUnRBdFNvOFhOTFU?oc=5",
+        "published_at": "2026-10-28T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "筲箕灣爆水管｜逾1萬戶受影響 鑄鐵喉管裂逾米 料凌晨前復供水 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOVmE5cl8tN19qMGVmMHBGY0ZvMkVuOGhhUDVGX0pzcC1yeW5Oam5MbHRwVzNwT21qRmoxdlc5c1ZLdDZUQ18zdFRBLUlYZUQwNFNMUDREc3NEZXFpcGliNU5XZTd3Q2FwRXZRbThxaEVJU1hxb1RVXzZCTXR0UUMyNUd3VFdaN2hrSnhJM1RBeUJtZXFLS0RfcFFTc1UxVVVRV2FTa3N4bi1fUW1mSDcyd1FDYVVCTWtWYk0yRHFGNlA0bWswSHNVUWhpZnJoc0ZvalhtT1pIQ2NnQWhac1lYWkhzT050R3pXdmhmY2RFUWlfOFR1enFGYURLS3lJOHRLNEJKNlJzRlgzWDM3YU1GR05SMFNyTHRjR1FxUmFhbWlLQlc5em8zc1dRWnhzbnFQaENoZjhiYXZXV1F0ODFfWnBqdXBnakRJcWFmcU9HNmV5YXJyWVFJRkFzbGVlTXcwcm9lS0FETUhiZW83M0p2VHhwaG91OHZ1Zm5kZXp5VGhBLUttZmJzUi1oaEhHV1ZPUnRBdFNvOFhOTFU?oc=5",
+            "published_at": "2026-10-28T07:00:00+00:00",
             "tier": "media"
           }
         ]
