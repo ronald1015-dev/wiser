@@ -1,15 +1,182 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-26T12:37:08.092783+00:00",
-    "total_records": 180,
-    "mapped_records": 118,
-    "unmapped_records": 62,
-    "new_events": 8,
-    "merged_reports": 16,
+    "generated_at": "2026-12-26T14:26:38.467239+00:00",
+    "total_records": 184,
+    "mapped_records": 121,
+    "unmapped_records": 63,
+    "new_events": 4,
+    "merged_reports": 12,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.24943,
+          22.32685
+        ]
+      },
+      "properties": {
+        "id": "b8685b34d67a6659",
+        "title": "將軍澳財困男尋短 住所燒炭身亡",
+        "summary": "將軍澳財困男尋短 住所燒炭身亡",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "將軍澳",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 820871,
+        "hk80_easting": 843743,
+        "nearest_lamppost": "EA1062 (136m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226211211137-1226_00822_001.html",
+        "published_at": "2026-12-26T14:26:01.838549+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "將軍澳財困男尋短 住所燒炭身亡",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226211211137-1226_00822_001.html",
+            "published_at": "2026-12-26T14:26:01.838549+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1908,
+          22.31786
+        ]
+      },
+      "properties": {
+        "id": "0c2cd58b001e3db4",
+        "title": "土瓜灣一幢工廈單位起火　無人受傷",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "土瓜灣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819874,
+        "hk80_easting": 837703,
+        "nearest_lamppost": "BF0808 (20m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674605",
+        "published_at": "2026-12-26T13:42:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "土瓜灣一幢工廈單位起火　無人受傷",
+            "url": "https://news.now.com/home/local/player?newsId=674605",
+            "published_at": "2026-12-26T11:18:35+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "土瓜灣有工廈單位起火已救熄 無人受傷 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNmp0c2NZZWFBbnlSbnMxNDNaX2h0U3phNUN6dFpDRHdTb1JIQzZtT0NOQU9XdTM5d3VpUW5YTHMtYTlnZjRYZVBTZ0hTR3YtM01HWF9VeTFabzh1SmFnbXFGdkE3dTdkZnZhTGZxUEp6ZFgtZUN3YTBjMzdud3FMcl9MZ0txZy11dV9aN3hxQ1BIcUFlSHFrN3RlRnA1U1ExaWhHVDBOV3dXa1B4ZXFvMjFiaWlrQU1GVHlxbDgzWUhLanU4cGp5N08zc0txdzlmcGw1cUo2cmdHdngxTGhVVTA1NkpxSjlYRkdVNGtNbExUTTF5ZlJCMVlGWEpNUTlIRUcyVXVIOWxqVUVFa3cwWTRzZw?oc=5",
+            "published_at": "2026-12-26T13:42:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Now 新聞",
+          "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "74b1c0596e812e6a",
+        "title": "珍惜生命｜尖沙咀梳士巴利道酒店男子墮樓　送院不治",
+        "summary": "尖沙咀發生墮樓案。今日（26日）晚上約7時03分，一名男子疑從高處墮下，跌於梳士巴利道18號一酒店的泳池旁邊，酒店餐廳食客見狀報案。救援人員趕至 在Google 追蹤《香港01》 港聞 突發 珍惜生命",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "尖沙咀梳士巴利道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426110/珍惜生命-尖沙咀梳士巴利道酒店男子墮樓-送院不治",
+        "published_at": "2026-12-26T13:27:14+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "珍惜生命｜尖沙咀梳士巴利道酒店男子墮樓　送院不治",
+            "url": "https://www.hk01.com/突發/60426110/珍惜生命-尖沙咀梳士巴利道酒店男子墮樓-送院不治",
+            "published_at": "2026-12-26T13:27:14+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.24943,
+          22.32685
+        ]
+      },
+      "properties": {
+        "id": "e7ee1ce984c5a473",
+        "title": "珍惜生命｜將軍澳富康花園36歲男家中燒炭　當場死亡",
+        "summary": "將軍澳有人燒炭。今日（26日）傍晚6時44分，有市民報案指，其36歲男性友人疑在唐明街1號富康花園家中燒炭尋死。救援人員趕至，發現事主倒臥在單位 在Google 追蹤《香港01》 港聞 突發 珍惜生命",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "將軍澳",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 820871,
+        "hk80_easting": 843743,
+        "nearest_lamppost": "EA1062 (136m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426109/珍惜生命-將軍澳富康花園36歲男家中燒炭-當場死亡",
+        "published_at": "2026-12-26T13:17:49+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "珍惜生命｜將軍澳富康花園36歲男家中燒炭　當場死亡",
+            "url": "https://www.hk01.com/突發/60426109/珍惜生命-將軍澳富康花園36歲男家中燒炭-當場死亡",
+            "published_at": "2026-12-26T13:17:49+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -288,45 +455,6 @@
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1908,
-          22.31786
-        ]
-      },
-      "properties": {
-        "id": "0c2cd58b001e3db4",
-        "title": "土瓜灣一幢工廈單位起火　無人受傷",
-        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "土瓜灣",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 819874,
-        "hk80_easting": 837703,
-        "nearest_lamppost": "BF0808 (20m)",
-        "source": "Now 新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.now.com/home/local/player?newsId=674605",
-        "published_at": "2026-12-26T11:18:35+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Now 新聞",
-            "title": "土瓜灣一幢工廈單位起火　無人受傷",
-            "url": "https://news.now.com/home/local/player?newsId=674605",
-            "published_at": "2026-12-26T11:18:35+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "a019ab4833d22475",
@@ -571,6 +699,39 @@
         ],
         "sources_list": [
           "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "751fd32c8ba23ce6",
+        "title": "【華為22歲女員工墮樓亡】 內地社交平台昨日瘋傳，科技巨頭華為財經部22歲應屆女員工許藝馨，於本月21日從公司宿舍墮樓亡。其親屬隨後發表長文，控訴許女在入職華為短短3個多月期間，飽受職場帶教導師的冷暴力及排擠。據指，她生前屢遭言語貶低及刻意孤立，生 - Instagram",
+        "summary": "【華為22歲女員工墮樓亡】 內地社交平台昨日瘋傳，科技巨頭華為財經部22歲應屆女員工許藝馨，於本月21日從公司宿舍墮樓亡。其親屬隨後發表長文，控訴許女在入職華為短短3個多月期間，飽受職場帶教導師的冷暴",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ablNuUWdBV1dBT1J2LWRWN00zRHhOYW1ObV9FZEUzSnhabVB1SUNTVC10RVZ4WkpCWW1PVUtXM2lmc3ZoYjUwaGhnQnNremhoMkE?oc=5",
+        "published_at": "2026-12-26T05:00:08+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【華為22歲女員工墮樓亡】 內地社交平台昨日瘋傳，科技巨頭華為財經部22歲應屆女員工許藝馨，於本月21日從公司宿舍墮樓亡。其親屬隨後發表長文，控訴許女在入職華為短短3個多月期間，飽受職場帶教導師的冷暴力及排擠。據指，她生前屢遭言語貶低及刻意孤立，生 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ablNuUWdBV1dBT1J2LWRWN00zRHhOYW1ObV9FZEUzSnhabVB1SUNTVC10RVZ4WkpCWW1PVUtXM2lmc3ZoYjUwaGhnQnNremhoMkE?oc=5",
+            "published_at": "2026-12-26T05:00:08+00:00",
+            "tier": "social"
+          }
         ]
       }
     },
