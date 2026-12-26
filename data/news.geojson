@@ -1,15 +1,330 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-26T10:27:54.286880+00:00",
-    "total_records": 172,
-    "mapped_records": 112,
-    "unmapped_records": 60,
-    "new_events": 3,
-    "merged_reports": 12,
+    "generated_at": "2026-12-26T12:37:08.092783+00:00",
+    "total_records": 180,
+    "mapped_records": 118,
+    "unmapped_records": 62,
+    "new_events": 8,
+    "merged_reports": 16,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18885,
+          22.31572
+        ]
+      },
+      "properties": {
+        "id": "d25cc5d291ed202f",
+        "title": "土瓜灣工廈頂層垃圾桶起火 窗噴烈燄湧黑煙 消防架雲梯救熄",
+        "summary": "土瓜灣工廈頂層垃圾桶起火 窗噴烈燄湧黑煙 消防架雲梯救熄",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "土瓜灣唯一大廈",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819636,
+        "hk80_easting": 837502,
+        "nearest_lamppost": "BF0808 (20m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226183318567-1226_00822_001.html",
+        "published_at": "2026-12-26T12:36:13.720430+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "土瓜灣工廈頂層垃圾桶起火 窗噴烈燄湧黑煙 消防架雲梯救熄",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226183318567-1226_00822_001.html",
+            "published_at": "2026-12-26T12:36:13.720430+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "土瓜灣唯一大廈有單位垃圾桶起火 消防到場將火救熄",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882929-20261226.htm",
+            "published_at": "2026-12-26T10:43:28+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜土瓜灣道大廈起火　高層冒濃煙竄烈焰　消防升雲梯救熄",
+            "url": "https://www.hk01.com/突發/60426079/有片-土瓜灣道大廈起火-高層冒濃煙竄烈焰-消防升雲梯救熄",
+            "published_at": "2026-12-26T10:39:26+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "RTHK 本地新聞",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "db1863097dc4d42a",
+        "title": "新絳化工廠爆炸 4村村民獲轉移安置",
+        "summary": "新絳化工廠爆炸 4村村民獲轉移安置",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226200423637-1226_00822_001.html",
+        "published_at": "2026-12-26T12:36:13.720381+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "新絳化工廠爆炸 4村村民獲轉移安置",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226200423637-1226_00822_001.html",
+            "published_at": "2026-12-26T12:36:13.720381+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "bdb5d981b586fc99",
+        "title": "勞工處招聘｜司機兼家庭助理月薪2.3萬 接送僱主/小朋友上學放學等 - 香港財經時報HKBT",
+        "summary": "勞工處招聘｜司機兼家庭助理月薪2.3萬 接送僱主/小朋友上學放學等 &nbsp;&nbsp; 香港財經時報HKBT",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQVmFCODl5T00zcUMzZG1ta2txTnlMcUUzRllIX0RKY2JPSGNoM3hkeEtHQUtEMC1CSXA3RkZ5RElZUlU2RDM4LVIxMlBiVmkzNzhxWjQ2SjhmQmRMaGNKcnN4V29jQUhkM0ptd3EtMld3QkdGSHdRVEtkMU5UMkZHZ08ycFlUSXVfV3ZqOTRBYXlLMkwySFdmVjRLQldqWkJ1bWUxaHlUYlZTZXUtWkRXNUVSMi1BZEU1aVlVd2Z2THRma1FSN3lUcDc0UTc0UGRDeFgwYjV5bVJUNHdFSDhHTUxWa3EydVloYWVlaGxuQjB4LXYtbXU2RW9fdEJKdjFTMmN5Y0VKRDgxYUFCWWpMY0xic0dldFBjQmJTdE8wbDd1LXRSRUdGR1VBdllJWDZRaDNPZXkzY1E1Tk9KTElybmE1QWtRb0ZSZmF1d2Fqck1tYWk0WjJqQkszOVFTWVE?oc=5",
+        "published_at": "2026-12-26T12:10:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "勞工處招聘｜司機兼家庭助理月薪2.3萬 接送僱主/小朋友上學放學等 - 香港財經時報HKBT",
+            "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQVmFCODl5T00zcUMzZG1ta2txTnlMcUUzRllIX0RKY2JPSGNoM3hkeEtHQUtEMC1CSXA3RkZ5RElZUlU2RDM4LVIxMlBiVmkzNzhxWjQ2SjhmQmRMaGNKcnN4V29jQUhkM0ptd3EtMld3QkdGSHdRVEtkMU5UMkZHZ08ycFlUSXVfV3ZqOTRBYXlLMkwySFdmVjRLQldqWkJ1bWUxaHlUYlZTZXUtWkRXNUVSMi1BZEU1aVlVd2Z2THRma1FSN3lUcDc0UTc0UGRDeFgwYjV5bVJUNHdFSDhHTUxWa3EydVloYWVlaGxuQjB4LXYtbXU2RW9fdEJKdjFTMmN5Y0VKRDgxYUFCWWpMY0xic0dldFBjQmJTdE8wbDd1LXRSRUdGR1VBdllJWDZRaDNPZXkzY1E1Tk9KTElybmE1QWtRb0ZSZmF1d2Fqck1tYWk0WjJqQkszOVFTWVE?oc=5",
+            "published_at": "2026-12-26T12:10:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.25109,
+          22.30744
+        ]
+      },
+      "properties": {
+        "id": "c7d748e6ace0905c",
+        "title": "將軍澳健明邨女子墮樓亡　警登門查身份",
+        "summary": "將軍澳健明邨發生墮樓案。今日（26日）早上約8時半，警方接獲健明邨保安報案，指發現有人懷疑從高處墮下，倒臥在明域樓簷篷。救援人員趕至，經檢驗 在Google 追蹤《香港01》 港聞 突發 將軍澳健明邨",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "將軍澳健明邨",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 818721,
+        "hk80_easting": 843915,
+        "nearest_lamppost": "AE1765 (60m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426090/將軍澳健明邨女子墮樓亡-警登門查身份",
+        "published_at": "2026-12-26T12:05:14+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "將軍澳健明邨女子墮樓亡　警登門查身份",
+            "url": "https://www.hk01.com/突發/60426090/將軍澳健明邨女子墮樓亡-警登門查身份",
+            "published_at": "2026-12-26T12:05:14+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2333,
+          22.3068
+        ]
+      },
+      "properties": {
+        "id": "e4c4de783485f3b9",
+        "title": "有片｜德田邨露天垃圾站起火　烈焰濃煙沖天",
+        "summary": "藍田今日（26日）發生火警。晚上6時49分，德田邨德瑞樓對出近停車場一個露天垃圾站發生起火，驚動多人報案。從網上相片及影片可見，起火位置靠近停 在Google 追蹤《香港01》 港聞 突發 有片｜德田",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "德田邨露天垃圾站",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "AA0576 (152m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426096/有片-德田邨露天垃圾站起火-烈焰濃煙沖天",
+        "published_at": "2026-12-26T12:02:53+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜德田邨露天垃圾站起火　烈焰濃煙沖天",
+            "url": "https://www.hk01.com/突發/60426096/有片-德田邨露天垃圾站起火-烈焰濃煙沖天",
+            "published_at": "2026-12-26T12:02:53+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17129,
+          22.31288
+        ]
+      },
+      "properties": {
+        "id": "911dd68deeffd30b",
+        "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
+        "summary": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 &nbsp;&nbsp; 星島頭條",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "油麻地",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819322,
+        "hk80_easting": 835693,
+        "nearest_lamppost": "BF0449 (56m)",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
+        "published_at": "2026-12-26T11:18:36+00:00",
+        "report_count": 5,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
+            "published_at": "2026-12-25T15:23:20+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "油麻地果欄聖誕夜爆鹹水管　黃泥水浸小腿淹貨　檔主料損失約$2萬",
+            "url": "https://www.hk01.com/突發/60425904/油麻地果欄聖誕夜爆鹹水管-黃泥水浸小腿淹貨-檔主料損失約-2萬",
+            "published_at": "2026-12-25T14:41:13+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "油麻地果欄對出鹹水管爆裂 有生果紙箱被浸 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORms3Q1NxVk0zS2NyVnRiUndVb1FCU3pKc21BUmtuS1Zqdk9nd0psREhDczM1TUFoakFRN1ZrcDNweWFwT2t6T09RRk1EUTdLSU1WbmR5SHQ0ekVuRXB6VDdCWnhQcXFBa1NPTXNRQ3hRNVJLeWVaMVg5RDUtZGxxOVlFUGVCSVduWGdROVYzTG1aUmdnOGszUVJERVdsbmlYR0VZUVdnb2Y0UEhaZGFtcHlyV21qNTJHN0xwMmdpeklMNkQ2aExzY25YNW1qVE5Db1NmeXU2Q2Q5MmdDRi1QWmZuREtvVzUxVTRwWTJlUkN0d1Q5UmdiZnpKWVFPbHVhMl9Yd3MwNFdQOU52dzY2VFdCdW5mcWdjM1IyV2RfSmp0RVJXRXptd0ZZNA?oc=5",
+            "published_at": "2026-12-25T16:18:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "油麻地鹹水管爆裂　果欄商戶受影響",
+            "url": "https://news.now.com/home/local/player?newsId=674560",
+            "published_at": "2026-12-25T23:29:34+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "聖誕夜油麻地果欄爆鹹水管黃泥水淹貨 檔主料損失逾2萬元",
+            "url": "https://hk.news.yahoo.com/%E8%81%96%E8%AA%95%E5%A4%9C%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%9E%9C%E6%AC%84%E7%88%86%E9%B9%B9%E6%B0%B4%E7%AE%A1%E9%BB%83%E6%B3%A5%E6%B0%B4%E6%B7%B9%E8%B2%A8-%E6%AA%94%E4%B8%BB%E6%96%99%E6%90%8D%E5%A4%B1%E9%80%BE2%E8%90%AC%E5%85%83-024848042.html",
+            "published_at": "2026-12-25T18:48:48+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "星島頭條",
+          "HK01 香港01",
+          "TVB 無綫新聞",
+          "Now 新聞",
+          "Yahoo 香港新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1908,
+          22.31786
+        ]
+      },
+      "properties": {
+        "id": "0c2cd58b001e3db4",
+        "title": "土瓜灣一幢工廈單位起火　無人受傷",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "土瓜灣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819874,
+        "hk80_easting": 837703,
+        "nearest_lamppost": "BF0808 (20m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674605",
+        "published_at": "2026-12-26T11:18:35+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "土瓜灣一幢工廈單位起火　無人受傷",
+            "url": "https://news.now.com/home/local/player?newsId=674605",
+            "published_at": "2026-12-26T11:18:35+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -253,6 +568,9 @@
             "published_at": "2026-12-26T05:27:00+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞"
         ]
       }
     },
@@ -565,80 +883,6 @@
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.17129,
-          22.31288
-        ]
-      },
-      "properties": {
-        "id": "911dd68deeffd30b",
-        "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
-        "summary": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 &nbsp;&nbsp; 星島頭條",
-        "category": "water",
-        "priority": "P1",
-        "department": "水務署 (WSD)",
-        "location_name": "油麻地",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 819322,
-        "hk80_easting": 835693,
-        "nearest_lamppost": "BF0449 (56m)",
-        "source": "星島頭條",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
-        "published_at": "2026-12-25T23:29:34+00:00",
-        "report_count": 5,
-        "reports": [
-          {
-            "source": "星島頭條",
-            "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署：向受影響商戶提供支援 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxObVRhaWRnajd3VVViRlJwUF9VUG5ETVFVRG1EZFpoVHVaRlpJdmFvYkVTYjRGRm9MWGJQOV9GaUhGZjMzTzNfNUlsWkp2WC1ERTVHTk50VUIwaFpjS3FQR2hBVU03RHRrcU9TNUd2bGVlZ2xzQzItVHViQWtaeGhlbUJwSDBJcEZFT3NnbXZIeGdGcFg2QTIzbndNNmlLWkdHbTM0RjV0bVN6XzJnaHhtNGw3NThTc2syU0pZY0I1VDBBeWF6SV9pbFR3TjdhamV6V1U2YWtreWRtRHlTOGFHX21FWmlCZmpUdWNMLTExdWtlOEcxblEzZUNrVHNGb2ZhOXJKNHRULXd0T3lSdk9MR3RFT3B0cFZOSHNVb3hmVW9qVGk5VUtoVlFweU1sTnBKSFFyMGJtNGtPenBrRmd5N0hERWFsdFlUbGVHQ2JZR2tGRkhHeGU2THo0aXRLV2c2anpFTktOTndrVU5nZTQ3bDFhUldtYnRESVF6Y1lGaU1mZ1hKN0VJc25kb193eEZyUHdQMGxJRXVQM3Vfa01DV29XLVByNVFhUEVOWEdMd1kxLUd6aDJWRVlCcFgzQ0J6SDJlTEdOdTYtSXc5TTU3YW9wSks?oc=5",
-            "published_at": "2026-12-25T15:23:20+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "油麻地果欄聖誕夜爆鹹水管　黃泥水浸小腿淹貨　檔主料損失約$2萬",
-            "url": "https://www.hk01.com/突發/60425904/油麻地果欄聖誕夜爆鹹水管-黃泥水浸小腿淹貨-檔主料損失約-2萬",
-            "published_at": "2026-12-25T14:41:13+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "TVB 無綫新聞",
-            "title": "油麻地果欄對出鹹水管爆裂 有生果紙箱被浸 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORms3Q1NxVk0zS2NyVnRiUndVb1FCU3pKc21BUmtuS1Zqdk9nd0psREhDczM1TUFoakFRN1ZrcDNweWFwT2t6T09RRk1EUTdLSU1WbmR5SHQ0ekVuRXB6VDdCWnhQcXFBa1NPTXNRQ3hRNVJLeWVaMVg5RDUtZGxxOVlFUGVCSVduWGdROVYzTG1aUmdnOGszUVJERVdsbmlYR0VZUVdnb2Y0UEhaZGFtcHlyV21qNTJHN0xwMmdpeklMNkQ2aExzY25YNW1qVE5Db1NmeXU2Q2Q5MmdDRi1QWmZuREtvVzUxVTRwWTJlUkN0d1Q5UmdiZnpKWVFPbHVhMl9Yd3MwNFdQOU52dzY2VFdCdW5mcWdjM1IyV2RfSmp0RVJXRXptd0ZZNA?oc=5",
-            "published_at": "2026-12-25T16:18:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Now 新聞",
-            "title": "油麻地鹹水管爆裂　果欄商戶受影響",
-            "url": "https://news.now.com/home/local/player?newsId=674560",
-            "published_at": "2026-12-25T23:29:34+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Yahoo 香港新聞",
-            "title": "聖誕夜油麻地果欄爆鹹水管黃泥水淹貨 檔主料損失逾2萬元",
-            "url": "https://hk.news.yahoo.com/%E8%81%96%E8%AA%95%E5%A4%9C%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%9E%9C%E6%AC%84%E7%88%86%E9%B9%B9%E6%B0%B4%E7%AE%A1%E9%BB%83%E6%B3%A5%E6%B0%B4%E6%B7%B9%E8%B2%A8-%E6%AA%94%E4%B8%BB%E6%96%99%E6%90%8D%E5%A4%B1%E9%80%BE2%E8%90%AC%E5%85%83-024848042.html",
-            "published_at": "2026-12-25T18:48:48+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "星島頭條",
-          "HK01 香港01",
-          "TVB 無綫新聞",
-          "Now 新聞",
-          "Yahoo 香港新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "b0467ed951bcbcfc",
@@ -857,6 +1101,45 @@
             "title": "油麻地爆水管變黃河 車輛涉水行 水浸果欄商戶叫苦連天 - on.cc東網",
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQWotczRRZVgweHVhTnZPcnJ5S2MxVmZWVGRaWmo2VFBKSW9meXZzNW9YdlBkTER3SmlHVnpxSHlMQjR2T0ttUm4yc0NDSktYb3A3TTlQVG1ocVRKeHlKMjk5aVhsR2R6SzQ0OV9TNG8xRnhEYUJaYlRlbkplY1lpcy1WempnYjhoamRB?oc=5",
             "published_at": "2026-12-25T15:34:29+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17129,
+          22.31288
+        ]
+      },
+      "properties": {
+        "id": "3f6345bbd55b2017",
+        "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸壞貨物 檔主嘆：已非首次 - 星島頭條",
+        "summary": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸壞貨物 檔主嘆：已非首次 &nbsp;&nbsp; 星島頭條",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "油麻地",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819322,
+        "hk80_easting": 835693,
+        "nearest_lamppost": "BF0449 (56m)",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxObUcwa1JCUWpJR1o2TzZPSTRaaTNPd1o1Q1JkdHFNQ0tQdDdYLXo2eU9NdzY3MEpHOVVLSGV3alNfd2pIVjF3dXBsbldseTVVbGNlSEE0THl0UlZmSHNvaEhDYXkwdzkyaTByUjFwd09pZmROT3pfSFNJTVRTOVlKNkxaLWxQUzhfX1h0MWpqUlpqYV9tVm9DQ0s1WXhMNmFBSlJaSDdjb0R6RG1tTTA3UnJNQ2kxZnJSWXhZcE5BQWNXbW8wNWNwTEg0YVZSbVUyYVZHTmkwZEpiY1FxdHYya3RQMFVyUjVEZFBLNDh1N0IwYmxrMjVJamFtR256SExOYm1VNnVZVW9vdXZCRlpmMG9JVEU2R1JsR2E4TFR5RWl0SThydlJrcmU1Wkt0anRWWDBNbHc5SUhNLW9rNjQ2MGoxSVpXWUhCbHRlWFdaSFB5RFJJM0x5ZVh1SDFsc3M4eTY4amZyT2h2aXNSak5iOWxsVVhyZFZaVkxEcVhvMlBWcDNycWtnbnRRXzZldVFNeHQwdjBxY18?oc=5",
+        "published_at": "2026-12-25T15:23:20+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸壞貨物 檔主嘆：已非首次 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxObUcwa1JCUWpJR1o2TzZPSTRaaTNPd1o1Q1JkdHFNQ0tQdDdYLXo2eU9NdzY3MEpHOVVLSGV3alNfd2pIVjF3dXBsbldseTVVbGNlSEE0THl0UlZmSHNvaEhDYXkwdzkyaTByUjFwd09pZmROT3pfSFNJTVRTOVlKNkxaLWxQUzhfX1h0MWpqUlpqYV9tVm9DQ0s1WXhMNmFBSlJaSDdjb0R6RG1tTTA3UnJNQ2kxZnJSWXhZcE5BQWNXbW8wNWNwTEg0YVZSbVUyYVZHTmkwZEpiY1FxdHYya3RQMFVyUjVEZFBLNDh1N0IwYmxrMjVJamFtR256SExOYm1VNnVZVW9vdXZCRlpmMG9JVEU2R1JsR2E4TFR5RWl0SThydlJrcmU1Wkt0anRWWDBNbHc5SUhNLW9rNjQ2MGoxSVpXWUhCbHRlWFdaSFB5RFJJM0x5ZVh1SDFsc3M4eTY4amZyT2h2aXNSak5iOWxsVVhyZFZaVkxEcVhvMlBWcDNycWtnbnRRXzZldVFNeHQwdjBxY18?oc=5",
+            "published_at": "2026-12-25T15:23:20+00:00",
             "tier": "media"
           }
         ]
@@ -3232,6 +3515,45 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.24943,
+          22.32685
+        ]
+      },
+      "properties": {
+        "id": "549bc17ff4140f1a",
+        "title": "將軍澳工業意外地盤為公營房屋項目房屋署要求承建商停止工序- 香港 - 香港文匯報",
+        "summary": "將軍澳工業意外地盤為公營房屋項目房屋署要求承建商停止工序- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "將軍澳",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 820871,
+        "hk80_easting": 843743,
+        "nearest_lamppost": "EA1062 (136m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vNTJtYmpvdmZYSEJBWVlLcjRXU0xFZ3QyUi1iZXJxdk14NXBBZkt2bkI1R2d4QmlKazgxQTVhbmlBZkF6eGc2WUNrVHZTN0NTNVRfTTBuYmZBTzR5Mi10djVXT1JhYjNibU9wUGdNTWlFWkFYbjRV?oc=5",
+        "published_at": "2026-12-23T12:41:33+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "將軍澳工業意外地盤為公營房屋項目房屋署要求承建商停止工序- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vNTJtYmpvdmZYSEJBWVlLcjRXU0xFZ3QyUi1iZXJxdk14NXBBZkt2bkI1R2d4QmlKazgxQTVhbmlBZkF6eGc2WUNrVHZTN0NTNVRfTTBuYmZBTzR5Mi10djVXT1JhYjNibU9wUGdNTWlFWkFYbjRV?oc=5",
+            "published_at": "2026-12-23T12:41:33+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "43b03f4265423c7d",
@@ -4269,8 +4591,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.15326,
-          22.2774
+          114.15325,
+          22.27884
         ]
       },
       "properties": {
@@ -4280,18 +4602,18 @@
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "山頂道柏詩苑",
+        "location_name": "車撞牆衝落羅便臣道",
         "has_location": true,
         "loc_precision": "exact",
-        "hk80_northing": 815393,
-        "hk80_easting": 833834,
+        "hk80_northing": 815553,
+        "hk80_easting": 833833,
         "nearest_lamppost": "14662 (41m)",
         "source": "Instagram 公開貼文",
-        "source_tier": "social",
+        "source_tier": "media",
         "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb3U2VXdaWm84OWZvTnh0SFRYOEdtZWMwRXhzWFVWZms2eGx2UGZ0WnRjTEd3Z1lyZTJyM1ZHbEZjOC1IUU55QU83bnFxbnRPV2Rib0tR?oc=5",
         "published_at": "2026-12-22T10:51:56+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "Instagram 公開貼文",
@@ -4299,10 +4621,18 @@
             "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb3U2VXdaWm84OWZvTnh0SFRYOEdtZWMwRXhzWFVWZms2eGx2UGZ0WnRjTEd3Z1lyZTJyM1ZHbEZjOC1IUU55QU83bnFxbnRPV2Rib0tR?oc=5",
             "published_at": "2026-12-22T10:51:56+00:00",
             "tier": "social"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "聽▶︎港聞｜電動車撞牆衝落羅便臣道起火 險砸小巴／是日冬至／政府預告過關高峰｜2026年12月22日 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOdDVXNE40QlVBcVBFTEpDX0ctUDlyLWtoY20tajc3T1dfWDJrbVhNelhlVDJSbjJGcXhlelB2TkdvcFFJendwcWxyRkhfLXVucUw3X2psbThWZkJaWFdZZk5lV3lzc0pXWTR4TDlxWEhzSnVCa1o5YU94RTBBX2xGU0M5NGhMMXR1U2Fsc2RKeGVQNkVZLWo5T2VFUWtWNkk2X2wzRFJtYzJZV3N2YnphMjYxRFBYTkFIUWRvamVxaHdVM3F1STRXUHF3SGJyaW5NQThOUGQ3Q3BiNHNHYlljM3R4NTQySldMU0NCeU5WaG5rTmljbFFrYmJMNnpGU1JGODEtNzlSTjlqZ3N4ZjNyU2ZWWFVnMGgzZ0VVVVBfemJSWVVUcmVxU281QlFBalkybzVKNkVKQXF6YXJjeGlkMGZlWHFsdFU3V25JYU1DRm5kc0VIUE04NmJ3MWdDVVNlS21XZ2ZHZEJaMnp0V1V0NWNmNkxWN3RzT0tmSkFBbDV2RlFhQ0wtbmVIYUZmTXh5Mkp6MFdFOHJZQ2Rtb1ZjaWFDVDdEcmFHdHJsWHVsUzUwYmRZbk9fZ2xOVW1UZnhaX2tfM19zaDlyOFQ1UU40cGJWS0pwNzdOZTBMWm03dzI2ZmpPQlBZNGpOdzFlQ0YyMDdGV1V3?oc=5",
+            "published_at": "2026-12-22T09:15:00+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
-          "Instagram 公開貼文"
+          "Instagram 公開貼文",
+          "TVB 無綫新聞"
         ]
       }
     },
@@ -4883,6 +5213,56 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.23284,
+          22.31948
+        ]
+      },
+      "properties": {
+        "id": "74080d77f17688b9",
+        "title": "秀茂坪秀豐街爆水管 噴出巨大水柱 - 星島頭條",
+        "summary": "秀茂坪秀豐街爆水管 噴出巨大水柱 &nbsp;&nbsp; 星島頭條",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "秀茂坪秀豐街",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 820054,
+        "hk80_easting": 842034,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWG1kMDltaG5KcUQyekRZU1ZOdEdOaE5yZlh6SXdMT19nR0l4V082azJfaVRySFhZZjZEMjJxa2xCR0wxbGQ4T2lVa1hmNnA3QktrcnN4bndwcXRFUHJoLU1jWmVyU29KcUVFVDV0SnRsVV9EZ2U5dEZhek9maTNEcFFCSEtOQlRJZEtwUURMLWJMQkhHR3Z4cXFKVW96UFlCbDdzTWY0dllWMFY5T0hJNkdQNXR3YmlvNE51TnhrTDBGdUVWM0JxLW4tMXZpQVViUlFRdU1Na1NkZXpEU0xSNTR4dHdHYTJ1WXAyTVNfaHN6enNleG85dE9CVHQ5dk0tMTNhRUtGVDJrXzFVT1BpREpzUQ?oc=5",
+        "published_at": "2026-12-21T07:48:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "秀茂坪秀豐街爆水管 噴出巨大水柱 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWG1kMDltaG5KcUQyekRZU1ZOdEdOaE5yZlh6SXdMT19nR0l4V082azJfaVRySFhZZjZEMjJxa2xCR0wxbGQ4T2lVa1hmNnA3QktrcnN4bndwcXRFUHJoLU1jWmVyU29KcUVFVDV0SnRsVV9EZ2U5dEZhek9maTNEcFFCSEtOQlRJZEtwUURMLWJMQkhHR3Z4cXFKVW96UFlCbDdzTWY0dllWMFY5T0hJNkdQNXR3YmlvNE51TnhrTDBGdUVWM0JxLW4tMXZpQVViUlFRdU1Na1NkZXpEU0xSNTR4dHdHYTJ1WXAyTVNfaHN6enNleG85dE9CVHQ5dk0tMTNhRUtGVDJrXzFVT1BpREpzUQ?oc=5",
+            "published_at": "2026-12-21T04:17:04+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "秀茂坪有地底鹹水管爆裂 附近供水未受影響 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNQk1OejAyZWhocm1WUl9rbGhxUkduazJHb2xSbnJueWdsYkdRVkhjbll0UUJ3WFFrY1lIQjRyOWQzTldaZUJhZkNlR1J2d216YVl2N3Zsb0VZR25wZjh6cEdqbnRTNkpUZjlmQ0VfUFk3a0t2eTlaRE0zZG1GWDZfVUk5VHphbC1uenZZbE5xX2doZFBKSHZQV2FYUmo5Q05rdTlDSVJ2b1Y4WjljS0xGQnplR1JEcmp6cU00WlFaTlBiR0poRDhKT3JLSzQ5NDc0WE1SUDVfYnVCcWtwczJVR2lJcTY2LUYyenN2ZWoyMlQzYUM0VXBldjJ2VWNNUkJzNHcwZ05WNXh5YzRkal9RUzBHb3ljNW41N09INW91Y3FZaWhZTUFTTXVZMA?oc=5",
+            "published_at": "2026-12-21T07:48:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "星島頭條",
+          "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "54cc4c63ddeb8171",
@@ -4961,45 +5341,6 @@
         "sources_list": [
           "on.cc 東網",
           "Google News HK"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.23284,
-          22.31948
-        ]
-      },
-      "properties": {
-        "id": "74080d77f17688b9",
-        "title": "秀茂坪秀豐街爆水管 噴出巨大水柱 - 星島頭條",
-        "summary": "秀茂坪秀豐街爆水管 噴出巨大水柱 &nbsp;&nbsp; 星島頭條",
-        "category": "water",
-        "priority": "P1",
-        "department": "水務署 (WSD)",
-        "location_name": "秀茂坪秀豐街",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 820054,
-        "hk80_easting": 842034,
-        "nearest_lamppost": "",
-        "source": "星島頭條",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWG1kMDltaG5KcUQyekRZU1ZOdEdOaE5yZlh6SXdMT19nR0l4V082azJfaVRySFhZZjZEMjJxa2xCR0wxbGQ4T2lVa1hmNnA3QktrcnN4bndwcXRFUHJoLU1jWmVyU29KcUVFVDV0SnRsVV9EZ2U5dEZhek9maTNEcFFCSEtOQlRJZEtwUURMLWJMQkhHR3Z4cXFKVW96UFlCbDdzTWY0dllWMFY5T0hJNkdQNXR3YmlvNE51TnhrTDBGdUVWM0JxLW4tMXZpQVViUlFRdU1Na1NkZXpEU0xSNTR4dHdHYTJ1WXAyTVNfaHN6enNleG85dE9CVHQ5dk0tMTNhRUtGVDJrXzFVT1BpREpzUQ?oc=5",
-        "published_at": "2026-12-21T04:17:04+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "星島頭條",
-            "title": "秀茂坪秀豐街爆水管 噴出巨大水柱 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWG1kMDltaG5KcUQyekRZU1ZOdEdOaE5yZlh6SXdMT19nR0l4V082azJfaVRySFhZZjZEMjJxa2xCR0wxbGQ4T2lVa1hmNnA3QktrcnN4bndwcXRFUHJoLU1jWmVyU29KcUVFVDV0SnRsVV9EZ2U5dEZhek9maTNEcFFCSEtOQlRJZEtwUURMLWJMQkhHR3Z4cXFKVW96UFlCbDdzTWY0dllWMFY5T0hJNkdQNXR3YmlvNE51TnhrTDBGdUVWM0JxLW4tMXZpQVViUlFRdU1Na1NkZXpEU0xSNTR4dHdHYTJ1WXAyTVNfaHN6enNleG85dE9CVHQ5dk0tMTNhRUtGVDJrXzFVT1BpREpzUQ?oc=5",
-            "published_at": "2026-12-21T04:17:04+00:00",
-            "tier": "media"
-          }
         ]
       }
     },
