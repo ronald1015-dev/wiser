@@ -1,15 +1,93 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-26T14:26:38.467239+00:00",
-    "total_records": 184,
-    "mapped_records": 121,
-    "unmapped_records": 63,
+    "generated_at": "2026-12-26T16:28:29.756615+00:00",
+    "total_records": 188,
+    "mapped_records": 123,
+    "unmapped_records": 65,
     "new_events": 4,
-    "merged_reports": 12,
+    "merged_reports": 11,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17494,
+          22.44727
+        ]
+      },
+      "properties": {
+        "id": "07ee99a3e8733246",
+        "title": "宏福苑｜報告曾點名勞工處職安主任林秀青、消防隊長等　仍留部門",
+        "summary": "在大埔宏福苑獨立委員會報告屢被點名、房屋局獨立審查組（ICU）3名時任ICU屋宇保養測量師，早前被揭調派至新成立的「公營房屋樓宇管制組」。至於其 在Google 追蹤《香港01》 港聞 社會新聞 宏福",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "宏福苑",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 834204,
+        "hk80_easting": 836069,
+        "nearest_lamppost": "N4824 (33m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/社會新聞/60426085/宏福苑-報告曾點名勞工處職安主任林秀青-消防隊長等-仍留部門",
+        "published_at": "2026-12-26T15:31:28+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "宏福苑｜報告曾點名勞工處職安主任林秀青、消防隊長等　仍留部門",
+            "url": "https://www.hk01.com/社會新聞/60426085/宏福苑-報告曾點名勞工處職安主任林秀青-消防隊長等-仍留部門",
+            "published_at": "2026-12-26T15:31:28+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "b7866a2e823c9719",
+        "title": "尖沙咀麼地道男途人捱巴士撞　一度捲入車底終拒送院",
+        "summary": "尖沙咀今日（26日）發生交通意外。晚上約10時24分，一輛巴士駛經麼地道及麼地里交界時，撞倒一名男途人。其他途人見狀報案，稱事主被捲入車底昏迷 在Google 追蹤《香港01》 港聞 突發 尖沙咀麼地",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "尖沙咀麼地道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426123/尖沙咀麼地道男途人捱巴士撞-一度捲入車底終拒送院",
+        "published_at": "2026-12-26T14:56:42+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "尖沙咀麼地道男途人捱巴士撞　一度捲入車底終拒送院",
+            "url": "https://www.hk01.com/突發/60426123/尖沙咀麼地道男途人捱巴士撞-一度捲入車底終拒送院",
+            "published_at": "2026-12-26T14:56:42+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -76,7 +154,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://news.now.com/home/local/player?newsId=674605",
         "published_at": "2026-12-26T13:42:00+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "Now 新聞",
@@ -91,11 +169,19 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNmp0c2NZZWFBbnlSbnMxNDNaX2h0U3phNUN6dFpDRHdTb1JIQzZtT0NOQU9XdTM5d3VpUW5YTHMtYTlnZjRYZVBTZ0hTR3YtM01HWF9VeTFabzh1SmFnbXFGdkE3dTdkZnZhTGZxUEp6ZFgtZUN3YTBjMzdud3FMcl9MZ0txZy11dV9aN3hxQ1BIcUFlSHFrN3RlRnA1U1ExaWhHVDBOV3dXa1B4ZXFvMjFiaWlrQU1GVHlxbDgzWUhLanU4cGp5N08zc0txdzlmcGw1cUo2cmdHdngxTGhVVTA1NkpxSjlYRkdVNGtNbExUTTF5ZlJCMVlGWEpNUTlIRUcyVXVIOWxqVUVFa3cwWTRzZw?oc=5",
             "published_at": "2026-12-26T13:42:00+00:00",
             "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "土瓜灣工廈垃圾桶起火 窗噴烈燄湧黑煙 消防救熄無人傷 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc1UtaFFlTlh5SXRRcUQzYURpdmF0ZHJqR2JoNmQ3TUZEMXRTQ2thd1AwamRMNER0Sk14aU05cmdtTGh0azFra1dFNDA0VHJfTTJGWnhzc1Zla1F2X3puVDk5UW1OYURyUXpOaHhGeDBwdUI0NmRSTF95b0t5WlV6NmNSckZWME5nV3dR?oc=5",
+            "published_at": "2026-12-26T11:27:12+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "Now 新聞",
-          "TVB 無綫新聞"
+          "TVB 無綫新聞",
+          "on.cc 東網"
         ]
       }
     },
@@ -799,6 +885,39 @@ window.WISER_NEWS_DATA = {
             "title": "受強烈冬季季候風影響 本港風勢頗大早晚寒冷",
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1882895-20261226.htm",
             "published_at": "2026-12-26T03:34:32+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "23ec1a81007e7805",
+        "title": "AI 瓶頸轉向安全：萬億級新基建崛起 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
+        "summary": "AI 瓶頸轉向安全：萬億級新基建崛起 作者 智通財經 &nbsp;&nbsp; Investing.com 香港 - 股市報價& 財經新聞",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FTFIteWptOEVLNU9WRFg1M0Y5alEtOW1IQkxKbDNlOHFZTm03ay14a0hXSzktc05NVWxmdjVfazY3Y1d5Ylk0dkx1dm1kUG5IN294Q2JWMVBHYWZZbWNjWDI5TEVnR1MxQ2E4TllIcFE?oc=5",
+        "published_at": "2026-12-26T02:43:31+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "AI 瓶頸轉向安全：萬億級新基建崛起 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FTFIteWptOEVLNU9WRFg1M0Y5alEtOW1IQkxKbDNlOHFZTm03ay14a0hXSzktc05NVWxmdjVfazY3Y1d5Ylk0dkx1dm1kUG5IN294Q2JWMVBHYWZZbWNjWDI5TEVnR1MxQ2E4TllIcFE?oc=5",
+            "published_at": "2026-12-26T02:43:31+00:00",
             "tier": "media"
           }
         ]
@@ -1545,6 +1664,39 @@ window.WISER_NEWS_DATA = {
             "title": "天氣轉冷 當局呼籲多關心體弱長者身體狀況尤其獨居長者",
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1882840-20261225.htm",
             "published_at": "2026-12-25T08:41:52+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "3c10748dd3312eaf",
+        "title": "基建及綠色債券報告出爐 涉資逾五千億 - metrohk.com.hk",
+        "summary": "基建及綠色債券報告出爐 涉資逾五千億 &nbsp;&nbsp; metrohk.com.hk",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQaENFVW9UVkc3WkhDQ0ZjNEJvQVhXMWdPX1J6OGY2d2E4enB6OXo2MjRvLXRVVU9QQ1RlOERFNUNDSHVqQmV6UlkwanRqWmV4eTVjczN3OWkxbTdpeWZlS21YSEhMUjZQT0YyMzByU25FVWc2a0tiYWx5Wkt6Y3YzeU9vdEppY0tXOUhfYy1nLVBlMGc4MHRHb2NzZzlvVFVLZ0Y5cnZRMXFrbXFrb044dU1xbjVod2d4TGVzLUVNdHpsODZ3MUstT2JwQUZYcjZ0UVNGUnpTQWlFcU9TWXV0ZEhDY0w3c2VfRDVYOTd5ZUpxLU5Bb0x6WjFIREtRWEVXaXRkOW41WE1NTTR1ai1ybWpob0RxVmNUa0M2RGdndkpkUWVOWDdMSVhBZlRvZUpGMmNXQUZUQWpVLXJ3enFyazRsYw?oc=5",
+        "published_at": "2026-12-25T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "基建及綠色債券報告出爐 涉資逾五千億 - metrohk.com.hk",
+            "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQaENFVW9UVkc3WkhDQ0ZjNEJvQVhXMWdPX1J6OGY2d2E4enB6OXo2MjRvLXRVVU9QQ1RlOERFNUNDSHVqQmV6UlkwanRqWmV4eTVjczN3OWkxbTdpeWZlS21YSEhMUjZQT0YyMzByU25FVWc2a0tiYWx5Wkt6Y3YzeU9vdEppY0tXOUhfYy1nLVBlMGc4MHRHb2NzZzlvVFVLZ0Y5cnZRMXFrbXFrb044dU1xbjVod2d4TGVzLUVNdHpsODZ3MUstT2JwQUZYcjZ0UVNGUnpTQWlFcU9TWXV0ZEhDY0w3c2VfRDVYOTd5ZUpxLU5Bb0x6WjFIREtRWEVXaXRkOW41WE1NTTR1ai1ybWpob0RxVmNUa0M2RGdndkpkUWVOWDdMSVhBZlRvZUpGMmNXQUZUQWpVLXJ3enFyazRsYw?oc=5",
+            "published_at": "2026-12-25T08:00:00+00:00",
             "tier": "media"
           }
         ]
