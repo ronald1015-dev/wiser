@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-26T00:42:26.068160+00:00",
-    "total_records": 153,
-    "mapped_records": 102,
-    "unmapped_records": 51,
-    "new_events": 2,
-    "merged_reports": 16,
+    "generated_at": "2026-12-26T02:39:50.261908+00:00",
+    "total_records": 159,
+    "mapped_records": 106,
+    "unmapped_records": 53,
+    "new_events": 6,
+    "merged_reports": 14,
     "ai_enabled": true
   },
   "features": [
@@ -15,8 +15,202 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.92035,
-          22.31356
+          114.24943,
+          22.32685
+        ]
+      },
+      "properties": {
+        "id": "3087f9ef097ab378",
+        "title": "將軍澳男子墮樓 倒臥平台當場身亡",
+        "summary": "將軍澳男子墮樓 倒臥平台當場身亡",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "將軍澳",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 820871,
+        "hk80_easting": 843743,
+        "nearest_lamppost": "EA1062 (136m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226084121391-1226_00822_001.html",
+        "published_at": "2026-12-26T02:39:02.391524+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "將軍澳男子墮樓 倒臥平台當場身亡",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226084121391-1226_00822_001.html",
+            "published_at": "2026-12-26T02:39:02.391524+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "02710876552aac8b",
+        "title": "天文台︰本港早上氣溫降至12度或以下 大帽山曾跌至約1.2度",
+        "summary": "寒冷天氣警告及強烈季候風信號生效。本港今早各區氣溫普遍下降至12度或以下，而高地氣溫顯著較低。 根據天文台網頁資料，大帽山早上8時許跌至約1.2度；其餘部分地區在10度左右，昂坪曾跌至5.4度，大老山",
+        "category": "flooding",
+        "priority": "P1",
+        "department": "渠務署 (DSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882887-20261226.htm",
+        "published_at": "2026-12-26T01:40:51+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "天文台︰本港早上氣溫降至12度或以下 大帽山曾跌至約1.2度",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882887-20261226.htm",
+            "published_at": "2026-12-26T01:40:51+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12236,
+          22.37006
+        ]
+      },
+      "properties": {
+        "id": "131d3714e737a8cd",
+        "title": "青朗公路私家車疑失控撞壆 52歲司機送院不治",
+        "summary": "荃灣昨晚發生致命交通意外，意外中一名男子死亡。 昨晚約8時半，一名男子駕駛一輛私家車沿青朗公路往元朗方向行駛，期間懷疑失控撞壆。 52歲男司機沒有表面傷痕，昏迷被送往仁濟醫院治理，於晚上9時33分被證",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "荃灣青朗公路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 825655,
+        "hk80_easting": 830653,
+        "nearest_lamppost": "AC1497 (126m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882885-20261226.htm",
+        "published_at": "2026-12-26T01:33:09+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "青朗公路私家車疑失控撞壆 52歲司機送院不治",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882885-20261226.htm",
+            "published_at": "2026-12-26T01:33:09+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "荃灣青朗公路52歲男司機撞壆昏迷　送院搶救不治",
+            "url": "https://www.hk01.com/突發/60425931/荃灣青朗公路52歲男司機撞壆昏迷-送院搶救不治",
+            "published_at": "2026-12-26T00:52:10+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "6522ced3a85752a6",
+        "title": "冬季風暴襲美 | 重創聖誕交通 逾2000航班受影響 至少15萬戶停電 - 星島頭條",
+        "summary": "冬季風暴襲美 | 重創聖誕交通 逾2000航班受影響 至少15萬戶停電 &nbsp;&nbsp; 星島頭條",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQdUtyb1BxS3dzdjlJd3ZTOGpRQzRoeWE0bjZ2aEw0MzRlemNGRFpCRzlCbjlQTlh6ek14ZEF6TVJFZGRKZ1dKUmU3WmZVc2JBcE42NGZueFBrRU5tLXJrZlAzemRJeTVLYzlNQTM3d0RCWlRXQTBsSnFNYlhuSHZxNURjVUg3TjJNOFVXNVRBLWhtVHNaY0VqWGVsc01uUHROV0dRS2txdWd2S1RuUzBEa19NMFNWOGJuVlFTUDQ0NUV4WWVMenVGMzg1OUxYOFVyNUpEV0kyOEczc2FsNDVCLXItNHotdmVkTEhQZDh1UkFjMk9LTHdSOFYzXzNtTGJabFdjUS1IQWJuNjFfaF9sU1RxZDhWVmZSVERERC1MdmU1aV9HcExzSmItVnFhLTJkNzZiTUgyOFRLeVFuR0tCUmhpOXhlMmx1em45Q1hkNy1scjFlckhrQTE3bHFsLXoyYlo3dU9ueWJta01pSkNZbHhYVTZjd2ZKeHZVZU10dEh3ZUh2VEpmQnZidw?oc=5",
+        "published_at": "2026-12-26T01:14:44+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "冬季風暴襲美 | 重創聖誕交通 逾2000航班受影響 至少15萬戶停電 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQdUtyb1BxS3dzdjlJd3ZTOGpRQzRoeWE0bjZ2aEw0MzRlemNGRFpCRzlCbjlQTlh6ek14ZEF6TVJFZGRKZ1dKUmU3WmZVc2JBcE42NGZueFBrRU5tLXJrZlAzemRJeTVLYzlNQTM3d0RCWlRXQTBsSnFNYlhuSHZxNURjVUg3TjJNOFVXNVRBLWhtVHNaY0VqWGVsc01uUHROV0dRS2txdWd2S1RuUzBEa19NMFNWOGJuVlFTUDQ0NUV4WWVMenVGMzg1OUxYOFVyNUpEV0kyOEczc2FsNDVCLXItNHotdmVkTEhQZDh1UkFjMk9LTHdSOFYzXzNtTGJabFdjUS1IQWJuNjFfaF9sU1RxZDhWVmZSVERERC1MdmU1aV9HcExzSmItVnFhLTJkNzZiTUgyOFRLeVFuR0tCUmhpOXhlMmx1em45Q1hkNy1scjFlckhrQTE3bHFsLXoyYlo3dU9ueWJta01pSkNZbHhYVTZjd2ZKeHZVZU10dEh3ZUh2VEpmQnZidw?oc=5",
+            "published_at": "2026-12-26T01:14:44+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22917,
+          22.32436
+        ]
+      },
+      "properties": {
+        "id": "f0a1ea215e9e1096",
+        "title": "秀茂坪七旬翁疑橫過4行車線　遭的士撞飛昏迷　司機涉危駕被捕",
+        "summary": "今日（26日）清晨6時05分，秀茂坪道近寶琳路交界、寶達邨對開發生交通意外，一輛的士撞倒一名72歲姓譚老翁。救援人員接報到場，發現傷者頭部受傷昏 在Google 追蹤《香港01》 港聞 突發 秀茂坪七",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "秀茂坪",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 820594,
+        "hk80_easting": 841656,
+        "nearest_lamppost": "CF1413 (46m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60425929/秀茂坪七旬翁疑橫過4行車線-遭的士撞飛昏迷-司機涉危駕被捕",
+        "published_at": "2026-12-26T00:52:30+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "秀茂坪七旬翁疑橫過4行車線　遭的士撞飛昏迷　司機涉危駕被捕",
+            "url": "https://www.hk01.com/突發/60425929/秀茂坪七旬翁疑橫過4行車線-遭的士撞飛昏迷-司機涉危駕被捕",
+            "published_at": "2026-12-26T00:52:30+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9586,
+          22.23495
         ]
       },
       "properties": {
@@ -26,18 +220,18 @@ window.WISER_NEWS_DATA = {
         "category": "traffic",
         "priority": "P2",
         "department": "運輸署 (TD)",
-        "location_name": "機場",
+        "location_name": "大嶼山",
         "has_location": true,
         "loc_precision": "district",
-        "hk80_northing": 819420,
-        "hk80_easting": 809837,
-        "nearest_lamppost": "",
+        "hk80_northing": 810709,
+        "hk80_easting": 813766,
+        "nearest_lamppost": "VC0167 (16m)",
         "source": "RTHK 本地新聞",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1882830-20261225.htm",
         "published_at": "2026-12-26T00:16:32+00:00",
-        "report_count": 3,
+        "report_count": 4,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -59,12 +253,20 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.info.gov.hk/gia/general/202612/26/P2026122600196.htm",
             "published_at": "2026-12-26T00:16:32+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "機場禁區內發生交通意外，9人受傷。事發在下午1時許，一輛載有維修工人的小巴在機場南停機坪位置，懷疑撞到拖頭，車上1男8女受傷，送往北大嶼山醫院治理。編輯：任順熙原文刊登於 香港電台 👇詳情見內文 https://portal.sina.com.hk/?p=2025396 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi-gdBVV95cUxOS19HREtzUnhOQTY2QUJQSFFSY3BkdUYwalAtUWp2RnFpNjVYZDBieENnckxuTUV1aktqbmJ2QVJQbkdSR212cEREMjNOdVZ2UzdiblVscFdXQWtlRlNYUkM5R2pmWHRBZ0E0ZDdacnJZbDVCbnpPNHFCTUNfTXJGamRieUo1c29fQWliandERktRYnJadWo5MUxzTVNTNHh2SzR0SmY3RS1NZ3c0TzdnVTFmUkttdDFHUFBLWmFSRkpOUnFnblBsMHdXdF9sTndOMnVLZlBDQ1ZfeFY0aUQ3S1RNWHB5TDdDQllUZHhzQUswR0lycXFhTDFUb1JBWkJudGxzUlgyaHZaRnBpandPeC1QQ09WWDB1TWJoaDBBandTd2RQTklpclRvdUZUR1ppTzMtSklzcGpaR3d4VV9wTTlVd2lkZzdaeGVKdXp1UnRaMnZNRjR1LTBScUZnLW9IQU1YMVBuRGp6VG5pbWhwcGZQb2k5WXk3OWk1am5KR0RLRk9wTHlRZC1ia054OFNSMFMydTVqOXk0Q0hHQXUyMFRtTVFKSGlXRk9FVUNQYVlEOHE4NTZGbFFjSXdFbDNrUXdUM25Rc296RHBfYklxeWxwQm9PMkVFeG4yeGlFYUV4QmY0TE55TEtnem4yT1k2WTVINkVRVE1qWW9VcEplcXlQTzl3eUxFOFR1ZjlIRjFwSlR6cXNremZ1cHFDS0t6WUEyaGVtcWk3TVBJa3FjaDNJbjEwS25JYm9fRUZBOWJFdW14TGVobHRzR2t6a0ZzMV9GU19lOTdxb0N5QzFUTjBRNjVpbmZtTHNiZ2ZCcjJ4OWVheFNBUUpJMjJ2b1ZCUjdCb0dqV0ljZG1ieGZDQl9vUFVVOFNXcjRIWDZSaXZRUEdlelB1M1RyUlFmbFEzTV9RY0pTblQ1UnROaENNLXNrdW1BU05maXducG1XbWZTSzV4QklVVnJ6UjZ6ZmNXbENFUV9VVndnSFdXS2kxUzdlaXBpMkxHVWJDNmxXRDFvaXlYaEgwMHF4Nk1sN2t2SkJTd3o0NGlza0lzeTZ5NmtfQ0NlZEY4Q0lOR2xPTDBoQVY0d1VpUERIcHNsQU5LZ1E0aTNOcUl0RVRwSUNUOUh2OTh3eEpjaTNjMjVMUXpHVDJLeDJUNk5nRk1JWVd1c0VHUVFLcEprSW1IMHlycWQxVjU1VnJUQ0JTcU5GM2dfbWJNYU50X3Bqb0w0c0E1WnAzcUlweVh0NlJBSzhfa3lpZjQ3Q0dxR0pDaXkzZHJBeWw5ZENlVVg2WXZoUFUybjhTdUdNNTlnV3FQaENUY3RER25rY3N1X3FUOWtSdVpaOWZ1UjR4ZWZ3?oc=5",
+            "published_at": "2026-12-25T07:58:13+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "RTHK 本地新聞",
           "Yahoo 香港新聞",
-          "政府新聞公報"
+          "政府新聞公報",
+          "Facebook 公開貼文"
         ]
       }
     },
@@ -5910,6 +6112,45 @@ window.WISER_NEWS_DATA = {
             "title": "讓機器人獨自巡邏？香港水務署的“新同事”這麼厲害！ - www.hkcna.hk",
             "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8taGRtcjgtSy14bGJOT1FGbVhhcjNNQThOZnhIaFJWYXJfczBsdWJPQzZGZzNoekY0RTJYT3I0aWFuOXdqY0gwZUNEcHdPWEFJT2hWS1BON3o4LWlRN3hTRlRGTFJHbDFwa3RhRWw5cw?oc=5",
             "published_at": "2026-07-28T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.21287,
+          22.42402
+        ]
+      },
+      "properties": {
+        "id": "6f3621d47e9603ce",
+        "title": "水務署與華南理工大學簽署合作備忘錄（附圖） - 香港政府資訊中心",
+        "summary": "水務署與華南理工大學簽署合作備忘錄（附圖） &nbsp;&nbsp; 香港政府資訊中心",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "香港政府資訊中心",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 831630,
+        "hk80_easting": 839974,
+        "nearest_lamppost": "AE1850 (60m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56MjA5cWYyM0RyUUxKUzhCemF1aGpWYmJLNWxlY3R0a1J0WUZxZi1laFBIUkpzemhIYzhWclAyZ1dKenl6aU1EXzEyRkl1OHVZRk9sRVdtcjhKaXVfT1VfN2RzSXc5UjUwMTJHdU1SYUZiZw?oc=5",
+        "published_at": "2026-06-29T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "水務署與華南理工大學簽署合作備忘錄（附圖） - 香港政府資訊中心",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56MjA5cWYyM0RyUUxKUzhCemF1aGpWYmJLNWxlY3R0a1J0WUZxZi1laFBIUkpzemhIYzhWclAyZ1dKenl6aU1EXzEyRkl1OHVZRk9sRVdtcjhKaXVfT1VfN2RzSXc5UjUwMTJHdU1SYUZiZw?oc=5",
+            "published_at": "2026-06-29T07:00:00+00:00",
             "tier": "media"
           }
         ]
