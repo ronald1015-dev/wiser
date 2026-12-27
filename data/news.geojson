@@ -1,15 +1,165 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-27T02:41:04.421247+00:00",
-    "total_records": 194,
-    "mapped_records": 128,
-    "unmapped_records": 66,
-    "new_events": 1,
-    "merged_reports": 11,
+    "generated_at": "2026-12-27T04:43:31.147298+00:00",
+    "total_records": 199,
+    "mapped_records": 131,
+    "unmapped_records": 68,
+    "new_events": 5,
+    "merged_reports": 10,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "4f9dffa4950f4f3d",
+        "title": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀",
+        "summary": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "洪水橋",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227092806185-1227_00822_001.html",
+        "published_at": "2026-12-27T04:42:51.171423+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227092806185-1227_00822_001.html",
+            "published_at": "2026-12-27T04:42:51.171423+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "9d99924b72a52456",
+        "title": "輸入外勞飆升 失業率同告上揚 勞工處：不可單純正比解釋因果關係",
+        "summary": "輸入外勞飆升 失業率同告上揚 勞工處：不可單純正比解釋因果關係",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227105838598-1227_00822_001.html",
+        "published_at": "2026-12-27T04:42:51.171306+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "輸入外勞飆升 失業率同告上揚 勞工處：不可單純正比解釋因果關係",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227105838598-1227_00822_001.html",
+            "published_at": "2026-12-27T04:42:51.171306+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "b216ee0cbf13e8e7",
+        "title": "洪水橋洪亮路車庫起火　至少兩車被波及燒毀熏黑　10人自行疏散",
+        "summary": "今日（27日）9時許，警方接獲多人報案，指洪水橋洪亮路發生火警，現場有火及冒煙。消防及警員接報到場，消防員即時拉起喉管灌救，其後將火救熄。火 在Google 追蹤《香港01》 港聞 突發 洪水橋洪亮路",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "洪水橋洪亮路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426160/洪水橋洪亮路車庫起火-至少兩車被波及燒毀熏黑-10人自行疏散",
+        "published_at": "2026-12-27T02:59:44+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "洪水橋洪亮路車庫起火　至少兩車被波及燒毀熏黑　10人自行疏散",
+            "url": "https://www.hk01.com/突發/60426160/洪水橋洪亮路車庫起火-至少兩車被波及燒毀熏黑-10人自行疏散",
+            "published_at": "2026-12-27T02:59:44+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.11825,
+          22.40597
+        ]
+      },
+      "properties": {
+        "id": "2276f203ca221a49",
+        "title": "清晨5時大帽山一度錄得負0.8度未見結霜 行山者做好禦寒準備",
+        "summary": "本港今早天氣寒冷，高地氣溫顯著較低，天文台曾錄得最低氣溫8.8度，是入冬以來最低紀錄，寒冷天氣警告持續生效。 清晨近5時，大帽山一度錄得負0.8度低溫，陣陣大風吹到樹木搖擺，但仍有不少人專程上山感受風",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "將大帽山道近荃錦公路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 829632,
+        "hk80_easting": 830232,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882971-20261227.htm",
+        "published_at": "2026-12-27T02:50:37+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "清晨5時大帽山一度錄得負0.8度未見結霜 行山者做好禦寒準備",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882971-20261227.htm",
+            "published_at": "2026-12-27T02:50:37+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -151,6 +301,56 @@
             "published_at": "2026-12-26T19:00:00+00:00",
             "tier": "media"
           }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "74b1c0596e812e6a",
+        "title": "珍惜生命｜尖沙咀梳士巴利道酒店男子墮樓　送院不治",
+        "summary": "尖沙咀發生墮樓案。今日（26日）晚上約7時03分，一名男子疑從高處墮下，跌於梳士巴利道18號一酒店的泳池旁邊，酒店餐廳食客見狀報案。救援人員趕至 在Google 追蹤《香港01》 港聞 突發 珍惜生命",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "尖沙咀梳士巴利道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426110/珍惜生命-尖沙咀梳士巴利道酒店男子墮樓-送院不治",
+        "published_at": "2026-12-26T19:00:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "珍惜生命｜尖沙咀梳士巴利道酒店男子墮樓　送院不治",
+            "url": "https://www.hk01.com/突發/60426110/珍惜生命-尖沙咀梳士巴利道酒店男子墮樓-送院不治",
+            "published_at": "2026-12-26T13:27:14+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "珍惜生命｜財困男尖沙咀酒店高處墮下不治",
+            "url": "https://hk.news.yahoo.com/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E8%B2%A1%E5%9B%B0%E7%94%B7%E5%B0%96%E6%B2%99%E5%92%80%E9%85%92%E5%BA%97%E9%AB%98%E8%99%95%E5%A2%AE%E4%B8%8B%E4%B8%8D%E6%B2%BB-030000442.html",
+            "published_at": "2026-12-26T19:00:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "Yahoo 香港新聞"
         ]
       }
     },
@@ -326,48 +526,6 @@
           "Now 新聞",
           "TVB 無綫新聞",
           "on.cc 東網"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1722,
-          22.29742
-        ]
-      },
-      "properties": {
-        "id": "74b1c0596e812e6a",
-        "title": "珍惜生命｜尖沙咀梳士巴利道酒店男子墮樓　送院不治",
-        "summary": "尖沙咀發生墮樓案。今日（26日）晚上約7時03分，一名男子疑從高處墮下，跌於梳士巴利道18號一酒店的泳池旁邊，酒店餐廳食客見狀報案。救援人員趕至 在Google 追蹤《香港01》 港聞 突發 珍惜生命",
-        "category": "other",
-        "priority": "P3",
-        "department": "警務處 / 救護",
-        "location_name": "尖沙咀梳士巴利道",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 817609,
-        "hk80_easting": 835786,
-        "nearest_lamppost": "DF2052 (39m)",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60426110/珍惜生命-尖沙咀梳士巴利道酒店男子墮樓-送院不治",
-        "published_at": "2026-12-26T13:27:14+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "珍惜生命｜尖沙咀梳士巴利道酒店男子墮樓　送院不治",
-            "url": "https://www.hk01.com/突發/60426110/珍惜生命-尖沙咀梳士巴利道酒店男子墮樓-送院不治",
-            "published_at": "2026-12-26T13:27:14+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "HK01 香港01"
         ]
       }
     },
@@ -1506,6 +1664,39 @@
             "title": "港鐵：北環綫站點均配合北都重點發展- 港聞 - 大公文匯網",
             "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pUjdqcnVTeGJoc1RqYTFPWmJfVC1HYldNa0xhSFdRWXd0NWQwYkJISkt6NzZCdjBpd0IwMmN3ZzU0bENJeF9HaTJKRXd6VmhQemlBeTlVcVhpZEd2VTdoS3owSDhDY05fS21GSTNNNWx6NExR?oc=5",
             "published_at": "2026-12-25T20:25:43+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "52ca072a102f2915",
+        "title": "樓市新態/交通基建完善刺激地區樓市\\馬泰陽 - 經濟 - 今日大公 - 今日大公",
+        "summary": "樓市新態/交通基建完善刺激地區樓市\\馬泰陽 - 經濟 - 今日大公 &nbsp;&nbsp; 今日大公",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lam9MVjlxenFqanJSVnhIWF9nVEh1cGRaQTVLTnRqNkM2UlpSaG5rYWRibHRjQ1h5dVdaeXY5XzBfMGRxMWxMZUJ1Mlo0X1V2YThNOS1VQ0Fvc0FpQkJPUDdkeVJsYll0WnoydWJ3b0lzdmNPbUtnR0NDN00?oc=5",
+        "published_at": "2026-12-25T20:18:21+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "樓市新態/交通基建完善刺激地區樓市\\馬泰陽 - 經濟 - 今日大公 - 今日大公",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lam9MVjlxenFqanJSVnhIWF9nVEh1cGRaQTVLTnRqNkM2UlpSaG5rYWRibHRjQ1h5dVdaeXY5XzBfMGRxMWxMZUJ1Mlo0X1V2YThNOS1VQ0Fvc0FpQkJPUDdkeVJsYll0WnoydWJ3b0lzdmNPbUtnR0NDN00?oc=5",
+            "published_at": "2026-12-25T20:18:21+00:00",
             "tier": "media"
           }
         ]
