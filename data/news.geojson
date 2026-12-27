@@ -1,15 +1,65 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-27T16:29:10.914365+00:00",
-    "total_records": 214,
-    "mapped_records": 144,
-    "unmapped_records": 70,
-    "new_events": 3,
-    "merged_reports": 16,
+    "generated_at": "2026-12-27T18:31:17.346536+00:00",
+    "total_records": 216,
+    "mapped_records": 145,
+    "unmapped_records": 71,
+    "new_events": 2,
+    "merged_reports": 15,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1908,
+          22.31786
+        ]
+      },
+      "properties": {
+        "id": "70ce4982a43f51b1",
+        "title": "土瓜灣兩私家車相撞釀3傷 45歲男司機涉酒駕被捕",
+        "summary": "土瓜灣兩私家車相撞釀3傷 45歲男司機涉酒駕被捕",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "九龍城土瓜灣道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819874,
+        "hk80_easting": 837703,
+        "nearest_lamppost": "BF0808 (20m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228003106421-1228_00822_001.html",
+        "published_at": "2026-12-27T18:30:39.749431+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "土瓜灣兩私家車相撞釀3傷 45歲男司機涉酒駕被捕",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228003106421-1228_00822_001.html",
+            "published_at": "2026-12-27T18:30:39.749431+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "九龍城土瓜灣道兩私家車相撞釀3傷　32歲男司機涉醉駕被捕",
+            "url": "https://www.hk01.com/突發/60426316/九龍城土瓜灣道兩私家車相撞釀3傷-32歲男司機涉醉駕被捕",
+            "published_at": "2026-12-27T17:19:37+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -120,7 +170,7 @@
         "has_social": false,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1883018-20261227.htm",
         "published_at": "2026-12-27T14:27:54+00:00",
-        "report_count": 1,
+        "report_count": 3,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -128,7 +178,26 @@
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1883018-20261227.htm",
             "published_at": "2026-12-27T14:27:54+00:00",
             "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "慈雲山慈康邨單位火警 夫婦吸入濃煙不適送院 疑電暖水袋充電期間短路起火 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxNRXBVSjJFd1ZwUGVHb21vN3lnY196RXVrOEN1UEJabnJjSWhNd2p4U2ltMjVyRXppMFhfbnBScmo1Ri15eFVFX1hEZVNMRnM2NWVGRTNtSzVScnBoTUJPOUhUZURMTU5WMTVrbHprNTRjRDZ3dldJZS1rLVRjb181Q3VRSV96QVhjRkVGTFotVWV2NG9EdFpBLU9XTnFFSnl2WWRyd2lxeFgzNzAzSHQ4clp0eFlRbFFjRjNHM3ZBa3NaQVdDRGFXR2Zod25XNmdhaEJZLXM0Zl9DZU9YRjc1WFZET0ducnlEUFNrZ195SlpZUG9lWDk3aTVtSXMyQnZtTnhONlY0ODFWdExudVR6Zy1jOXRCYlFnM1hxMW1PZzNvSjV3dGhfaF8xUUtLbTNFcmhHMHhzYlpJR0ZxUmJvQUVEUE9EM3RFU05NbVY3YTFTUmlHMlFLTGVxUktKdjNqTm9LandLcU0zVzZIM0dMaHFqSGlMcmRKQjl2clFWbFkxcjNUaDNUQmFMbXpOWVpuaHFEX2phSWVVV1JFU2hMNDZQemx2TmhFd0VFQnRwNV9LVTBmYy0tbzlILWVFTE9LZVFDYURjV3pNRG5zMVFnbndSTzE2d2JmeXNQR3Q3UlpfMF9TUnFyMDN5NHM?oc=5",
+            "published_at": "2026-12-27T14:14:33+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "慈雲山慈康邨疑電暖水袋起火　夫婦吸濃煙不適送院　逾百人疏散",
+            "url": "https://www.hk01.com/突發/60426293/慈雲山慈康邨疑電暖水袋起火-夫婦吸濃煙不適送院-逾百人疏散",
+            "published_at": "2026-12-27T13:58:46+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "星島頭條",
+          "HK01 香港01"
         ]
       }
     },
@@ -2479,6 +2548,39 @@
             "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸壞貨物 檔主嘆：已非首次 - 星島頭條",
             "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxObUcwa1JCUWpJR1o2TzZPSTRaaTNPd1o1Q1JkdHFNQ0tQdDdYLXo2eU9NdzY3MEpHOVVLSGV3alNfd2pIVjF3dXBsbldseTVVbGNlSEE0THl0UlZmSHNvaEhDYXkwdzkyaTByUjFwd09pZmROT3pfSFNJTVRTOVlKNkxaLWxQUzhfX1h0MWpqUlpqYV9tVm9DQ0s1WXhMNmFBSlJaSDdjb0R6RG1tTTA3UnJNQ2kxZnJSWXhZcE5BQWNXbW8wNWNwTEg0YVZSbVUyYVZHTmkwZEpiY1FxdHYya3RQMFVyUjVEZFBLNDh1N0IwYmxrMjVJamFtR256SExOYm1VNnVZVW9vdXZCRlpmMG9JVEU2R1JsR2E4TFR5RWl0SThydlJrcmU1Wkt0anRWWDBNbHc5SUhNLW9rNjQ2MGoxSVpXWUhCbHRlWFdaSFB5RFJJM0x5ZVh1SDFsc3M4eTY4amZyT2h2aXNSak5iOWxsVVhyZFZaVkxEcVhvMlBWcDNycWtnbnRRXzZldVFNeHQwdjBxY18?oc=5",
             "published_at": "2026-12-25T15:23:20+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "445cc2b56b6c13d3",
+        "title": "香港煙花2027好去處：除夕倒數煙花觀賞地點、免費睇煙花地點、封路交通、跨年煙花直播 - Time Out Hong Kong",
+        "summary": "香港煙花2027好去處：除夕倒數煙花觀賞地點、免費睇煙花地點、封路交通、跨年煙花直播 &nbsp;&nbsp; Time Out Hong Kong",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQMkFYbUE4OC02MGhZSzBGaTUzNWdXcGlBYXZsd0xtdzU0TF8yYXJvcjhYM3dEVkRIeGVqblJNZUxZeGFEYUJrQ3hsdXM5enI4Q2FDZU5XX1B1cVowbzZNN0dsMnNEaFRLck1hVjBMRXBPT2ZHYnBlQkJVMjVRalZYbUxqUnNfdWZ0YUV2ZnRBbGoybkRzb2ZnVVlwTTJsSmhuRklMVTBhWGJvY1gxZGhJY3VEQ1VKV0p0Y2xvY0NDOU05NkxiWll6eXZDX081RktKOTBGdjBjMjYyX3Y2RTN3Sm5aWTFxNjBLejd1dkxUN0xGVUFYNGRlbDNMaTF1Um9JWHNqMHFiV21rZWdudFpVeVFVWTVWNUhLdU1lS3lGWVJyZm9VRjhPZkJtLVp0eHdRdGpz?oc=5",
+        "published_at": "2026-12-25T14:27:10+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "香港煙花2027好去處：除夕倒數煙花觀賞地點、免費睇煙花地點、封路交通、跨年煙花直播 - Time Out Hong Kong",
+            "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQMkFYbUE4OC02MGhZSzBGaTUzNWdXcGlBYXZsd0xtdzU0TF8yYXJvcjhYM3dEVkRIeGVqblJNZUxZeGFEYUJrQ3hsdXM5enI4Q2FDZU5XX1B1cVowbzZNN0dsMnNEaFRLck1hVjBMRXBPT2ZHYnBlQkJVMjVRalZYbUxqUnNfdWZ0YUV2ZnRBbGoybkRzb2ZnVVlwTTJsSmhuRklMVTBhWGJvY1gxZGhJY3VEQ1VKV0p0Y2xvY0NDOU05NkxiWll6eXZDX081RktKOTBGdjBjMjYyX3Y2RTN3Sm5aWTFxNjBLejd1dkxUN0xGVUFYNGRlbDNMaTF1Um9JWHNqMHFiV21rZWdudFpVeVFVWTVWNUhLdU1lS3lGWVJyZm9VRjhPZkJtLVp0eHdRdGpz?oc=5",
+            "published_at": "2026-12-25T14:27:10+00:00",
             "tier": "media"
           }
         ]
