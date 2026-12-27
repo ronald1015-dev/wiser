@@ -1,15 +1,137 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-27T14:28:27.452985+00:00",
-    "total_records": 211,
-    "mapped_records": 141,
+    "generated_at": "2026-12-27T16:29:10.914365+00:00",
+    "total_records": 214,
+    "mapped_records": 144,
     "unmapped_records": 70,
-    "new_events": 1,
-    "merged_reports": 14,
+    "new_events": 3,
+    "merged_reports": 16,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "4ec131d310d6b158",
+        "title": "小學女教師廁所燒炭亡 家屬歸咎職場排擠",
+        "summary": "小學女教師廁所燒炭亡 家屬歸咎職場排擠",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228000329773-1228_00822_001.html",
+        "published_at": "2026-12-27T16:28:27.444902+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "小學女教師廁所燒炭亡 家屬歸咎職場排擠",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228000329773-1228_00822_001.html",
+            "published_at": "2026-12-27T16:28:27.444902+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2136,
+          22.2878
+        ]
+      },
+      "properties": {
+        "id": "99a52a769bf11a7d",
+        "title": "深圳地鐵10號線列車乘客充電寶冒煙 無人受傷",
+        "summary": "深圳地鐵10號線列車乘客充電寶冒煙 無人受傷",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "東區走廊",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "42344 (16m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227150936703-1227_00822_001.html",
+        "published_at": "2026-12-27T15:39:25+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "深圳地鐵10號線列車乘客充電寶冒煙 無人受傷",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227150936703-1227_00822_001.html",
+            "published_at": "2026-12-27T08:37:18.297280+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "東區走廊城巴冒煙　無人受傷",
+            "url": "https://news.now.com/home/local/player?newsId=674696",
+            "published_at": "2026-12-27T15:39:25+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "Now 新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15992,
+          22.33304
+        ]
+      },
+      "properties": {
+        "id": "10f48a13f4bab3da",
+        "title": "慈康邨一個單位有電暖水袋疑短路過熱起火 一對夫婦不適送院",
+        "summary": "慈雲山慈康邨一個單位，有電暖水袋充電期間，懷疑短路過熱起火，一對夫婦不適，清醒送院治理。 事發在晚上7時許，康健樓一個單位起火，單位內分別74歲及72歲的夫婦吸入濃煙不適，清醒被送往伊利沙伯醫院治理。",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "位有電暖水袋疑短路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821554,
+        "hk80_easting": 834521,
+        "nearest_lamppost": "AA6137 (42m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883018-20261227.htm",
+        "published_at": "2026-12-27T14:27:54+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "慈康邨一個單位有電暖水袋疑短路過熱起火 一對夫婦不適送院",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883018-20261227.htm",
+            "published_at": "2026-12-27T14:27:54+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -393,39 +515,6 @@
             "title": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 - 香港財經時報HKBT",
             "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQMnNyZHpXUHkyRHdPVmRVdndIUlJsNm1kNDBmaFQ3eFZDUG1OUjIwWVdvU0h0cmdoSWhYTURQSXQySks2eWRuX0JWTVpDUXBKUUxLRl9TN0FHTWc3N01qamJqQXFlQ3JQTjY3ZFJpNUVnR0VvWk1IbFpNb1RIdmhHRi1uajhsbWFBTnZ3cWlXTDFGN0NJckxhNmNKWGw0QkJFVUFMNUtubzRvMTl6a1lWVWpHT2trRlhhZm56dG40Nnp1TWwzV0VYQjFEdk1GbTZteERDTEdPMEU3ejdDMEI2R0d3b052QXFsSlZaY0wxZlNOYmp3WU9hMEpCTERTcE9sQnlUeWNjVzA1bHJNVVZzRDUzRnBOaGlqSjViQmlEM3VrTDV5TUk5REdyNXJVdWVzMVR5OG90R1JfMHdpVjdpM050aVItQmgzN2sw?oc=5",
             "published_at": "2026-12-27T08:53:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "99a52a769bf11a7d",
-        "title": "深圳地鐵10號線列車乘客充電寶冒煙 無人受傷",
-        "summary": "深圳地鐵10號線列車乘客充電寶冒煙 無人受傷",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227150936703-1227_00822_001.html",
-        "published_at": "2026-12-27T08:37:18.297280+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "深圳地鐵10號線列車乘客充電寶冒煙 無人受傷",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227150936703-1227_00822_001.html",
-            "published_at": "2026-12-27T08:37:18.297280+00:00",
             "tier": "media"
           }
         ]
@@ -6097,6 +6186,45 @@
         "sources_list": [
           "on.cc 東網",
           "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17494,
+          22.44727
+        ]
+      },
+      "properties": {
+        "id": "93e1e910546e1ee3",
+        "title": "【行政長官向習近平主席述職】 行政長官昨日（21/12）在北京向國家主席習近平述職，習主席對行政長官和特區政府的工作表示充分肯定，這是對發展局團隊很大的勉勵。 過去一年，發展局上下齊心，先後克服多個挑戰，包括全面提速發展北部都會區，並成功爭取立法會通過《北部都會區發展條例》，以精簡程序加快北部都會區建設和利便企業落戶；大埔宏福苑火災後，全面檢視及改革樓宇維修制度，現正密鑼緊鼓成立樓宇維修支援及服務局，並計劃在明年初向立法會提交《建築物條例》修訂草案；工務工程方面，致力控制建築成本，全球建築成本排名已由 2020年的第3位，回落至2026年的第16位；推動基建工程及創新科技，鞏固香港作為國際基建中心地位，並與廣東省合作分批編制大灣區建築標準；積極處理老舊水管及優化海濱等等。 為主動對接國家「十五五」規劃戰略部署，今年特區政府制定了《香港第一個五年規劃》，對重點發展領域作出更全面、更精準、更細緻的戰略部署。國家「十五五」規劃綱要明確支持加快香港北部都會區建設，香港定必抓緊機遇主動對接國家戰略要求，把中央支持轉化為推動香港高質量發展及改善民生的實際成果。 明年香港將迎來回歸祖國30周年。發展局會緊記習主席的指示，在行政長官的領導下，堅持「愛國者治港」原則，更好統籌發展和安全，保持香港大局穩定，落實好五年發展規劃，鞏固提升傳統優勢，增強發展新動能。發展局局長甯漢豪感謝中央對香港的關愛及支持，發展局團隊會繼續全力以赴，為市民福祉努力不懈。 - Facebook",
+        "summary": "【行政長官向習近平主席述職】 行政長官昨日（21/12）在北京向國家主席習近平述職，習主席對行政長官和特區政府的工作表示充分肯定，這是對發展局團隊很大的勉勵。 過去一年，發展局上下齊心，先後克服多個挑",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "大埔宏福苑",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 834204,
+        "hk80_easting": 836069,
+        "nearest_lamppost": "N4824 (33m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMi9gdBVV95cUxPVXNjZ2lZWVp6eEJncnRRSUpWZEVxQng3ZnlwVXg5cFVIR0lsZDJkSGlRNmJkOXBFSWphZkdBWERaM21jMXNGY3I2M1M4UFBULXZyMlhSZnFuVlVnN3RkdWtFWWpfUmxsdm5wUVA3cVduampuTkRLZjFHLXI5ZmtpWlJYTllpMXRLWHdubGRQODZPLWN0R09DTUVpZGhJMG9vdHpBUW92Y1Zfak9iMmJLZGF1eEYxTUlHV3BiSFhEeTB6Slg4VjJGcm53RDZWbzhselM3ZDA2dUVkSzVPVHZIMGd1X1ZSNW9xUlZpZ0pFUkZpbUw3LV91R09XQ0RWdm52X1RRNkUwN29KOEdwcWxYamVNQkhrQnRtZ0x2d1U2dTByc09QRjJmVkNuWFhvTjRkblJ1UTYxSV94eG9tRW1nRXI1Z0YtaHNqak9VcHlDTk5qR0xYWFFNQUFzaXh3VmtYU1ZzSEg3NXVEOU5yZldpak1sdmgza2dLLU9xdXpnRWRLV1JIRXdESXp5emttUDJudnQ4RFBxWlFvNVNzc3ZmWHJlbE1wM001dUNySlRqeTI5XzByQm1XMnJzWkpET2ZtT3VPYy1lVEdZdld5dDVvMFY4RVJjazV6R3lLQTdRQjE3SGl1ZEdJblVOM3BPZEdFb2o5VmpZZF8xaWVvdGptMWlGUnJya0pGTG1BSklUSnhwRkhIOUVVYnd6YVR6UmdvMU5HMFA1ZXhPOV85Z0Y0Yk5weHY4Y0lweXFlWnFyTEZKdFpQREg0MU1wc0tSRkEzUlI4TkxNekh3N3J6Y1Z6OC02X1M2a2ktWTVDU0t4ZHJLaTZrbWstY0d1U1g5YjQzQzBaWEF3ZURzQU9hZlVxN3NXbUlzR2w0eFRoczhHTXQ0QzJ1VWxzQzVKN3hvWm5zSTlycHpQT3ZJSldkMnRHc3dRTFQxY2Z4eFJuMTlEYV9SdmI4OGw4TTNfdXRNOU1nMUl1LW1mTUg0RmdycFYzb2QycUg4a1ZFYVFYZm1jcHkwNWt4NEdkX0hRY0ZvUUdOZDAwU3pxRmlJa3JMSGkzcEhNS2JQUnVnZU9MOEREMFF5WHBtT19TSEZUaDdDZlUwS3pLTDZaRlM0aDl2TEdkN2FYLUxGN2U4NU1GUWt1T0syLXkwWndoYjM4a2FWQkJOUTh5M29pcUwxcDYydklqY2ZXdmxwU0ZjTWRUTkZ3Wk5odS1rblJKMmFudzNUa2ZwUy15Q1BQbmxaT3VpODVDcF9NUkEwUHExVTVtT2c1bVRoaDkxMEVhSFZwbmhYbElTLVBnNnJXbUdGclg1SUVjX2JrbzJha3FWbE1SQmloZHMyTDZIRVE?oc=5",
+        "published_at": "2026-12-22T06:19:43+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【行政長官向習近平主席述職】 行政長官昨日（21/12）在北京向國家主席習近平述職，習主席對行政長官和特區政府的工作表示充分肯定，這是對發展局團隊很大的勉勵。 過去一年，發展局上下齊心，先後克服多個挑戰，包括全面提速發展北部都會區，並成功爭取立法會通過《北部都會區發展條例》，以精簡程序加快北部都會區建設和利便企業落戶；大埔宏福苑火災後，全面檢視及改革樓宇維修制度，現正密鑼緊鼓成立樓宇維修支援及服務局，並計劃在明年初向立法會提交《建築物條例》修訂草案；工務工程方面，致力控制建築成本，全球建築成本排名已由 2020年的第3位，回落至2026年的第16位；推動基建工程及創新科技，鞏固香港作為國際基建中心地位，並與廣東省合作分批編制大灣區建築標準；積極處理老舊水管及優化海濱等等。 為主動對接國家「十五五」規劃戰略部署，今年特區政府制定了《香港第一個五年規劃》，對重點發展領域作出更全面、更精準、更細緻的戰略部署。國家「十五五」規劃綱要明確支持加快香港北部都會區建設，香港定必抓緊機遇主動對接國家戰略要求，把中央支持轉化為推動香港高質量發展及改善民生的實際成果。 明年香港將迎來回歸祖國30周年。發展局會緊記習主席的指示，在行政長官的領導下，堅持「愛國者治港」原則，更好統籌發展和安全，保持香港大局穩定，落實好五年發展規劃，鞏固提升傳統優勢，增強發展新動能。發展局局長甯漢豪感謝中央對香港的關愛及支持，發展局團隊會繼續全力以赴，為市民福祉努力不懈。 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi9gdBVV95cUxPVXNjZ2lZWVp6eEJncnRRSUpWZEVxQng3ZnlwVXg5cFVIR0lsZDJkSGlRNmJkOXBFSWphZkdBWERaM21jMXNGY3I2M1M4UFBULXZyMlhSZnFuVlVnN3RkdWtFWWpfUmxsdm5wUVA3cVduampuTkRLZjFHLXI5ZmtpWlJYTllpMXRLWHdubGRQODZPLWN0R09DTUVpZGhJMG9vdHpBUW92Y1Zfak9iMmJLZGF1eEYxTUlHV3BiSFhEeTB6Slg4VjJGcm53RDZWbzhselM3ZDA2dUVkSzVPVHZIMGd1X1ZSNW9xUlZpZ0pFUkZpbUw3LV91R09XQ0RWdm52X1RRNkUwN29KOEdwcWxYamVNQkhrQnRtZ0x2d1U2dTByc09QRjJmVkNuWFhvTjRkblJ1UTYxSV94eG9tRW1nRXI1Z0YtaHNqak9VcHlDTk5qR0xYWFFNQUFzaXh3VmtYU1ZzSEg3NXVEOU5yZldpak1sdmgza2dLLU9xdXpnRWRLV1JIRXdESXp5emttUDJudnQ4RFBxWlFvNVNzc3ZmWHJlbE1wM001dUNySlRqeTI5XzByQm1XMnJzWkpET2ZtT3VPYy1lVEdZdld5dDVvMFY4RVJjazV6R3lLQTdRQjE3SGl1ZEdJblVOM3BPZEdFb2o5VmpZZF8xaWVvdGptMWlGUnJya0pGTG1BSklUSnhwRkhIOUVVYnd6YVR6UmdvMU5HMFA1ZXhPOV85Z0Y0Yk5weHY4Y0lweXFlWnFyTEZKdFpQREg0MU1wc0tSRkEzUlI4TkxNekh3N3J6Y1Z6OC02X1M2a2ktWTVDU0t4ZHJLaTZrbWstY0d1U1g5YjQzQzBaWEF3ZURzQU9hZlVxN3NXbUlzR2w0eFRoczhHTXQ0QzJ1VWxzQzVKN3hvWm5zSTlycHpQT3ZJSldkMnRHc3dRTFQxY2Z4eFJuMTlEYV9SdmI4OGw4TTNfdXRNOU1nMUl1LW1mTUg0RmdycFYzb2QycUg4a1ZFYVFYZm1jcHkwNWt4NEdkX0hRY0ZvUUdOZDAwU3pxRmlJa3JMSGkzcEhNS2JQUnVnZU9MOEREMFF5WHBtT19TSEZUaDdDZlUwS3pLTDZaRlM0aDl2TEdkN2FYLUxGN2U4NU1GUWt1T0syLXkwWndoYjM4a2FWQkJOUTh5M29pcUwxcDYydklqY2ZXdmxwU0ZjTWRUTkZ3Wk5odS1rblJKMmFudzNUa2ZwUy15Q1BQbmxaT3VpODVDcF9NUkEwUHExVTVtT2c1bVRoaDkxMEVhSFZwbmhYbElTLVBnNnJXbUdGclg1SUVjX2JrbzJha3FWbE1SQmloZHMyTDZIRVE?oc=5",
+            "published_at": "2026-12-22T06:19:43+00:00",
+            "tier": "social"
+          }
         ]
       }
     },
