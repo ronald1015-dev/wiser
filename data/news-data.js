@@ -1,15 +1,181 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-27T10:28:01.808739+00:00",
-    "total_records": 208,
-    "mapped_records": 138,
+    "generated_at": "2026-12-27T12:38:07.249732+00:00",
+    "total_records": 210,
+    "mapped_records": 140,
     "unmapped_records": 70,
-    "new_events": 5,
-    "merged_reports": 13,
+    "new_events": 2,
+    "merged_reports": 17,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "00a2d160abb16ed8",
+        "title": "洪水橋車庫起火消防發現油缸疑屬非法加油站 火警原因待調查",
+        "summary": "洪水橋洪亮路一個車庫早上發生一級火，消防將火救熄後，在車庫內一個貨櫃，發現6個油缸及一批入油工具，懷疑現場是一個非法加油站；至於起火原因仍在調查。 消防處消防隊長徐銘生表示，消防在早上9時22分接報，",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "洪水橋",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
+        "published_at": "2026-12-27T12:06:35+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "洪水橋車庫起火消防發現油缸疑屬非法加油站 火警原因待調查",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
+            "published_at": "2026-12-27T09:09:16+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "洪水橋車場起火5車焚毀　疑為非法加油站",
+            "url": "https://news.now.com/home/local/player?newsId=674686",
+            "published_at": "2026-12-27T12:06:35+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "Now 新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "9085c57691cd47cd",
+        "title": "洪水橋車庫火焚5車　消防檢$10萬電油疑鬼油站　一男燒傷正查關聯",
+        "summary": "洪水橋今日（27日）早上9時許發生火警，據報洪亮路一個車庫起火冒煙，至少5輛汽車損毀，事件中5男5女自行疏散。消防處下午交代案情指，人員到場後 在Google 追蹤《香港01》 港聞 突發 洪水橋車庫",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "洪水橋",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426233/洪水橋車庫火焚5車-消防檢-10萬電油疑鬼油站-一男燒傷正查關聯",
+        "published_at": "2026-12-27T10:30:00+00:00",
+        "report_count": 4,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "洪水橋車庫火焚5車　消防檢$10萬電油疑鬼油站　一男燒傷正查關聯",
+            "url": "https://www.hk01.com/突發/60426233/洪水橋車庫火焚5車-消防檢-10萬電油疑鬼油站-一男燒傷正查關聯",
+            "published_at": "2026-12-27T09:09:45+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "洪水橋車場起火5車被焚 消防揭場內貨櫃為鬼油站 一男被燒傷正查關聯 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPdFg2aWI0YXQwQ3AwSVpUb0NfU0E0cHBlTmRqZExNanpkLVpON3lGQmVGN0xmZzFmbUZnR2pKcm1IYml4bGxKMzd2ci1PSkpIeExpVXREcHROcWwzWEdodWIzMUJSTXl5NWFvclIxdlBlZm5rZ0ZJU3lzOTZDMzlKWHBuZm9RZjBxSXFicFZOOUFCd3RFMmNsOUpkbHBMQ1oyNlV3Q2NHWFlTWHdfM3BwXzBua2FQNkpRRzJsWUdhQ0EzNE1jRm1xWFJiNlVXZHlQWjFnUHRNWHV2WGMxSTZDaEZHWmZleXlPSGJUakxyeEY5VzNyaFJ0MGhPRWFNMWttNEloV25rc01jNGJHUmpSWVYtMU5GOUo4TWZBSk9NVGJ3bng3MlJlbk1Hb0xWQTczN3prWGdrbnlLUHFmSWg2TDNEOHQtNE9tNEVJUUdONGVZVzVxLWU2cUxmcUlRSXI4WkliNHI0TWR6S2lGNDgybWtSMmlHSFRzN0pnYklHdmpLSUJrWmt5Tzh6TjNBc2RKYW1POEJaVG1zM2Njdkx4a2hZS1FDcW5SbG5OdGNlUDkxOU1ZNmpLa3BUUXZqcWk1dzF0allVLUVnUQ?oc=5",
+            "published_at": "2026-12-27T08:53:46+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "洪水橋車場起火焚5車 疑被闢作「鬼油站」 附近一男燒傷未知關聯 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd2M5TFpTXzd6RGlpdFl2X2pWSjNxQ1Z6dDlnVHpiUlRVZEZuLXhTZnpRXzdHVU0tTWNVVVl6eUd3RlFmRDRmMFRER2RTbkphTnhEaGRPcW1Va2lITWZXS0VPWUNfNHh5ZWh0WnhOY2ktYmZDbzRUdnpidHYtR0dlbHlB?oc=5",
+            "published_at": "2026-12-27T10:30:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "洪水橋車場起火焚5車 疑被闢作「鬼油站」 附近一男燒傷未知關聯",
+            "url": "https://hk.news.yahoo.com/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E8%BB%8A%E5%A0%B4%E8%B5%B7%E7%81%AB%E7%84%9A5%E8%BB%8A-%E7%96%91%E8%A2%AB%E9%97%A2%E4%BD%9C%E3%80%8C%E9%AC%BC%E6%B2%B9%E7%AB%99%E3%80%8D-%E9%99%84%E8%BF%91%E4%B8%80%E7%94%B7%E7%87%92%E5%82%B7%E6%9C%AA%E7%9F%A5%E9%97%9C%E8%81%AF-112457957.html",
+            "published_at": "2026-12-27T03:24:57+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "星島頭條",
+          "on.cc 東網",
+          "Yahoo 香港新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1028,
+          22.50378
+        ]
+      },
+      "properties": {
+        "id": "771d79601a62cc68",
+        "title": "陳茂波回顧今年經濟屬中央支持與各界努力成果 明年開啟新篇章",
+        "summary": "財政司司長陳茂波表示，2026年即將過去，即將到來的2027年，是香港回歸祖國三十周年。新的一年，外圍環境仍然充滿變數，當局會以底線思維做好準備，管理好風險，與社會各界攜手努力把握機遇，為企業開拓更大",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "古洞站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 840463,
+        "hk80_easting": 828646,
+        "nearest_lamppost": "N4287 (15m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": true,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882968-20261227.htm",
+        "published_at": "2026-12-27T10:29:28+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "陳茂波回顧今年經濟屬中央支持與各界努力成果 明年開啟新篇章",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882968-20261227.htm",
+            "published_at": "2026-12-27T02:29:29+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【陳茂波回顧今年經濟發展成果 強調以底線思維抓機遇開新篇】 2026年即將過去，財政司司長陳茂波發表網誌稱，今年香港經濟表現勝於預期，且北部都會區建設今年裡全面提速，在開拓新產業的同時，傳統優勢產業今年亦展現新活力。展望明年，陳茂波坦言，外圍環境仍然充滿變數，將以「底線思維」做好準備，管理好風險，在積極融入和服務國家發展大局的同時，為香港發展開啟新篇章。 #香港經濟 #陳茂波 #香港商報 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi6wdBVV95cUxQZHpUNC1aVUxZQXFnc0xRSmp6a09NYmFPeVJVb0dNUlVuck5WYmJuaGZ4blU4dFJLZW1XSUpSMWJKV3RmT3VvbDVyY21iVFc3aUxUZldCMUQ1NWxyZ1RITnktanRxNkRjT2xrcExFS0lmbU03SU53NjFnNldpTUdid0N1UUU3ZEppM0EwMDRQQnlLOFlCb1VLMEU4Y2ktb0Qya1BHanZHUGRkUTVJNWtlVTlzcUpMek9wQXZYSnpOOGdRTl8zdnVCQ1BEZ25IYklPUUQ0NHFscTBJbkhCOEM2Nk5pbEt0VWVpTUNic1lpX2ZXLWY1RU1wbUpHR0tfQkFBUDVKcXp2R3lZZV9USmlqbHpNVFRHU2Q3R003ZlhraDZGMGZ6cEJnSHowZkd1Ul94TDZCajVJd0NnNUFrV1hkLVVJLUdBb19nWEJSZ0N3Sk9sVkptZFhid1I0T3ZVa0hjeEl0cEhPc0R0X3ZFcU1qQ0FQSDMyUkRCaklKRGd5SHNIVmxPNGZjLWtoaXU0T3Z6Smt1Z1haajJRb2Z6S3FJMWRvOXNibDNrNk9qaHF3d0VaYzBCZUh4SEJrR3pxRlJHSmswVUtzQXptbzJNazRaWVpRS0lwUjY0RXNVQ1JublpzTUJybE1rYnNUUXF4VlFrYWFWWlZxUXNpOUE2M3hZYWRacEVmWHI4dnRKSGJseFNJa2dXOHpRaEI3SU5zRGxZWUZ1NlYtQzdQZmxjXzJXOWJmaHdfbnVxN1poQnNiSHEzRzN5d19YTjNfVWdnWDFjdUM5cFZrWkZsSnlHb01jMFdaeHBUU2tJRjJhV1FfQWVydWZ1S0dXb1hKZEpQWkdtSm5PUFIzNjJkaUtBQXNsVTVWZGdCbVZBMWtsZ00yQ0p0eENJWVZJT2hhQlhzY3VaUU40OVlvc1h4VFhyZ2JJaDNJX0Iya3l1T0lOMlRORTNfam1nUGZxNmJtXzUyMzJSMEh6NnROSGkzZ0JNYWZmS210VUh1ejV0WS1pYzZTMUVXQkFOS2RVS3hUZENNblp2OFdMT3NyWkFRY0o2ejRjOUh6bTluRzVWQ2l4ZUt2WEk2dXZ5bFVwc0dYaXktY3NER0dJN2hBZlZaVkNaUHY4ZFNBZFFheXRmM0RNdVhlWFUxUUhYMzVUYWN4MkplRmVzWWx1UkYwckhkWXdmR0pmemtuUnQ2a2JlT1puaU9FaGRQSGdCZDhyY3JaNmhHWkVpQng4NnNCTVQzWVl5MWs0MmVsLV9POXEwdkFVR192Tnl2dm5Ba0JTdU9yYWtxUmQ4aGV3b2pIdy1KeUwxMkhOZ3V1REF1WmM1NFpB?oc=5",
+            "published_at": "2026-12-27T10:29:28+00:00",
+            "tier": "social"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "Facebook 公開貼文"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -70,9 +236,9 @@ window.WISER_NEWS_DATA = {
         ]
       },
       "properties": {
-        "id": "9085c57691cd47cd",
-        "title": "洪水橋車庫火焚5車　消防檢$10萬電油疑鬼油站　一男燒傷正查關聯",
-        "summary": "洪水橋今日（27日）早上9時許發生火警，據報洪亮路一個車庫起火冒煙，至少5輛汽車損毀，事件中5男5女自行疏散。消防處下午交代案情指，人員到場後 在Google 追蹤《香港01》 港聞 突發 洪水橋車庫",
+        "id": "8081a36af18098d7",
+        "title": "洪水橋車場起火揭發有人懷疑經營非法油站 消防檢約3500公升電油 - TVB",
+        "summary": "洪水橋車場起火揭發有人懷疑經營非法油站 消防檢約3500公升電油 &nbsp;&nbsp; TVB",
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
@@ -82,70 +248,23 @@ window.WISER_NEWS_DATA = {
         "hk80_northing": 832628,
         "hk80_easting": 817606,
         "nearest_lamppost": "AD2834 (75m)",
-        "source": "HK01 香港01",
+        "source": "TVB 無綫新聞",
         "source_tier": "media",
         "has_social": false,
-        "url": "https://www.hk01.com/突發/60426233/洪水橋車庫火焚5車-消防檢-10萬電油疑鬼油站-一男燒傷正查關聯",
-        "published_at": "2026-12-27T09:09:45+00:00",
-        "report_count": 2,
+        "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQSWdkVHBXLWc1a1dSZTV5SFJnS09XcDMzUXVVTHBVTFFQNm04UUF0RHQteVVXRUFyQ2lWYkZtSXRybjJUOE9EcmNlaW9Kb1BpSGNCMlMyY0RkbkdvZktQZjdPalg0ZTBfb0drQTU0SDhhU3hUUnZiTmM0OS1JS1pIeUZUTklpUDlxU2xYSTJqQVUzakpJaS0tVXhHRThYMTM3V2Faa194TmxPekdTX1Bqbl83SUdTczhDN0tUNHhSTzlCUTUxSUxrZ19zbHl5bFdRd2ZYTC1lNGNpSGUyNDFzVUpnMThtMEMwQTJjbFVWLV9pd3E0UVdVSEJLV0N5WDRzekxmX0FuQWh0YVZXMU1oSFB5T3hPQ29tWVZ6QWowOXljT3VlM09MNUJFYklteG4wbFRpbDlsYTNnRkw0aUVWMVNQM0NhYlpjajcweV9EazhWd3UtZVgyMTNRYjRSSjJqeWRIU3l3ZFd1SnpteGdLWFJNaW1nWG5wRUNfeTB2M3VLRkphTkl5djdyNlJScExz?oc=5",
+        "published_at": "2026-12-27T09:19:00+00:00",
+        "report_count": 1,
         "reports": [
           {
-            "source": "HK01 香港01",
-            "title": "洪水橋車庫火焚5車　消防檢$10萬電油疑鬼油站　一男燒傷正查關聯",
-            "url": "https://www.hk01.com/突發/60426233/洪水橋車庫火焚5車-消防檢-10萬電油疑鬼油站-一男燒傷正查關聯",
-            "published_at": "2026-12-27T09:09:45+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "星島頭條",
-            "title": "洪水橋車場起火5車被焚 消防揭場內貨櫃為鬼油站 一男被燒傷正查關聯 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPdFg2aWI0YXQwQ3AwSVpUb0NfU0E0cHBlTmRqZExNanpkLVpON3lGQmVGN0xmZzFmbUZnR2pKcm1IYml4bGxKMzd2ci1PSkpIeExpVXREcHROcWwzWEdodWIzMUJSTXl5NWFvclIxdlBlZm5rZ0ZJU3lzOTZDMzlKWHBuZm9RZjBxSXFicFZOOUFCd3RFMmNsOUpkbHBMQ1oyNlV3Q2NHWFlTWHdfM3BwXzBua2FQNkpRRzJsWUdhQ0EzNE1jRm1xWFJiNlVXZHlQWjFnUHRNWHV2WGMxSTZDaEZHWmZleXlPSGJUakxyeEY5VzNyaFJ0MGhPRWFNMWttNEloV25rc01jNGJHUmpSWVYtMU5GOUo4TWZBSk9NVGJ3bng3MlJlbk1Hb0xWQTczN3prWGdrbnlLUHFmSWg2TDNEOHQtNE9tNEVJUUdONGVZVzVxLWU2cUxmcUlRSXI4WkliNHI0TWR6S2lGNDgybWtSMmlHSFRzN0pnYklHdmpLSUJrWmt5Tzh6TjNBc2RKYW1POEJaVG1zM2Njdkx4a2hZS1FDcW5SbG5OdGNlUDkxOU1ZNmpLa3BUUXZqcWk1dzF0allVLUVnUQ?oc=5",
-            "published_at": "2026-12-27T08:53:46+00:00",
+            "source": "TVB 無綫新聞",
+            "title": "洪水橋車場起火揭發有人懷疑經營非法油站 消防檢約3500公升電油 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQSWdkVHBXLWc1a1dSZTV5SFJnS09XcDMzUXVVTHBVTFFQNm04UUF0RHQteVVXRUFyQ2lWYkZtSXRybjJUOE9EcmNlaW9Kb1BpSGNCMlMyY0RkbkdvZktQZjdPalg0ZTBfb0drQTU0SDhhU3hUUnZiTmM0OS1JS1pIeUZUTklpUDlxU2xYSTJqQVUzakpJaS0tVXhHRThYMTM3V2Faa194TmxPekdTX1Bqbl83SUdTczhDN0tUNHhSTzlCUTUxSUxrZ19zbHl5bFdRd2ZYTC1lNGNpSGUyNDFzVUpnMThtMEMwQTJjbFVWLV9pd3E0UVdVSEJLV0N5WDRzekxmX0FuQWh0YVZXMU1oSFB5T3hPQ29tWVZ6QWowOXljT3VlM09MNUJFYklteG4wbFRpbDlsYTNnRkw0aUVWMVNQM0NhYlpjajcweV9EazhWd3UtZVgyMTNRYjRSSjJqeWRIU3l3ZFd1SnpteGdLWFJNaW1nWG5wRUNfeTB2M3VLRkphTkl5djdyNlJScExz?oc=5",
+            "published_at": "2026-12-27T09:19:00+00:00",
             "tier": "media"
           }
         ],
         "sources_list": [
-          "HK01 香港01",
-          "星島頭條"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.99559,
-          22.43294
-        ]
-      },
-      "properties": {
-        "id": "00a2d160abb16ed8",
-        "title": "洪水橋車庫起火消防發現油缸疑屬非法加油站 火警原因待調查",
-        "summary": "洪水橋洪亮路一個車庫早上發生一級火，消防將火救熄後，在車庫內一個貨櫃，發現6個油缸及一批入油工具，懷疑現場是一個非法加油站；至於起火原因仍在調查。 消防處消防隊長徐銘生表示，消防在早上9時22分接報，",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "洪水橋",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 832628,
-        "hk80_easting": 817606,
-        "nearest_lamppost": "AD2834 (75m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
-        "published_at": "2026-12-27T09:09:16+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "洪水橋車庫起火消防發現油缸疑屬非法加油站 火警原因待調查",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
-            "published_at": "2026-12-27T09:09:16+00:00",
-            "tier": "media"
-          }
+          "TVB 無綫新聞"
         ]
       }
     },
@@ -250,6 +369,45 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTWhua0lVMlVMOThtMUptUnNTbm5tazRuWV9mNVkzOHRqQTNsUmd4bExfZzNZTE5UQi1qSEVjd2w0UTNRc0k4UHpHSHdVQWRMa3hpdDRVU3I0LW5oTXlwVV9hSThuUjNVTUJNSUc0VS01V1JUUk5jMU9YVDFDelJFb1BqZHZaWm1rV0tDdXEyd3MxNnR1UkZpZllCUDI0YjA1SHRZMHR1b3E?oc=5",
             "published_at": "2026-12-27T08:22:34+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.00148,
+          22.45779
+        ]
+      },
+      "properties": {
+        "id": "b9d969c28438120d",
+        "title": "香港消防處 Hong Kong Fire Services Department. . 天水圍一級火警 • 傳媒簡報 - Facebook",
+        "summary": "香港消防處 Hong Kong Fire Services Department. . 天水圍一級火警 • 傳媒簡報 &nbsp;&nbsp; Facebook",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "天水圍",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 835379,
+        "hk80_easting": 818215,
+        "nearest_lamppost": "BD4375 (44m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNDFVTU42VGd5ODFJVXhFWDZ0QmNzVDJtZHZLeENONHRsVi1NOXowWjJPQ2hlM3c1bVZwSWNFWmFLU0FZWUZOaW5YRUppeGJNalllZHBuMmpaZmlzbWlnRmxSc3E3clIwSXNuTGVvQlFFYlNEclNHODVwWk9idEt4NTdMUlZYeUY5VmVSbjByVkFkZkdjdmpQOVBzOVNYbnNBR1pwNU9ZYnJmYU5odW16VGxObnZNQmlIb1VLY2ZxaGFnanB3NFY4dVlZQzZTZWVDTVk0NkZMcjV0dHd1T3BJY0NZcVp0M1dqWFRzcjM1a3lsNVFVb0E?oc=5",
+        "published_at": "2026-12-27T08:20:37+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "香港消防處 Hong Kong Fire Services Department. . 天水圍一級火警 • 傳媒簡報 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNDFVTU42VGd5ODFJVXhFWDZ0QmNzVDJtZHZLeENONHRsVi1NOXowWjJPQ2hlM3c1bVZwSWNFWmFLU0FZWUZOaW5YRUppeGJNalllZHBuMmpaZmlzbWlnRmxSc3E3clIwSXNuTGVvQlFFYlNEclNHODVwWk9idEt4NTdMUlZYeUY5VmVSbjByVkFkZkdjdmpQOVBzOVNYbnNBR1pwNU9ZYnJmYU5odW16VGxObnZNQmlIb1VLY2ZxaGFnanB3NFY4dVlZQzZTZWVDTVk0NkZMcjV0dHd1T3BJY0NZcVp0M1dqWFRzcjM1a3lsNVFVb0E?oc=5",
+            "published_at": "2026-12-27T08:20:37+00:00",
+            "tier": "social"
           }
         ]
       }
@@ -565,45 +723,6 @@ window.WISER_NEWS_DATA = {
             "title": "清晨5時大帽山一度錄得負0.8度未見結霜 行山者做好禦寒準備",
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1882971-20261227.htm",
             "published_at": "2026-12-27T02:50:37+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1028,
-          22.50378
-        ]
-      },
-      "properties": {
-        "id": "771d79601a62cc68",
-        "title": "陳茂波回顧今年經濟屬中央支持與各界努力成果 明年開啟新篇章",
-        "summary": "財政司司長陳茂波表示，2026年即將過去，即將到來的2027年，是香港回歸祖國三十周年。新的一年，外圍環境仍然充滿變數，當局會以底線思維做好準備，管理好風險，與社會各界攜手努力把握機遇，為企業開拓更大",
-        "category": "construction",
-        "priority": "P3",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "古洞站",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 840463,
-        "hk80_easting": 828646,
-        "nearest_lamppost": "N4287 (15m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882968-20261227.htm",
-        "published_at": "2026-12-27T02:29:29+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "陳茂波回顧今年經濟屬中央支持與各界努力成果 明年開啟新篇章",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882968-20261227.htm",
-            "published_at": "2026-12-27T02:29:29+00:00",
             "tier": "media"
           }
         ]
