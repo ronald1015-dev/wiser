@@ -1,15 +1,48 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-26T22:26:11.328892+00:00",
-    "total_records": 192,
-    "mapped_records": 126,
+    "generated_at": "2026-12-27T00:39:05.112219+00:00",
+    "total_records": 193,
+    "mapped_records": 127,
     "unmapped_records": 66,
     "new_events": 1,
-    "merged_reports": 10,
+    "merged_reports": 11,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "482ea5d8681beee1",
+        "title": "僱主及僱員在寒冷天氣應採取預防措施",
+        "summary": "電台及電視台當值宣布員注意： 請立即播出下列特別報告，並在寒冷天氣警告生效時多次重播： 勞工處提醒僱主，由於寒冷天氣警告生效，僱主應採取適當的預防措施，例如提醒須在戶外或偏遠地方工作的僱員穿着合適的禦",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122700001.htm",
+        "published_at": "2026-12-26T22:45:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "僱主及僱員在寒冷天氣應採取預防措施",
+            "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122700001.htm",
+            "published_at": "2026-12-26T22:45:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -1006,7 +1039,13 @@
     },
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18503,
+          22.28147
+        ]
+      },
       "properties": {
         "id": "23ec1a81007e7805",
         "title": "AI 瓶頸轉向安全：萬億級新基建崛起 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
@@ -1014,17 +1053,17 @@
         "category": "construction",
         "priority": "P3",
         "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
+        "location_name": "華爾街",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 815844,
+        "hk80_easting": 837109,
+        "nearest_lamppost": "21361 (81m)",
         "source": "香港基建工程新聞",
         "source_tier": "media",
         "has_social": false,
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FTFIteWptOEVLNU9WRFg1M0Y5alEtOW1IQkxKbDNlOHFZTm03ay14a0hXSzktc05NVWxmdjVfazY3Y1d5Ylk0dkx1dm1kUG5IN294Q2JWMVBHYWZZbWNjWDI5TEVnR1MxQ2E4TllIcFE?oc=5",
-        "published_at": "2026-12-26T02:43:31+00:00",
+        "published_at": "2026-12-26T02:48:34+00:00",
         "report_count": 1,
         "reports": [
           {
@@ -1034,6 +1073,9 @@
             "published_at": "2026-12-26T02:43:31+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "香港基建工程新聞"
         ]
       }
     },
