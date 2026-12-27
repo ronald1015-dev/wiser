@@ -1,15 +1,131 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-27T20:27:00.300042+00:00",
+    "generated_at": "2026-12-27T22:28:18.778499+00:00",
     "total_records": 216,
     "mapped_records": 145,
     "unmapped_records": 71,
     "new_events": 0,
-    "merged_reports": 2,
+    "merged_reports": 17,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.20591,
+          22.32957
+        ]
+      },
+      "properties": {
+        "id": "95ef949ad1500fc7",
+        "title": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
+        "summary": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "九龍灣麗晶花園疑拖板短路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821171,
+        "hk80_easting": 839259,
+        "nearest_lamppost": "AA6474 (67m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130937394-1227_00822_001.html",
+        "published_at": "2026-12-27T22:27:32.604588+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130937394-1227_00822_001.html",
+            "published_at": "2026-12-27T06:40:57.167691+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "何文田地產舖尿袋疑過熱起火　燒着雜物　男職員吸入濃煙不適送院",
+            "url": "https://www.hk01.com/突發/60426191/何文田地產舖尿袋疑過熱起火-燒着雜物-男職員吸入濃煙不適送院",
+            "published_at": "2026-12-27T05:57:51+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "何文田地產舖「尿袋」充電起火 男職員吸入濃煙不適送院 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQcGRfdU82M09BbWZqdllWcXJPNFVub2FWelBQbVF1US1CQ2tuSjJZSmZDV2Q4MHhpQnZxdzFLY1hiWFNPbTRhNnA3Rkx1WWI5dXE0ZXpqX3Vtejcwcy1qNW9SWERQRmF1V0FPNkw3a3dJZ3hKU05CN2lWRjlvWHpRWTdYUFhiU21YOVp0ZTBuOFVBdlI3OGRKS3ZmU0pFblFwUDlRdFctNXFIRlpSclVyQm1TRFdNVE0tNThqN04wb0RIbnc1QlBzYV9zZDVMQ2xZbFNGUG9xcnFDM3NodWNzSzVaUldybXFTYkxrWWdHek9BSlVpQ1ZaMlIyN0wydzE5S2tqNVpMLVNRMmdpcS16cnA4YUJIMUw0TWtKZDZnWmtydkpqZFBLY2hWc1JvZEJYUmR2bzB4V0huVE5GcDlDMVFjM1Z1NUhnaXJ5SHB6c3lYNC1VQWg4c2tLZU5UN1VtWW5SSlJlSlNOdTE5RlVnS04zY0t0dUdlTVdBMEdsRTZHQnE2WkIzcnFXUQ?oc=5",
+            "published_at": "2026-12-27T05:57:36+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01",
+          "星島頭條"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "00a2d160abb16ed8",
+        "title": "洪水橋車庫起火消防發現油缸疑屬非法加油站 火警原因待調查",
+        "summary": "洪水橋洪亮路一個車庫早上發生一級火，消防將火救熄後，在車庫內一個貨櫃，發現6個油缸及一批入油工具，懷疑現場是一個非法加油站；至於起火原因仍在調查。 消防處消防隊長徐銘生表示，消防在早上9時22分接報，",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "洪水橋鬼油站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
+        "published_at": "2026-12-27T19:00:00+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "洪水橋車庫起火消防發現油缸疑屬非法加油站 火警原因待調查",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
+            "published_at": "2026-12-27T09:09:16+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "洪水橋車場起火5車焚毀　疑為非法加油站",
+            "url": "https://news.now.com/home/local/player?newsId=674686",
+            "published_at": "2026-12-27T12:06:35+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "洪水橋鬼油站起火5車焚毀 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM0Y1bkJIb0R4dnlBdHpmOWFfN1ZZd1JUNmhnTi1udEVWUWd6aTlXc0tsU2FMRzNFU3YtdjJHaHNmRjdQaXFidTBVT2tPNXhGY2Y1QmhueEgtdi14VDFTWE91ckNpc1VETWVtNTMxYjRfZGo2XzVyQ2wxMG8yN05kM29zRjg3S0tSajctY2l6SnRNNTFnWXRjMXdoUDFmWXRVMXg3XzRuZXNWdm9EMHFCelFLaVlFWXN6ZkVCWnVhTFBKbWpsMW9rRFJJVUJaZlY3VmJZWkdzU3E1NF9PZjhUQjJBOHE?oc=5",
+            "published_at": "2026-12-27T19:00:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "Now 新聞",
+          "星島頭條"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -206,64 +322,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.20337,
-          22.34928
-        ]
-      },
-      "properties": {
-        "id": "95ef949ad1500fc7",
-        "title": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
-        "summary": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "慈雲山慈康邨",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 823353,
-        "hk80_easting": 838997,
-        "nearest_lamppost": "AA6474 (67m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130937394-1227_00822_001.html",
-        "published_at": "2026-12-27T14:14:33+00:00",
-        "report_count": 3,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130937394-1227_00822_001.html",
-            "published_at": "2026-12-27T06:40:57.167691+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "何文田地產舖尿袋疑過熱起火　燒着雜物　男職員吸入濃煙不適送院",
-            "url": "https://www.hk01.com/突發/60426191/何文田地產舖尿袋疑過熱起火-燒着雜物-男職員吸入濃煙不適送院",
-            "published_at": "2026-12-27T05:57:51+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "星島頭條",
-            "title": "何文田地產舖「尿袋」充電起火 男職員吸入濃煙不適送院 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQcGRfdU82M09BbWZqdllWcXJPNFVub2FWelBQbVF1US1CQ2tuSjJZSmZDV2Q4MHhpQnZxdzFLY1hiWFNPbTRhNnA3Rkx1WWI5dXE0ZXpqX3Vtejcwcy1qNW9SWERQRmF1V0FPNkw3a3dJZ3hKU05CN2lWRjlvWHpRWTdYUFhiU21YOVp0ZTBuOFVBdlI3OGRKS3ZmU0pFblFwUDlRdFctNXFIRlpSclVyQm1TRFdNVE0tNThqN04wb0RIbnc1QlBzYV9zZDVMQ2xZbFNGUG9xcnFDM3NodWNzSzVaUldybXFTYkxrWWdHek9BSlVpQ1ZaMlIyN0wydzE5S2tqNVpMLVNRMmdpcS16cnA4YUJIMUw0TWtKZDZnWmtydkpqZFBLY2hWc1JvZEJYUmR2bzB4V0huVE5GcDlDMVFjM1Z1NUhnaXJ5SHB6c3lYNC1VQWg4c2tLZU5UN1VtWW5SSlJlSlNOdTE5RlVnS04zY0t0dUdlTVdBMEdsRTZHQnE2WkIzcnFXUQ?oc=5",
-            "published_at": "2026-12-27T05:57:36+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "HK01 香港01",
-          "星島頭條"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           114.21847,
           22.31203
         ]
@@ -295,56 +353,6 @@
             "published_at": "2026-12-27T13:39:00+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.99559,
-          22.43294
-        ]
-      },
-      "properties": {
-        "id": "00a2d160abb16ed8",
-        "title": "洪水橋車庫起火消防發現油缸疑屬非法加油站 火警原因待調查",
-        "summary": "洪水橋洪亮路一個車庫早上發生一級火，消防將火救熄後，在車庫內一個貨櫃，發現6個油缸及一批入油工具，懷疑現場是一個非法加油站；至於起火原因仍在調查。 消防處消防隊長徐銘生表示，消防在早上9時22分接報，",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "洪水橋",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 832628,
-        "hk80_easting": 817606,
-        "nearest_lamppost": "AD2834 (75m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
-        "published_at": "2026-12-27T12:06:35+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "洪水橋車庫起火消防發現油缸疑屬非法加油站 火警原因待調查",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
-            "published_at": "2026-12-27T09:09:16+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Now 新聞",
-            "title": "洪水橋車場起火5車焚毀　疑為非法加油站",
-            "url": "https://news.now.com/home/local/player?newsId=674686",
-            "published_at": "2026-12-27T12:06:35+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "RTHK 本地新聞",
-          "Now 新聞"
         ]
       }
     },
@@ -691,10 +699,10 @@
         "nearest_lamppost": "20780 (107m)",
         "source": "香港基建工程新聞",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNSEl2T0pQUUQtcllkTk1QUWFNUmZkVEh4Nk8zcXBBX1hTRE5zMkNGSGxpZzdlODJoOXVieFFWNHhxcmhVZUhsZjZRVVJ5bjJyQk1aY1d3RTFJZDZHYldiU083cTc4N01ZenNGb3NoaGpPRXVHOWlfNENEeXE0Njh1aC1XWE1CWVlmaVZ3ZWlZSXJGT04wejVUTXFub0luNUdweGdrRUQyTzVaLWhaT3hiVGFLSnkwMHFFYVBzTXhYU0Z5ZmtzcF94SUdBbXExVm1Nckp3amxnLWtRYjhreTBPUGMzYmhnSVA0dDJZbEtBYXZKWGZuNzQ2RERwTWpkaGE4b3RNQTk5N1VJSGF1eUlSQVBCZk5KcXhzR2ZPdFhFZTdUWGQwVTA3OU9hOXF2QzNJZHdja2dLNG9sV3F4bmtBUS04WnpsMFB4MGJGTVdCekR2SENuTDRJMUd0bnpVZ212R3NIdnlhamY5Rk1qbXFkek1pNnp2b3NBdV9hcXFiYVd6SENRRmV0VlpjaEllbE94?oc=5",
-        "published_at": "2026-12-27T07:42:15+00:00",
-        "report_count": 2,
+        "published_at": "2026-12-27T08:03:25+00:00",
+        "report_count": 3,
         "reports": [
           {
             "source": "香港基建工程新聞",
@@ -709,11 +717,19 @@
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1882985-20261227.htm",
             "published_at": "2026-12-27T07:42:15+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "北部都會區統籌辦事處表示，2026年是國家「十五五」規劃的開局之年，香港亦公布了首個五年規劃，為北都帶來突破性發展。隨著9個新發展區全面開動，各個項目有序落實，多間企業陸續進駐。展望2027年，北都辦會繼往開來，加快推動土地建設，深化對外聯繫工作，與各界並肩建設北都。 👇詳情見內文 https://portal.sina.com.hk/?p=2026538 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi-gdBVV95cUxPOUhSd3hNcUw1Z1FCVEhnTVJtWlgxZHVMRklSdFc2RjE5YUJHWWRIcDJJYkFrNnJpVjFXTU0wQmRBUk1KdE9tcG1EUW9FWmNvTDFLaXhOZE1YT0N1QWxVbjVJbkJndkMzOGtvbG1lb1dPaFFzdllMdlk1aFh3UHFqbGQtRmJMRTBsUE9INlo4QlFRaFljY2ViTVJrSEtZYWowZUtEMk8tZWNrd1VydjR2c1ljdWJDV18zTU5hZjJLTWNaRzB2SmxnWDhLaU5pbllwYWZVRkJGdXF3WEpFNjNGUVBQNHZhY3dIM3hBU0ltNUdaWmZCMUNHdmRCZW9VdWJxMW5uREw3RVBZRDhkVzhvTXdkbThSOXZjZlFneTBza1VKVHBZUkhpRFEtTk9RRDhvVWRQWGRQVTNDVXFRT1p2RzJsbWkwQmhyNTNMaEpYbGU2UUx0NWN2UzhSRGR5TWlpRUZwelJjMnlrRFRpdHVKX2N2VnB1aEwtN1JLRUJfb0lsVmZ5QzVsMGdIWkdSMlloN1VMNmNpb1hjdWZya2w5dUxKV3ZOY3o4U1hFNUg4NXdBYTRJTEpmcU9BWEtCMDItVFA3Y2xPVWpkWWpMRHJuYkpKQU54cm5uWTF2ZDBva0tqNldJaFRYOW1EdzVIZ0dTbk5JS3gtYmpISDAtUUxfdnlkTzVyenI1WVZrc3JrNlRtWVJ6ZnppUWJlOUdNWU02UUZYZDgxMHgwRG5tbzc3VEFBRVJCZDJaQTIxcVk4aEswcmJFSWJGem9wNU5uZFpSbXVVdllad1pZelQyc0FUOVllMEVMOHpnNkpsekQwdFZ3aEpBOVlRakRoaUZ0bXFNRzVVLVJOVHZmSV9kZ0l6eVZBaUwtbnVVbURES3hrT0RGeEZYWXk0U0RPYTFlTWhLN29ta0ZCanRaTHZmVkx5WUNPOXIwanhLWnZuNS1Qekg1ekJSeERIbVEtU0xMWjF4VUhCakN0WndORFlNenQ1dTAxSm9lTG5xcXVNS0I2bEJnX2JibnZ1dHpIZ3VZR1dtYkphS19NUmlBNmVJU0lkakdIWE9XQk9ESk5uamdTM2VNczVkUGNlckFWNTZtdVJnZk54ZlZGemNIUnFKU0xQQktNT3gtbWZNRmd0UlQtdWhhUWQ4TmhnTlhocC13bERGM3o3NnRhRFZGU3lWM2VzMFVXdEQ0OTBqQmtHdzhfZ3gxWVpCTmloQU51VENjVVpPN1VCd044RkdIb3hibmtHX0wxVFJPZmZSeDRPc25MbkxoV3NuQUdwNjVjMG5CRWRvdTRjUlVOWll4UUdfWUpLeFJyTERkQWlCMERyZ1ZiTlVrc1lqT1JEdC1n?oc=5",
+            "published_at": "2026-12-27T08:03:25+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "香港基建工程新聞",
-          "RTHK 本地新聞"
+          "RTHK 本地新聞",
+          "Facebook 公開貼文"
         ]
       }
     },
