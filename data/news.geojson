@@ -1,15 +1,187 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-27T08:37:51.777719+00:00",
-    "total_records": 204,
-    "mapped_records": 135,
-    "unmapped_records": 69,
-    "new_events": 2,
+    "generated_at": "2026-12-27T10:28:01.808739+00:00",
+    "total_records": 208,
+    "mapped_records": 138,
+    "unmapped_records": 70,
+    "new_events": 5,
     "merged_reports": 13,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "2ce87c557b8b7056",
+        "title": "AI公司始創人投資失利蝕一億 尖沙咀酒店墮樓亡",
+        "summary": "AI公司始創人投資失利蝕一億 尖沙咀酒店墮樓亡",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "尖沙咀",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227160440205-1227_00822_001.html",
+        "published_at": "2026-12-27T10:27:25.710651+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "AI公司始創人投資失利蝕一億 尖沙咀酒店墮樓亡",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227160440205-1227_00822_001.html",
+            "published_at": "2026-12-27T10:27:25.710651+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "尖沙咀墮樓｜死者為AI公司創辦人曾獲華人傑青　疑投資蝕過億尋短",
+            "url": "https://www.hk01.com/突發/60426229/尖沙咀墮樓-死者為ai公司創辦人曾獲華人傑青-疑投資蝕過億尋短",
+            "published_at": "2026-12-27T08:54:22+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "9085c57691cd47cd",
+        "title": "洪水橋車庫火焚5車　消防檢$10萬電油疑鬼油站　一男燒傷正查關聯",
+        "summary": "洪水橋今日（27日）早上9時許發生火警，據報洪亮路一個車庫起火冒煙，至少5輛汽車損毀，事件中5男5女自行疏散。消防處下午交代案情指，人員到場後 在Google 追蹤《香港01》 港聞 突發 洪水橋車庫",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "洪水橋",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426233/洪水橋車庫火焚5車-消防檢-10萬電油疑鬼油站-一男燒傷正查關聯",
+        "published_at": "2026-12-27T09:09:45+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "洪水橋車庫火焚5車　消防檢$10萬電油疑鬼油站　一男燒傷正查關聯",
+            "url": "https://www.hk01.com/突發/60426233/洪水橋車庫火焚5車-消防檢-10萬電油疑鬼油站-一男燒傷正查關聯",
+            "published_at": "2026-12-27T09:09:45+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "洪水橋車場起火5車被焚 消防揭場內貨櫃為鬼油站 一男被燒傷正查關聯 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPdFg2aWI0YXQwQ3AwSVpUb0NfU0E0cHBlTmRqZExNanpkLVpON3lGQmVGN0xmZzFmbUZnR2pKcm1IYml4bGxKMzd2ci1PSkpIeExpVXREcHROcWwzWEdodWIzMUJSTXl5NWFvclIxdlBlZm5rZ0ZJU3lzOTZDMzlKWHBuZm9RZjBxSXFicFZOOUFCd3RFMmNsOUpkbHBMQ1oyNlV3Q2NHWFlTWHdfM3BwXzBua2FQNkpRRzJsWUdhQ0EzNE1jRm1xWFJiNlVXZHlQWjFnUHRNWHV2WGMxSTZDaEZHWmZleXlPSGJUakxyeEY5VzNyaFJ0MGhPRWFNMWttNEloV25rc01jNGJHUmpSWVYtMU5GOUo4TWZBSk9NVGJ3bng3MlJlbk1Hb0xWQTczN3prWGdrbnlLUHFmSWg2TDNEOHQtNE9tNEVJUUdONGVZVzVxLWU2cUxmcUlRSXI4WkliNHI0TWR6S2lGNDgybWtSMmlHSFRzN0pnYklHdmpLSUJrWmt5Tzh6TjNBc2RKYW1POEJaVG1zM2Njdkx4a2hZS1FDcW5SbG5OdGNlUDkxOU1ZNmpLa3BUUXZqcWk1dzF0allVLUVnUQ?oc=5",
+            "published_at": "2026-12-27T08:53:46+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "星島頭條"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "00a2d160abb16ed8",
+        "title": "洪水橋車庫起火消防發現油缸疑屬非法加油站 火警原因待調查",
+        "summary": "洪水橋洪亮路一個車庫早上發生一級火，消防將火救熄後，在車庫內一個貨櫃，發現6個油缸及一批入油工具，懷疑現場是一個非法加油站；至於起火原因仍在調查。 消防處消防隊長徐銘生表示，消防在早上9時22分接報，",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "洪水橋",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
+        "published_at": "2026-12-27T09:09:16+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "洪水橋車庫起火消防發現油缸疑屬非法加油站 火警原因待調查",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
+            "published_at": "2026-12-27T09:09:16+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "1948a873ab2367d9",
+        "title": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 - 香港財經時報HKBT",
+        "summary": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 &nbsp;&nbsp; 香港財經時報HKBT",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQMnNyZHpXUHkyRHdPVmRVdndIUlJsNm1kNDBmaFQ3eFZDUG1OUjIwWVdvU0h0cmdoSWhYTURQSXQySks2eWRuX0JWTVpDUXBKUUxLRl9TN0FHTWc3N01qamJqQXFlQ3JQTjY3ZFJpNUVnR0VvWk1IbFpNb1RIdmhHRi1uajhsbWFBTnZ3cWlXTDFGN0NJckxhNmNKWGw0QkJFVUFMNUtubzRvMTl6a1lWVWpHT2trRlhhZm56dG40Nnp1TWwzV0VYQjFEdk1GbTZteERDTEdPMEU3ejdDMEI2R0d3b052QXFsSlZaY0wxZlNOYmp3WU9hMEpCTERTcE9sQnlUeWNjVzA1bHJNVVZzRDUzRnBOaGlqSjViQmlEM3VrTDV5TUk5REdyNXJVdWVzMVR5OG90R1JfMHdpVjdpM050aVItQmgzN2sw?oc=5",
+        "published_at": "2026-12-27T08:53:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 - 香港財經時報HKBT",
+            "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQMnNyZHpXUHkyRHdPVmRVdndIUlJsNm1kNDBmaFQ3eFZDUG1OUjIwWVdvU0h0cmdoSWhYTURQSXQySks2eWRuX0JWTVpDUXBKUUxLRl9TN0FHTWc3N01qamJqQXFlQ3JQTjY3ZFJpNUVnR0VvWk1IbFpNb1RIdmhHRi1uajhsbWFBTnZ3cWlXTDFGN0NJckxhNmNKWGw0QkJFVUFMNUtubzRvMTl6a1lWVWpHT2trRlhhZm56dG40Nnp1TWwzV0VYQjFEdk1GbTZteERDTEdPMEU3ejdDMEI2R0d3b052QXFsSlZaY0wxZlNOYmp3WU9hMEpCTERTcE9sQnlUeWNjVzA1bHJNVVZzRDUzRnBOaGlqSjViQmlEM3VrTDV5TUk5REdyNXJVdWVzMVR5OG90R1JfMHdpVjdpM050aVItQmgzN2sw?oc=5",
+            "published_at": "2026-12-27T08:53:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -187,6 +359,45 @@
           "on.cc 東網",
           "HK01 香港01",
           "星島頭條"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "44ef45bb8094ac4c",
+        "title": "珍惜生命｜尖沙咀海港城對開67歲男墮海　消防水警合力救起送院",
+        "summary": "今日（27日）下午1時34分，警方接獲報案，指尖沙咀海港城對開約5米海面，有一名男子墮海。救援人員到場，將姓林（67歲）事主救起，幸仍清醒，隨即 在Google 追蹤《香港01》 港聞 突發 珍惜生命",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "尖沙咀",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426202/珍惜生命-尖沙咀海港城對開67歲男墮海-消防水警合力救起送院",
+        "published_at": "2026-12-27T06:34:28+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "珍惜生命｜尖沙咀海港城對開67歲男墮海　消防水警合力救起送院",
+            "url": "https://www.hk01.com/突發/60426202/珍惜生命-尖沙咀海港城對開67歲男墮海-消防水警合力救起送院",
+            "published_at": "2026-12-27T06:34:28+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -1336,48 +1547,6 @@
         "sources_list": [
           "Now 新聞",
           "HK01 香港01"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.17129,
-          22.31288
-        ]
-      },
-      "properties": {
-        "id": "b422a9d89eef8f8c",
-        "title": "油麻地果欄昨晚爆鹹水管到早上修復 有議員籲當局加快改善供水網 - TVB",
-        "summary": "油麻地果欄昨晚爆鹹水管到早上修復 有議員籲當局加快改善供水網 &nbsp;&nbsp; TVB",
-        "category": "water",
-        "priority": "P1",
-        "department": "水務署 (WSD)",
-        "location_name": "油麻地",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 819322,
-        "hk80_easting": 835693,
-        "nearest_lamppost": "BF0449 (56m)",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQalNlLVZUZXpOckRFRFkwUXUzSDQ5WVM0MXAzcGxaTWpJU3BEaFdWdHhFREhhR0lSN3R1UTczdC03YmdCVFE2RUNGb3kydllFdE40bUE3STg1cU1RbERxTlc2VVE3cVFUMEl2cm50SFBFM0FwelJHOEZ4NDFsRHpvendaVnk0aElZUUhBc2Q2QXlUNVk1cENreXNhcDJ0ZVBIQzFWZmQzUlRpUHg3X2JXSDNaMXdzaGhGZE03al9SRk1GdWl0OTJyQ0lHaVNqWUZ4TmMtRU1weHhJSVgwWDVMZldoWUI4c2lYRDZIcmQyM0p0N0ZLRTdOdUdwU2hXSGxoUXIwYi1wakwwaFJZZU9sQkpQcTZTZXF0MzhIVTZvbmpnaHBYQXJrQ1JnbGF0Ylo5cjhXM3dJQk1hSEU4TGVteFg3VWpYdlBrVXl2SlA3VEg5STVJblZQY3ZqcUNrbExrSDEtZW8wcFpLQ2xXQ2tuSHZiY2RtQVpOb2lvRlhsYk9mZEJJSkNlZllrUEEyaEpaRlh4UEFOY2l1ZFRvd0RlaVVVQQ?oc=5",
-        "published_at": "2026-12-26T05:27:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "油麻地果欄昨晚爆鹹水管到早上修復 有議員籲當局加快改善供水網 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQalNlLVZUZXpOckRFRFkwUXUzSDQ5WVM0MXAzcGxaTWpJU3BEaFdWdHhFREhhR0lSN3R1UTczdC03YmdCVFE2RUNGb3kydllFdE40bUE3STg1cU1RbERxTlc2VVE3cVFUMEl2cm50SFBFM0FwelJHOEZ4NDFsRHpvendaVnk0aElZUUhBc2Q2QXlUNVk1cENreXNhcDJ0ZVBIQzFWZmQzUlRpUHg3X2JXSDNaMXdzaGhGZE03al9SRk1GdWl0OTJyQ0lHaVNqWUZ4TmMtRU1weHhJSVgwWDVMZldoWUI4c2lYRDZIcmQyM0p0N0ZLRTdOdUdwU2hXSGxoUXIwYi1wakwwaFJZZU9sQkpQcTZTZXF0MzhIVTZvbmpnaHBYQXJrQ1JnbGF0Ylo5cjhXM3dJQk1hSEU4TGVteFg3VWpYdlBrVXl2SlA3VEg5STVJblZQY3ZqcUNrbExrSDEtZW8wcFpLQ2xXQ2tuSHZiY2RtQVpOb2lvRlhsYk9mZEJJSkNlZllrUEEyaEpaRlh4UEFOY2l1ZFRvd0RlaVVVQQ?oc=5",
-            "published_at": "2026-12-26T05:27:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "TVB 無綫新聞"
         ]
       }
     },
