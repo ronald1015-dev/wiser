@@ -1,15 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-27T00:39:05.112219+00:00",
-    "total_records": 193,
-    "mapped_records": 127,
+    "generated_at": "2026-12-27T02:41:04.421247+00:00",
+    "total_records": 194,
+    "mapped_records": 128,
     "unmapped_records": 66,
     "new_events": 1,
     "merged_reports": 11,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1028,
+          22.50378
+        ]
+      },
+      "properties": {
+        "id": "771d79601a62cc68",
+        "title": "陳茂波回顧今年經濟屬中央支持與各界努力成果 明年開啟新篇章",
+        "summary": "財政司司長陳茂波表示，2026年即將過去，即將到來的2027年，是香港回歸祖國三十周年。新的一年，外圍環境仍然充滿變數，當局會以底線思維做好準備，管理好風險，與社會各界攜手努力把握機遇，為企業開拓更大",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "古洞站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 840463,
+        "hk80_easting": 828646,
+        "nearest_lamppost": "N4287 (15m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1882968-20261227.htm",
+        "published_at": "2026-12-27T02:29:29+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "陳茂波回顧今年經濟屬中央支持與各界努力成果 明年開啟新篇章",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882968-20261227.htm",
+            "published_at": "2026-12-27T02:29:29+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
