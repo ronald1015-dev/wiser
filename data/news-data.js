@@ -1,15 +1,112 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-27T12:38:07.249732+00:00",
-    "total_records": 210,
-    "mapped_records": 140,
+    "generated_at": "2026-12-27T14:28:27.452985+00:00",
+    "total_records": 211,
+    "mapped_records": 141,
     "unmapped_records": 70,
-    "new_events": 2,
-    "merged_reports": 17,
+    "new_events": 1,
+    "merged_reports": 14,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.20337,
+          22.34928
+        ]
+      },
+      "properties": {
+        "id": "95ef949ad1500fc7",
+        "title": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
+        "summary": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "慈雲山慈康邨",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 823353,
+        "hk80_easting": 838997,
+        "nearest_lamppost": "AA6474 (67m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130937394-1227_00822_001.html",
+        "published_at": "2026-12-27T14:14:33+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130937394-1227_00822_001.html",
+            "published_at": "2026-12-27T06:40:57.167691+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "何文田地產舖尿袋疑過熱起火　燒着雜物　男職員吸入濃煙不適送院",
+            "url": "https://www.hk01.com/突發/60426191/何文田地產舖尿袋疑過熱起火-燒着雜物-男職員吸入濃煙不適送院",
+            "published_at": "2026-12-27T05:57:51+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "何文田地產舖「尿袋」充電起火 男職員吸入濃煙不適送院 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQcGRfdU82M09BbWZqdllWcXJPNFVub2FWelBQbVF1US1CQ2tuSjJZSmZDV2Q4MHhpQnZxdzFLY1hiWFNPbTRhNnA3Rkx1WWI5dXE0ZXpqX3Vtejcwcy1qNW9SWERQRmF1V0FPNkw3a3dJZ3hKU05CN2lWRjlvWHpRWTdYUFhiU21YOVp0ZTBuOFVBdlI3OGRKS3ZmU0pFblFwUDlRdFctNXFIRlpSclVyQm1TRFdNVE0tNThqN04wb0RIbnc1QlBzYV9zZDVMQ2xZbFNGUG9xcnFDM3NodWNzSzVaUldybXFTYkxrWWdHek9BSlVpQ1ZaMlIyN0wydzE5S2tqNVpMLVNRMmdpcS16cnA4YUJIMUw0TWtKZDZnWmtydkpqZFBLY2hWc1JvZEJYUmR2bzB4V0huVE5GcDlDMVFjM1Z1NUhnaXJ5SHB6c3lYNC1VQWg4c2tLZU5UN1VtWW5SSlJlSlNOdTE5RlVnS04zY0t0dUdlTVdBMEdsRTZHQnE2WkIzcnFXUQ?oc=5",
+            "published_at": "2026-12-27T05:57:36+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01",
+          "星島頭條"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.21847,
+          22.31203
+        ]
+      },
+      "properties": {
+        "id": "f6ef3f3cc99eb623",
+        "title": "北海道報紙發行中心起火 至少四死一傷、一人失蹤 - TVB",
+        "summary": "北海道報紙發行中心起火 至少四死一傷、一人失蹤 &nbsp;&nbsp; TVB",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "北海道報紙發行中心",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819229,
+        "hk80_easting": 840554,
+        "nearest_lamppost": "GF2569 (33m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPOFdHbEZESTJkbkdGT3ExdnBtM21FLVBTM2RWbU1COVNzeV9CWWlSUHlrRGtnMFpJOWh6eXdiaHBnTlVjUDhRNHMzdzlGZ054YzYtYmVZWlVRVzl1ZHBaYmptdjVkbXlhcmRqMkVCME1QaUd5OVBadDVCN1VVOUdxeWJOMzVFQ3E3Z29KREs4LTh0OGNYTmd0WEd1d0lfNnMtQXJ1ZlNZb05uX182QXNFNnBFd041VDFJZDdEbFQyUEFSMXJQZXlWUmdkcGpoSzBWNVoyT1ZDVTA0ME9hNEh1R29DNFhLTzh5Q3RYM2ZiN2pyZVprUDRCUDlJeUEzSlpTTXBuY0I3YW15SXhLMFA1QWlxV0ppU0ludDNBbkRxQVRvZmoyRHRMdExEdmEwTVk2dDB1aTFhX3JGSlRyOTRVekdTaw?oc=5",
+        "published_at": "2026-12-27T13:39:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "北海道報紙發行中心起火 至少四死一傷、一人失蹤 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPOFdHbEZESTJkbkdGT3ExdnBtM21FLVBTM2RWbU1COVNzeV9CWWlSUHlrRGtnMFpJOWh6eXdiaHBnTlVjUDhRNHMzdzlGZ054YzYtYmVZWlVRVzl1ZHBaYmptdjVkbXlhcmRqMkVCME1QaUd5OVBadDVCN1VVOUdxeWJOMzVFQ3E3Z29KREs4LTh0OGNYTmd0WEd1d0lfNnMtQXJ1ZlNZb05uX182QXNFNnBFd041VDFJZDdEbFQyUEFSMXJQZXlWUmdkcGpoSzBWNVoyT1ZDVTA0ME9hNEh1R29DNFhLTzh5Q3RYM2ZiN2pyZVprUDRCUDlJeUEzSlpTTXBuY0I3YW15SXhLMFA1QWlxV0ppU0ludDNBbkRxQVRvZmoyRHRMdExEdmEwTVk2dDB1aTFhX3JGSlRyOTRVekdTaw?oc=5",
+            "published_at": "2026-12-27T13:39:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -459,64 +556,6 @@ window.WISER_NEWS_DATA = {
         "sources_list": [
           "香港基建工程新聞",
           "RTHK 本地新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.17503,
-          22.31597
-        ]
-      },
-      "properties": {
-        "id": "95ef949ad1500fc7",
-        "title": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
-        "summary": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "何文田",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 819664,
-        "hk80_easting": 836078,
-        "nearest_lamppost": "AA6474 (67m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130937394-1227_00822_001.html",
-        "published_at": "2026-12-27T06:40:57.167691+00:00",
-        "report_count": 3,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130937394-1227_00822_001.html",
-            "published_at": "2026-12-27T06:40:57.167691+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "何文田地產舖尿袋疑過熱起火　燒着雜物　男職員吸入濃煙不適送院",
-            "url": "https://www.hk01.com/突發/60426191/何文田地產舖尿袋疑過熱起火-燒着雜物-男職員吸入濃煙不適送院",
-            "published_at": "2026-12-27T05:57:51+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "星島頭條",
-            "title": "何文田地產舖「尿袋」充電起火 男職員吸入濃煙不適送院 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQcGRfdU82M09BbWZqdllWcXJPNFVub2FWelBQbVF1US1CQ2tuSjJZSmZDV2Q4MHhpQnZxdzFLY1hiWFNPbTRhNnA3Rkx1WWI5dXE0ZXpqX3Vtejcwcy1qNW9SWERQRmF1V0FPNkw3a3dJZ3hKU05CN2lWRjlvWHpRWTdYUFhiU21YOVp0ZTBuOFVBdlI3OGRKS3ZmU0pFblFwUDlRdFctNXFIRlpSclVyQm1TRFdNVE0tNThqN04wb0RIbnc1QlBzYV9zZDVMQ2xZbFNGUG9xcnFDM3NodWNzSzVaUldybXFTYkxrWWdHek9BSlVpQ1ZaMlIyN0wydzE5S2tqNVpMLVNRMmdpcS16cnA4YUJIMUw0TWtKZDZnWmtydkpqZFBLY2hWc1JvZEJYUmR2bzB4V0huVE5GcDlDMVFjM1Z1NUhnaXJ5SHB6c3lYNC1VQWg4c2tLZU5UN1VtWW5SSlJlSlNOdTE5RlVnS04zY0t0dUdlTVdBMEdsRTZHQnE2WkIzcnFXUQ?oc=5",
-            "published_at": "2026-12-27T05:57:36+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "HK01 香港01",
-          "星島頭條"
         ]
       }
     },
