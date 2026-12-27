@@ -1,15 +1,151 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-27T04:43:31.147298+00:00",
-    "total_records": 199,
-    "mapped_records": 131,
+    "generated_at": "2026-12-27T06:41:32.094443+00:00",
+    "total_records": 203,
+    "mapped_records": 135,
     "unmapped_records": 68,
-    "new_events": 5,
-    "merged_reports": 10,
+    "new_events": 4,
+    "merged_reports": 12,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17503,
+          22.31597
+        ]
+      },
+      "properties": {
+        "id": "95ef949ad1500fc7",
+        "title": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
+        "summary": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "何文田",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819664,
+        "hk80_easting": 836078,
+        "nearest_lamppost": "AA6474 (67m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130937394-1227_00822_001.html",
+        "published_at": "2026-12-27T06:40:57.167691+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130937394-1227_00822_001.html",
+            "published_at": "2026-12-27T06:40:57.167691+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "何文田地產舖尿袋疑過熱起火　燒着雜物　男職員吸入濃煙不適送院",
+            "url": "https://www.hk01.com/突發/60426191/何文田地產舖尿袋疑過熱起火-燒着雜物-男職員吸入濃煙不適送院",
+            "published_at": "2026-12-27T05:57:51+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "何文田地產舖「尿袋」充電起火 男職員吸入濃煙不適送院 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQcGRfdU82M09BbWZqdllWcXJPNFVub2FWelBQbVF1US1CQ2tuSjJZSmZDV2Q4MHhpQnZxdzFLY1hiWFNPbTRhNnA3Rkx1WWI5dXE0ZXpqX3Vtejcwcy1qNW9SWERQRmF1V0FPNkw3a3dJZ3hKU05CN2lWRjlvWHpRWTdYUFhiU21YOVp0ZTBuOFVBdlI3OGRKS3ZmU0pFblFwUDlRdFctNXFIRlpSclVyQm1TRFdNVE0tNThqN04wb0RIbnc1QlBzYV9zZDVMQ2xZbFNGUG9xcnFDM3NodWNzSzVaUldybXFTYkxrWWdHek9BSlVpQ1ZaMlIyN0wydzE5S2tqNVpMLVNRMmdpcS16cnA4YUJIMUw0TWtKZDZnWmtydkpqZFBLY2hWc1JvZEJYUmR2bzB4V0huVE5GcDlDMVFjM1Z1NUhnaXJ5SHB6c3lYNC1VQWg4c2tLZU5UN1VtWW5SSlJlSlNOdTE5RlVnS04zY0t0dUdlTVdBMEdsRTZHQnE2WkIzcnFXUQ?oc=5",
+            "published_at": "2026-12-27T05:57:36+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01",
+          "星島頭條"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18003,
+          22.2627
+        ]
+      },
+      "properties": {
+        "id": "c49d1898958f9168",
+        "title": "北部都會區丨北都辦:明年加快推動土地建設 加強對外聯繫 - 信報網站",
+        "summary": "北部都會區丨北都辦:明年加快推動土地建設 加強對外聯繫 &nbsp;&nbsp; 信報網站",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "信報網站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 813765,
+        "hk80_easting": 836593,
+        "nearest_lamppost": "20780 (107m)",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNSEl2T0pQUUQtcllkTk1QUWFNUmZkVEh4Nk8zcXBBX1hTRE5zMkNGSGxpZzdlODJoOXVieFFWNHhxcmhVZUhsZjZRVVJ5bjJyQk1aY1d3RTFJZDZHYldiU083cTc4N01ZenNGb3NoaGpPRXVHOWlfNENEeXE0Njh1aC1XWE1CWVlmaVZ3ZWlZSXJGT04wejVUTXFub0luNUdweGdrRUQyTzVaLWhaT3hiVGFLSnkwMHFFYVBzTXhYU0Z5ZmtzcF94SUdBbXExVm1Nckp3amxnLWtRYjhreTBPUGMzYmhnSVA0dDJZbEtBYXZKWGZuNzQ2RERwTWpkaGE4b3RNQTk5N1VJSGF1eUlSQVBCZk5KcXhzR2ZPdFhFZTdUWGQwVTA3OU9hOXF2QzNJZHdja2dLNG9sV3F4bmtBUS04WnpsMFB4MGJGTVdCekR2SENuTDRJMUd0bnpVZ212R3NIdnlhamY5Rk1qbXFkek1pNnp2b3NBdV9hcXFiYVd6SENRRmV0VlpjaEllbE94?oc=5",
+        "published_at": "2026-12-27T05:46:05+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "北部都會區丨北都辦:明年加快推動土地建設 加強對外聯繫 - 信報網站",
+            "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNSEl2T0pQUUQtcllkTk1QUWFNUmZkVEh4Nk8zcXBBX1hTRE5zMkNGSGxpZzdlODJoOXVieFFWNHhxcmhVZUhsZjZRVVJ5bjJyQk1aY1d3RTFJZDZHYldiU083cTc4N01ZenNGb3NoaGpPRXVHOWlfNENEeXE0Njh1aC1XWE1CWVlmaVZ3ZWlZSXJGT04wejVUTXFub0luNUdweGdrRUQyTzVaLWhaT3hiVGFLSnkwMHFFYVBzTXhYU0Z5ZmtzcF94SUdBbXExVm1Nckp3amxnLWtRYjhreTBPUGMzYmhnSVA0dDJZbEtBYXZKWGZuNzQ2RERwTWpkaGE4b3RNQTk5N1VJSGF1eUlSQVBCZk5KcXhzR2ZPdFhFZTdUWGQwVTA3OU9hOXF2QzNJZHdja2dLNG9sV3F4bmtBUS04WnpsMFB4MGJGTVdCekR2SENuTDRJMUd0bnpVZ212R3NIdnlhamY5Rk1qbXFkek1pNnp2b3NBdV9hcXFiYVd6SENRRmV0VlpjaEllbE94?oc=5",
+            "published_at": "2026-12-27T05:46:05+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15192,
+          22.46177
+        ]
+      },
+      "properties": {
+        "id": "d2d50bcc326c2e30",
+        "title": "大埔公路私家車疑失控自炒　車頭毀爛零件外露　網民：爛晒",
+        "summary": "大埔發生交通意外。今早（27日）10時許，一輛私家車沿大埔公路大窩段往大埔方向行駛，駛至大埔頭原水抽水站附近時，懷疑失控「自炒」，意外中無人 在Google 追蹤《香港01》 港聞 突發 大埔公路私家",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "大埔公路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 835810,
+        "hk80_easting": 833700,
+        "nearest_lamppost": "VE2201 (55m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426183/大埔公路私家車疑失控自炒-車頭毀爛零件外露-網民-爛晒",
+        "published_at": "2026-12-27T05:37:24+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "大埔公路私家車疑失控自炒　車頭毀爛零件外露　網民：爛晒",
+            "url": "https://www.hk01.com/突發/60426183/大埔公路私家車疑失控自炒-車頭毀爛零件外露-網民-爛晒",
+            "published_at": "2026-12-27T05:37:24+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -26,9 +162,9 @@ window.WISER_NEWS_DATA = {
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "洪水橋",
+        "location_name": "洪水橋洪亮路",
         "has_location": true,
-        "loc_precision": "district",
+        "loc_precision": "exact",
         "hk80_northing": 832628,
         "hk80_easting": 817606,
         "nearest_lamppost": "AD2834 (75m)",
@@ -37,7 +173,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227092806185-1227_00822_001.html",
         "published_at": "2026-12-27T04:42:51.171423+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -45,7 +181,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227092806185-1227_00822_001.html",
             "published_at": "2026-12-27T04:42:51.171423+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "洪水橋洪亮路車房起火波及兩車 10人疏散無人傷",
+            "url": "https://hk.news.yahoo.com/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E6%B4%AA%E4%BA%AE%E8%B7%AF%E8%BB%8A%E6%88%BF%E8%B5%B7%E7%81%AB%E6%B3%A2%E5%8F%8A%E5%85%A9%E8%BB%8A-10%E4%BA%BA%E7%96%8F%E6%95%A3%E7%84%A1%E4%BA%BA%E5%82%B7-040000975.html",
+            "published_at": "2026-12-26T20:00:00+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "Yahoo 香港新聞"
         ]
       }
     },
@@ -227,6 +374,45 @@ window.WISER_NEWS_DATA = {
             "title": "僱主及僱員在寒冷天氣應採取預防措施",
             "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122700001.htm",
             "published_at": "2026-12-26T22:45:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12942,
+          22.35543
+        ]
+      },
+      "properties": {
+        "id": "2e233a6c0c6c230d",
+        "title": "葵涌道Tesla撞倒過路15歲少年致昏迷 男司機涉危駕被捕",
+        "summary": "葵涌凌晨發生嚴重交通意外。今日（27日）凌晨1時許，一輛載有多名乘客的Tesla電動車沿葵涌道往葵興方向行駛，當駛至葵翠邨對開時，疑收掣不及撞倒一名正在過路的15歲少年。少年頭及腰部受傷陷入昏迷，幸仍",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "葵涌道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 824035,
+        "hk80_easting": 831380,
+        "nearest_lamppost": "FA6043 (8m)",
+        "source": "Yahoo 香港新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.news.yahoo.com/%E8%91%B5%E6%B6%8C%E9%81%93tesla%E6%92%9E%E5%80%92%E9%81%8E%E8%B7%AF15%E6%AD%B2%E5%B0%91%E5%B9%B4%E8%87%B4%E6%98%8F%E8%BF%B7-%E7%94%B7%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E6%8D%95-043000551.html",
+        "published_at": "2026-12-26T20:30:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "葵涌道Tesla撞倒過路15歲少年致昏迷 男司機涉危駕被捕",
+            "url": "https://hk.news.yahoo.com/%E8%91%B5%E6%B6%8C%E9%81%93tesla%E6%92%9E%E5%80%92%E9%81%8E%E8%B7%AF15%E6%AD%B2%E5%B0%91%E5%B9%B4%E8%87%B4%E6%98%8F%E8%BF%B7-%E7%94%B7%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E6%8D%95-043000551.html",
+            "published_at": "2026-12-26T20:30:00+00:00",
             "tier": "media"
           }
         ]
