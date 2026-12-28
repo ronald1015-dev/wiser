@@ -1,15 +1,93 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-28T20:32:15.744880+00:00",
-    "total_records": 271,
-    "mapped_records": 183,
-    "unmapped_records": 88,
-    "new_events": 1,
-    "merged_reports": 15,
+    "generated_at": "2026-12-28T22:33:07.976177+00:00",
+    "total_records": 275,
+    "mapped_records": 186,
+    "unmapped_records": 89,
+    "new_events": 4,
+    "merged_reports": 21,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16843,
+          22.44724
+        ]
+      },
+      "properties": {
+        "id": "5d3a6865bc59ca9a",
+        "title": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
+        "summary": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "大埔廣安大廈",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 834201,
+        "hk80_easting": 835399,
+        "nearest_lamppost": "AE0242 (72m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229050454547-1229_00822_001.html",
+        "published_at": "2026-12-28T22:31:59.521195+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229050454547-1229_00822_001.html",
+            "published_at": "2026-12-28T22:31:59.521195+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.97482,
+          22.39848
+        ]
+      },
+      "properties": {
+        "id": "150cb485398177e9",
+        "title": "屯門避風塘對開有貨船起火 初步懷疑機房電器短路引發火警 - TVB",
+        "summary": "屯門避風塘對開有貨船起火 初步懷疑機房電器短路引發火警 &nbsp;&nbsp; TVB",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "屯門",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 828815,
+        "hk80_easting": 815462,
+        "nearest_lamppost": "FB2734 (56m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQNENhUnR5amRoeHVZX2NOWVA0R3ZoT1V4b3JSdV8wSTlzc0lXWmlXZGs5RTlNeElfN2dLUmptT2ZvMU83Q1dyeTdYcTFHUWxFV1pTdjZ0bm1nSl9hLTQ2VFF3bWdPMEw0TkROREYtVUVuZUFYaldRQ0gyNVBjWm1TUkZrUDdUUUYtNWpHQVFPM0t3RjRJQkR4emFsajBMVGE1LTF6cnktMi1KNzBHSXhDWVZBUFhGN0hZenN1MFlvaDZkc0V6QXdVTE5ueGptZ1JlVGQ1WE94MEtPRHdmZUg0MUpaSHNWamhxMUlEWjlvZTU4NHFtb1BQdkRHYjE4OEVibkZaZE5SOWk4Z0pXbUZoZmNyRGxQWUpKV1pOOHBnTjR3OUNpcF9ER2RHelhyUkpvaWxpUUZyRVVjeDZJRk1HRlg1cDJjN05ZQTVqcTNPak9hZ2NRaGhUN2xKV0pQNTRESlFoNXlTQnFPVE1wYWJWUXlzTm95RC1NUThfYUhsSQ?oc=5",
+        "published_at": "2026-12-28T19:05:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "屯門避風塘對開有貨船起火 初步懷疑機房電器短路引發火警 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQNENhUnR5amRoeHVZX2NOWVA0R3ZoT1V4b3JSdV8wSTlzc0lXWmlXZGs5RTlNeElfN2dLUmptT2ZvMU83Q1dyeTdYcTFHUWxFV1pTdjZ0bm1nSl9hLTQ2VFF3bWdPMEw0TkROREYtVUVuZUFYaldRQ0gyNVBjWm1TUkZrUDdUUUYtNWpHQVFPM0t3RjRJQkR4emFsajBMVGE1LTF6cnktMi1KNzBHSXhDWVZBUFhGN0hZenN1MFlvaDZkc0V6QXdVTE5ueGptZ1JlVGQ1WE94MEtPRHdmZUg0MUpaSHNWamhxMUlEWjlvZTU4NHFtb1BQdkRHYjE4OEVibkZaZE5SOWk4Z0pXbUZoZmNyRGxQWUpKV1pOOHBnTjR3OUNpcF9ER2RHelhyUkpvaWxpUUZyRVVjeDZJRk1HRlg1cDJjN05ZQTVqcTNPak9hZ2NRaGhUN2xKV0pQNTRESlFoNXlTQnFPVE1wYWJWUXlzTm95RC1NUThfYUhsSQ?oc=5",
+            "published_at": "2026-12-28T19:05:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -140,6 +218,39 @@ window.WISER_NEWS_DATA = {
         ],
         "sources_list": [
           "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "14b8e994e6c13fc7",
+        "title": "環球動態｜AI基建推高物價成聯儲局新憂，沃什掌舵加息周期陷兩難 - etnet 經濟通",
+        "summary": "環球動態｜AI基建推高物價成聯儲局新憂，沃什掌舵加息周期陷兩難 &nbsp;&nbsp; etnet 經濟通",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZllzZU96ZDdfWGl3MllobmZJM2xhRkFyTUNjaGZZSFJpajJZZzhvNGxCVGFqZURyZi0wVXhGVGo1c0k4X3VHTFNlT2dOd0ZXUi1UYTBNeGNTU0ZSWjZCUXNfU0ZmMDcwOGxtejVTMGRuRkNISS1JX0loTXkyVm1MX0t1MXVwYS1tUk5fbFFRcldEcjFVSnI1M1h5dkJYUm9W?oc=5",
+        "published_at": "2026-12-28T15:15:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "環球動態｜AI基建推高物價成聯儲局新憂，沃什掌舵加息周期陷兩難 - etnet 經濟通",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZllzZU96ZDdfWGl3MllobmZJM2xhRkFyTUNjaGZZSFJpajJZZzhvNGxCVGFqZURyZi0wVXhGVGo1c0k4X3VHTFNlT2dOd0ZXUi1UYTBNeGNTU0ZSWjZCUXNfU0ZmMDcwOGxtejVTMGRuRkNISS1JX0loTXkyVm1MX0t1MXVwYS1tUk5fbFFRcldEcjFVSnI1M1h5dkJYUm9W?oc=5",
+            "published_at": "2026-12-28T15:15:00+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -10919,6 +11030,45 @@ window.WISER_NEWS_DATA = {
             "title": "(多圖多片) 黑雨警告│多區水浸成澤國市民狼狽- 香港 - 香港文匯報",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uMnZlc1k5R3dQcFdta1BQWDFvSk5OYWhWaU1rMzJqbTdXSjZvSU9TY09RcnZvbGZhSGFUMDBUZWFPbm1PYTJ6dGxuejVMckZPaDNBeXlNT1lyNTRYMnl3eVVRQVc0QU5zRWMwQ1FhdWJvajlVTU9z?oc=5",
             "published_at": "2026-06-18T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16843,
+          22.44724
+        ]
+      },
+      "properties": {
+        "id": "69c5e8b98ed59d17",
+        "title": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰 - on.cc東網",
+        "summary": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰 &nbsp;&nbsp; on.cc東網",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "大埔廣安大廈",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 834201,
+        "hk80_easting": 835399,
+        "nearest_lamppost": "AE0242 (72m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdEkwWjFPcmVrT2psLXhxeXRGVmxqMTk3M1BZNzh6YWNDUVJWcHM0Vk5qaEpXcWMza0plSTYxc2VhTUJSamh2TGtjaTJxem5veHJkN1JOZ24xbGQtckNOTWcxTVFiNnFmdVNjdWtFT29US0c2Ml9yOTlRLXVzWk55RmlOQUpCVDB0X0Jr?oc=5",
+        "published_at": "2025-12-29T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdEkwWjFPcmVrT2psLXhxeXRGVmxqMTk3M1BZNzh6YWNDUVJWcHM0Vk5qaEpXcWMza0plSTYxc2VhTUJSamh2TGtjaTJxem5veHJkN1JOZ24xbGQtckNOTWcxTVFiNnFmdVNjdWtFT29US0c2Ml9yOTlRLXVzWk55RmlOQUpCVDB0X0Jr?oc=5",
+            "published_at": "2025-12-29T08:00:00+00:00",
             "tier": "media"
           }
         ]
