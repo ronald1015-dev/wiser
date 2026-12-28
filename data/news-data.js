@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-28T08:55:53.248571+00:00",
-    "total_records": 240,
-    "mapped_records": 164,
-    "unmapped_records": 76,
-    "new_events": 6,
-    "merged_reports": 22,
+    "generated_at": "2026-12-28T10:48:06.428866+00:00",
+    "total_records": 251,
+    "mapped_records": 171,
+    "unmapped_records": 80,
+    "new_events": 11,
+    "merged_reports": 21,
     "ai_enabled": true
   },
   "features": [
@@ -36,13 +36,440 @@ window.WISER_NEWS_DATA = {
         "source_tier": "media",
         "has_social": false,
         "url": "https://www.hk01.com/突發/60426589/葵青至荃灣一帶疑電壓驟降-消防接獲逾20宗困𨋢及警鐘鳴響報告",
-        "published_at": "2026-12-28T08:50:20+00:00",
-        "report_count": 1,
+        "published_at": "2026-12-28T10:46:50.990788+00:00",
+        "report_count": 2,
         "reports": [
           {
             "source": "HK01 香港01",
             "title": "葵青至荃灣一帶疑電壓驟降　消防接獲逾20宗困𨋢及警鐘鳴響報告",
             "url": "https://www.hk01.com/突發/60426589/葵青至荃灣一帶疑電壓驟降-消防接獲逾20宗困𨋢及警鐘鳴響報告",
+            "published_at": "2026-12-28T08:50:20+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "荃葵青一帶疑電壓驟降 半小時錄近卅宗困𨋢及警鐘鳴響",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228165654533-1228_00822_001.html",
+            "published_at": "2026-12-28T10:46:50.990788+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "on.cc 東網"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.00148,
+          22.45779
+        ]
+      },
+      "properties": {
+        "id": "dce45c9d1865d99e",
+        "title": "天水圍巴士疑「尿袋」爆炸 燒爛背囊嚇煞乘客",
+        "summary": "天水圍巴士疑「尿袋」爆炸 燒爛背囊嚇煞乘客",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "天水圍",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 835379,
+        "hk80_easting": 818215,
+        "nearest_lamppost": "BD4375 (44m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228165700932-1228_00822_001.html",
+        "published_at": "2026-12-28T10:46:50.990751+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "天水圍巴士疑「尿袋」爆炸 燒爛背囊嚇煞乘客",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228165700932-1228_00822_001.html",
+            "published_at": "2026-12-28T10:46:50.990751+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2136,
+          22.2878
+        ]
+      },
+      "properties": {
+        "id": "921757d78008bc1c",
+        "title": "除夕特別交通及運輸安排（附圖）",
+        "summary": "運輸署今日（十二月二十八日）提醒市民，為配合在維多利亞港舉行的煙花匯演及相關節慶活動，除夕（十二月三十一日）將實施以下特別交通及運輸安排： 道路封閉 港島中區、山頂、灣仔及東區一帶路段將由下午二時起，",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "東區走廊",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "42344 (16m)",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800521.htm",
+        "published_at": "2026-12-28T10:22:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "除夕特別交通及運輸安排（附圖）",
+            "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800521.htm",
+            "published_at": "2026-12-28T10:22:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12742,
+          22.35824
+        ]
+      },
+      "properties": {
+        "id": "31c8a4916b17a600",
+        "title": "中電：葵涌一組132千伏輸電線路疑受干擾致短暫電壓驟降",
+        "summary": "中電表示，下午約4時15分，位於葵涌區內一組132千伏輸電線路懷疑受第三方工程干擾，引致短暫電壓驟降，期間電力供應沒有中斷。 中電表示，電壓驟降期間，部分客戶可能會出現燈光轉暗或閃爍情況，一些對電壓改",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "葵涌一組132千伏輸電線路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 824346,
+        "hk80_easting": 831174,
+        "nearest_lamppost": "DC0115 (37m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883143-20261228.htm",
+        "published_at": "2026-12-28T10:20:04+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "中電：葵涌一組132千伏輸電線路疑受干擾致短暫電壓驟降",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883143-20261228.htm",
+            "published_at": "2026-12-28T10:20:04+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22908,
+          22.33621
+        ]
+      },
+      "properties": {
+        "id": "6e7242411dfe69a3",
+        "title": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 - on.cc東網",
+        "summary": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 &nbsp;&nbsp; on.cc東網",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "飛鵝山道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821906,
+        "hk80_easting": 841646,
+        "nearest_lamppost": "K9912 (33m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEI5ZlZtYU92LTAza3dxbUczNi1qdzdBdzktLTNZY29EX1pSN0F4UnJmTURVM2wzNkFmQzJkVU1vMzhfdW9xZDJEQVd5QzZkU1BiVGdvbm9qVkhVOXBsbzlsdG9VUHF6T29jamlFcUl4V3ZnTHhvOWhSVmx5ckFYNkw3OG1FeTRmcjJz?oc=5",
+        "published_at": "2026-12-28T09:56:15+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEI5ZlZtYU92LTAza3dxbUczNi1qdzdBdzktLTNZY29EX1pSN0F4UnJmTURVM2wzNkFmQzJkVU1vMzhfdW9xZDJEQVd5QzZkU1BiVGdvbm9qVkhVOXBsbzlsdG9VUHF6T29jamlFcUl4V3ZnTHhvOWhSVmx5ckFYNkw3OG1FeTRmcjJz?oc=5",
+            "published_at": "2026-12-28T09:56:15+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山道山泥傾瀉 40多歲男子被救出後證實不治 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPWjN2bFlQLWdqVjM4ZjI3MTQwNU5xMGZNN2RKLUY1YXd4cUZRbHpSSFNnRFBERU1rd3BuZnIxT2dLSWxXLXRVRTF3dGFTYTMxaXJZMFpnQzNtMlk0UUhVY3BvMld6b1dRUkFDWlNWTmVIbFJwSUg0QW93U2puZVprLXFRUHZSVmJqT3hibzgzcU9Fb240RHNYdVUzQlVoU1lKUU91MGgxYlpCWWp3MUxaV1F6UndBQXJnalVoUzVILVk2cFJybFpmQ2NfQnpmMXAyWGJhenByaEdiMXdmMk9QRnJ4Ym5JdkxMY0lXS2tKMGc1NzJOSlZ3NUZENmJhVEFBTmFabjZ2aXNyZGJDakdsTFRHeTRqMzNOdFp2cHpoOWZlYXJzSENxV2J0Ti05Qlh6dnFodHR5SElDUQ?oc=5",
+            "published_at": "2026-12-28T09:54:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "3ad35d7f8973e4af",
+        "title": "飛鵝山護土牆工程期間疑有泥石塌下　一男工遭壓住當場死亡",
+        "summary": "飛鵝山有護土牆在工程期間，懷疑有泥石塌下，一名工人被困，當場不治。今午（28日）近5時，警方接報指，飛鵝山近芙蓉泌發生山泥傾瀉，一名男子被困 在Google 追蹤《香港01》 港聞 突發 飛鵝山護土牆",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426631/飛鵝山護土牆工程期間疑有泥石塌下-一男工遭壓住當場死亡",
+        "published_at": "2026-12-28T09:52:40+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山護土牆工程期間疑有泥石塌下　一男工遭壓住當場死亡",
+            "url": "https://www.hk01.com/突發/60426631/飛鵝山護土牆工程期間疑有泥石塌下-一男工遭壓住當場死亡",
+            "published_at": "2026-12-28T09:52:40+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "428a581d32b3a36b",
+        "title": "飛鵝山芙蓉泌村塌山泥 男子被活埋當場死亡 疑涉護土牆工程意外 - 星島頭條",
+        "summary": "飛鵝山芙蓉泌村塌山泥 男子被活埋當場死亡 疑涉護土牆工程意外 &nbsp;&nbsp; 星島頭條",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNSWd1bWllSFJiejBMMzVCR2hxODhIbm9kbUM2dGRTaW80bVhyVTFYTWhDYUlVRlo3dzZLUHM3QlV5Z2pWSTRwQjMtRUxUSU5LWkx5ZlR1aWZfeTM1eTZYdURlTlh6d0xSWWx4cENwOGRYQUg5aWVQN0V5RGFMbmJXeUptM0NTMng3NGdVdEN5ZDM5d1c1RzB1NHJmUld6MmZ6YXk4cVBjbjlJaUYzeE8zalBSREk1S3ZOVWNLU2ZFekRxa3puMERReG45WDNsZm5GYUk1MWVIS2hWamFzMXU1aUY2TnBuZHJZREEtYlpBVDJ4dV9OVTZDZzI2SmhMZ2hrQWxZd2VCUHZaWmxPeDNDQ2R1WmRkRmNFTnE5aGwtcmlYRWd6cm5sLURFUzdoeEtsRm5WNVhqWElQWXZHQ1NmYzNZMTRRczdrSHJabUIzLVlhSGJoa0NxUFJwaXBJdWRXWFhPYWtZN0xBR2RsaVFqMHBWVXdxZjdRdXZjdTljb2pCQWZwUkhpZldsSzlZeXlwdHI3SzBFV01wem5IcHlIb3BnWEEwbTlXMXp3Qm1lbVM?oc=5",
+        "published_at": "2026-12-28T09:42:05+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "飛鵝山芙蓉泌村塌山泥 男子被活埋當場死亡 疑涉護土牆工程意外 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNSWd1bWllSFJiejBMMzVCR2hxODhIbm9kbUM2dGRTaW80bVhyVTFYTWhDYUlVRlo3dzZLUHM3QlV5Z2pWSTRwQjMtRUxUSU5LWkx5ZlR1aWZfeTM1eTZYdURlTlh6d0xSWWx4cENwOGRYQUg5aWVQN0V5RGFMbmJXeUptM0NTMng3NGdVdEN5ZDM5d1c1RzB1NHJmUld6MmZ6YXk4cVBjbjlJaUYzeE8zalBSREk1S3ZOVWNLU2ZFekRxa3puMERReG45WDNsZm5GYUk1MWVIS2hWamFzMXU1aUY2TnBuZHJZREEtYlpBVDJ4dV9OVTZDZzI2SmhMZ2hrQWxZd2VCUHZaWmxPeDNDQ2R1WmRkRmNFTnE5aGwtcmlYRWd6cm5sLURFUzdoeEtsRm5WNVhqWElQWXZHQ1NmYzNZMTRRczdrSHJabUIzLVlhSGJoa0NxUFJwaXBJdWRXWFhPYWtZN0xBR2RsaVFqMHBWVXdxZjdRdXZjdTljb2pCQWZwUkhpZldsSzlZeXlwdHI3SzBFV01wem5IcHlIb3BnWEEwbTlXMXp3Qm1lbVM?oc=5",
+            "published_at": "2026-12-28T09:42:05+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13381,
+          22.34338
+        ]
+      },
+      "properties": {
+        "id": "e22c1fd956c2a591",
+        "title": "消防接21宗困升降機及4宗火警鐘鳴響報告涉葵涌、荃灣、青衣等",
+        "summary": "本港下午發生多宗被困升降機事故。 消防處表示，荃灣、葵涌、青衣及梨木樹一帶發生電壓驟降，共接獲21宗有人被困升降機及4宗火警鐘鳴響報告，救援及跟進行動已全部完成。 編輯：陳樂謙",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822700,
+        "hk80_easting": 831832,
+        "nearest_lamppost": "VC0579 (135m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883138-20261228.htm",
+        "published_at": "2026-12-28T09:28:49+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "消防接21宗困升降機及4宗火警鐘鳴響報告涉葵涌、荃灣、青衣等",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883138-20261228.htm",
+            "published_at": "2026-12-28T09:28:49+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "3ef663dc3c42c622",
+        "title": "爆炸品案脫罪被告吳子樂認串謀煽惑暴動　明年3月24日判刑",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674809",
+        "published_at": "2026-12-28T09:16:33+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "爆炸品案脫罪被告吳子樂認串謀煽惑暴動　明年3月24日判刑",
+            "url": "https://news.now.com/home/local/player?newsId=674809",
+            "published_at": "2026-12-28T09:16:33+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "d0363ae5d5c9ed33",
+        "title": "黃斌墮樓｜AI MALL發訃告　指公司事務由聯合創始人吳磊接手",
+        "summary": "AIGV公司創辦人黃斌（洋名WILL），前晚（26日）被發現在尖沙咀梳士巴利道18號一間酒店墮樓身亡，終年44歲。其旗下公司AI MALL今日（28日）向合作夥 在Google 追蹤《香港01》 港聞",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "尖沙咀梳士巴利道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426588/黃斌墮樓-ai-mall發訃告-指公司事務由聯合創始人吳磊接手",
+        "published_at": "2026-12-28T09:07:19+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "黃斌墮樓｜AI MALL發訃告　指公司事務由聯合創始人吳磊接手",
+            "url": "https://www.hk01.com/突發/60426588/黃斌墮樓-ai-mall發訃告-指公司事務由聯合創始人吳磊接手",
+            "published_at": "2026-12-28T09:07:19+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "ce38d751cdd429ca",
+        "title": "荃葵青電壓驟降 錄逾20宗被困升降機 中電：疑涉第三方工程干擾 - 星島頭條",
+        "summary": "荃葵青電壓驟降 錄逾20宗被困升降機 中電：疑涉第三方工程干擾 &nbsp;&nbsp; 星島頭條",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPS3JBWFlEQmNPVWs3ZGlpeExDRUpqaHR3M3lfbVFnaEdYV05rS0JuWHVsUDZDZkZPZExkNWpaZG5iaFhoemUxUHI0ZlZiRFRJU2JJWE9kU0ZSQ2M2OHNMMWFxNkYwUnZweWxMV1U3QmpFWEptQWNaWXJoenlHOFF6TWxkTEVFYXp1dHUwenRvWG1uai1VN3FCQmFhcmtZaTBUdV9fd2Q5UWVnVk14T2J2M1lzbE9fYUdxQzN1Y3p5X2R1eUY2dDlxUHRKZk1nUnA1bXUxSzVBeUkzXzE5TmdyRDBCWFlUMTd2N2swdWl4bHBlYnZ4QWNPczF4djRKQ1psZEZpMkh1UmV3ZXN3VmxncmNNdEJkcEhvSFp3YTctX3hRNm1fMVlsMEI0cjBMaWd2bVhObUwyM2wtUWVhV2lOSkV1MDREdjduQmpoT2RlQVVrSE4tdTl6ZTJKUDdmTHdBZ3UwcWRoOFpwa1NyTTJ1WFdxVXI4ZDlzMTMtdkc3Um9rcVdUazFyblY5VzE3R3RuNkRKcUo4ckJRRHc?oc=5",
+        "published_at": "2026-12-28T08:52:15+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "荃葵青電壓驟降 錄逾20宗被困升降機 中電：疑涉第三方工程干擾 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPS3JBWFlEQmNPVWs3ZGlpeExDRUpqaHR3M3lfbVFnaEdYV05rS0JuWHVsUDZDZkZPZExkNWpaZG5iaFhoemUxUHI0ZlZiRFRJU2JJWE9kU0ZSQ2M2OHNMMWFxNkYwUnZweWxMV1U3QmpFWEptQWNaWXJoenlHOFF6TWxkTEVFYXp1dHUwenRvWG1uai1VN3FCQmFhcmtZaTBUdV9fd2Q5UWVnVk14T2J2M1lzbE9fYUdxQzN1Y3p5X2R1eUY2dDlxUHRKZk1nUnA1bXUxSzVBeUkzXzE5TmdyRDBCWFlUMTd2N2swdWl4bHBlYnZ4QWNPczF4djRKQ1psZEZpMkh1UmV3ZXN3VmxncmNNdEJkcEhvSFp3YTctX3hRNm1fMVlsMEI0cjBMaWd2bVhObUwyM2wtUWVhV2lOSkV1MDREdjduQmpoT2RlQVVrSE4tdTl6ZTJKUDdmTHdBZ3UwcWRoOFpwa1NyTTJ1WFdxVXI4ZDlzMTMtdkc3Um9rcVdUazFyblY5VzE3R3RuNkRKcUo4ckJRRHc?oc=5",
+            "published_at": "2026-12-28T08:52:15+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.11996,
+          22.35987
+        ]
+      },
+      "properties": {
+        "id": "ee496b6c014c32cf",
+        "title": "葵涌輸電線路疑受第三方工程干擾　荃葵青電壓驟降錄21宗困𨋢報告",
+        "summary": "葵青至荃灣一帶懷疑電壓驟降。今日（28日）下午4時15分前後，該區懷疑電壓驟降，部份地區電燈明顯閃爍一下；有身處葵涌的網民則指聽到巨響。下午4 在Google 追蹤《香港01》 港聞 突發 葵涌輸電線",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌輸電線路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 824526,
+        "hk80_easting": 830406,
+        "nearest_lamppost": "FA9725 (39m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426589/葵涌輸電線路疑受第三方工程干擾-荃葵青電壓驟降錄21宗困𨋢報告",
+        "published_at": "2026-12-28T08:50:20+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "葵涌輸電線路疑受第三方工程干擾　荃葵青電壓驟降錄21宗困𨋢報告",
+            "url": "https://www.hk01.com/突發/60426589/葵涌輸電線路疑受第三方工程干擾-荃葵青電壓驟降錄21宗困𨋢報告",
             "published_at": "2026-12-28T08:50:20+00:00",
             "tier": "media"
           }
