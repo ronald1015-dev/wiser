@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-27T22:28:18.778499+00:00",
-    "total_records": 216,
-    "mapped_records": 145,
-    "unmapped_records": 71,
-    "new_events": 0,
-    "merged_reports": 17,
+    "generated_at": "2026-12-28T00:43:35.980691+00:00",
+    "total_records": 221,
+    "mapped_records": 148,
+    "unmapped_records": 73,
+    "new_events": 5,
+    "merged_reports": 14,
     "ai_enabled": true
   },
   "features": [
@@ -36,7 +36,7 @@
         "source_tier": "media",
         "has_social": false,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130937394-1227_00822_001.html",
-        "published_at": "2026-12-27T22:27:32.604588+00:00",
+        "published_at": "2026-12-28T00:42:49.061543+00:00",
         "report_count": 3,
         "reports": [
           {
@@ -65,6 +65,197 @@
           "on.cc 東網",
           "HK01 香港01",
           "星島頭條"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "bf621527366340ac",
+        "title": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
+        "summary": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "洪水橋",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228072115535-1228_00822_001.html",
+        "published_at": "2026-12-28T00:42:49.061512+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228072115535-1228_00822_001.html",
+            "published_at": "2026-12-28T00:42:49.061512+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "洪水橋私家車與電單車相撞　鐵騎士頭流血重傷　昏迷送院搶救",
+            "url": "https://www.hk01.com/突發/60426337/洪水橋私家車與電單車相撞-鐵騎士頭流血重傷-昏迷送院搶救",
+            "published_at": "2026-12-27T23:38:11+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "3cd6ee1fe96f2204",
+        "title": "回顧2026｜八大里程碑一文看：五年規劃落地、太空人黎家盈創歷史",
+        "summary": "【2026年/大事回顧/北部都會區/黎家盈/APEC】2026年步入尾聲，香港今年創下對經濟社會民生有深遠影響的「第一次」，包括公布香港首份五年規劃、首 在Google 追蹤《香港01》 港聞 政情 ",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/政情/60425450/回顧2026-八大里程碑一文看-五年規劃落地-太空人黎家盈創歷史",
+        "published_at": "2026-12-27T23:00:40+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "回顧2026｜八大里程碑一文看：五年規劃落地、太空人黎家盈創歷史",
+            "url": "https://www.hk01.com/政情/60425450/回顧2026-八大里程碑一文看-五年規劃落地-太空人黎家盈創歷史",
+            "published_at": "2026-12-27T23:00:40+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "1948a873ab2367d9",
+        "title": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 - 香港財經時報HKBT",
+        "summary": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 &nbsp;&nbsp; 香港財經時報HKBT",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQMnNyZHpXUHkyRHdPVmRVdndIUlJsNm1kNDBmaFQ3eFZDUG1OUjIwWVdvU0h0cmdoSWhYTURQSXQySks2eWRuX0JWTVpDUXBKUUxLRl9TN0FHTWc3N01qamJqQXFlQ3JQTjY3ZFJpNUVnR0VvWk1IbFpNb1RIdmhHRi1uajhsbWFBTnZ3cWlXTDFGN0NJckxhNmNKWGw0QkJFVUFMNUtubzRvMTl6a1lWVWpHT2trRlhhZm56dG40Nnp1TWwzV0VYQjFEdk1GbTZteERDTEdPMEU3ejdDMEI2R0d3b052QXFsSlZaY0wxZlNOYmp3WU9hMEpCTERTcE9sQnlUeWNjVzA1bHJNVVZzRDUzRnBOaGlqSjViQmlEM3VrTDV5TUk5REdyNXJVdWVzMVR5OG90R1JfMHdpVjdpM050aVItQmgzN2sw?oc=5",
+        "published_at": "2026-12-27T23:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 - 香港財經時報HKBT",
+            "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQMnNyZHpXUHkyRHdPVmRVdndIUlJsNm1kNDBmaFQ3eFZDUG1OUjIwWVdvU0h0cmdoSWhYTURQSXQySks2eWRuX0JWTVpDUXBKUUxLRl9TN0FHTWc3N01qamJqQXFlQ3JQTjY3ZFJpNUVnR0VvWk1IbFpNb1RIdmhHRi1uajhsbWFBTnZ3cWlXTDFGN0NJckxhNmNKWGw0QkJFVUFMNUtubzRvMTl6a1lWVWpHT2trRlhhZm56dG40Nnp1TWwzV0VYQjFEdk1GbTZteERDTEdPMEU3ejdDMEI2R0d3b052QXFsSlZaY0wxZlNOYmp3WU9hMEpCTERTcE9sQnlUeWNjVzA1bHJNVVZzRDUzRnBOaGlqSjViQmlEM3VrTDV5TUk5REdyNXJVdWVzMVR5OG90R1JfMHdpVjdpM050aVItQmgzN2sw?oc=5",
+            "published_at": "2026-12-27T08:53:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "香港基建工程新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "4cbc7abd225f7bd7",
+        "title": "僱主及僱員在寒冷天氣應採取預防措施",
+        "summary": "電台及電視台當值宣布員注意： 請立即播出下列特別報告，並在寒冷天氣警告生效時多次重播： 勞工處提醒僱主，由於寒冷天氣警告生效，僱主應採取適當的預防措施，例如提醒須在戶外或偏遠地方工作的僱員穿着合適的禦",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122700674.htm",
+        "published_at": "2026-12-27T22:45:28+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "僱主及僱員在寒冷天氣應採取預防措施",
+            "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122700674.htm",
+            "published_at": "2026-12-27T22:45:28+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2071,
+          22.32863
+        ]
+      },
+      "properties": {
+        "id": "88743057690c1479",
+        "title": "九龍灣麗晶花園有單位起火 三人不適送院 - TVB",
+        "summary": "九龍灣麗晶花園有單位起火 三人不適送院 &nbsp;&nbsp; TVB",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "九龍灣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 821066,
+        "hk80_easting": 839382,
+        "nearest_lamppost": "AF2169 (34m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQcUlxYjNYOHd1cUNpUkNyc0xBT0gxMjlLMXRkZE9kbnpRbDdNQXV6Ykhkenh6NVFUa1RmTXZabmt5R0g5YWtRWnVQaHFGbXRBelVuYnJGeXFDT2ZpNGI2bTNmSjVGRk5xR3hKcXY3dkl0NzhNOUlFM05Kejd6VG1zX2NURHl6dDJQeFFjU3VVWUZkTkZHSDRFd01VRkV0UE5ZNzNmYV85eGwwT1VrdG1STHQ0bV8ta05SYlQzckVwc3RLQTNoSU9wRElORkZNSnZXclQ1NjFXNVRNNEVucVRYX1l4bmhQbkVZaUNvQjNBbHF6SDZNOGJyX284VlJLVVdiSDNzWlRXQ01iOWtHR3N2OXJsMTlwT2Rxc0s0Y3VpOA?oc=5",
+        "published_at": "2026-12-27T22:30:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "九龍灣麗晶花園有單位起火 三人不適送院 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQcUlxYjNYOHd1cUNpUkNyc0xBT0gxMjlLMXRkZE9kbnpRbDdNQXV6Ykhkenh6NVFUa1RmTXZabmt5R0g5YWtRWnVQaHFGbXRBelVuYnJGeXFDT2ZpNGI2bTNmSjVGRk5xR3hKcXY3dkl0NzhNOUlFM05Kejd6VG1zX2NURHl6dDJQeFFjU3VVWUZkTkZHSDRFd01VRkV0UE5ZNzNmYV85eGwwT1VrdG1STHQ0bV8ta05SYlQzckVwc3RLQTNoSU9wRElORkZNSnZXclQ1NjFXNVRNNEVucVRYX1l4bmhQbkVZaUNvQjNBbHF6SDZNOGJyX284VlJLVVdiSDNzWlRXQ01iOWtHR3N2OXJsMTlwT2Rxc0s0Y3VpOA?oc=5",
+            "published_at": "2026-12-27T22:30:00+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -566,39 +757,6 @@
     },
     {
       "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "1948a873ab2367d9",
-        "title": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 - 香港財經時報HKBT",
-        "summary": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 &nbsp;&nbsp; 香港財經時報HKBT",
-        "category": "construction",
-        "priority": "P3",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "香港基建工程新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQMnNyZHpXUHkyRHdPVmRVdndIUlJsNm1kNDBmaFQ3eFZDUG1OUjIwWVdvU0h0cmdoSWhYTURQSXQySks2eWRuX0JWTVpDUXBKUUxLRl9TN0FHTWc3N01qamJqQXFlQ3JQTjY3ZFJpNUVnR0VvWk1IbFpNb1RIdmhHRi1uajhsbWFBTnZ3cWlXTDFGN0NJckxhNmNKWGw0QkJFVUFMNUtubzRvMTl6a1lWVWpHT2trRlhhZm56dG40Nnp1TWwzV0VYQjFEdk1GbTZteERDTEdPMEU3ejdDMEI2R0d3b052QXFsSlZaY0wxZlNOYmp3WU9hMEpCTERTcE9sQnlUeWNjVzA1bHJNVVZzRDUzRnBOaGlqSjViQmlEM3VrTDV5TUk5REdyNXJVdWVzMVR5OG90R1JfMHdpVjdpM050aVItQmgzN2sw?oc=5",
-        "published_at": "2026-12-27T08:53:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "香港基建工程新聞",
-            "title": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 - 香港財經時報HKBT",
-            "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQMnNyZHpXUHkyRHdPVmRVdndIUlJsNm1kNDBmaFQ3eFZDUG1OUjIwWVdvU0h0cmdoSWhYTURQSXQySks2eWRuX0JWTVpDUXBKUUxLRl9TN0FHTWc3N01qamJqQXFlQ3JQTjY3ZFJpNUVnR0VvWk1IbFpNb1RIdmhHRi1uajhsbWFBTnZ3cWlXTDFGN0NJckxhNmNKWGw0QkJFVUFMNUtubzRvMTl6a1lWVWpHT2trRlhhZm56dG40Nnp1TWwzV0VYQjFEdk1GbTZteERDTEdPMEU3ejdDMEI2R0d3b052QXFsSlZaY0wxZlNOYmp3WU9hMEpCTERTcE9sQnlUeWNjVzA1bHJNVVZzRDUzRnBOaGlqSjViQmlEM3VrTDV5TUk5REdyNXJVdWVzMVR5OG90R1JfMHdpVjdpM050aVItQmgzN2sw?oc=5",
-            "published_at": "2026-12-27T08:53:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -767,6 +925,45 @@
             "title": "珍惜生命｜尖沙咀海港城對開67歲男墮海　消防水警合力救起送院",
             "url": "https://www.hk01.com/突發/60426202/珍惜生命-尖沙咀海港城對開67歲男墮海-消防水警合力救起送院",
             "published_at": "2026-12-27T06:34:28+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17503,
+          22.31597
+        ]
+      },
+      "properties": {
+        "id": "5c453f4cc73a9c53",
+        "title": "何文田地產舖「尿袋」充電起火 男職員吸入濃煙不適送院 - 星島頭條",
+        "summary": "何文田地產舖「尿袋」充電起火 男職員吸入濃煙不適送院 &nbsp;&nbsp; 星島頭條",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "何文田",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819664,
+        "hk80_easting": 836078,
+        "nearest_lamppost": "AA6474 (67m)",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPSzkydU1zX281dGxkcUVMdzRYZmdfU1RGd0NYVEhTLWJXUDdlMkMtMTVqTGFNTnBwM29pSjRzNVBlQVQxSllYUm5JRWJCUDdDUF9lalFBLVVwYXFIZTBONklwMXNlRzNqdmRITTlyaDBWems4MmhFUFNtOXJTNjVvZXBNZEd0MENTWmg4cXcxeGhIMklGRFJ3aVFxUWxIMjdTU0xkc200b2lVWHJBTWJLcGRveVlTUUd2UTVjQzJ6RjZSV0ZfQTNIeE9vZFNLbTF5UThjRWE5bDl0SzJHR3BUWnEwT3pCTUlFNEtJMmF0aE1zVGl0Q21TSHRqOWNTRko3Rzl2Q3NrMW9XU0lTN1UxS3hvbEdXZWNHMC1heGxLUVdFQWlUVEFPajNhSDZnS29MaUtqUlRHTHNJUFl2dHIwSnhHSm1EVXlCNXczd2RtNDFsbDJKaWJCWFhpSm5aZmVHM192MW9RVTBjZ1J5LTBFTnFCVQ?oc=5",
+        "published_at": "2026-12-27T05:57:36+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "何文田地產舖「尿袋」充電起火 男職員吸入濃煙不適送院 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPSzkydU1zX281dGxkcUVMdzRYZmdfU1RGd0NYVEhTLWJXUDdlMkMtMTVqTGFNTnBwM29pSjRzNVBlQVQxSllYUm5JRWJCUDdDUF9lalFBLVVwYXFIZTBONklwMXNlRzNqdmRITTlyaDBWems4MmhFUFNtOXJTNjVvZXBNZEd0MENTWmg4cXcxeGhIMklGRFJ3aVFxUWxIMjdTU0xkc200b2lVWHJBTWJLcGRveVlTUUd2UTVjQzJ6RjZSV0ZfQTNIeE9vZFNLbTF5UThjRWE5bDl0SzJHR3BUWnEwT3pCTUlFNEtJMmF0aE1zVGl0Q21TSHRqOWNTRko3Rzl2Q3NrMW9XU0lTN1UxS3hvbEdXZWNHMC1heGxLUVdFQWlUVEFPajNhSDZnS29MaUtqUlRHTHNJUFl2dHIwSnhHSm1EVXlCNXczd2RtNDFsbDJKaWJCWFhpSm5aZmVHM192MW9RVTBjZ1J5LTBFTnFCVQ?oc=5",
+            "published_at": "2026-12-27T05:57:36+00:00",
             "tier": "media"
           }
         ]
