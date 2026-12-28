@@ -1,15 +1,140 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-28T00:43:35.980691+00:00",
-    "total_records": 221,
-    "mapped_records": 148,
-    "unmapped_records": 73,
-    "new_events": 5,
+    "generated_at": "2026-12-28T02:45:55.596322+00:00",
+    "total_records": 225,
+    "mapped_records": 151,
+    "unmapped_records": 74,
+    "new_events": 4,
     "merged_reports": 14,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.20119,
+          22.34227
+        ]
+      },
+      "properties": {
+        "id": "da35d3cf821ab191",
+        "title": "鑽石山地底鹹水管爆裂 黃泥水湧出途人涉水而行",
+        "summary": "鑽石山地底鹹水管爆裂 黃泥水湧出途人涉水而行",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "鑽石山龍蟠街",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 822577,
+        "hk80_easting": 838773,
+        "nearest_lamppost": "AA7583 (6m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228092043281-1228_00822_001.html",
+        "published_at": "2026-12-28T02:45:05.042176+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "鑽石山地底鹹水管爆裂 黃泥水湧出途人涉水而行",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228092043281-1228_00822_001.html",
+            "published_at": "2026-12-28T02:45:05.042176+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜鑽石山龍蟠街爆鹹水管　大量黃泥水湧路面　途經人車受影響",
+            "url": "https://www.hk01.com/突發/60426359/有片-鑽石山龍蟠街爆鹹水管-大量黃泥水湧路面-途經人車受影響",
+            "published_at": "2026-12-28T02:18:55+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "5c15b4be9790f88c",
+        "title": "越秀交通基建(01052.HK)申發額度150億人幣多品種債務融資工具 - AASTOCKS.com",
+        "summary": "越秀交通基建(01052.HK)申發額度150億人幣多品種債務融資工具 &nbsp;&nbsp; AASTOCKS.com",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84dzBOaFZ6dmg3XzBpN2dzRkdKdUJlTW01Y3ZnYmFBUElQcTFoVGcxamI5NzBUSmU0dGxXODl3OGJIUUZaOTU0bW5nUFpXa2pEbzhmS0xHeEQyRF9jOG9sRFBsNUUtbUlKWWYzUVJaX3U?oc=5",
+        "published_at": "2026-12-28T02:02:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "越秀交通基建(01052.HK)申發額度150億人幣多品種債務融資工具 - AASTOCKS.com",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84dzBOaFZ6dmg3XzBpN2dzRkdKdUJlTW01Y3ZnYmFBUElQcTFoVGcxamI5NzBUSmU0dGxXODl3OGJIUUZaOTU0bW5nUFpXa2pEbzhmS0xHeEQyRF9jOG9sRFBsNUUtbUlKWWYzUVJaX3U?oc=5",
+            "published_at": "2026-12-28T02:02:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "香港基建工程新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15529,
+          22.28453
+        ]
+      },
+      "properties": {
+        "id": "be36b2345f467473",
+        "title": "京滬高鐵首次開行一站直達列車 只需4小時8分鐘",
+        "summary": "京滬高鐵首次開行一站直達列車，1318公里只需要4小時8分鐘，行車時間壓縮16分鐘。 新華社報道，早上9時20分，G14次列車由上海虹橋站開往北京南站，同一時間G3次列車由北京南站前往上海虹橋站。 報",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "滬高鐵首次開行一站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 816183,
+        "hk80_easting": 834044,
+        "nearest_lamppost": "33360 (114m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883054-20261228.htm",
+        "published_at": "2026-12-28T01:38:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "京滬高鐵首次開行一站直達列車 只需4小時8分鐘",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883054-20261228.htm",
+            "published_at": "2026-12-28T01:38:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -8380,6 +8505,45 @@ window.WISER_NEWS_DATA = {
             "source": "Google News HK",
             "title": "香港人工島焚化爐發生火警 一人不適送院 - www.hkcna.hk",
             "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vejlKMDNma2tmem4wMk5hczM2U2d3MU9GMEJoem5KRW9pS1JSSlRGcjY3bEo4dEdVUkJqVTFwSlRWeTZKZDgyX0FWREdVTjZ5aGlDTmdnV2pPdExlcF9jRElybF9ndGgwTk9OekNZaw?oc=5",
+            "published_at": "2026-10-27T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22932,
+          22.27698
+        ]
+      },
+      "properties": {
+        "id": "1159cc206e224936",
+        "title": "筲箕灣爆水管│（有片）逾1萬戶受影響水務署爭取今晚凌晨前恢復供水- 香港 - 香港文匯報",
+        "summary": "筲箕灣爆水管│（有片）逾1萬戶受影響水務署爭取今晚凌晨前恢復供水- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "筲箕灣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 815348,
+        "hk80_easting": 841673,
+        "nearest_lamppost": "23531 (92m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mZVJKbFplVV83d0tsXzVsWUVheUlzay1wSlR6TUw1M2w2MGtVUktBUXFmdDh1VDNWUFpNZE9NMFhzMWxJLVFsOFBpbms5YkN3bXoxMXpNNlhTNk1wc2ZJTnEtLXV1NE5zNkJuaXJ2cHBUNnhJaUNV?oc=5",
+        "published_at": "2026-10-27T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "筲箕灣爆水管│（有片）逾1萬戶受影響水務署爭取今晚凌晨前恢復供水- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mZVJKbFplVV83d0tsXzVsWUVheUlzay1wSlR6TUw1M2w2MGtVUktBUXFmdDh1VDNWUFpNZE9NMFhzMWxJLVFsOFBpbms5YkN3bXoxMXpNNlhTNk1wc2ZJTnEtLXV1NE5zNkJuaXJ2cHBUNnhJaUNV?oc=5",
             "published_at": "2026-10-27T07:00:00+00:00",
             "tier": "media"
           }
