@@ -1,15 +1,168 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-28T14:48:24.360375+00:00",
-    "total_records": 266,
-    "mapped_records": 179,
-    "unmapped_records": 87,
-    "new_events": 6,
-    "merged_reports": 30,
+    "generated_at": "2026-12-28T16:44:20.215664+00:00",
+    "total_records": 270,
+    "mapped_records": 184,
+    "unmapped_records": 86,
+    "new_events": 4,
+    "merged_reports": 24,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.97836,
+          22.38068
+        ]
+      },
+      "properties": {
+        "id": "9fe66a63c8f2c716",
+        "title": "屯門三聖邨對開海面船隻起火　黑煙直捲半空　消防車岸邊射水灌救",
+        "summary": "屯門三聖邨對開海面今晚（28日）發生火警。警方在晚上11時許接獲途人報案，指目擊上址岸邊有船隻起火，消防及救援人員接報趕赴現場撲救。於屯門海 在Google 追蹤《香港01》 港聞 突發 屯門三聖邨對",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "屯門三聖邨",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 826843,
+        "hk80_easting": 815824,
+        "nearest_lamppost": "DD0189 (42m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426708/屯門三聖邨對開海面船隻起火-黑煙直捲半空-消防車岸邊射水灌救",
+        "published_at": "2026-12-28T16:03:27+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "屯門三聖邨對開海面船隻起火　黑煙直捲半空　消防車岸邊射水灌救",
+            "url": "https://www.hk01.com/突發/60426708/屯門三聖邨對開海面船隻起火-黑煙直捲半空-消防車岸邊射水灌救",
+            "published_at": "2026-12-28T16:03:27+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "206b4800c5873cde",
+        "title": "飛鵝山護土牆山泥傾瀉工人亡　死者疑為黑工",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674842",
+        "published_at": "2026-12-28T15:39:32+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "飛鵝山護土牆山泥傾瀉工人亡　死者疑為黑工",
+            "url": "https://news.now.com/home/local/player?newsId=674842",
+            "published_at": "2026-12-28T14:12:39+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Now 新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19086,
+          22.34248
+        ]
+      },
+      "properties": {
+        "id": "75d11977cd20d836",
+        "title": "飛鵝山斜坡倒塌致命意外 據悉5名涉事工人被捕疑屬非法勞工",
+        "summary": "飛鵝山芙蓉泌村一幅私人斜坡倒塌，一名年約50歲工人死亡。據了解，有5名工人被捕，連同死者在內，他們均持雙程證，相信屬非法勞工。警方正通緝一名男子，他為香港身份證持有人。 據了解，死者與另外5名工人同為",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "黃大仙",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822600,
+        "hk80_easting": 837709,
+        "nearest_lamppost": "AF1960 (119m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883175-20261228.htm",
+        "published_at": "2026-12-28T15:28:46+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "飛鵝山斜坡倒塌致命意外 據悉5名涉事工人被捕疑屬非法勞工",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883175-20261228.htm",
+            "published_at": "2026-12-28T15:28:46+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16655,
+          22.31905
+        ]
+      },
+      "properties": {
+        "id": "b3da4bda7ca9fd41",
+        "title": "飛鵝山護土牆工傷|6黑工福建乘高鐵經深圳來港　凌晨抵埗下午開工",
+        "summary": "飛鵝山芙蓉泌村有護土牆在工程期間，懷疑有泥石塌下，一名工人被困，當場不治；他與現場另外5名工人均為黑工，該5名工人被捕。據了解，這6名非法勞 在Google 追蹤《香港01》 港聞 突發 飛鵝山護土牆",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "高鐵出發到深圳北站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 820005,
+        "hk80_easting": 835204,
+        "nearest_lamppost": "E0692 (26m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426705/飛鵝山護土牆工傷-6黑工福建乘高鐵經深圳來港-凌晨抵埗下午開工",
+        "published_at": "2026-12-28T15:09:45+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山護土牆工傷|6黑工福建乘高鐵經深圳來港　凌晨抵埗下午開工",
+            "url": "https://www.hk01.com/突發/60426705/飛鵝山護土牆工傷-6黑工福建乘高鐵經深圳來港-凌晨抵埗下午開工",
+            "published_at": "2026-12-28T15:09:45+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -208,7 +361,13 @@
     },
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18652,
+          22.37164
+        ]
+      },
       "properties": {
         "id": "428a581d32b3a36b",
         "title": "飛鵝山芙蓉泌村塌山泥 男子被活埋當場死亡 疑涉護土牆工程意外 - 星島頭條",
@@ -216,18 +375,18 @@
         "category": "slope",
         "priority": "P1",
         "department": "土木工程拓展署 (CEDD)",
-        "location_name": "",
-        "has_location": false,
+        "location_name": "沙田",
+        "has_location": true,
         "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
+        "hk80_northing": 825829,
+        "hk80_easting": 837261,
+        "nearest_lamppost": "N4346 (117m)",
         "source": "星島頭條",
         "source_tier": "media",
         "has_social": false,
         "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNSWd1bWllSFJiejBMMzVCR2hxODhIbm9kbUM2dGRTaW80bVhyVTFYTWhDYUlVRlo3dzZLUHM3QlV5Z2pWSTRwQjMtRUxUSU5LWkx5ZlR1aWZfeTM1eTZYdURlTlh6d0xSWWx4cENwOGRYQUg5aWVQN0V5RGFMbmJXeUptM0NTMng3NGdVdEN5ZDM5d1c1RzB1NHJmUld6MmZ6YXk4cVBjbjlJaUYzeE8zalBSREk1S3ZOVWNLU2ZFekRxa3puMERReG45WDNsZm5GYUk1MWVIS2hWamFzMXU1aUY2TnBuZHJZREEtYlpBVDJ4dV9OVTZDZzI2SmhMZ2hrQWxZd2VCUHZaWmxPeDNDQ2R1WmRkRmNFTnE5aGwtcmlYRWd6cm5sLURFUzdoeEtsRm5WNVhqWElQWXZHQ1NmYzNZMTRRczdrSHJabUIzLVlhSGJoa0NxUFJwaXBJdWRXWFhPYWtZN0xBR2RsaVFqMHBWVXdxZjdRdXZjdTljb2pCQWZwUkhpZldsSzlZeXlwdHI3SzBFV01wem5IcHlIb3BnWEEwbTlXMXp3Qm1lbVM?oc=5",
         "published_at": "2026-12-28T14:14:00+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "星島頭條",
@@ -242,44 +401,19 @@
             "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800682.htm",
             "published_at": "2026-12-28T14:14:00+00:00",
             "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山芙蓉泌護土牆工程期間疑有泥石塌下　一男工遭壓住當場死亡",
+            "url": "https://www.hk01.com/突發/60426631/飛鵝山芙蓉泌護土牆工程期間疑有泥石塌下-一男工遭壓住當場死亡",
+            "published_at": "2026-12-28T09:52:40+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "星島頭條",
-          "政府新聞公報"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "206b4800c5873cde",
-        "title": "飛鵝山護土牆山泥傾瀉工人亡　死者疑為黑工",
-        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Now 新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.now.com/home/local/player?newsId=674842",
-        "published_at": "2026-12-28T14:12:39+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Now 新聞",
-            "title": "飛鵝山護土牆山泥傾瀉工人亡　死者疑為黑工",
-            "url": "https://news.now.com/home/local/player?newsId=674842",
-            "published_at": "2026-12-28T14:12:39+00:00",
-            "tier": "media"
-          }
+          "政府新聞公報",
+          "HK01 香港01"
         ]
       }
     },
@@ -322,6 +456,39 @@
         ],
         "sources_list": [
           "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "6e4ed120f8822b4c",
+        "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
+        "summary": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 &nbsp;&nbsp; TVB",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
+        "published_at": "2026-12-28T13:10:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
+            "published_at": "2026-12-28T13:10:00+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -1671,6 +1838,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          113.98167,
+          22.42284
+        ]
+      },
+      "properties": {
+        "id": "1948a873ab2367d9",
+        "title": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 - 香港財經時報HKBT",
+        "summary": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 &nbsp;&nbsp; 香港財經時報HKBT",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "專家站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 831512,
+        "hk80_easting": 816171,
+        "nearest_lamppost": "VA1468 (120m)",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQMnNyZHpXUHkyRHdPVmRVdndIUlJsNm1kNDBmaFQ3eFZDUG1OUjIwWVdvU0h0cmdoSWhYTURQSXQySks2eWRuX0JWTVpDUXBKUUxLRl9TN0FHTWc3N01qamJqQXFlQ3JQTjY3ZFJpNUVnR0VvWk1IbFpNb1RIdmhHRi1uajhsbWFBTnZ3cWlXTDFGN0NJckxhNmNKWGw0QkJFVUFMNUtubzRvMTl6a1lWVWpHT2trRlhhZm56dG40Nnp1TWwzV0VYQjFEdk1GbTZteERDTEdPMEU3ejdDMEI2R0d3b052QXFsSlZaY0wxZlNOYmp3WU9hMEpCTERTcE9sQnlUeWNjVzA1bHJNVVZzRDUzRnBOaGlqSjViQmlEM3VrTDV5TUk5REdyNXJVdWVzMVR5OG90R1JfMHdpVjdpM050aVItQmgzN2sw?oc=5",
+        "published_at": "2026-12-28T02:06:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 - 香港財經時報HKBT",
+            "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQMnNyZHpXUHkyRHdPVmRVdndIUlJsNm1kNDBmaFQ3eFZDUG1OUjIwWVdvU0h0cmdoSWhYTURQSXQySks2eWRuX0JWTVpDUXBKUUxLRl9TN0FHTWc3N01qamJqQXFlQ3JQTjY3ZFJpNUVnR0VvWk1IbFpNb1RIdmhHRi1uajhsbWFBTnZ3cWlXTDFGN0NJckxhNmNKWGw0QkJFVUFMNUtubzRvMTl6a1lWVWpHT2trRlhhZm56dG40Nnp1TWwzV0VYQjFEdk1GbTZteERDTEdPMEU3ejdDMEI2R0d3b052QXFsSlZaY0wxZlNOYmp3WU9hMEpCTERTcE9sQnlUeWNjVzA1bHJNVVZzRDUzRnBOaGlqSjViQmlEM3VrTDV5TUk5REdyNXJVdWVzMVR5OG90R1JfMHdpVjdpM050aVItQmgzN2sw?oc=5",
+            "published_at": "2026-12-27T08:53:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "香港基建工程新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.18003,
           22.2627
         ]
@@ -1891,42 +2100,6 @@
             "published_at": "2026-12-27T23:00:40+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "1948a873ab2367d9",
-        "title": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 - 香港財經時報HKBT",
-        "summary": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 &nbsp;&nbsp; 香港財經時報HKBT",
-        "category": "construction",
-        "priority": "P3",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "香港基建工程新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQMnNyZHpXUHkyRHdPVmRVdndIUlJsNm1kNDBmaFQ3eFZDUG1OUjIwWVdvU0h0cmdoSWhYTURQSXQySks2eWRuX0JWTVpDUXBKUUxLRl9TN0FHTWc3N01qamJqQXFlQ3JQTjY3ZFJpNUVnR0VvWk1IbFpNb1RIdmhHRi1uajhsbWFBTnZ3cWlXTDFGN0NJckxhNmNKWGw0QkJFVUFMNUtubzRvMTl6a1lWVWpHT2trRlhhZm56dG40Nnp1TWwzV0VYQjFEdk1GbTZteERDTEdPMEU3ejdDMEI2R0d3b052QXFsSlZaY0wxZlNOYmp3WU9hMEpCTERTcE9sQnlUeWNjVzA1bHJNVVZzRDUzRnBOaGlqSjViQmlEM3VrTDV5TUk5REdyNXJVdWVzMVR5OG90R1JfMHdpVjdpM050aVItQmgzN2sw?oc=5",
-        "published_at": "2026-12-27T23:00:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "香港基建工程新聞",
-            "title": "樓市走勢2027 ｜基建紅利釋放地區換樓動能 聰明錢提早部署搶先機 - 香港財經時報HKBT",
-            "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQMnNyZHpXUHkyRHdPVmRVdndIUlJsNm1kNDBmaFQ3eFZDUG1OUjIwWVdvU0h0cmdoSWhYTURQSXQySks2eWRuX0JWTVpDUXBKUUxLRl9TN0FHTWc3N01qamJqQXFlQ3JQTjY3ZFJpNUVnR0VvWk1IbFpNb1RIdmhHRi1uajhsbWFBTnZ3cWlXTDFGN0NJckxhNmNKWGw0QkJFVUFMNUtubzRvMTl6a1lWVWpHT2trRlhhZm56dG40Nnp1TWwzV0VYQjFEdk1GbTZteERDTEdPMEU3ejdDMEI2R0d3b052QXFsSlZaY0wxZlNOYmp3WU9hMEpCTERTcE9sQnlUeWNjVzA1bHJNVVZzRDUzRnBOaGlqSjViQmlEM3VrTDV5TUk5REdyNXJVdWVzMVR5OG90R1JfMHdpVjdpM050aVItQmgzN2sw?oc=5",
-            "published_at": "2026-12-27T08:53:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "香港基建工程新聞"
         ]
       }
     },
