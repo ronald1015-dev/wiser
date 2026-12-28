@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-28T16:44:20.215664+00:00",
+    "generated_at": "2026-12-28T18:40:35.431449+00:00",
     "total_records": 270,
-    "mapped_records": 184,
-    "unmapped_records": 86,
-    "new_events": 4,
-    "merged_reports": 24,
+    "mapped_records": 183,
+    "unmapped_records": 87,
+    "new_events": 1,
+    "merged_reports": 22,
     "ai_enabled": true
   },
   "features": [
@@ -70,7 +70,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://news.now.com/home/local/player?newsId=674842",
         "published_at": "2026-12-28T15:39:32+00:00",
-        "report_count": 1,
+        "report_count": 3,
         "reports": [
           {
             "source": "Now 新聞",
@@ -78,10 +78,26 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.now.com/home/local/player?newsId=674842",
             "published_at": "2026-12-28T14:12:39+00:00",
             "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外｜據悉男死者疑為「黑工」 屋宇署指斜坡工程未獲批准 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPZkpLbTVBb21aZjI2OGh2cGdwSlFVMnFpUDl2T2hJdU5sNkthQW4zNWxvY0FfWWQ2enhsLXB4WlRYaW9lU1ZWaVl3dUZtX0dCaWxXc0hfZElGOGFpUVczYVQySHl4YmZ0RnhOSDNKTUZLbmtzN3Fia3ZwU3prQlRUazhXSTJzOWd3aXBlMENMX29ZREJfdk1XcVgzS1BqR2NzUmh3SkNMRHkzcHdDQmUxeE0zdDNCZ0pJRGc4ekt3Q2cyM0JndkJTNUl1N1hqdG5pUzBvd2dlUFlPYllkbzEtTEU3WVFhZDdnSThrNlZNaHZIZllFNGtmcnZYMTd5S1ZyZzZYZFBmR0pYcFpudFVfZm1xdXBDTWFaNkljbEtTcFJITUZnSzZfNktlT2NWUmFsTC1PNVRlcTdVb2t5VlNJb21NS1pCTGxYUG1VdmNoaFVhdVBpc3p2MTdoOFlIbG1MVmV0MDV0ZV9WQnJYYkRrb1JJcm9tWFNCeXpzQXBQbW5UTEF5M3pLRXFYeVh5NkxRMVE0ME1USQ?oc=5",
+            "published_at": "2026-12-28T14:26:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山護土牆工傷｜死者與5工人疑為黑工　工友被捕　僱主失聯",
+            "url": "https://www.hk01.com/突發/60426690/飛鵝山護土牆工傷-死者與5工人疑為黑工-工友被捕-僱主失聯",
+            "published_at": "2026-12-28T13:16:58+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
-          "Now 新聞"
+          "Now 新聞",
+          "TVB 無綫新聞",
+          "HK01 香港01"
         ]
       }
     },
@@ -90,8 +106,8 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.19086,
-          22.34248
+          114.1877,
+          22.3821
         ]
       },
       "properties": {
@@ -101,7 +117,7 @@ window.WISER_NEWS_DATA = {
         "category": "slope",
         "priority": "P1",
         "department": "土木工程拓展署 (CEDD)",
-        "location_name": "黃大仙",
+        "location_name": "飛鵝山道",
         "has_location": true,
         "loc_precision": "district",
         "hk80_northing": 822600,
@@ -121,6 +137,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-28T15:28:46+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞"
         ]
       }
     },
@@ -479,8 +498,8 @@ window.WISER_NEWS_DATA = {
         "source_tier": "media",
         "has_social": false,
         "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
-        "published_at": "2026-12-28T13:10:00+00:00",
-        "report_count": 1,
+        "published_at": "2026-12-28T13:38:00+00:00",
+        "report_count": 2,
         "reports": [
           {
             "source": "TVB 無綫新聞",
@@ -488,7 +507,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
             "published_at": "2026-12-28T13:10:00+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Google News HK",
+            "title": "香港飛鵝山發生致命工業意外 一死者疑為非法勞工 - www.hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54d0tiVFlKdGVxdEFtS3RfNG1RbVVFRWVkaDFibnktdWdBRmlYcDdTeElZYmRqanl2bVc4NTZsUF9BY05SRnE3YVJwV1ZMNkdfbk9FR0hLUGlfbmZmeU9PVngxZnhhU2Frb2wtQ2dSSQ?oc=5",
+            "published_at": "2026-12-28T13:38:00+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞",
+          "Google News HK"
         ]
       }
     },
@@ -1000,48 +1030,6 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.18652,
-          22.37164
-        ]
-      },
-      "properties": {
-        "id": "3ad35d7f8973e4af",
-        "title": "飛鵝山護土牆工程期間疑有泥石塌下　一男工遭壓住當場死亡",
-        "summary": "飛鵝山有護土牆在工程期間，懷疑有泥石塌下，一名工人被困，當場不治。今午（28日）近5時，警方接報指，飛鵝山近芙蓉泌發生山泥傾瀉，一名男子被困 在Google 追蹤《香港01》 港聞 突發 飛鵝山護土牆",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "沙田",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 825829,
-        "hk80_easting": 837261,
-        "nearest_lamppost": "N4346 (117m)",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60426631/飛鵝山護土牆工程期間疑有泥石塌下-一男工遭壓住當場死亡",
-        "published_at": "2026-12-28T09:52:40+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "飛鵝山護土牆工程期間疑有泥石塌下　一男工遭壓住當場死亡",
-            "url": "https://www.hk01.com/突發/60426631/飛鵝山護土牆工程期間疑有泥石塌下-一男工遭壓住當場死亡",
-            "published_at": "2026-12-28T09:52:40+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "HK01 香港01"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           114.1722,
           22.29742
         ]
@@ -1147,6 +1135,39 @@ window.WISER_NEWS_DATA = {
           "RTHK 本地新聞",
           "星島頭條",
           "Google News HK"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b504c7f95b1908e7",
+        "title": "【 #學校講座】🧑🏻‍🏫2026-2027年度「中銀香港資助：國家發展知多少」計劃 ⠀⠀ 講題✨北部都會區✨ ⠀⠀ 佔地約3萬公頃的北都，將提供50萬個新住宅單位及50萬個新職位，集優質生活、產業發展與文化休閒於一體 🌟。想深入了解香港如何透過「產業帶動，基建先行」融入國 - Instagram",
+        "summary": "【 #學校講座】🧑🏻‍🏫2026-2027年度「中銀香港資助：國家發展知多少」計劃 ⠀⠀ 講題✨北部都會區✨ ⠀⠀ 佔地約3萬公頃的北都，將提供50萬個新住宅單位及50萬個新職位，集優質生活、產業發展",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vZHZ3QTZWQkZ6WUtMWXFjVmV5d0FIeXBkY0h3MlpUWWpJQTJWaC13ek5kUHRWNms3UU4wdHAyeXQ2NWtjZGN6dUt4QjhRd0FoUUE?oc=5",
+        "published_at": "2026-12-28T09:00:20+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【 #學校講座】🧑🏻‍🏫2026-2027年度「中銀香港資助：國家發展知多少」計劃 ⠀⠀ 講題✨北部都會區✨ ⠀⠀ 佔地約3萬公頃的北都，將提供50萬個新住宅單位及50萬個新職位，集優質生活、產業發展與文化休閒於一體 🌟。想深入了解香港如何透過「產業帶動，基建先行」融入國 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vZHZ3QTZWQkZ6WUtMWXFjVmV5d0FIeXBkY0h3MlpUWWpJQTJWaC13ek5kUHRWNms3UU4wdHAyeXQ2NWtjZGN6dUt4QjhRd0FoUUE?oc=5",
+            "published_at": "2026-12-28T09:00:20+00:00",
+            "tier": "social"
+          }
         ]
       }
     },
