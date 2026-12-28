@@ -1,15 +1,73 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-28T02:45:55.596322+00:00",
-    "total_records": 225,
-    "mapped_records": 151,
-    "unmapped_records": 74,
-    "new_events": 4,
-    "merged_reports": 14,
+    "generated_at": "2026-12-28T04:59:48.345099+00:00",
+    "total_records": 233,
+    "mapped_records": 157,
+    "unmapped_records": 76,
+    "new_events": 8,
+    "merged_reports": 28,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "e0c1c9a2f7e3b86f",
+        "title": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
+        "summary": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "尖沙咀一帶傍晚六時分四階段封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228115800282-1228_00822_001.html",
+        "published_at": "2026-12-28T04:58:35.932297+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228115800282-1228_00822_001.html",
+            "published_at": "2026-12-28T04:58:35.932297+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "本港除夕舉行跨年煙花匯演 當晚維港兩岸分階段封路 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOWFZUYVo1RHpBcERCcUxjVldLcWMwdDEyZkxCbElLYjR5MUE0THNzV2lRYUxsVmp2S2lEUGtkT0I4azVwRUFJa0x6QS1kZ05BcW1qR1FnSW8zSUN3T3BNcWNjUEdRd01GNEhBTXo2eV8wSFVqc2c1RVgtYzhNd3dldTZCX1ZPd2hyYUZmTE5MRGRtcGNGUGFTb2hLZEozQjV4QnRUNWZlN3M1V25KZ2pFeEZ4eTBsVTFHZU1KRklRU0VLclBpQlRkcjh1OE1ZeFFVRU9qdW96eDJCQUQ5V1BMc2F4dmFKRW9Sem9uNDd0WDRxc3E3X2h6ZmZpeG5iaGJqQ2RvckhqRW5vN1RwXy1pQWlvTmw3SWJXOVRaaDU1QmhtcXB6R1dRV0hCYVI5TGMwV0lyaVRfdWdicmdaUGZjRzctWFhrb3dmRlJjdzJXbHhtTU10RzktUEUxWQ?oc=5",
+            "published_at": "2026-12-28T03:33:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "除夕夜尖沙咀傍晚6時起分階段封路 蘭桂坊等地點按需要額外封路",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883073-20261228.htm",
+            "published_at": "2026-12-28T03:28:39+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "TVB 無綫新聞",
+          "RTHK 本地新聞"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -36,8 +94,8 @@
         "source_tier": "media",
         "has_social": false,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228092043281-1228_00822_001.html",
-        "published_at": "2026-12-28T02:45:05.042176+00:00",
-        "report_count": 2,
+        "published_at": "2026-12-28T04:13:24+00:00",
+        "report_count": 5,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -52,11 +110,285 @@
             "url": "https://www.hk01.com/突發/60426359/有片-鑽石山龍蟠街爆鹹水管-大量黃泥水湧路面-途經人車受影響",
             "published_at": "2026-12-28T02:18:55+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "黃大仙龍蟠街爆鹹水管　黃泥水湧出影響行人及行車線",
+            "url": "https://news.now.com/home/local/player?newsId=674764",
+            "published_at": "2026-12-28T04:13:24+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "鑽石山龍蟠苑對出有鹹水管爆裂 交通受阻 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPNDl1V1RTNUVqM2dHV1NaNE5KdWNuYUxTbzBXeFoyWkp2T0hIbktndDNFN01vY0s4TUo5OU13ZzAzX0lQb2t5VGFXTWtVX2J2RDBIYk5LWGQ2RTBPRGV6NWtqa0pYLTg2c3Q5NUtpMzlZSlpkd0g3bXNRN1hjZmV6YzFOcUZPS25SQ2ppYWtmQ1RVZ3E5SG9lZktHcDZ4OExNc2xXWW0xcEFEYng4bUJoVkF1M3BGSENRdnZ0NkhCeG1ELTE1MG1LOHZyU2pJSmVOV05XcUpsZksxUGRTX1lKelE5NWpNU1otcGcyTVVDNkZacWNWaS12SXFLUHpTNWNRSVpINnFQdHZHdXp5dXNuUXBrQjY0b0NGdWpVZ0lnTQ?oc=5",
+            "published_at": "2026-12-28T03:32:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "鑽石山龍蟠街爆水管 馬路變黃河 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNGtWRTlkdUtaTHZWWGRmWmJ3UmQ5OG1IMllMeFR0UmFCWUJ1ekN5b3RXVlJuRTFPRmJZV1hkWUtCUkM0cU9nRDY4MHl6d2dodndjY2d1U0NVM0hqMXc1RzdzOE5Qc3MyWFUwRjVKbFUyTXdvRTFST0ZMT1hzMHo3Q3hMYUZSam1DM0tXMnFDOUpEUlFkQ1RHWkxTVFZfMGRFMV9qUi1IdjZzMGs3U0dMTlpUb0xKSjBVVmZIazZxNkhOeEhJd1JuaHF4QXNfNlBqNnVKMUxJZWRVXzhhOGJLaTF5b0Z6dnVxbTNIQ0VqLUgtSUJ0UDFEQzNTMzN6XzFyRm0zREFB?oc=5",
+            "published_at": "2026-12-28T03:19:48+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "on.cc 東網",
-          "HK01 香港01"
+          "HK01 香港01",
+          "Now 新聞",
+          "TVB 無綫新聞",
+          "星島頭條"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "9d638b70b07eaeb2",
+        "title": "除夕多區實施封路措施　警方呼籲切勿貪方便搭跨境白牌車",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "除夕多區實施封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674762",
+        "published_at": "2026-12-28T04:08:23+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "除夕多區實施封路措施　警方呼籲切勿貪方便搭跨境白牌車",
+            "url": "https://news.now.com/home/local/player?newsId=674762",
+            "published_at": "2026-12-28T04:08:23+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.97957,
+          22.38306
+        ]
+      },
+      "properties": {
+        "id": "9656cb24835a5d1f",
+        "title": "屯門青山公路爆水管 途人繞道而行 - 星島頭條",
+        "summary": "屯門青山公路爆水管 途人繞道而行 &nbsp;&nbsp; 星島頭條",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "屯門青山公路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 827107,
+        "hk80_easting": 815949,
+        "nearest_lamppost": "FB6967 (53m)",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWjZCNHBWb0ZrNjNqT3ZVeEdfVmJYZWt2QzlIYXlqR25pa09oTGpzQ3JtWTNYS1NEckh3bktxWkY0TFFLanJBNklDUjBKcDB4YzFNY0thdzlJVnJmYU1uMHE3d211cUZ5clNhSlNSX1k0RmtxY3pzZFd3eElYVEZHX2tPakRHVXJPRV9RU1dzNTdHc3NuQnk5eDFWMlBwYlR3THlNQW9UN2ZrNUNFQjZudnhvNWF6b2xIVDMwV1hkSHVwd3F1cWkwcGxEZ1hlX0NnUllkX1ZjczE1QlVCUVQxVlVtcG1LRnE1enUyb0QxZlpJYUE1MVkyTVBnYkJXaVFyX0I1VExlVHA4OV95a05iMkhKNA?oc=5",
+        "published_at": "2026-12-28T03:38:15+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "屯門青山公路爆水管 途人繞道而行 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWjZCNHBWb0ZrNjNqT3ZVeEdfVmJYZWt2QzlIYXlqR25pa09oTGpzQ3JtWTNYS1NEckh3bktxWkY0TFFLanJBNklDUjBKcDB4YzFNY0thdzlJVnJmYU1uMHE3d211cUZ5clNhSlNSX1k0RmtxY3pzZFd3eElYVEZHX2tPakRHVXJPRV9RU1dzNTdHc3NuQnk5eDFWMlBwYlR3THlNQW9UN2ZrNUNFQjZudnhvNWF6b2xIVDMwV1hkSHVwd3F1cWkwcGxEZ1hlX0NnUllkX1ZjczE1QlVCUVQxVlVtcG1LRnE1enUyb0QxZlpJYUE1MVkyTVBnYkJXaVFyX0I1VExlVHA4OV95a05iMkhKNA?oc=5",
+            "published_at": "2026-12-28T03:38:15+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19674,
+          22.32536
+        ]
+      },
+      "properties": {
+        "id": "8f8c1b321b9e740d",
+        "title": "大行評級丨瑞銀：新鴻基地產牽頭財團中標啟德集體運輸系統，料市場反應大致中性 - TradingView",
+        "summary": "大行評級丨瑞銀：新鴻基地產牽頭財團中標啟德集體運輸系統，料市場反應大致中性 &nbsp;&nbsp; TradingView",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "啟德",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 820704,
+        "hk80_easting": 838315,
+        "nearest_lamppost": "DF4206 (123m)",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YOXNYZ3lrZEphcDNmSEZ3b0ctUXBROVF5UG82N2pBRU5BdmFoR3YwZUpqSkdzZl81LVRvVVJOMmVwMjZNcDI1cWoxSlRITm52dWxoTmdKSEZZS0tJQ3JNT1hLNHY1eXRHN3c?oc=5",
+        "published_at": "2026-12-28T03:36:05+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "大行評級丨瑞銀：新鴻基地產牽頭財團中標啟德集體運輸系統，料市場反應大致中性 - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YOXNYZ3lrZEphcDNmSEZ3b0ctUXBROVF5UG82N2pBRU5BdmFoR3YwZUpqSkdzZl81LVRvVVJOMmVwMjZNcDI1cWoxSlRITm52dWxoTmdKSEZZS0tJQ3JNT1hLNHY1eXRHN3c?oc=5",
+            "published_at": "2026-12-28T03:36:05+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "香港基建工程新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "21eb7e110ad0c774",
+        "title": "【愚公評論】一機走天涯背後，香港卻「流血容易，吸血難」：拆解6 大北上支付進化史與中港金融基建融合的單向失衡 - unwire.pro",
+        "summary": "【愚公評論】一機走天涯背後，香港卻「流血容易，吸血難」：拆解6 大北上支付進化史與中港金融基建融合的單向失衡 &nbsp;&nbsp; unwire.pro",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEROV1NVeWY4QzFFVTlCZ2hVbkRVcE0yUTNXUTBlQlJ5XzFlRktQcnJ6aHdFeTNsRWVneGdCUU5MU3lCNUwxQU5CSVZpT21sOHVidmNybmFYV3dNXzZOSGo4ZUllbnZHWXNGRUd2cWpHZENmbHBPOG1GTmV4dmxMVHdjaWNUSlBMN0x6cExlMkgwTWlIdEJsdG16YVhLUUk?oc=5",
+        "published_at": "2026-12-28T02:55:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "【愚公評論】一機走天涯背後，香港卻「流血容易，吸血難」：拆解6 大北上支付進化史與中港金融基建融合的單向失衡 - unwire.pro",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEROV1NVeWY4QzFFVTlCZ2hVbkRVcE0yUTNXUTBlQlJ5XzFlRktQcnJ6aHdFeTNsRWVneGdCUU5MU3lCNUwxQU5CSVZpT21sOHVidmNybmFYV3dNXzZOSGo4ZUllbnZHWXNGRUd2cWpHZENmbHBPOG1GTmV4dmxMVHdjaWNUSlBMN0x6cExlMkgwTWlIdEJsdG16YVhLUUk?oc=5",
+            "published_at": "2026-12-28T02:55:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2071,
+          22.32863
+        ]
+      },
+      "properties": {
+        "id": "88743057690c1479",
+        "title": "九龍灣麗晶花園有單位起火 三人不適送院 - TVB",
+        "summary": "九龍灣麗晶花園有單位起火 三人不適送院 &nbsp;&nbsp; TVB",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "九龍灣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 821066,
+        "hk80_easting": 839382,
+        "nearest_lamppost": "AF2169 (34m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQcUlxYjNYOHd1cUNpUkNyc0xBT0gxMjlLMXRkZE9kbnpRbDdNQXV6Ykhkenh6NVFUa1RmTXZabmt5R0g5YWtRWnVQaHFGbXRBelVuYnJGeXFDT2ZpNGI2bTNmSjVGRk5xR3hKcXY3dkl0NzhNOUlFM05Kejd6VG1zX2NURHl6dDJQeFFjU3VVWUZkTkZHSDRFd01VRkV0UE5ZNzNmYV85eGwwT1VrdG1STHQ0bV8ta05SYlQzckVwc3RLQTNoSU9wRElORkZNSnZXclQ1NjFXNVRNNEVucVRYX1l4bmhQbkVZaUNvQjNBbHF6SDZNOGJyX284VlJLVVdiSDNzWlRXQ01iOWtHR3N2OXJsMTlwT2Rxc0s0Y3VpOA?oc=5",
+        "published_at": "2026-12-28T02:54:06+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "九龍灣麗晶花園有單位起火 三人不適送院 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQcUlxYjNYOHd1cUNpUkNyc0xBT0gxMjlLMXRkZE9kbnpRbDdNQXV6Ykhkenh6NVFUa1RmTXZabmt5R0g5YWtRWnVQaHFGbXRBelVuYnJGeXFDT2ZpNGI2bTNmSjVGRk5xR3hKcXY3dkl0NzhNOUlFM05Kejd6VG1zX2NURHl6dDJQeFFjU3VVWUZkTkZHSDRFd01VRkV0UE5ZNzNmYV85eGwwT1VrdG1STHQ0bV8ta05SYlQzckVwc3RLQTNoSU9wRElORkZNSnZXclQ1NjFXNVRNNEVucVRYX1l4bmhQbkVZaUNvQjNBbHF6SDZNOGJyX284VlJLVVdiSDNzWlRXQ01iOWtHR3N2OXJsMTlwT2Rxc0s0Y3VpOA?oc=5",
+            "published_at": "2026-12-27T22:30:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "九龍灣麗晶花園有單位電暖爐起火 3人吸入濃煙不適送院",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883068-20261228.htm",
+            "published_at": "2026-12-28T02:54:06+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "麗晶花園單位暖爐疑燒着雜物起火 一家三口被困獲救不適送院 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc3VyV0NDS0Qta3B0LWhWczVyZjUyZmFPZEY4MUVKSC04aHJvNnNSeGw4bDB0aktQWUhjNG9qY1FIRTZRa3ZGM0JVSmdOMGRxUVJfUFltcGdpcnQ2UDF3S3hVbE81QWU2RGc0MHdXY1oxVkI0MUpveGxlb0VMdmxOU0NNQm9KQnFTR1hr?oc=5",
+            "published_at": "2026-12-28T02:06:46+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞",
+          "RTHK 本地新聞",
+          "on.cc 東網"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18003,
+          22.2627
+        ]
+      },
+      "properties": {
+        "id": "02cd79c5a25d92cd",
+        "title": "從被動防禦到跨境基建 貿易通聯手FIDO Alliance 築牢數碼信任防線 公司動向特約專輯 - 專題 - 信報網站",
+        "summary": "從被動防禦到跨境基建 貿易通聯手FIDO Alliance 築牢數碼信任防線 公司動向特約專輯 - 專題 &nbsp;&nbsp; 信報網站",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "信報網站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 813765,
+        "hk80_easting": 836593,
+        "nearest_lamppost": "20780 (107m)",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPZUh0RGprWmJpdXFXQm4tWDVjUGNLb1hLRHRvUm8wRE9JWGlaMzRtNzEta1h0cXl4RXl6RXJoV0VzY3FZZkVMcllZektxN2twczZLTDBXczN5dFpTZm1OUG9ESE1WcVYzSzZPMGc1amY0NnVLd3MzdjlRekRpWUNRTjFIRGhRSlhfNTY3cGRaOFAxUW9qbmZiUHA3Zm1FRjNmQWVsY0Y0WGw1NTZvQ0VYNDJ4UXBiSnZ4cHRTeTVyTFliNVdONDZrNjhyMmU0U2s5V0F2VjNlNUVBRkpuaUNtbGNKUkJMTG9CMnV5dDN3SXVWclZ4U0VMcW40VFBoLURGRlUzYkxhekhZRGhpWnpOSDctRWdJZGZCbnR0dENqcUl4N1o2SzV0dDEwY3lJbDhndHUzRVlnaTNFSFpiSkQxd0Z0X2MyQzlRWnhhdXp3cmJLQXRObmtQNmtlVEN3SnF2a0tBT0tKNm9NMHluYy1YamZnSjVueUthSmJQX1hRYnVWTDdRWVVfb25hZm9NVG93S0VOZ2dZbHlkandYUmFvd21KMWhmUllwOGR6Y2RmSngtYXlNVzBXZnRzS0tNeUpvZDZIdGQ2b1E4cTRSUVRBRnI3QzBPMldHQnBqZnM5YmtfUnUxWXhF?oc=5",
+        "published_at": "2026-12-28T02:03:57+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "從被動防禦到跨境基建 貿易通聯手FIDO Alliance 築牢數碼信任防線 公司動向特約專輯 - 專題 - 信報網站",
+            "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPZUh0RGprWmJpdXFXQm4tWDVjUGNLb1hLRHRvUm8wRE9JWGlaMzRtNzEta1h0cXl4RXl6RXJoV0VzY3FZZkVMcllZektxN2twczZLTDBXczN5dFpTZm1OUG9ESE1WcVYzSzZPMGc1amY0NnVLd3MzdjlRekRpWUNRTjFIRGhRSlhfNTY3cGRaOFAxUW9qbmZiUHA3Zm1FRjNmQWVsY0Y0WGw1NTZvQ0VYNDJ4UXBiSnZ4cHRTeTVyTFliNVdONDZrNjhyMmU0U2s5V0F2VjNlNUVBRkpuaUNtbGNKUkJMTG9CMnV5dDN3SXVWclZ4U0VMcW40VFBoLURGRlUzYkxhekhZRGhpWnpOSDctRWdJZGZCbnR0dENqcUl4N1o2SzV0dDEwY3lJbDhndHUzRVlnaTNFSFpiSkQxd0Z0X2MyQzlRWnhhdXp3cmJLQXRObmtQNmtlVEN3SnF2a0tBT0tKNm9NMHluYy1YamZnSjVueUthSmJQX1hRYnVWTDdRWVVfb25hZm9NVG93S0VOZ2dZbHlkandYUmFvd21KMWhmUllwOGR6Y2RmSngtYXlNVzBXZnRzS0tNeUpvZDZIdGQ2b1E4cTRSUVRBRnI3QzBPMldHQnBqZnM5YmtfUnUxWXhF?oc=5",
+            "published_at": "2026-12-28T02:03:57+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -93,6 +425,48 @@
         ],
         "sources_list": [
           "香港基建工程新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12524,
+          22.35374
+        ]
+      },
+      "properties": {
+        "id": "c8aa21ed301860df",
+        "title": "【超級厄爾尼諾③區域合作】 回收再造跨境對接 產業分工建「無廢灣區」 文章刊登於2026年12月28日《大公報》A23版 連結：https://dw-media.tkww.hk/epaper/tkp/20261228/A23_Screen.pdf 全球極端天氣常態化，正迫使香港重新審視城市發展的底層邏輯。香港地球之友首席政策研究員洪藹誠接受《大公報》訪問時多次強調，香港應對氣候變化，單靠本地減碳並不足夠，必須透過區域合作與前瞻規劃構建真正韌性。他特別指出，「無廢灣區」的產業鏈分工、氫能與綠色能源的跨境對接，以及北部都會區的氣候韌性規劃，是香港將氣候適應元素嵌入城市發展的關鍵切入點。團結香港基金的研究亦從氫能基建與綠色船用燃料交易兩方面，提出具體的區域協作路徑。 想看全文？請瀏覽網上版本！ #大公財經 #厄爾尼諾 #無廢灣區 #地球之友 #回收再造 #綠色能源 - Facebook",
+        "summary": "【超級厄爾尼諾③區域合作】 回收再造跨境對接 產業分工建「無廢灣區」 文章刊登於2026年12月28日《大公報》A23版 連結：https://dw-media.tkww.hk/epaper/tkp/",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "出具體的區域協作路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 823848,
+        "hk80_easting": 830949,
+        "nearest_lamppost": "FC1385 (38m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMihAdBVV95cUxPZWdSdl9VTTNfY1c1RVBmdFE2UFRWY0pGRmVOazFqa3BhcDdaN0h3Wnd5TXR1aWNiWWlrZUZ4SVpYaTFYbGpQSmR3MWFiTkJLYVFNQ0wzQkhpOC1NcFJQUU44c2dOc3N3ajV6U0dIVEhkLWRDV1lXR3I4ZEd5Sl9HWnZiT0p5LW9CTWJGQjRmejJHZGVYMExSNXVmUHpLME5xUzYwaGRNMTNBZkRQZzJIZXZFMjV2VWhkWEZEVUlSOXpRUUlLSm5uSW5rX0lONHNUSGNYcVEzbnhsbTdMTmNNMG9xZzhoeVJ1QklvakRDcmQ2c3lOcTNaX21oX0pZc3ptVWJ1TGc2LUNBdEdISjNfQzl0MFM1aHlFdDZoRlhNdUZEUzR6eWVrNkZ5NWxTei1qbGtGb1R4T2hMbTAwVTVaRWVxOTlEZVZRVjVBZ09LVWx0a05qNlJyMldpWG5zM250cU8zeTdXTDl1bmFLeXgyNVlFbF9wSG4zeThTdnB2LXdtSG5UWVZab21SZDQ3eDhaRndKcDM1R2hyMEF6ZmlETzNHQVVycnJ4TWVqb25mbGhEdGJjSGszTnZ6RWFQdWdWWUdCY3RSVWN1ZHdmVXp5M0NSY1RueG91ODR4Q1VDWE1jVUxEWG9aSk82XzNCTHE5MmVaekdGbVk4SHE2cE5TNHVwNV9xd0lfSzZwS3NRbGNhbi1POTFlSU9yckVkZHRReGYweW95T1h6aWl5bDZ2NEJxdDBYdERlMEFDTnp1anNQdWNVLWtJdEZ4d3R3WHVMYlhnWlhHM19NVU9zRndQcU9EQkpYMGxZVVJTTDRrNTdVd1hfNEtYSmlNV0RPM0NOWHFVamlnUGZNQ2h5dkphUEtQcjBQR2Z0Nm5aTlFzTHlJS2pkV0preERhcEFQLUlLY1ZvaTZ5UkRjSTl4cGVNZG1jSnkwRV9mcXY5NVYxZmliMnlJZHp6c2JRSlEwSXV0OUtJQVpqdHBlNER1bFFiODYyalJOMmMwSnI2Vm5HaDR0bWhrdy04aFRIcnd3akhIdzc5ckxSaHE5TXl2WVhBOVIydFZDOWJlcE4wcHFDTUNCSjdoY2k3b1Z6MUpKbl8zcFdiZDN0T0pkVlQ5VzN0ZG9TaEVQbGxoMktXTkJLMGNGeHVLZDl4c0JFM3RDT3pMNFlFM0x4ZUE2NkFFZTh3OGZuT0w?oc=5",
+        "published_at": "2026-12-28T01:45:01+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【超級厄爾尼諾③區域合作】 回收再造跨境對接 產業分工建「無廢灣區」 文章刊登於2026年12月28日《大公報》A23版 連結：https://dw-media.tkww.hk/epaper/tkp/20261228/A23_Screen.pdf 全球極端天氣常態化，正迫使香港重新審視城市發展的底層邏輯。香港地球之友首席政策研究員洪藹誠接受《大公報》訪問時多次強調，香港應對氣候變化，單靠本地減碳並不足夠，必須透過區域合作與前瞻規劃構建真正韌性。他特別指出，「無廢灣區」的產業鏈分工、氫能與綠色能源的跨境對接，以及北部都會區的氣候韌性規劃，是香港將氣候適應元素嵌入城市發展的關鍵切入點。團結香港基金的研究亦從氫能基建與綠色船用燃料交易兩方面，提出具體的區域協作路徑。 想看全文？請瀏覽網上版本！ #大公財經 #厄爾尼諾 #無廢灣區 #地球之友 #回收再造 #綠色能源 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMihAdBVV95cUxPZWdSdl9VTTNfY1c1RVBmdFE2UFRWY0pGRmVOazFqa3BhcDdaN0h3Wnd5TXR1aWNiWWlrZUZ4SVpYaTFYbGpQSmR3MWFiTkJLYVFNQ0wzQkhpOC1NcFJQUU44c2dOc3N3ajV6U0dIVEhkLWRDV1lXR3I4ZEd5Sl9HWnZiT0p5LW9CTWJGQjRmejJHZGVYMExSNXVmUHpLME5xUzYwaGRNMTNBZkRQZzJIZXZFMjV2VWhkWEZEVUlSOXpRUUlLSm5uSW5rX0lONHNUSGNYcVEzbnhsbTdMTmNNMG9xZzhoeVJ1QklvakRDcmQ2c3lOcTNaX21oX0pZc3ptVWJ1TGc2LUNBdEdISjNfQzl0MFM1aHlFdDZoRlhNdUZEUzR6eWVrNkZ5NWxTei1qbGtGb1R4T2hMbTAwVTVaRWVxOTlEZVZRVjVBZ09LVWx0a05qNlJyMldpWG5zM250cU8zeTdXTDl1bmFLeXgyNVlFbF9wSG4zeThTdnB2LXdtSG5UWVZab21SZDQ3eDhaRndKcDM1R2hyMEF6ZmlETzNHQVVycnJ4TWVqb25mbGhEdGJjSGszTnZ6RWFQdWdWWUdCY3RSVWN1ZHdmVXp5M0NSY1RueG91ODR4Q1VDWE1jVUxEWG9aSk82XzNCTHE5MmVaekdGbVk4SHE2cE5TNHVwNV9xd0lfSzZwS3NRbGNhbi1POTFlSU9yckVkZHRReGYweW95T1h6aWl5bDZ2NEJxdDBYdERlMEFDTnp1anNQdWNVLWtJdEZ4d3R3WHVMYlhnWlhHM19NVU9zRndQcU9EQkpYMGxZVVJTTDRrNTdVd1hfNEtYSmlNV0RPM0NOWHFVamlnUGZNQ2h5dkphUEtQcjBQR2Z0Nm5aTlFzTHlJS2pkV0preERhcEFQLUlLY1ZvaTZ5UkRjSTl4cGVNZG1jSnkwRV9mcXY5NVYxZmliMnlJZHp6c2JRSlEwSXV0OUtJQVpqdHBlNER1bFFiODYyalJOMmMwSnI2Vm5HaDR0bWhrdy04aFRIcnd3akhIdzc5ckxSaHE5TXl2WVhBOVIydFZDOWJlcE4wcHFDTUNCSjdoY2k3b1Z6MUpKbl8zcFdiZDN0T0pkVlQ5VzN0ZG9TaEVQbGxoMktXTkJLMGNGeHVLZDl4c0JFM3RDT3pMNFlFM0x4ZUE2NkFFZTh3OGZuT0w?oc=5",
+            "published_at": "2026-12-28T01:45:01+00:00",
+            "tier": "social"
+          }
+        ],
+        "sources_list": [
+          "Facebook 公開貼文"
         ]
       }
     },
@@ -347,38 +721,32 @@
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.2071,
-          22.32863
-        ]
-      },
+      "geometry": null,
       "properties": {
-        "id": "88743057690c1479",
-        "title": "九龍灣麗晶花園有單位起火 三人不適送院 - TVB",
-        "summary": "九龍灣麗晶花園有單位起火 三人不適送院 &nbsp;&nbsp; TVB",
+        "id": "16777ce123889903",
+        "title": "麗晶花園單位疑拖板起火 一家三口吸入濃煙送院 約50住客疏散 - 星島頭條",
+        "summary": "麗晶花園單位疑拖板起火 一家三口吸入濃煙送院 約50住客疏散 &nbsp;&nbsp; 星島頭條",
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "九龍灣",
-        "has_location": true,
+        "location_name": "",
+        "has_location": false,
         "loc_precision": "district",
-        "hk80_northing": 821066,
-        "hk80_easting": 839382,
-        "nearest_lamppost": "AF2169 (34m)",
-        "source": "TVB 無綫新聞",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
         "source_tier": "media",
         "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQcUlxYjNYOHd1cUNpUkNyc0xBT0gxMjlLMXRkZE9kbnpRbDdNQXV6Ykhkenh6NVFUa1RmTXZabmt5R0g5YWtRWnVQaHFGbXRBelVuYnJGeXFDT2ZpNGI2bTNmSjVGRk5xR3hKcXY3dkl0NzhNOUlFM05Kejd6VG1zX2NURHl6dDJQeFFjU3VVWUZkTkZHSDRFd01VRkV0UE5ZNzNmYV85eGwwT1VrdG1STHQ0bV8ta05SYlQzckVwc3RLQTNoSU9wRElORkZNSnZXclQ1NjFXNVRNNEVucVRYX1l4bmhQbkVZaUNvQjNBbHF6SDZNOGJyX284VlJLVVdiSDNzWlRXQ01iOWtHR3N2OXJsMTlwT2Rxc0s0Y3VpOA?oc=5",
-        "published_at": "2026-12-27T22:30:00+00:00",
+        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOa3ZDMXFiMXZIVnJEQTlRVnRFcGM5bjJUWXk4VEpZVDljdkV2RnRQNlllMHlBZzYzeFdvSkJVT1lmaVJYVTNfTXJ5eU9NRHEtOFVlVVQtVmhZVEc4QW9rUVlyWVhHczlyN2hlbDJTTllfSUNycXdqbzVNSERoV1duV1BkMzFPNDlwSWcwbC1scmxXeURsS1otSUN6UEd6b0xxaDhRQ1BuWkVIWm05U29MenpJS1JEdW5lYU9iZnlvWnNHMEtQcEhyVml5aTFLMHVIaGlzSHlYOWFvZjdlY0ttTGZTb1dOOGdBNGZYbUM1N09lNmlQd1ZueTdZR2JlVzJBNm42UmVfOHA1TTRLNW5WM2stOW8yeHJ1c0VHZkUzU3dWQ3JoRERrblA1aTB1NXl1NV92amlPU0RlNFR4bktIdHBJcm9faHVKQS1aeVdtMmFzRzhqekR0MlZodk12YWRYOVVlTUVGTjh3QVRFYjhPV1VBcjZ6aWxiYmpRMU0yZHNvU091dXF6bW1DN1R1RWh1RDV0NE1NeXBDMXM?oc=5",
+        "published_at": "2026-12-27T20:52:45+00:00",
         "report_count": 1,
         "reports": [
           {
-            "source": "TVB 無綫新聞",
-            "title": "九龍灣麗晶花園有單位起火 三人不適送院 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQcUlxYjNYOHd1cUNpUkNyc0xBT0gxMjlLMXRkZE9kbnpRbDdNQXV6Ykhkenh6NVFUa1RmTXZabmt5R0g5YWtRWnVQaHFGbXRBelVuYnJGeXFDT2ZpNGI2bTNmSjVGRk5xR3hKcXY3dkl0NzhNOUlFM05Kejd6VG1zX2NURHl6dDJQeFFjU3VVWUZkTkZHSDRFd01VRkV0UE5ZNzNmYV85eGwwT1VrdG1STHQ0bV8ta05SYlQzckVwc3RLQTNoSU9wRElORkZNSnZXclQ1NjFXNVRNNEVucVRYX1l4bmhQbkVZaUNvQjNBbHF6SDZNOGJyX284VlJLVVdiSDNzWlRXQ01iOWtHR3N2OXJsMTlwT2Rxc0s0Y3VpOA?oc=5",
-            "published_at": "2026-12-27T22:30:00+00:00",
+            "source": "星島頭條",
+            "title": "麗晶花園單位疑拖板起火 一家三口吸入濃煙送院 約50住客疏散 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOa3ZDMXFiMXZIVnJEQTlRVnRFcGM5bjJUWXk4VEpZVDljdkV2RnRQNlllMHlBZzYzeFdvSkJVT1lmaVJYVTNfTXJ5eU9NRHEtOFVlVVQtVmhZVEc4QW9rUVlyWVhHczlyN2hlbDJTTllfSUNycXdqbzVNSERoV1duV1BkMzFPNDlwSWcwbC1scmxXeURsS1otSUN6UEd6b0xxaDhRQ1BuWkVIWm05U29MenpJS1JEdW5lYU9iZnlvWnNHMEtQcEhyVml5aTFLMHVIaGlzSHlYOWFvZjdlY0ttTGZTb1dOOGdBNGZYbUM1N09lNmlQd1ZueTdZR2JlVzJBNm42UmVfOHA1TTRLNW5WM2stOW8yeHJ1c0VHZkUzU3dWQ3JoRERrblA1aTB1NXl1NV92amlPU0RlNFR4bktIdHBJcm9faHVKQS1aeVdtMmFzRzhqekR0MlZodk12YWRYOVVlTUVGTjh3QVRFYjhPV1VBcjZ6aWxiYmpRMU0yZHNvU091dXF6bW1DN1R1RWh1RDV0NE1NeXBDMXM?oc=5",
+            "published_at": "2026-12-27T20:52:45+00:00",
             "tier": "media"
           }
         ]
