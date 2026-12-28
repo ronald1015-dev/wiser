@@ -1,15 +1,215 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-28T07:07:37.709780+00:00",
-    "total_records": 235,
-    "mapped_records": 160,
-    "unmapped_records": 75,
-    "new_events": 2,
-    "merged_reports": 26,
+    "generated_at": "2026-12-28T08:55:53.248571+00:00",
+    "total_records": 240,
+    "mapped_records": 164,
+    "unmapped_records": 76,
+    "new_events": 6,
+    "merged_reports": 22,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.11867,
+          22.37128
+        ]
+      },
+      "properties": {
+        "id": "2471883c361c0402",
+        "title": "葵青至荃灣一帶疑電壓驟降　消防接獲逾20宗困𨋢及警鐘鳴響報告",
+        "summary": "葵青至荃灣一帶懷疑電壓驟降。今日（28日）下午4時15分前後，該區懷疑電壓驟降，部份地區電燈明顯閃爍一下。下午4時14分至39分，消防至少接獲17宗 在Google 追蹤《香港01》 港聞 突發 葵青",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "荃灣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 825790,
+        "hk80_easting": 830273,
+        "nearest_lamppost": "AC1497 (45m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426589/葵青至荃灣一帶疑電壓驟降-消防接獲逾20宗困𨋢及警鐘鳴響報告",
+        "published_at": "2026-12-28T08:50:20+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "葵青至荃灣一帶疑電壓驟降　消防接獲逾20宗困𨋢及警鐘鳴響報告",
+            "url": "https://www.hk01.com/突發/60426589/葵青至荃灣一帶疑電壓驟降-消防接獲逾20宗困𨋢及警鐘鳴響報告",
+            "published_at": "2026-12-28T08:50:20+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "f5a2583d208295a7",
+        "title": "勞工處長勸資深廚轉行　工會揭工友遭削工時讓位外勞　促嚴查僱主",
+        "summary": "去年約1.2萬宗輸入外勞申請，超過補充勞工優化計劃前十年總和，同期失業率上升，當中餐飲業失業率高達6%。勞工處處長許澤森昨（27日）指，失業率高 在Google 追蹤《香港01》 港聞 社會新聞 勞工",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/社會新聞/60426537/勞工處長勸資深廚轉行-工會揭工友遭削工時讓位外勞-促嚴查僱主",
+        "published_at": "2026-12-28T08:50:19+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "勞工處長勸資深廚轉行　工會揭工友遭削工時讓位外勞　促嚴查僱主",
+            "url": "https://www.hk01.com/社會新聞/60426537/勞工處長勸資深廚轉行-工會揭工友遭削工時讓位外勞-促嚴查僱主",
+            "published_at": "2026-12-28T08:50:19+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.989,
+          22.42692
+        ]
+      },
+      "properties": {
+        "id": "13020d94ddf5c44f",
+        "title": "車cam｜順風圍電單車撞掉頭車意外　聖誕凌晨亦釀同類車禍幸無傷",
+        "summary": "洪水橋青山公路洪水橋段近順風圍（順豐圍）對開，今日（28日）清晨發生嚴重交通意外，一名30歲電單車司機高速猛撼一輛疑掉頭的私家車，拋飛半空墮 在Google 追蹤《香港01》 港聞 突發 車cam｜順",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "洪水橋段往屯門市中心",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 831962,
+        "hk80_easting": 816926,
+        "nearest_lamppost": "FA7473 (27m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426567/車cam-順風圍電單車撞掉頭車意外-聖誕凌晨亦釀同類車禍幸無傷",
+        "published_at": "2026-12-28T08:36:14+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "車cam｜順風圍電單車撞掉頭車意外　聖誕凌晨亦釀同類車禍幸無傷",
+            "url": "https://www.hk01.com/突發/60426567/車cam-順風圍電單車撞掉頭車意外-聖誕凌晨亦釀同類車禍幸無傷",
+            "published_at": "2026-12-28T08:36:14+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1993,
+          22.38096
+        ]
+      },
+      "properties": {
+        "id": "200baa8febb14d51",
+        "title": "「勞工處服務易」電子平台方便辦理「補充勞工優化計劃」等申請",
+        "summary": "勞工處推出綜合電子服務平台「勞工處服務易」，方便僱主及職工會在網上一站式辦理與「補充勞工優化計劃」及職工會管理相關的各類申請及提交有關文件等。 處方表示，僱主可通過「勞工處服務易」提交「補充勞工優化計",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "及職工會在網上一站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 826861,
+        "hk80_easting": 838577,
+        "nearest_lamppost": "ST1110 (61m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883126-20261228.htm",
+        "published_at": "2026-12-28T08:13:51+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "「勞工處服務易」電子平台方便辦理「補充勞工優化計劃」等申請",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883126-20261228.htm",
+            "published_at": "2026-12-28T08:13:51+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "政府新聞公報",
+            "title": "勞工處推出綜合電子服務平台「勞工處服務易」",
+            "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800230.htm",
+            "published_at": "2026-12-28T08:00:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "政府新聞公報"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17629,
+          22.27306
+        ]
+      },
+      "properties": {
+        "id": "ab2554ee62dac24a",
+        "title": "中央廣播電視總台港澳台節目中心聯合亞太總站，攜手香港特區政府新聞處推出六集系列微紀錄片《香江新跨越》，記錄香港第一個五年規劃從藍圖走向實景。立即觀看首集《勠力同心築北都》，了解北部都會區建設如何如火如荼地進行。✨ 影片：中央廣播電視總台 #香港 #香港品牌 #亞洲國際都會 #五年規劃 #北部都會區 - Facebook",
+        "summary": "中央廣播電視總台港澳台節目中心聯合亞太總站，攜手香港特區政府新聞處推出六集系列微紀錄片《香江新跨越》，記錄香港第一個五年規劃從藍圖走向實景。立即觀看首集《勠力同心築北都》，了解北部都會區建設如何如火如",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "視總台港澳台節目中心",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 814913,
+        "hk80_easting": 836208,
+        "nearest_lamppost": "42430 (123m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMirghBVV95cUxNREYtdTNoWGk1TlpyTmZLY0pwb3RlX1pIYlYtbGJJTXFGRkJsSFF4ZUdQYUR4THR0WVlMcDNUMUlDTjhQblhLMFNTX29ZU3dBQjR2RmZJOXBVUVFQRkM5YUVFQlVwZW1sb0lyZElvcVZkUER2cGR0U24yRndWR2VJSUZBa3laR3RENFo0cl80THlEaE84bGx3aktlT1QxRG9WT011eTdidVpYU2xFbWJxalVwUlMzNEZvd24wZjIyeFliOXhVNmxsN2JlV0F4cUFKdzVhYmdfS1hxejIxYnRsSTBOTEtibjBzbGlzcWZZZl85ZW9sS2JYT2pCX1c4ek1tWENwLVlGOVRwcEh5NC1IYXExVWNVUi1vQ1daOEpMVkpsSkEzal84NUxlMXdNY1RWU242X0dTem1nbmpuaFA0LS1WZUtqb19aSXJFaXpmNnNvOGxWWHY1TkpPeWZlcjc4SDJBZGNHNXZTQjI3djJQRVBSUDZWTnd4LXNUcTR6cTdUT1VCNi1FTlFpSXp1N0NiVGt5WEJSNm5UX2oyRVVybkNhUTlaTmVNUFg0dklLTnFWUUh0ZnhYQTlaVTkzUzRtbjZUbmxxMm5hR2REUGNSd3g1YmFyUjB2VDlkSlZDeG1ZS2NUMUZfNWJUbzBjRnBERFNWeC1EX092Z252alppVzBUb1BZOWVzbUFvZTd5WERZaFJyaWt1VXVoaTBPdjdUT05Ia3ptdmhkTHg5MXpXNHpSYkNIQXB2UGh5NTlQVThlNmMxb0ZSSjFNYUZ4dzhmdXFYc3VYNUd4eDlGYTFDWS1IeHF4aWVwODVreGx5VGdBMm02eFloZ1RDb2xyOW9CdFZwODNrTlkxeHduN2FyZzFTUGVEa0hpdm9ZR0RWZHhGem9OMmstbjExZXBTeHBVYVl4TU5oUXo0ZjRJQVJnb0xpWmNsQVRPeG9ocDk3eG5NdHdETlBoVGNmYUFXT0hmTjZnZ1ZqZkp6cWtDSFZycm5GWmcyV0pod3lDeTNqMlc5bXo5SjZSdFBNQ3Qtb2huSHNvYlE3Uk5xdlBBcHZlWnVRWEx4ajlhRm1RbmNmMnNVemNVb0RfbGFkdGdTRVZuMHdhT2Qtdnl4enhmbXB0N0IyMlo0dGIycFhKTGUzcWlQNDJidmp0U2hZd3FmNjlLd0FfdzZVWXZDelF4d3BRcGZjVnQtWFRRMG9QcE5sNXZQRHRZSGlrdVJKRnhUakxuY0Z0UmY5WFZZVjBIMUFZSTFqVnhKLWJRVW5vbGk5dTJSMEFqcGJiYTNrVVZoOHB0OWtVaUZOSWZTZGhQd0NYSlEwZWZWU0RodEc3dnBxaDM4d3Z2czNpSmR0NXRqbDRkbTBJQ3FrTHNhb3MxcG5FcGFORi1leVRCMGV2YUxObVZrbzNWOS1GTURqVFBWQQ?oc=5",
+        "published_at": "2026-12-28T08:05:39+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "中央廣播電視總台港澳台節目中心聯合亞太總站，攜手香港特區政府新聞處推出六集系列微紀錄片《香江新跨越》，記錄香港第一個五年規劃從藍圖走向實景。立即觀看首集《勠力同心築北都》，了解北部都會區建設如何如火如荼地進行。✨ 影片：中央廣播電視總台 #香港 #香港品牌 #亞洲國際都會 #五年規劃 #北部都會區 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMirghBVV95cUxNREYtdTNoWGk1TlpyTmZLY0pwb3RlX1pIYlYtbGJJTXFGRkJsSFF4ZUdQYUR4THR0WVlMcDNUMUlDTjhQblhLMFNTX29ZU3dBQjR2RmZJOXBVUVFQRkM5YUVFQlVwZW1sb0lyZElvcVZkUER2cGR0U24yRndWR2VJSUZBa3laR3RENFo0cl80THlEaE84bGx3aktlT1QxRG9WT011eTdidVpYU2xFbWJxalVwUlMzNEZvd24wZjIyeFliOXhVNmxsN2JlV0F4cUFKdzVhYmdfS1hxejIxYnRsSTBOTEtibjBzbGlzcWZZZl85ZW9sS2JYT2pCX1c4ek1tWENwLVlGOVRwcEh5NC1IYXExVWNVUi1vQ1daOEpMVkpsSkEzal84NUxlMXdNY1RWU242X0dTem1nbmpuaFA0LS1WZUtqb19aSXJFaXpmNnNvOGxWWHY1TkpPeWZlcjc4SDJBZGNHNXZTQjI3djJQRVBSUDZWTnd4LXNUcTR6cTdUT1VCNi1FTlFpSXp1N0NiVGt5WEJSNm5UX2oyRVVybkNhUTlaTmVNUFg0dklLTnFWUUh0ZnhYQTlaVTkzUzRtbjZUbmxxMm5hR2REUGNSd3g1YmFyUjB2VDlkSlZDeG1ZS2NUMUZfNWJUbzBjRnBERFNWeC1EX092Z252alppVzBUb1BZOWVzbUFvZTd5WERZaFJyaWt1VXVoaTBPdjdUT05Ia3ptdmhkTHg5MXpXNHpSYkNIQXB2UGh5NTlQVThlNmMxb0ZSSjFNYUZ4dzhmdXFYc3VYNUd4eDlGYTFDWS1IeHF4aWVwODVreGx5VGdBMm02eFloZ1RDb2xyOW9CdFZwODNrTlkxeHduN2FyZzFTUGVEa0hpdm9ZR0RWZHhGem9OMmstbjExZXBTeHBVYVl4TU5oUXo0ZjRJQVJnb0xpWmNsQVRPeG9ocDk3eG5NdHdETlBoVGNmYUFXT0hmTjZnZ1ZqZkp6cWtDSFZycm5GWmcyV0pod3lDeTNqMlc5bXo5SjZSdFBNQ3Qtb2huSHNvYlE3Uk5xdlBBcHZlWnVRWEx4ajlhRm1RbmNmMnNVemNVb0RfbGFkdGdTRVZuMHdhT2Qtdnl4enhmbXB0N0IyMlo0dGIycFhKTGUzcWlQNDJidmp0U2hZd3FmNjlLd0FfdzZVWXZDelF4d3BRcGZjVnQtWFRRMG9QcE5sNXZQRHRZSGlrdVJKRnhUakxuY0Z0UmY5WFZZVjBIMUFZSTFqVnhKLWJRVW5vbGk5dTJSMEFqcGJiYTNrVVZoOHB0OWtVaUZOSWZTZGhQd0NYSlEwZWZWU0RodEc3dnBxaDM4d3Z2czNpSmR0NXRqbDRkbTBJQ3FrTHNhb3MxcG5FcGFORi1leVRCMGV2YUxObVZrbzNWOS1GTURqVFBWQQ?oc=5",
+            "published_at": "2026-12-28T08:05:39+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -36,8 +236,8 @@ window.WISER_NEWS_DATA = {
         "source_tier": "media",
         "has_social": false,
         "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWjZCNHBWb0ZrNjNqT3ZVeEdfVmJYZWt2QzlIYXlqR25pa09oTGpzQ3JtWTNYS1NEckh3bktxWkY0TFFLanJBNklDUjBKcDB4YzFNY0thdzlJVnJmYU1uMHE3d211cUZ5clNhSlNSX1k0RmtxY3pzZFd3eElYVEZHX2tPakRHVXJPRV9RU1dzNTdHc3NuQnk5eDFWMlBwYlR3THlNQW9UN2ZrNUNFQjZudnhvNWF6b2xIVDMwV1hkSHVwd3F1cWkwcGxEZ1hlX0NnUllkX1ZjczE1QlVCUVQxVlVtcG1LRnE1enUyb0QxZlpJYUE1MVkyTVBnYkJXaVFyX0I1VExlVHA4OV95a05iMkhKNA?oc=5",
-        "published_at": "2026-12-28T07:06:34.714033+00:00",
-        "report_count": 2,
+        "published_at": "2026-12-28T07:49:19+00:00",
+        "report_count": 3,
         "reports": [
           {
             "source": "星島頭條",
@@ -52,11 +252,77 @@ window.WISER_NEWS_DATA = {
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228113015563-1228_00822_001.html",
             "published_at": "2026-12-28T07:06:34.714033+00:00",
             "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "屯門青山公路爆鹹水管　泥水淹馬路　影響三聖邨至樂安排一帶供水",
+            "url": "https://www.hk01.com/突發/60426543/屯門青山公路爆鹹水管-泥水淹馬路-影響三聖邨至樂安排一帶供水",
+            "published_at": "2026-12-28T07:49:19+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "星島頭條",
-          "on.cc 東網"
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "bf621527366340ac",
+        "title": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
+        "summary": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "洪水橋",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228072115535-1228_00822_001.html",
+        "published_at": "2026-12-28T07:01:47+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228072115535-1228_00822_001.html",
+            "published_at": "2026-12-28T00:42:49.061512+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "洪水橋私家車與電單車相撞　鐵騎士頭流血重傷　昏迷送院搶救",
+            "url": "https://www.hk01.com/突發/60426337/洪水橋私家車與電單車相撞-鐵騎士頭流血重傷-昏迷送院搶救",
+            "published_at": "2026-12-27T23:38:11+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "屯門有私家車與電單車相撞 電單車司機受傷送院",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883111-20261228.htm",
+            "published_at": "2026-12-28T07:01:47+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01",
+          "RTHK 本地新聞"
         ]
       }
     },
@@ -139,56 +405,6 @@ window.WISER_NEWS_DATA = {
           "TVB 無綫新聞",
           "星島頭條",
           "RTHK 本地新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.99559,
-          22.43294
-        ]
-      },
-      "properties": {
-        "id": "bf621527366340ac",
-        "title": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
-        "summary": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
-        "category": "traffic",
-        "priority": "P2",
-        "department": "運輸署 (TD)",
-        "location_name": "洪水橋",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 832628,
-        "hk80_easting": 817606,
-        "nearest_lamppost": "AD2834 (75m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228072115535-1228_00822_001.html",
-        "published_at": "2026-12-28T05:54:58+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228072115535-1228_00822_001.html",
-            "published_at": "2026-12-28T00:42:49.061512+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "洪水橋私家車與電單車相撞　鐵騎士頭流血重傷　昏迷送院搶救",
-            "url": "https://www.hk01.com/突發/60426337/洪水橋私家車與電單車相撞-鐵騎士頭流血重傷-昏迷送院搶救",
-            "published_at": "2026-12-27T23:38:11+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "HK01 香港01"
         ]
       }
     },
@@ -427,7 +643,7 @@ window.WISER_NEWS_DATA = {
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "九龍灣麗晶花園拖板短路",
+        "location_name": "九龍灣麗晶花園疑拖板短路",
         "has_location": true,
         "loc_precision": "exact",
         "hk80_northing": 821171,
@@ -630,64 +846,6 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-28T01:38:00+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.20591,
-          22.32957
-        ]
-      },
-      "properties": {
-        "id": "95ef949ad1500fc7",
-        "title": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
-        "summary": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "九龍灣麗晶花園疑拖板短路",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 821171,
-        "hk80_easting": 839259,
-        "nearest_lamppost": "AA6474 (67m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130937394-1227_00822_001.html",
-        "published_at": "2026-12-28T00:42:49.061543+00:00",
-        "report_count": 3,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130937394-1227_00822_001.html",
-            "published_at": "2026-12-27T06:40:57.167691+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "何文田地產舖尿袋疑過熱起火　燒着雜物　男職員吸入濃煙不適送院",
-            "url": "https://www.hk01.com/突發/60426191/何文田地產舖尿袋疑過熱起火-燒着雜物-男職員吸入濃煙不適送院",
-            "published_at": "2026-12-27T05:57:51+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "星島頭條",
-            "title": "何文田地產舖「尿袋」充電起火 男職員吸入濃煙不適送院 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQcGRfdU82M09BbWZqdllWcXJPNFVub2FWelBQbVF1US1CQ2tuSjJZSmZDV2Q4MHhpQnZxdzFLY1hiWFNPbTRhNnA3Rkx1WWI5dXE0ZXpqX3Vtejcwcy1qNW9SWERQRmF1V0FPNkw3a3dJZ3hKU05CN2lWRjlvWHpRWTdYUFhiU21YOVp0ZTBuOFVBdlI3OGRKS3ZmU0pFblFwUDlRdFctNXFIRlpSclVyQm1TRFdNVE0tNThqN04wb0RIbnc1QlBzYV9zZDVMQ2xZbFNGUG9xcnFDM3NodWNzSzVaUldybXFTYkxrWWdHek9BSlVpQ1ZaMlIyN0wydzE5S2tqNVpMLVNRMmdpcS16cnA4YUJIMUw0TWtKZDZnWmtydkpqZFBLY2hWc1JvZEJYUmR2bzB4V0huVE5GcDlDMVFjM1Z1NUhnaXJ5SHB6c3lYNC1VQWg4c2tLZU5UN1VtWW5SSlJlSlNOdTE5RlVnS04zY0t0dUdlTVdBMEdsRTZHQnE2WkIzcnFXUQ?oc=5",
-            "published_at": "2026-12-27T05:57:36+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "HK01 香港01",
-          "星島頭條"
         ]
       }
     },
@@ -9115,6 +9273,45 @@ window.WISER_NEWS_DATA = {
             "title": "香港首辦APEC財長會議 灣仔北會議道、龍景街周五起臨時封路 - 香港01",
             "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOdmw2YjB1S0FfMmxCUEtOb0JuNUhDQ1pOVHp0MThIcXpNZ3VjYy14TkQ0bzkzTzFOTG8wWHhRWGJ3WlMtTUZKYWNWRE9CMTNkXy1sVXI5cVUzMHFiOVBTNHpLZ21UeHdFLTJzM2twMzZXcWc5a3BpU3JJcDc0T09Ha003THZIanktUHZweGZRYTB0SVlXWVRlMmVhOG52SEo2dFlZejdzR0pHdklINmE0T0ZkQUszYzVnUGZJRTlxaG5Nc2NRT19NZDFMTG1odnVpNnV2TG1iSXgzSUJ0VHJfaC1UV2F5b2hvTmhoVWJWa244MGNWS1c5bHlfX0FWV2ZMblMyNmJWUVR6TW1YTDFYanhRZlQ0UFdBR0tscV93U3BHeUY3MElpMGd2SGRPZnlLdGJlcFNqU0g0VU5kbmRROWVBYjB5U1ZadG5oQWJlbWFxOUlISkRLeE5TNTFFRmphNHZJcEFyMFltTDNRSktsTDFCc3BuSHBpTjdhQUFlRHFrUnFpbUhENkxpTzdPUkxVaGpmM2xUNFdDanJPSGc?oc=5",
             "published_at": "2026-10-16T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17503,
+          22.31597
+        ]
+      },
+      "properties": {
+        "id": "69175f85140d7d59",
+        "title": "何文田停電︱內地客憂再斷電欲轉酒店 中電指今早恢復供電 - 香港01",
+        "summary": "何文田停電︱內地客憂再斷電欲轉酒店 中電指今早恢復供電 &nbsp;&nbsp; 香港01",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "何文田",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819664,
+        "hk80_easting": 836078,
+        "nearest_lamppost": "AA6474 (67m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQWjVUdHd3eEdGbU5Vb2FWUUc0ZEx1dVZTUjlVSkFxMnVidkRpNDhiYTJqa0xBV2hzNkJGd1ROdGV5TXF1LVFKZlNjcWs1dUwzRjVtZ0JHTzYwN00yc1F6MFlleUhvTEcxQnk2aURqY1BTQW5Vc2lLWlJWRGMwcVk4LXV4R284N2hZMGFWemZWXy1WNlliYWhTenA0RjU2cnh0eGlzbGozRGd1Q054eC1WeWZaNHJhWFpxVDdhZ1U5VGUyMlBYeWNpbFhNdUFYaGZqTDA0Y01aY0U4S0xRNmJiUkVWTmVET3o2d1dTY1pIQ1lVQngtZlBGV0ZnZmVVMVBPU1REQ1VVZWpUTGQzV0FEaVlDd01uWFVzODQ1MVkxN2t1ZlNDOUNPVzV6blZlOVFpakVjZnBvQ3lmVmliSmNPQVdJWnQ4Q25qeUNDdlZtcWFGTWRTTlJLRkFwYTM2MFNzS3lhMC02WjUyeVRLNXd2U0IydEFWbHZUalBPS0ZpODVLNzZHcUpSUndUcTc?oc=5",
+        "published_at": "2026-10-01T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "何文田停電︱內地客憂再斷電欲轉酒店 中電指今早恢復供電 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQWjVUdHd3eEdGbU5Vb2FWUUc0ZEx1dVZTUjlVSkFxMnVidkRpNDhiYTJqa0xBV2hzNkJGd1ROdGV5TXF1LVFKZlNjcWs1dUwzRjVtZ0JHTzYwN00yc1F6MFlleUhvTEcxQnk2aURqY1BTQW5Vc2lLWlJWRGMwcVk4LXV4R284N2hZMGFWemZWXy1WNlliYWhTenA0RjU2cnh0eGlzbGozRGd1Q054eC1WeWZaNHJhWFpxVDdhZ1U5VGUyMlBYeWNpbFhNdUFYaGZqTDA0Y01aY0U4S0xRNmJiUkVWTmVET3o2d1dTY1pIQ1lVQngtZlBGV0ZnZmVVMVBPU1REQ1VVZWpUTGQzV0FEaVlDd01uWFVzODQ1MVkxN2t1ZlNDOUNPVzV6blZlOVFpakVjZnBvQ3lmVmliSmNPQVdJWnQ4Q25qeUNDdlZtcWFGTWRTTlJLRkFwYTM2MFNzS3lhMC02WjUyeVRLNXd2U0IydEFWbHZUalBPS0ZpODVLNzZHcUpSUndUcTc?oc=5",
+            "published_at": "2026-10-01T07:00:00+00:00",
             "tier": "media"
           }
         ]
