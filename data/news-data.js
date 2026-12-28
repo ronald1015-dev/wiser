@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-28T04:59:48.345099+00:00",
-    "total_records": 233,
-    "mapped_records": 157,
-    "unmapped_records": 76,
-    "new_events": 8,
-    "merged_reports": 28,
+    "generated_at": "2026-12-28T07:07:37.709780+00:00",
+    "total_records": 235,
+    "mapped_records": 160,
+    "unmapped_records": 75,
+    "new_events": 2,
+    "merged_reports": 26,
     "ai_enabled": true
   },
   "features": [
@@ -15,56 +15,48 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.1722,
-          22.29742
+          113.98098,
+          22.3836
         ]
       },
       "properties": {
-        "id": "e0c1c9a2f7e3b86f",
-        "title": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
-        "summary": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
-        "category": "traffic",
-        "priority": "P2",
-        "department": "運輸署 (TD)",
-        "location_name": "尖沙咀一帶傍晚六時分四階段封路",
+        "id": "9656cb24835a5d1f",
+        "title": "屯門青山公路爆水管 途人繞道而行 - 星島頭條",
+        "summary": "屯門青山公路爆水管 途人繞道而行 &nbsp;&nbsp; 星島頭條",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "屯門青山公路近華發街",
         "has_location": true,
         "loc_precision": "exact",
-        "hk80_northing": 817609,
-        "hk80_easting": 835786,
-        "nearest_lamppost": "DF2052 (39m)",
-        "source": "on.cc 東網",
+        "hk80_northing": 827166,
+        "hk80_easting": 816094,
+        "nearest_lamppost": "FB6967 (53m)",
+        "source": "星島頭條",
         "source_tier": "media",
         "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228115800282-1228_00822_001.html",
-        "published_at": "2026-12-28T04:58:35.932297+00:00",
-        "report_count": 3,
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWjZCNHBWb0ZrNjNqT3ZVeEdfVmJYZWt2QzlIYXlqR25pa09oTGpzQ3JtWTNYS1NEckh3bktxWkY0TFFLanJBNklDUjBKcDB4YzFNY0thdzlJVnJmYU1uMHE3d211cUZ5clNhSlNSX1k0RmtxY3pzZFd3eElYVEZHX2tPakRHVXJPRV9RU1dzNTdHc3NuQnk5eDFWMlBwYlR3THlNQW9UN2ZrNUNFQjZudnhvNWF6b2xIVDMwV1hkSHVwd3F1cWkwcGxEZ1hlX0NnUllkX1ZjczE1QlVCUVQxVlVtcG1LRnE1enUyb0QxZlpJYUE1MVkyTVBnYkJXaVFyX0I1VExlVHA4OV95a05iMkhKNA?oc=5",
+        "published_at": "2026-12-28T07:06:34.714033+00:00",
+        "report_count": 2,
         "reports": [
           {
+            "source": "星島頭條",
+            "title": "屯門青山公路爆水管 途人繞道而行 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWjZCNHBWb0ZrNjNqT3ZVeEdfVmJYZWt2QzlIYXlqR25pa09oTGpzQ3JtWTNYS1NEckh3bktxWkY0TFFLanJBNklDUjBKcDB4YzFNY0thdzlJVnJmYU1uMHE3d211cUZ5clNhSlNSX1k0RmtxY3pzZFd3eElYVEZHX2tPakRHVXJPRV9RU1dzNTdHc3NuQnk5eDFWMlBwYlR3THlNQW9UN2ZrNUNFQjZudnhvNWF6b2xIVDMwV1hkSHVwd3F1cWkwcGxEZ1hlX0NnUllkX1ZjczE1QlVCUVQxVlVtcG1LRnE1enUyb0QxZlpJYUE1MVkyTVBnYkJXaVFyX0I1VExlVHA4OV95a05iMkhKNA?oc=5",
+            "published_at": "2026-12-28T03:38:15+00:00",
+            "tier": "media"
+          },
+          {
             "source": "on.cc 東網",
-            "title": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228115800282-1228_00822_001.html",
-            "published_at": "2026-12-28T04:58:35.932297+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "TVB 無綫新聞",
-            "title": "本港除夕舉行跨年煙花匯演 當晚維港兩岸分階段封路 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOWFZUYVo1RHpBcERCcUxjVldLcWMwdDEyZkxCbElLYjR5MUE0THNzV2lRYUxsVmp2S2lEUGtkT0I4azVwRUFJa0x6QS1kZ05BcW1qR1FnSW8zSUN3T3BNcWNjUEdRd01GNEhBTXo2eV8wSFVqc2c1RVgtYzhNd3dldTZCX1ZPd2hyYUZmTE5MRGRtcGNGUGFTb2hLZEozQjV4QnRUNWZlN3M1V25KZ2pFeEZ4eTBsVTFHZU1KRklRU0VLclBpQlRkcjh1OE1ZeFFVRU9qdW96eDJCQUQ5V1BMc2F4dmFKRW9Sem9uNDd0WDRxc3E3X2h6ZmZpeG5iaGJqQ2RvckhqRW5vN1RwXy1pQWlvTmw3SWJXOVRaaDU1QmhtcXB6R1dRV0hCYVI5TGMwV0lyaVRfdWdicmdaUGZjRzctWFhrb3dmRlJjdzJXbHhtTU10RzktUEUxWQ?oc=5",
-            "published_at": "2026-12-28T03:33:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "RTHK 本地新聞",
-            "title": "除夕夜尖沙咀傍晚6時起分階段封路 蘭桂坊等地點按需要額外封路",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883073-20261228.htm",
-            "published_at": "2026-12-28T03:28:39+00:00",
+            "title": "屯門青山公路近華發街鹹水管爆裂 影響三聖邨至樂安排一帶沖廁水",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228113015563-1228_00822_001.html",
+            "published_at": "2026-12-28T07:06:34.714033+00:00",
             "tier": "media"
           }
         ],
         "sources_list": [
-          "on.cc 東網",
-          "TVB 無綫新聞",
-          "RTHK 本地新聞"
+          "星島頭條",
+          "on.cc 東網"
         ]
       }
     },
@@ -94,8 +86,8 @@ window.WISER_NEWS_DATA = {
         "source_tier": "media",
         "has_social": false,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228092043281-1228_00822_001.html",
-        "published_at": "2026-12-28T04:13:24+00:00",
-        "report_count": 5,
+        "published_at": "2026-12-28T06:51:55+00:00",
+        "report_count": 6,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -131,6 +123,13 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNGtWRTlkdUtaTHZWWGRmWmJ3UmQ5OG1IMllMeFR0UmFCWUJ1ekN5b3RXVlJuRTFPRmJZV1hkWUtCUkM0cU9nRDY4MHl6d2dodndjY2d1U0NVM0hqMXc1RzdzOE5Qc3MyWFUwRjVKbFUyTXdvRTFST0ZMT1hzMHo3Q3hMYUZSam1DM0tXMnFDOUpEUlFkQ1RHWkxTVFZfMGRFMV9qUi1IdjZzMGs3U0dMTlpUb0xKSjBVVmZIazZxNkhOeEhJd1JuaHF4QXNfNlBqNnVKMUxJZWRVXzhhOGJLaTF5b0Z6dnVxbTNIQ0VqLUgtSUJ0UDFEQzNTMzN6XzFyRm0zREFB?oc=5",
             "published_at": "2026-12-28T03:19:48+00:00",
             "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "龍蟠街水管滲漏涉直徑200毫米鹹水管 供應龍蟠苑及商場沖廁水",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883110-20261228.htm",
+            "published_at": "2026-12-28T06:51:55+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
@@ -138,6 +137,162 @@ window.WISER_NEWS_DATA = {
           "HK01 香港01",
           "Now 新聞",
           "TVB 無綫新聞",
+          "星島頭條",
+          "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "bf621527366340ac",
+        "title": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
+        "summary": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "洪水橋",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228072115535-1228_00822_001.html",
+        "published_at": "2026-12-28T05:54:58+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228072115535-1228_00822_001.html",
+            "published_at": "2026-12-28T00:42:49.061512+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "洪水橋私家車與電單車相撞　鐵騎士頭流血重傷　昏迷送院搶救",
+            "url": "https://www.hk01.com/突發/60426337/洪水橋私家車與電單車相撞-鐵騎士頭流血重傷-昏迷送院搶救",
+            "published_at": "2026-12-27T23:38:11+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "3dbf85959e59ad91",
+        "title": "除夕倒數料逾40萬人參與　除夕煙花8大觀賞位與封路安排一文看清",
+        "summary": "2026年將過去，2027年快來，旅發局將於除夕夜（12月31日）舉行「中銀香港2027香港跨年倒數」煙花匯演。作為歷來最大規模的跨年倒數煙花匯演，警方 在Google 追蹤《香港01》 港聞 社會新",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "大觀賞位與封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/社會新聞/60426465/除夕倒數料逾40萬人參與-除夕煙花8大觀賞位與封路安排一文看清",
+        "published_at": "2026-12-28T05:31:21+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "除夕倒數料逾40萬人參與　除夕煙花8大觀賞位與封路安排一文看清",
+            "url": "https://www.hk01.com/社會新聞/60426465/除夕倒數料逾40萬人參與-除夕煙花8大觀賞位與封路安排一文看清",
+            "published_at": "2026-12-28T05:31:21+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "e0c1c9a2f7e3b86f",
+        "title": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
+        "summary": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "尖沙咀一帶傍晚六時分四階段封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228115800282-1228_00822_001.html",
+        "published_at": "2026-12-28T05:29:18+00:00",
+        "report_count": 4,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228115800282-1228_00822_001.html",
+            "published_at": "2026-12-28T04:58:35.932297+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "本港除夕舉行跨年煙花匯演 當晚維港兩岸分階段封路 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOWFZUYVo1RHpBcERCcUxjVldLcWMwdDEyZkxCbElLYjR5MUE0THNzV2lRYUxsVmp2S2lEUGtkT0I4azVwRUFJa0x6QS1kZ05BcW1qR1FnSW8zSUN3T3BNcWNjUEdRd01GNEhBTXo2eV8wSFVqc2c1RVgtYzhNd3dldTZCX1ZPd2hyYUZmTE5MRGRtcGNGUGFTb2hLZEozQjV4QnRUNWZlN3M1V25KZ2pFeEZ4eTBsVTFHZU1KRklRU0VLclBpQlRkcjh1OE1ZeFFVRU9qdW96eDJCQUQ5V1BMc2F4dmFKRW9Sem9uNDd0WDRxc3E3X2h6ZmZpeG5iaGJqQ2RvckhqRW5vN1RwXy1pQWlvTmw3SWJXOVRaaDU1QmhtcXB6R1dRV0hCYVI5TGMwV0lyaVRfdWdicmdaUGZjRzctWFhrb3dmRlJjdzJXbHhtTU10RzktUEUxWQ?oc=5",
+            "published_at": "2026-12-28T03:33:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "除夕夜尖沙咀傍晚6時起分階段封路 蘭桂坊等地點按需要額外封路",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883073-20261228.htm",
+            "published_at": "2026-12-28T03:28:39+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "除夕倒數煙花2027︱除夕夜維港兩岸傍晚6時起分階段封路 一文睇清各區改道安排 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNNlpMeEZYYzRUUEdMSnRSSjF1UjdzS3p6cTlYdW42Q0tYeHhSMWZCNU1fcU5aQXNodjRnVXEzcG9UVERaZ1ZDSEhJUFJqaTZqSXdpc205NnBIRXdCbUtEUXBwdTFUMGZ2Zk4zZDlldDd1THliOWxRTU9kX05jOThTYnlsV2lkUUw4c25YUnJUcEltUGlEWHlvbXg2NXdvSkRHMFd3ZnhHNDhORGljOTc1eEc3VVFuNC0tTmxRU0NLWlpTQ3JmNHBONGItT3U1MGNPS1RTMkFGdnliX2JHRUZJWWpyMjltbGxGQ1B2QTR3azNsbmltcUlWR2FMQ0thVnQ1ZEVZT2FoOTRMNk9ySXlRWWJOeG5Xa0VWVE5NaUltVjdDX1hCUWlDak42OFQ4WUlDSExobDlvUjVXYUpVNUs0UnR4aFJOQjVaZnJaV3FXbmVmd2k4bHpqMXM5Nm8ydHllSVF4QTVzZXRwNlVGNUphYy1sQnRBalVtMmhSSUExSGxjSk9xZFJRTFdCTzZHWmdTcUZCYkRsQ184ZmxHbHNSMnZxaFh2ME5iSi1JaTlaOGZWMkNweDNDbE02NTdhZ0NSX3VXeTlQRHlqMElWQzNNMEp1Zzh3SnV3RjYzWmdn?oc=5",
+            "published_at": "2026-12-28T05:29:18+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "TVB 無綫新聞",
+          "RTHK 本地新聞",
           "星島頭條"
         ]
       }
@@ -176,45 +331,6 @@ window.WISER_NEWS_DATA = {
             "title": "除夕多區實施封路措施　警方呼籲切勿貪方便搭跨境白牌車",
             "url": "https://news.now.com/home/local/player?newsId=674762",
             "published_at": "2026-12-28T04:08:23+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.97957,
-          22.38306
-        ]
-      },
-      "properties": {
-        "id": "9656cb24835a5d1f",
-        "title": "屯門青山公路爆水管 途人繞道而行 - 星島頭條",
-        "summary": "屯門青山公路爆水管 途人繞道而行 &nbsp;&nbsp; 星島頭條",
-        "category": "water",
-        "priority": "P1",
-        "department": "水務署 (WSD)",
-        "location_name": "屯門青山公路",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 827107,
-        "hk80_easting": 815949,
-        "nearest_lamppost": "FB6967 (53m)",
-        "source": "星島頭條",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWjZCNHBWb0ZrNjNqT3ZVeEdfVmJYZWt2QzlIYXlqR25pa09oTGpzQ3JtWTNYS1NEckh3bktxWkY0TFFLanJBNklDUjBKcDB4YzFNY0thdzlJVnJmYU1uMHE3d211cUZ5clNhSlNSX1k0RmtxY3pzZFd3eElYVEZHX2tPakRHVXJPRV9RU1dzNTdHc3NuQnk5eDFWMlBwYlR3THlNQW9UN2ZrNUNFQjZudnhvNWF6b2xIVDMwV1hkSHVwd3F1cWkwcGxEZ1hlX0NnUllkX1ZjczE1QlVCUVQxVlVtcG1LRnE1enUyb0QxZlpJYUE1MVkyTVBnYkJXaVFyX0I1VExlVHA4OV95a05iMkhKNA?oc=5",
-        "published_at": "2026-12-28T03:38:15+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "星島頭條",
-            "title": "屯門青山公路爆水管 途人繞道而行 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWjZCNHBWb0ZrNjNqT3ZVeEdfVmJYZWt2QzlIYXlqR25pa09oTGpzQ3JtWTNYS1NEckh3bktxWkY0TFFLanJBNklDUjBKcDB4YzFNY0thdzlJVnJmYU1uMHE3d211cUZ5clNhSlNSX1k0RmtxY3pzZFd3eElYVEZHX2tPakRHVXJPRV9RU1dzNTdHc3NuQnk5eDFWMlBwYlR3THlNQW9UN2ZrNUNFQjZudnhvNWF6b2xIVDMwV1hkSHVwd3F1cWkwcGxEZ1hlX0NnUllkX1ZjczE1QlVCUVQxVlVtcG1LRnE1enUyb0QxZlpJYUE1MVkyTVBnYkJXaVFyX0I1VExlVHA4OV95a05iMkhKNA?oc=5",
-            "published_at": "2026-12-28T03:38:15+00:00",
             "tier": "media"
           }
         ]
@@ -300,8 +416,8 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.2071,
-          22.32863
+          114.20591,
+          22.32957
         ]
       },
       "properties": {
@@ -311,18 +427,18 @@ window.WISER_NEWS_DATA = {
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "九龍灣",
+        "location_name": "九龍灣麗晶花園拖板短路",
         "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 821066,
-        "hk80_easting": 839382,
+        "loc_precision": "exact",
+        "hk80_northing": 821171,
+        "hk80_easting": 839259,
         "nearest_lamppost": "AF2169 (34m)",
         "source": "TVB 無綫新聞",
         "source_tier": "media",
         "has_social": false,
         "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQcUlxYjNYOHd1cUNpUkNyc0xBT0gxMjlLMXRkZE9kbnpRbDdNQXV6Ykhkenh6NVFUa1RmTXZabmt5R0g5YWtRWnVQaHFGbXRBelVuYnJGeXFDT2ZpNGI2bTNmSjVGRk5xR3hKcXY3dkl0NzhNOUlFM05Kejd6VG1zX2NURHl6dDJQeFFjU3VVWUZkTkZHSDRFd01VRkV0UE5ZNzNmYV85eGwwT1VrdG1STHQ0bV8ta05SYlQzckVwc3RLQTNoSU9wRElORkZNSnZXclQ1NjFXNVRNNEVucVRYX1l4bmhQbkVZaUNvQjNBbHF6SDZNOGJyX284VlJLVVdiSDNzWlRXQ01iOWtHR3N2OXJsMTlwT2Rxc0s0Y3VpOA?oc=5",
         "published_at": "2026-12-28T02:54:06+00:00",
-        "report_count": 3,
+        "report_count": 4,
         "reports": [
           {
             "source": "TVB 無綫新聞",
@@ -344,12 +460,20 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc3VyV0NDS0Qta3B0LWhWczVyZjUyZmFPZEY4MUVKSC04aHJvNnNSeGw4bDB0aktQWUhjNG9qY1FIRTZRa3ZGM0JVSmdOMGRxUVJfUFltcGdpcnQ2UDF3S3hVbE81QWU2RGc0MHdXY1oxVkI0MUpveGxlb0VMdmxOU0NNQm9KQnFTR1hr?oc=5",
             "published_at": "2026-12-28T02:06:46+00:00",
             "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "九龍灣麗晶花園拖板短路起火　一家三口吸濃煙送院　數十住戶疏散",
+            "url": "https://www.hk01.com/突發/60426329/九龍灣麗晶花園拖板短路起火-一家三口吸濃煙送院-數十住戶疏散",
+            "published_at": "2026-12-27T20:56:51+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "TVB 無綫新聞",
           "RTHK 本地新聞",
-          "on.cc 東網"
+          "on.cc 東網",
+          "HK01 香港01"
         ]
       }
     },
@@ -564,56 +688,6 @@ window.WISER_NEWS_DATA = {
           "on.cc 東網",
           "HK01 香港01",
           "星島頭條"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.99559,
-          22.43294
-        ]
-      },
-      "properties": {
-        "id": "bf621527366340ac",
-        "title": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
-        "summary": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
-        "category": "traffic",
-        "priority": "P2",
-        "department": "運輸署 (TD)",
-        "location_name": "洪水橋",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 832628,
-        "hk80_easting": 817606,
-        "nearest_lamppost": "AD2834 (75m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228072115535-1228_00822_001.html",
-        "published_at": "2026-12-28T00:42:49.061512+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "洪水橋私家車電單車相撞 鐵騎士頭傷昏迷送院",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228072115535-1228_00822_001.html",
-            "published_at": "2026-12-28T00:42:49.061512+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "洪水橋私家車與電單車相撞　鐵騎士頭流血重傷　昏迷送院搶救",
-            "url": "https://www.hk01.com/突發/60426337/洪水橋私家車與電單車相撞-鐵騎士頭流血重傷-昏迷送院搶救",
-            "published_at": "2026-12-27T23:38:11+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "HK01 香港01"
         ]
       }
     },
@@ -4835,7 +4909,13 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17043,
+          22.31799
+        ]
+      },
       "properties": {
         "id": "a36cd8a7f56b7328",
         "title": "巡查多區食肆商廈 揭41項火警危險違規 提出10宗檢控 - on.cc東網",
@@ -4843,18 +4923,18 @@ window.WISER_NEWS_DATA = {
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
+        "location_name": "火警風險較高商業大廈",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819888,
+        "hk80_easting": 835604,
+        "nearest_lamppost": "DF0284 (122m)",
         "source": "on.cc 東網",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVG9zTFY0UTZBaHJSeEwwR3ZoOHJxcGM3VjAzaTcyTmtvM21NbWN1anVCUGZMR0NaNWFPTjFMQmtMbTljZVNWd1VJV1BpQ2FxMFBkUUZ6b1MxSFFHdF9Gd29FNUduZmJRT0RkdlBRYzdIdE8yR1ctRnZjZHV4QVJEMlctUXJWZFpoWU5J?oc=5",
         "published_at": "2026-12-24T04:24:50+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -4862,7 +4942,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVG9zTFY0UTZBaHJSeEwwR3ZoOHJxcGM3VjAzaTcyTmtvM21NbWN1anVCUGZMR0NaNWFPTjFMQmtMbTljZVNWd1VJV1BpQ2FxMFBkUUZ6b1MxSFFHdF9Gd29FNUduZmJRT0RkdlBRYzdIdE8yR1ctRnZjZHV4QVJEMlctUXJWZFpoWU5J?oc=5",
             "published_at": "2026-12-24T04:24:50+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【🚨消防處聖誕假期前再展特別執法行動 針對火警風險較高商業大廈】 聖誕佳節將至，食肆林立的商業大廈人流大增，火警風險亦隨之提高。為防範節日火警隱患，消防處已於12月22日及23日派員到8幢商業大廈主動巡查及執法🔍，切實保障市民安全。 是次行動中： 👨‍🚒動員80名消防人員 🔍發現41項火警危險違規事項 📋就涉及阻塞逃生途徑及防煙門被楔開的個案，提出 10 宗檢控，並發出 14 張「消除火警危險通知書」 針對消防裝置損壞或被阻塞的情況，消防處將向相關負責人發出「消除火警危險通知書」並持續跟進，確保風險較高的商業大廈及處所在節日期間保持消防安全。 是次巡查亦包括覆查個案，數據顯示在持續果斷執法及業界配合下，相關大廈的消防安全情況已顯著改善📉。 消防處會持續檢視行動成效，並在長假期等高風險時期加強巡查執法，致力提升全港樓宇消防安全，與市民攜手共建更安全宜居的香港🏙。 #消防安全 #巡查執法 #高風險樓宇 #商業大廈 #香港消防處 #HKFSD - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi4wdBVV95cUxPaW1qYzljcXYyN0lwZ0NXM0ZNbzNKd3VIZGVOUTR3MVJOcHlQeVlmUWZycTAwNXdhQnVlbnRudFp1V05DbF83UTRXRUpDLXRkeHNLOWREQnUxNkwxZG5nWlZnYlpmNXAzQ1RmZ2NLOGZhQV82ZndYRGRQX0FrUExCY1pKRE1Xc2ZZZ2drZXFvX0M3VWw1VHlMcW16ZmR3a192eS1OcGZPTmNCbkxNM2tSVHlZUjVTc29NZWJLX2dYUXhYSWNRMlhhYl83dFZVY0ExYXNTQVB1NG8wMXR0RW9qd1k1WTlXVE9qdmxNRlNZbXV2WW9KTHJaZzlvNlcyVWt3eVpMam1BRVVJcmliMjlzRFVycHRTY0xySU56S05qZFBsNzNleld3ZEh1QTdXRDVOeVhwUDd1WlhiY3pnVGxncm9fUlNadlV3UnZNU3gyZmxzMEFheDdEQ25kRFNLN1p3Y3AtTHdsbHBWV2o1cWNhVWt1ZG5qWnFQVzFLQkZXSWdQVmFiS3RxUGJqS25FMkJJZHpVVFRtUUxXX1lxblF2MmhQYlVSYXpSVkJrdjgyeHlhLXc1RmtIeUt4XzBvVmpPTnNjOW5haDBieDNBVWxYTHYxenhRSm9ET3RxX2ZIMjBja3R0UEhjQk54T0s0R3EzU0xBNWFlM1VGMFBMVWtqeW4zRUpyVVMxLUJDYTVkUm5YYW9zOFllT3RqcHJsSDhHcFdrOHNXODZPSkhLd1gtSXZiUVprdUY0b3hqVGdYeHdhMW1tb19UZWhuR253OUxHSHR5cjhOVXBVRkRZeng5Qk5lS3Q1ODIycUtZUTRJMVp1MmEwOEEzM1BRbTQzdEdTVEszOHY1aklsLUlIbHp4TkFzX3VpYllvbi0zWGVWTkxyNmNXbWJNaUFkNVppTURwOGFUY3N1NFdiRXBQZGxzc3ZGM0YxRWVxMldndzNYMGkteTFaSHhMS3N4VE85d05OVXN0OE53bFVVRG41ak5kQlF5U21RUlR2X2tkM0liQWxiVE95bmZiYkcyOXY3d2l0dV95Q0VfRnlmWVFhWDROQjdDblRhVENIMnlYNFMwblRuMG9JUDN5anJVa0luRjhvQVU3bW5pQkVfeUtURFJ0amQ2ODNyMzJ5U1RIVDZUaG10U1E3QXlqd1dXTjJHb09oV3FTbmNFQU1lM2FDX0xXTDBLeDVxbWZ3c2pmNE9hNklqNDBua29HbVVUQjJJcWdGM1FRODZpcTFlWVp4T0lJUVJRWjl4UlMxY3V6ZXhOSGVCM3JmZ21tQU1JU2dGUm9Kd2FpLVA3UEVYSWVVQS04STFTWQ?oc=5",
+            "published_at": "2026-12-24T03:57:17+00:00",
+            "tier": "social"
           }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "Facebook 公開貼文"
         ]
       }
     },
@@ -5162,6 +5253,45 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOdXFFQjlyMnZBZjJkNjBOSDNXMnJGMkxUc0pNSVB1VURSYzdFNUg5SXVBbDl5NkdyalM4Rlk3clI4YURnMUFVX0s1aW84MWpUSXl6ZkZmd2lfR29NNEZwdEVCdGZkRV9SU25fYUh4Y0txV0VOYnhaQjNfYklaSHhBQVFMeWp2TkNYczNweDlKa1hkX2JheDVabkRVeTFYVU5IbGpRYXg3VHJTU05OOFRmYlREczVzMlprTTlQRzFIeV9iWHE4azFMVmNXdWdna3NVN0Z3VFd5cVp3ZjhGd2hWTGJNcWdzcGlwSmM1cHMzX25aWmgwajMxRm9xTXZEYmFRMXJyeEhnTTZNY2oxZlhGa25lQXBGNlYwcVEyRVMzcFR2Szk0NEJCMEVmVU9ucmNNWGU1bVFHcE1YTWtPcEFra2NtOEt4cVpQeGNoQ1pjUnRZWlh6ZkZKa2Z0QzVTeUd4bERjdUxYcG4tZWZoSjd1bGJ1ZnVySVQxVkNnQjAwdGxuZ2pka1pnVFNpVVJhXzBGbVJxbmpqUTVsMHBQNlRkUFpkdE9GbXJnaDN5U2tBb2VlaGs?oc=5",
             "published_at": "2026-12-24T02:29:27+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "69a46a39eb75629f",
+        "title": "由於今晚 #平安夜 尖沙咀一帶有封路措施，#永東巴士 尖沙咀中港城站會停用，尖沙咀中港 城北上17:00及之後的班次，南下16:00及之後的班次取消。 顧客請改用油麻地站上落。 預祝大家平安夜平安快樂🎉🎆 #gobybus跨境巴士 - Instagram",
+        "summary": "由於今晚 #平安夜 尖沙咀一帶有封路措施，#永東巴士 尖沙咀中港城站會停用，尖沙咀中港 城北上17:00及之後的班次，南下16:00及之後的班次取消。 顧客請改用油麻地站上落。 預祝大家平安夜平安快樂",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "尖沙咀一帶有封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wdDBVMkg0YUVHTXJ0MjMxNE1kOGtNMnVaV19aMTZELUtJX0dJelEzTk1iM1BfcjItWjM4VGU2b3p2TkJEREpOM1Z5M1llblg2aWc?oc=5",
+        "published_at": "2026-12-24T01:10:16+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "由於今晚 #平安夜 尖沙咀一帶有封路措施，#永東巴士 尖沙咀中港城站會停用，尖沙咀中港 城北上17:00及之後的班次，南下16:00及之後的班次取消。 顧客請改用油麻地站上落。 預祝大家平安夜平安快樂🎉🎆 #gobybus跨境巴士 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wdDBVMkg0YUVHTXJ0MjMxNE1kOGtNMnVaV19aMTZELUtJX0dJelEzTk1iM1BfcjItWjM4VGU2b3p2TkJEREpOM1Z5M1llblg2aWc?oc=5",
+            "published_at": "2026-12-24T01:10:16+00:00",
+            "tier": "social"
           }
         ]
       }
