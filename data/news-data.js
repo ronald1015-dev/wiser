@@ -1,15 +1,330 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-28T12:49:00.718973+00:00",
-    "total_records": 260,
-    "mapped_records": 178,
-    "unmapped_records": 82,
-    "new_events": 9,
-    "merged_reports": 26,
+    "generated_at": "2026-12-28T14:48:24.360375+00:00",
+    "total_records": 266,
+    "mapped_records": 179,
+    "unmapped_records": 87,
+    "new_events": 6,
+    "merged_reports": 30,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "94498d6eed60b596",
+        "title": "口岸爆炸案中脫罪被告涉煽惑暴動 今與另一被告同認罪",
+        "summary": "口岸爆炸案中脫罪被告涉煽惑暴動 今與另一被告同認罪",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228204812839-1228_00822_001.html",
+        "published_at": "2026-12-28T14:47:25.169023+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "口岸爆炸案中脫罪被告涉煽惑暴動 今與另一被告同認罪",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228204812839-1228_00822_001.html",
+            "published_at": "2026-12-28T14:47:25.169023+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22908,
+          22.33621
+        ]
+      },
+      "properties": {
+        "id": "6e7242411dfe69a3",
+        "title": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 - on.cc東網",
+        "summary": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 &nbsp;&nbsp; on.cc東網",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "飛鵝山道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821906,
+        "hk80_easting": 841646,
+        "nearest_lamppost": "K9912 (33m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEI5ZlZtYU92LTAza3dxbUczNi1qdzdBdzktLTNZY29EX1pSN0F4UnJmTURVM2wzNkFmQzJkVU1vMzhfdW9xZDJEQVd5QzZkU1BiVGdvbm9qVkhVOXBsbzlsdG9VUHF6T29jamlFcUl4V3ZnTHhvOWhSVmx5ckFYNkw3OG1FeTRmcjJz?oc=5",
+        "published_at": "2026-12-28T14:47:25.168982+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEI5ZlZtYU92LTAza3dxbUczNi1qdzdBdzktLTNZY29EX1pSN0F4UnJmTURVM2wzNkFmQzJkVU1vMzhfdW9xZDJEQVd5QzZkU1BiVGdvbm9qVkhVOXBsbzlsdG9VUHF6T29jamlFcUl4V3ZnTHhvOWhSVmx5ckFYNkw3OG1FeTRmcjJz?oc=5",
+            "published_at": "2026-12-28T09:56:15+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山道山泥傾瀉 40多歲男子被救出後證實不治 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPWjN2bFlQLWdqVjM4ZjI3MTQwNU5xMGZNN2RKLUY1YXd4cUZRbHpSSFNnRFBERU1rd3BuZnIxT2dLSWxXLXRVRTF3dGFTYTMxaXJZMFpnQzNtMlk0UUhVY3BvMld6b1dRUkFDWlNWTmVIbFJwSUg0QW93U2puZVprLXFRUHZSVmJqT3hibzgzcU9Fb240RHNYdVUzQlVoU1lKUU91MGgxYlpCWWp3MUxaV1F6UndBQXJnalVoUzVILVk2cFJybFpmQ2NfQnpmMXAyWGJhenByaEdiMXdmMk9QRnJ4Ym5JdkxMY0lXS2tKMGc1NzJOSlZ3NUZENmJhVEFBTmFabjZ2aXNyZGJDakdsTFRHeTRqMzNOdFp2cHpoOWZlYXJzSENxV2J0Ti05Qlh6dnFodHR5SElDUQ?oc=5",
+            "published_at": "2026-12-28T09:54:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "4c9b6560010be463",
+        "title": "芙蓉泌村冧山泥奪命事故 當局稱涉違例斜坡工程 將檢控相關人士 - on.cc東網",
+        "summary": "芙蓉泌村冧山泥奪命事故 當局稱涉違例斜坡工程 將檢控相關人士 &nbsp;&nbsp; on.cc東網",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa3M0azdsNGdEUVc2ZzNqdlFKTm1XdWVYVUpwNGN5RWFrdnNyTVVkX2ZGc1Y5d0phbFgtQ0c0Q25qVjlDZzAyMDFqVHcxQlFrRlNpN2RJNlh0QURsbmoydHUwNDNWclg3T2ZYZlBkRUstcTRQbEotcFNSR3U0LV9fOHVUOTNwVmJYMndr?oc=5",
+        "published_at": "2026-12-28T14:37:30+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "芙蓉泌村冧山泥奪命事故 當局稱涉違例斜坡工程 將檢控相關人士 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa3M0azdsNGdEUVc2ZzNqdlFKTm1XdWVYVUpwNGN5RWFrdnNyTVVkX2ZGc1Y5d0phbFgtQ0c0Q25qVjlDZzAyMDFqVHcxQlFrRlNpN2RJNlh0QURsbmoydHUwNDNWclg3T2ZYZlBkRUstcTRQbEotcFNSR3U0LV9fOHVUOTNwVmJYMndr?oc=5",
+            "published_at": "2026-12-28T14:37:30+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "8653b2fe1e3c4ebd",
+        "title": "飛鵝山黑工遭活埋死｜屋宇署指現場屬違例斜坡工程 正調查是誰人指示 - 星島頭條",
+        "summary": "飛鵝山黑工遭活埋死｜屋宇署指現場屬違例斜坡工程 正調查是誰人指示 &nbsp;&nbsp; 星島頭條",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPWnd0QjNDWGpHNjNlMUdJN1ZJcHNTWEdQM1hleW5lQnhhbzZxZVFrcWVvaUlmNndiWjVxMmlIMUFrRGdRN1pDSlZ5Rlhac2plZENLUlpjRGFkUk5TMm15UDZHNlJVUEVZMGpTcHd3NEsxNlZsUm8xWktWY2o2cVJpeno1bVQtZzJ6YXZWSW5VQzY3OEcyQkFINnk3UFoxVTVYRVYxaUROSW9tQWdScnNMVFZOOHFyMHRuZVN0aWRhMEVES2RvOEZGYk1NaTdYT2gxa1YxUzRKbzVuX3YtNFdNT3FMWHFyMGw3ZExhOXJsYW93R3RCQy1yZ0FRTkpjSTI4Mk5zRXplSEdQVFprdEFQZmZDV2NGQ1dvRmFhaklOaW9CMGNYZXJjYkFwN0lUdnZSY2lRQkdCVU9zU2VxMWMwUW5sZDkyVWRZRHF5RTdLektDcC1IN1VMblNLc0FWMjZhV0NtdFl3THVIRThsQUNoQTJEczgtYkNwUGw3eWV6QWVYS1h5RThINTZDUkVqS2p6djFOMktJM21zNGNKMEF6aExLNXBuS3hVRVRsdmNZX2NEQ2FjRUUyanZvdEd6aDFKazJRS1VxNA?oc=5",
+        "published_at": "2026-12-28T14:31:20+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "飛鵝山黑工遭活埋死｜屋宇署指現場屬違例斜坡工程 正調查是誰人指示 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPWnd0QjNDWGpHNjNlMUdJN1ZJcHNTWEdQM1hleW5lQnhhbzZxZVFrcWVvaUlmNndiWjVxMmlIMUFrRGdRN1pDSlZ5Rlhac2plZENLUlpjRGFkUk5TMm15UDZHNlJVUEVZMGpTcHd3NEsxNlZsUm8xWktWY2o2cVJpeno1bVQtZzJ6YXZWSW5VQzY3OEcyQkFINnk3UFoxVTVYRVYxaUROSW9tQWdScnNMVFZOOHFyMHRuZVN0aWRhMEVES2RvOEZGYk1NaTdYT2gxa1YxUzRKbzVuX3YtNFdNT3FMWHFyMGw3ZExhOXJsYW93R3RCQy1yZ0FRTkpjSTI4Mk5zRXplSEdQVFprdEFQZmZDV2NGQ1dvRmFhaklOaW9CMGNYZXJjYkFwN0lUdnZSY2lRQkdCVU9zU2VxMWMwUW5sZDkyVWRZRHF5RTdLektDcC1IN1VMblNLc0FWMjZhV0NtdFl3THVIRThsQUNoQTJEczgtYkNwUGw3eWV6QWVYS1h5RThINTZDUkVqS2p6djFOMktJM21zNGNKMEF6aExLNXBuS3hVRVRsdmNZX2NEQ2FjRUUyanZvdEd6aDFKazJRS1VxNA?oc=5",
+            "published_at": "2026-12-28T14:31:20+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "屋宇署正調查飛鵝山私人斜坡倒塌事件 指屬違例斜坡工程",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883168-20261228.htm",
+            "published_at": "2026-12-28T14:25:14+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "星島頭條",
+          "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "53448e4b05a0d67d",
+        "title": "飛鵝山護土牆工傷｜工程未獲屋宇署批准　斜坡有危險附近住戶疏散",
+        "summary": "飛鵝山芙蓉泌村有護土牆在工程期間，懷疑有泥石塌下，一名工人被困，當場不治；他與現場另外5名工人據知均為黑工，該5名工人被捕。屋宇署今晚（28 在Google 追蹤《香港01》 港聞 突發 飛鵝山護土牆",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426700/飛鵝山護土牆工傷-工程未獲屋宇署批准-斜坡有危險附近住戶疏散",
+        "published_at": "2026-12-28T14:23:58+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山護土牆工傷｜工程未獲屋宇署批准　斜坡有危險附近住戶疏散",
+            "url": "https://www.hk01.com/突發/60426700/飛鵝山護土牆工傷-工程未獲屋宇署批准-斜坡有危險附近住戶疏散",
+            "published_at": "2026-12-28T14:23:58+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "428a581d32b3a36b",
+        "title": "飛鵝山芙蓉泌村塌山泥 男子被活埋當場死亡 疑涉護土牆工程意外 - 星島頭條",
+        "summary": "飛鵝山芙蓉泌村塌山泥 男子被活埋當場死亡 疑涉護土牆工程意外 &nbsp;&nbsp; 星島頭條",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNSWd1bWllSFJiejBMMzVCR2hxODhIbm9kbUM2dGRTaW80bVhyVTFYTWhDYUlVRlo3dzZLUHM3QlV5Z2pWSTRwQjMtRUxUSU5LWkx5ZlR1aWZfeTM1eTZYdURlTlh6d0xSWWx4cENwOGRYQUg5aWVQN0V5RGFMbmJXeUptM0NTMng3NGdVdEN5ZDM5d1c1RzB1NHJmUld6MmZ6YXk4cVBjbjlJaUYzeE8zalBSREk1S3ZOVWNLU2ZFekRxa3puMERReG45WDNsZm5GYUk1MWVIS2hWamFzMXU1aUY2TnBuZHJZREEtYlpBVDJ4dV9OVTZDZzI2SmhMZ2hrQWxZd2VCUHZaWmxPeDNDQ2R1WmRkRmNFTnE5aGwtcmlYRWd6cm5sLURFUzdoeEtsRm5WNVhqWElQWXZHQ1NmYzNZMTRRczdrSHJabUIzLVlhSGJoa0NxUFJwaXBJdWRXWFhPYWtZN0xBR2RsaVFqMHBWVXdxZjdRdXZjdTljb2pCQWZwUkhpZldsSzlZeXlwdHI3SzBFV01wem5IcHlIb3BnWEEwbTlXMXp3Qm1lbVM?oc=5",
+        "published_at": "2026-12-28T14:14:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "飛鵝山芙蓉泌村塌山泥 男子被活埋當場死亡 疑涉護土牆工程意外 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNSWd1bWllSFJiejBMMzVCR2hxODhIbm9kbUM2dGRTaW80bVhyVTFYTWhDYUlVRlo3dzZLUHM3QlV5Z2pWSTRwQjMtRUxUSU5LWkx5ZlR1aWZfeTM1eTZYdURlTlh6d0xSWWx4cENwOGRYQUg5aWVQN0V5RGFMbmJXeUptM0NTMng3NGdVdEN5ZDM5d1c1RzB1NHJmUld6MmZ6YXk4cVBjbjlJaUYzeE8zalBSREk1S3ZOVWNLU2ZFekRxa3puMERReG45WDNsZm5GYUk1MWVIS2hWamFzMXU1aUY2TnBuZHJZREEtYlpBVDJ4dV9OVTZDZzI2SmhMZ2hrQWxZd2VCUHZaWmxPeDNDQ2R1WmRkRmNFTnE5aGwtcmlYRWd6cm5sLURFUzdoeEtsRm5WNVhqWElQWXZHQ1NmYzNZMTRRczdrSHJabUIzLVlhSGJoa0NxUFJwaXBJdWRXWFhPYWtZN0xBR2RsaVFqMHBWVXdxZjdRdXZjdTljb2pCQWZwUkhpZldsSzlZeXlwdHI3SzBFV01wem5IcHlIb3BnWEEwbTlXMXp3Qm1lbVM?oc=5",
+            "published_at": "2026-12-28T09:42:05+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "政府新聞公報",
+            "title": "屋宇署調查飛鵝山芙蓉泌村斜坡倒塌事件",
+            "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800682.htm",
+            "published_at": "2026-12-28T14:14:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "星島頭條",
+          "政府新聞公報"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "206b4800c5873cde",
+        "title": "飛鵝山護土牆山泥傾瀉工人亡　死者疑為黑工",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674842",
+        "published_at": "2026-12-28T14:12:39+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "飛鵝山護土牆山泥傾瀉工人亡　死者疑為黑工",
+            "url": "https://news.now.com/home/local/player?newsId=674842",
+            "published_at": "2026-12-28T14:12:39+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1877,
+          22.3821
+        ]
+      },
+      "properties": {
+        "id": "e96093af4c933bd9",
+        "title": "飛鵝山道護土牆倒塌工人被泥石壓倒死亡 勞工處正調查意外原因",
+        "summary": "沙田飛鵝山道芙蓉泌村下午有護土牆倒塌，一名40多歲工人被泥石壓倒死亡。 ​勞工處表示，接報後已即時派員到現場，現正就意外原因展開調查。 警方在下午5時接報，5名工人正進行護土牆工程，其後護土牆倒塌，一",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "飛鵝山道",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "DE0138 (71m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883157-20261228.htm",
+        "published_at": "2026-12-28T13:57:32+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "飛鵝山道護土牆倒塌工人被泥石壓倒死亡 勞工處正調查意外原因",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883157-20261228.htm",
+            "published_at": "2026-12-28T11:46:02+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -51,56 +366,6 @@ window.WISER_NEWS_DATA = {
         "sources_list": [
           "Now 新聞",
           "on.cc 東網"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.22908,
-          22.33621
-        ]
-      },
-      "properties": {
-        "id": "6e7242411dfe69a3",
-        "title": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 - on.cc東網",
-        "summary": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 &nbsp;&nbsp; on.cc東網",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "飛鵝山道",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 821906,
-        "hk80_easting": 841646,
-        "nearest_lamppost": "K9912 (33m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEI5ZlZtYU92LTAza3dxbUczNi1qdzdBdzktLTNZY29EX1pSN0F4UnJmTURVM2wzNkFmQzJkVU1vMzhfdW9xZDJEQVd5QzZkU1BiVGdvbm9qVkhVOXBsbzlsdG9VUHF6T29jamlFcUl4V3ZnTHhvOWhSVmx5ckFYNkw3OG1FeTRmcjJz?oc=5",
-        "published_at": "2026-12-28T12:47:24.393068+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEI5ZlZtYU92LTAza3dxbUczNi1qdzdBdzktLTNZY29EX1pSN0F4UnJmTURVM2wzNkFmQzJkVU1vMzhfdW9xZDJEQVd5QzZkU1BiVGdvbm9qVkhVOXBsbzlsdG9VUHF6T29jamlFcUl4V3ZnTHhvOWhSVmx5ckFYNkw3OG1FeTRmcjJz?oc=5",
-            "published_at": "2026-12-28T09:56:15+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "TVB 無綫新聞",
-            "title": "飛鵝山道山泥傾瀉 40多歲男子被救出後證實不治 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPWjN2bFlQLWdqVjM4ZjI3MTQwNU5xMGZNN2RKLUY1YXd4cUZRbHpSSFNnRFBERU1rd3BuZnIxT2dLSWxXLXRVRTF3dGFTYTMxaXJZMFpnQzNtMlk0UUhVY3BvMld6b1dRUkFDWlNWTmVIbFJwSUg0QW93U2puZVprLXFRUHZSVmJqT3hibzgzcU9Fb240RHNYdVUzQlVoU1lKUU91MGgxYlpCWWp3MUxaV1F6UndBQXJnalVoUzVILVk2cFJybFpmQ2NfQnpmMXAyWGJhenByaEdiMXdmMk9QRnJ4Ym5JdkxMY0lXS2tKMGc1NzJOSlZ3NUZENmJhVEFBTmFabjZ2aXNyZGJDakdsTFRHeTRqMzNOdFp2cHpoOWZlYXJzSENxV2J0Ti05Qlh6dnFodHR5SElDUQ?oc=5",
-            "published_at": "2026-12-28T09:54:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "TVB 無綫新聞"
         ]
       }
     },
@@ -195,45 +460,6 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1877,
-          22.3821
-        ]
-      },
-      "properties": {
-        "id": "e96093af4c933bd9",
-        "title": "飛鵝山道護土牆倒塌工人被泥石壓倒死亡 勞工處正調查意外原因",
-        "summary": "沙田飛鵝山道芙蓉泌村下午有護土牆倒塌，一名40多歲工人被泥石壓倒死亡。 ​勞工處表示，接報後已即時派員到現場，現正就意外原因展開調查。 警方在下午5時接報，5名工人正進行護土牆工程，其後護土牆倒塌，一",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "飛鵝山道",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "DE0138 (71m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883157-20261228.htm",
-        "published_at": "2026-12-28T11:46:02+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "飛鵝山道護土牆倒塌工人被泥石壓倒死亡 勞工處正調查意外原因",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883157-20261228.htm",
-            "published_at": "2026-12-28T11:46:02+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "84fd4598d4053521",
@@ -262,6 +488,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-28T11:39:45+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "星島頭條"
         ]
       }
     },
@@ -638,39 +867,6 @@ window.WISER_NEWS_DATA = {
         ],
         "sources_list": [
           "HK01 香港01"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "428a581d32b3a36b",
-        "title": "飛鵝山芙蓉泌村塌山泥 男子被活埋當場死亡 疑涉護土牆工程意外 - 星島頭條",
-        "summary": "飛鵝山芙蓉泌村塌山泥 男子被活埋當場死亡 疑涉護土牆工程意外 &nbsp;&nbsp; 星島頭條",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "星島頭條",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNSWd1bWllSFJiejBMMzVCR2hxODhIbm9kbUM2dGRTaW80bVhyVTFYTWhDYUlVRlo3dzZLUHM3QlV5Z2pWSTRwQjMtRUxUSU5LWkx5ZlR1aWZfeTM1eTZYdURlTlh6d0xSWWx4cENwOGRYQUg5aWVQN0V5RGFMbmJXeUptM0NTMng3NGdVdEN5ZDM5d1c1RzB1NHJmUld6MmZ6YXk4cVBjbjlJaUYzeE8zalBSREk1S3ZOVWNLU2ZFekRxa3puMERReG45WDNsZm5GYUk1MWVIS2hWamFzMXU1aUY2TnBuZHJZREEtYlpBVDJ4dV9OVTZDZzI2SmhMZ2hrQWxZd2VCUHZaWmxPeDNDQ2R1WmRkRmNFTnE5aGwtcmlYRWd6cm5sLURFUzdoeEtsRm5WNVhqWElQWXZHQ1NmYzNZMTRRczdrSHJabUIzLVlhSGJoa0NxUFJwaXBJdWRXWFhPYWtZN0xBR2RsaVFqMHBWVXdxZjdRdXZjdTljb2pCQWZwUkhpZldsSzlZeXlwdHI3SzBFV01wem5IcHlIb3BnWEEwbTlXMXp3Qm1lbVM?oc=5",
-        "published_at": "2026-12-28T09:42:05+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "星島頭條",
-            "title": "飛鵝山芙蓉泌村塌山泥 男子被活埋當場死亡 疑涉護土牆工程意外 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNSWd1bWllSFJiejBMMzVCR2hxODhIbm9kbUM2dGRTaW80bVhyVTFYTWhDYUlVRlo3dzZLUHM3QlV5Z2pWSTRwQjMtRUxUSU5LWkx5ZlR1aWZfeTM1eTZYdURlTlh6d0xSWWx4cENwOGRYQUg5aWVQN0V5RGFMbmJXeUptM0NTMng3NGdVdEN5ZDM5d1c1RzB1NHJmUld6MmZ6YXk4cVBjbjlJaUYzeE8zalBSREk1S3ZOVWNLU2ZFekRxa3puMERReG45WDNsZm5GYUk1MWVIS2hWamFzMXU1aUY2TnBuZHJZREEtYlpBVDJ4dV9OVTZDZzI2SmhMZ2hrQWxZd2VCUHZaWmxPeDNDQ2R1WmRkRmNFTnE5aGwtcmlYRWd6cm5sLURFUzdoeEtsRm5WNVhqWElQWXZHQ1NmYzNZMTRRczdrSHJabUIzLVlhSGJoa0NxUFJwaXBJdWRXWFhPYWtZN0xBR2RsaVFqMHBWVXdxZjdRdXZjdTljb2pCQWZwUkhpZldsSzlZeXlwdHI3SzBFV01wem5IcHlIb3BnWEEwbTlXMXp3Qm1lbVM?oc=5",
-            "published_at": "2026-12-28T09:42:05+00:00",
-            "tier": "media"
-          }
         ]
       }
     },
@@ -1542,6 +1738,45 @@ window.WISER_NEWS_DATA = {
         ],
         "sources_list": [
           "香港基建工程新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1877,
+          22.3821
+        ]
+      },
+      "properties": {
+        "id": "6ac5e8f064fa554d",
+        "title": "飛鵝山道護土牆塌泥石 內地男黑工被壓埋慘死 居民急疏散",
+        "summary": "今午(28日)約5時，執法部門接獲市民報案，指沙田飛鵝山道芙蓉泌村發生山泥傾瀉，壓住一名年約50多歲的男工人。據了解，事主獲救時全無氣息，至下午5時25分由到場救護員證實不治。 首頁 新聞 財經 體育",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "飛鵝山道",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "DE0138 (71m)",
+        "source": "Yahoo 香港新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.news.yahoo.com/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E9%81%93%E8%AD%B7%E5%9C%9F%E7%89%86%E5%A1%8C%E6%B3%A5%E7%9F%B3-%E5%85%A7%E5%9C%B0%E7%94%B7%E9%BB%91%E5%B7%A5%E8%A2%AB%E5%A3%93%E5%9F%8B%E6%85%98%E6%AD%BB-%E5%B1%85%E6%B0%91%E6%80%A5%E7%96%8F%E6%95%A3-131158203.html",
+        "published_at": "2026-12-28T01:45:29+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "飛鵝山道護土牆塌泥石 內地男黑工被壓埋慘死 居民急疏散",
+            "url": "https://hk.news.yahoo.com/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E9%81%93%E8%AD%B7%E5%9C%9F%E7%89%86%E5%A1%8C%E6%B3%A5%E7%9F%B3-%E5%85%A7%E5%9C%B0%E7%94%B7%E9%BB%91%E5%B7%A5%E8%A2%AB%E5%A3%93%E5%9F%8B%E6%85%98%E6%AD%BB-%E5%B1%85%E6%B0%91%E6%80%A5%E7%96%8F%E6%95%A3-131158203.html",
+            "published_at": "2026-12-28T01:45:29+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
