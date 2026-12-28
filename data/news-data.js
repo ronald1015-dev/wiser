@@ -1,15 +1,437 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-28T10:48:06.428866+00:00",
-    "total_records": 251,
-    "mapped_records": 171,
-    "unmapped_records": 80,
-    "new_events": 11,
-    "merged_reports": 21,
+    "generated_at": "2026-12-28T12:49:00.718973+00:00",
+    "total_records": 260,
+    "mapped_records": 178,
+    "unmapped_records": 82,
+    "new_events": 9,
+    "merged_reports": 26,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "3ef663dc3c42c622",
+        "title": "爆炸品案脫罪被告吳子樂認串謀煽惑暴動　明年3月24日判刑",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674809",
+        "published_at": "2026-12-28T12:47:24.393190+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "爆炸品案脫罪被告吳子樂認串謀煽惑暴動　明年3月24日判刑",
+            "url": "https://news.now.com/home/local/player?newsId=674809",
+            "published_at": "2026-12-28T09:16:33+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "認煽惑參與暴動等罪 口岸爆炸案脫罪男及另一被告明年3.24判刑",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228184036430-1228_00822_001.html",
+            "published_at": "2026-12-28T12:47:24.393190+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Now 新聞",
+          "on.cc 東網"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22908,
+          22.33621
+        ]
+      },
+      "properties": {
+        "id": "6e7242411dfe69a3",
+        "title": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 - on.cc東網",
+        "summary": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 &nbsp;&nbsp; on.cc東網",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "飛鵝山道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821906,
+        "hk80_easting": 841646,
+        "nearest_lamppost": "K9912 (33m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEI5ZlZtYU92LTAza3dxbUczNi1qdzdBdzktLTNZY29EX1pSN0F4UnJmTURVM2wzNkFmQzJkVU1vMzhfdW9xZDJEQVd5QzZkU1BiVGdvbm9qVkhVOXBsbzlsdG9VUHF6T29jamlFcUl4V3ZnTHhvOWhSVmx5ckFYNkw3OG1FeTRmcjJz?oc=5",
+        "published_at": "2026-12-28T12:47:24.393068+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEI5ZlZtYU92LTAza3dxbUczNi1qdzdBdzktLTNZY29EX1pSN0F4UnJmTURVM2wzNkFmQzJkVU1vMzhfdW9xZDJEQVd5QzZkU1BiVGdvbm9qVkhVOXBsbzlsdG9VUHF6T29jamlFcUl4V3ZnTHhvOWhSVmx5ckFYNkw3OG1FeTRmcjJz?oc=5",
+            "published_at": "2026-12-28T09:56:15+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山道山泥傾瀉 40多歲男子被救出後證實不治 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPWjN2bFlQLWdqVjM4ZjI3MTQwNU5xMGZNN2RKLUY1YXd4cUZRbHpSSFNnRFBERU1rd3BuZnIxT2dLSWxXLXRVRTF3dGFTYTMxaXJZMFpnQzNtMlk0UUhVY3BvMld6b1dRUkFDWlNWTmVIbFJwSUg0QW93U2puZVprLXFRUHZSVmJqT3hibzgzcU9Fb240RHNYdVUzQlVoU1lKUU91MGgxYlpCWWp3MUxaV1F6UndBQXJnalVoUzVILVk2cFJybFpmQ2NfQnpmMXAyWGJhenByaEdiMXdmMk9QRnJ4Ym5JdkxMY0lXS2tKMGc1NzJOSlZ3NUZENmJhVEFBTmFabjZ2aXNyZGJDakdsTFRHeTRqMzNOdFp2cHpoOWZlYXJzSENxV2J0Ti05Qlh6dnFodHR5SElDUQ?oc=5",
+            "published_at": "2026-12-28T09:54:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12656,
+          22.50906
+        ]
+      },
+      "properties": {
+        "id": "ae3a7cd62773465e",
+        "title": "上水馬會道貨車撞泥頭車車尾 貨車司機一度被困",
+        "summary": "上水馬會道近天平邨發生交通意外，一輛貨車撞向停泊在路邊的泥頭車車尾，貨車司機一度被困，救出時清醒，送往北區醫院治理。 警方晚上近7時接報，人員到場將貨車司機救出，他腳部受傷，至於泥頭車司機當時不在車上",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "上水馬會道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 841047,
+        "hk80_easting": 831091,
+        "nearest_lamppost": "EA2567 (48m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883161-20261228.htm",
+        "published_at": "2026-12-28T12:29:15+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "上水馬會道貨車撞泥頭車車尾 貨車司機一度被困",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883161-20261228.htm",
+            "published_at": "2026-12-28T12:29:15+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "上水馬會道貨車猛撼泥頭車　車頭壓扁變形　司機一度被困",
+            "url": "https://www.hk01.com/突發/60426673/上水馬會道貨車猛撼泥頭車-車頭壓扁變形-司機一度被困",
+            "published_at": "2026-12-28T11:29:33+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.00164,
+          22.4502
+        ]
+      },
+      "properties": {
+        "id": "c9c849a9131a7dea",
+        "title": "天水圍非法加油站昨大火 消防處與元朗防火委員會開會商討對策",
+        "summary": "天水圍洪亮路一個懷疑非法加油站昨日起火，油缸載有約3500公升懷疑電油。消防處今日與元朗區防火委員會代表舉行緊急會議，商討加強地區警覺性及深化監管措施等對策，並在區內加強宣傳教育，提高公眾對相關消防安",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "天水圍非法加油站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 834539,
+        "hk80_easting": 818231,
+        "nearest_lamppost": "FC4975 (16m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883159-20261228.htm",
+        "published_at": "2026-12-28T12:08:22+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "天水圍非法加油站昨大火 消防處與元朗防火委員會開會商討對策",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883159-20261228.htm",
+            "published_at": "2026-12-28T12:08:22+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1877,
+          22.3821
+        ]
+      },
+      "properties": {
+        "id": "e96093af4c933bd9",
+        "title": "飛鵝山道護土牆倒塌工人被泥石壓倒死亡 勞工處正調查意外原因",
+        "summary": "沙田飛鵝山道芙蓉泌村下午有護土牆倒塌，一名40多歲工人被泥石壓倒死亡。 ​勞工處表示，接報後已即時派員到現場，現正就意外原因展開調查。 警方在下午5時接報，5名工人正進行護土牆工程，其後護土牆倒塌，一",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "飛鵝山道",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "DE0138 (71m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883157-20261228.htm",
+        "published_at": "2026-12-28T11:46:02+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "飛鵝山道護土牆倒塌工人被泥石壓倒死亡 勞工處正調查意外原因",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883157-20261228.htm",
+            "published_at": "2026-12-28T11:46:02+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "84fd4598d4053521",
+        "title": "飛鵝山芙蓉泌村護土牆工程塌泥 男工被活埋慘死 勞工處調查 - 星島頭條",
+        "summary": "飛鵝山芙蓉泌村護土牆工程塌泥 男工被活埋慘死 勞工處調查 &nbsp;&nbsp; 星島頭條",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOUXBZMDF4aXE4X0xpUlc4VnZRSVFSV2paaFhxclJxUFR3TDMweWZZZWVmTF9oT3hTc3VuVG5JS2Z0aE5vRHA0UzRxVUdUQ1lUMjh4Yk9WZksxS2hqUHZWRVM3Mkd3MkY2WGNfMkFWZlgwY1Y2Rk5pZWl2X092Y0RTRGVXU0V3ajRoNnJFRzdMR3FRVnREb3hZNnJLTEFReTJINDc0NElhSHBkb3FkeThRUlRLanVKdFQ4b1FnYW51aFl6bkFNaEJHcjUwTVh6dVhmMm9QUzIxNUMwcncxUWpqaUJmZ21TSVJkS1d1V2FSRXJpbDZRY2ZqaXZYV1d2aFMyX2xUcEJwMldUcTVuZXZ0bjRocmxUTmNfdktSamZBZzZNRDZVRVlVM3JOWHRmVE5TWURrcjVtY2t2Q19oM2tneHp0SlRybkUxZWw5Ul9xVDJ0TTFSZUZjZ1ZGYzhrOU04Y2JCeTdXVU9jdjJjNmpRNDJ1bEdtaUQ2VWVEVDk0OFpYS21zaG5zVWU1bnpBZzFyaGNNajJLcm4?oc=5",
+        "published_at": "2026-12-28T11:39:45+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "飛鵝山芙蓉泌村護土牆工程塌泥 男工被活埋慘死 勞工處調查 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOUXBZMDF4aXE4X0xpUlc4VnZRSVFSV2paaFhxclJxUFR3TDMweWZZZWVmTF9oT3hTc3VuVG5JS2Z0aE5vRHA0UzRxVUdUQ1lUMjh4Yk9WZksxS2hqUHZWRVM3Mkd3MkY2WGNfMkFWZlgwY1Y2Rk5pZWl2X092Y0RTRGVXU0V3ajRoNnJFRzdMR3FRVnREb3hZNnJLTEFReTJINDc0NElhSHBkb3FkeThRUlRLanVKdFQ4b1FnYW51aFl6bkFNaEJHcjUwTVh6dVhmMm9QUzIxNUMwcncxUWpqaUJmZ21TSVJkS1d1V2FSRXJpbDZRY2ZqaXZYV1d2aFMyX2xUcEJwMldUcTVuZXZ0bjRocmxUTmNfdktSamZBZzZNRDZVRVlVM3JOWHRmVE5TWURrcjVtY2t2Q19oM2tneHp0SlRybkUxZWw5Ul9xVDJ0TTFSZUZjZ1ZGYzhrOU04Y2JCeTdXVU9jdjJjNmpRNDJ1bEdtaUQ2VWVEVDk0OFpYS21zaG5zVWU1bnpBZzFyaGNNajJLcm4?oc=5",
+            "published_at": "2026-12-28T11:39:45+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18652,
+          22.37164
+        ]
+      },
+      "properties": {
+        "id": "0f13471adae2517f",
+        "title": "勞工處調查沙田致命工作意外",
+        "summary": "​勞工處現正調查今日（十二月二十八日）下午在沙田發生的一宗致命工作意外，意外中一名男子死亡。 勞工處接報後已即時派員到現場，現正就意外原因展開調查。",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "沙田",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 825829,
+        "hk80_easting": 837261,
+        "nearest_lamppost": "N4346 (117m)",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800592.htm",
+        "published_at": "2026-12-28T11:30:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "勞工處調查沙田致命工作意外",
+            "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800592.htm",
+            "published_at": "2026-12-28T11:30:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13381,
+          22.34338
+        ]
+      },
+      "properties": {
+        "id": "e22c1fd956c2a591",
+        "title": "消防接21宗困升降機及4宗火警鐘鳴響報告涉葵涌、荃灣、青衣等",
+        "summary": "本港下午發生多宗被困升降機事故。 消防處表示，荃灣、葵涌、青衣及梨木樹一帶發生電壓驟降，共接獲21宗有人被困升降機及4宗火警鐘鳴響報告，救援及跟進行動已全部完成。 編輯：陳樂謙",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822700,
+        "hk80_easting": 831832,
+        "nearest_lamppost": "VC0579 (135m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883138-20261228.htm",
+        "published_at": "2026-12-28T11:08:31+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "消防接21宗困升降機及4宗火警鐘鳴響報告涉葵涌、荃灣、青衣等",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883138-20261228.htm",
+            "published_at": "2026-12-28T09:28:49+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "葵青荃灣一帶電壓驟降　消防接廿多宗被困升降機及火警鐘鳴響報告",
+            "url": "https://news.now.com/home/local/player?newsId=674821",
+            "published_at": "2026-12-28T11:08:31+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "Now 新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.21492,
+          22.32117
+        ]
+      },
+      "properties": {
+        "id": "b3b89228c2752d74",
+        "title": "牛頭角下邨貴顯樓單位門外揮春被燒毀　疑遭縱火警追緝歹徒",
+        "summary": "牛頭角發生縱火案。今日（28日）下午3時10分，警方接獲牛頭角下邨貴顯樓一名姓唐（56歲）女住戶報案，指發現單位大門外的揮春有被燒過的痕跡。消防 在Google 追蹤《香港01》 港聞 突發 牛頭角下",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "牛頭角下邨",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 820241,
+        "hk80_easting": 840188,
+        "nearest_lamppost": "AB1777 (38m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426664/牛頭角下邨貴顯樓單位門外揮春被燒毀-疑遭縱火警追緝歹徒",
+        "published_at": "2026-12-28T11:00:05+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "牛頭角下邨貴顯樓單位門外揮春被燒毀　疑遭縱火警追緝歹徒",
+            "url": "https://www.hk01.com/突發/60426664/牛頭角下邨貴顯樓單位門外揮春被燒毀-疑遭縱火警追緝歹徒",
+            "published_at": "2026-12-28T11:00:05+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.00148,
+          22.45779
+        ]
+      },
+      "properties": {
+        "id": "b332ba2dd8faebf1",
+        "title": "天水圍B2P巴士男乘客「尿袋」起火　全車疏散幸無人受傷",
+        "summary": "天水圍發生火警。今日（28日）中午12時36分，警方接獲報案，一輛B2P線新大嶼山巴士駛經天湖路近天耀邨耀盛樓對開時，上層一名男乘客背囊內的流動電 在Google 追蹤《香港01》 港聞 突發 天水圍",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "天水圍",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 835379,
+        "hk80_easting": 818215,
+        "nearest_lamppost": "BD4375 (44m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426644/天水圍b2p巴士男乘客-尿袋-起火-全車疏散幸無人受傷",
+        "published_at": "2026-12-28T10:53:39+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "天水圍B2P巴士男乘客「尿袋」起火　全車疏散幸無人受傷",
+            "url": "https://www.hk01.com/突發/60426644/天水圍b2p巴士男乘客-尿袋-起火-全車疏散幸無人受傷",
+            "published_at": "2026-12-28T10:53:39+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -182,54 +604,10 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.22908,
-          22.33621
+          114.18652,
+          22.37164
         ]
       },
-      "properties": {
-        "id": "6e7242411dfe69a3",
-        "title": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 - on.cc東網",
-        "summary": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 &nbsp;&nbsp; on.cc東網",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "飛鵝山道",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 821906,
-        "hk80_easting": 841646,
-        "nearest_lamppost": "K9912 (33m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEI5ZlZtYU92LTAza3dxbUczNi1qdzdBdzktLTNZY29EX1pSN0F4UnJmTURVM2wzNkFmQzJkVU1vMzhfdW9xZDJEQVd5QzZkU1BiVGdvbm9qVkhVOXBsbzlsdG9VUHF6T29jamlFcUl4V3ZnTHhvOWhSVmx5ckFYNkw3OG1FeTRmcjJz?oc=5",
-        "published_at": "2026-12-28T09:56:15+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "飛鵝山道疑山泥傾瀉 男子被壓埋昏迷 - on.cc東網",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEI5ZlZtYU92LTAza3dxbUczNi1qdzdBdzktLTNZY29EX1pSN0F4UnJmTURVM2wzNkFmQzJkVU1vMzhfdW9xZDJEQVd5QzZkU1BiVGdvbm9qVkhVOXBsbzlsdG9VUHF6T29jamlFcUl4V3ZnTHhvOWhSVmx5ckFYNkw3OG1FeTRmcjJz?oc=5",
-            "published_at": "2026-12-28T09:56:15+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "TVB 無綫新聞",
-            "title": "飛鵝山道山泥傾瀉 40多歲男子被救出後證實不治 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPWjN2bFlQLWdqVjM4ZjI3MTQwNU5xMGZNN2RKLUY1YXd4cUZRbHpSSFNnRFBERU1rd3BuZnIxT2dLSWxXLXRVRTF3dGFTYTMxaXJZMFpnQzNtMlk0UUhVY3BvMld6b1dRUkFDWlNWTmVIbFJwSUg0QW93U2puZVprLXFRUHZSVmJqT3hibzgzcU9Fb240RHNYdVUzQlVoU1lKUU91MGgxYlpCWWp3MUxaV1F6UndBQXJnalVoUzVILVk2cFJybFpmQ2NfQnpmMXAyWGJhenByaEdiMXdmMk9QRnJ4Ym5JdkxMY0lXS2tKMGc1NzJOSlZ3NUZENmJhVEFBTmFabjZ2aXNyZGJDakdsTFRHeTRqMzNOdFp2cHpoOWZlYXJzSENxV2J0Ti05Qlh6dnFodHR5SElDUQ?oc=5",
-            "published_at": "2026-12-28T09:54:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "TVB 無綫新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
       "properties": {
         "id": "3ad35d7f8973e4af",
         "title": "飛鵝山護土牆工程期間疑有泥石塌下　一男工遭壓住當場死亡",
@@ -237,12 +615,12 @@ window.WISER_NEWS_DATA = {
         "category": "slope",
         "priority": "P1",
         "department": "土木工程拓展署 (CEDD)",
-        "location_name": "",
-        "has_location": false,
+        "location_name": "沙田",
+        "has_location": true,
         "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
+        "hk80_northing": 825829,
+        "hk80_easting": 837261,
+        "nearest_lamppost": "N4346 (117m)",
         "source": "HK01 香港01",
         "source_tier": "media",
         "has_social": false,
@@ -257,6 +635,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-28T09:52:40+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01"
         ]
       }
     },
@@ -298,78 +679,6 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.13381,
-          22.34338
-        ]
-      },
-      "properties": {
-        "id": "e22c1fd956c2a591",
-        "title": "消防接21宗困升降機及4宗火警鐘鳴響報告涉葵涌、荃灣、青衣等",
-        "summary": "本港下午發生多宗被困升降機事故。 消防處表示，荃灣、葵涌、青衣及梨木樹一帶發生電壓驟降，共接獲21宗有人被困升降機及4宗火警鐘鳴響報告，救援及跟進行動已全部完成。 編輯：陳樂謙",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "葵涌",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 822700,
-        "hk80_easting": 831832,
-        "nearest_lamppost": "VC0579 (135m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883138-20261228.htm",
-        "published_at": "2026-12-28T09:28:49+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "消防接21宗困升降機及4宗火警鐘鳴響報告涉葵涌、荃灣、青衣等",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883138-20261228.htm",
-            "published_at": "2026-12-28T09:28:49+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "3ef663dc3c42c622",
-        "title": "爆炸品案脫罪被告吳子樂認串謀煽惑暴動　明年3月24日判刑",
-        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Now 新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.now.com/home/local/player?newsId=674809",
-        "published_at": "2026-12-28T09:16:33+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Now 新聞",
-            "title": "爆炸品案脫罪被告吳子樂認串謀煽惑暴動　明年3月24日判刑",
-            "url": "https://news.now.com/home/local/player?newsId=674809",
-            "published_at": "2026-12-28T09:16:33+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           114.1722,
           22.29742
         ]
@@ -401,6 +710,80 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-28T09:07:19+00:00",
             "tier": "media"
           }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "e0c1c9a2f7e3b86f",
+        "title": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
+        "summary": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "尖沙咀一帶傍晚六時分四階段封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228115800282-1228_00822_001.html",
+        "published_at": "2026-12-28T09:04:00+00:00",
+        "report_count": 5,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228115800282-1228_00822_001.html",
+            "published_at": "2026-12-28T04:58:35.932297+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "本港除夕舉行跨年煙花匯演 當晚維港兩岸分階段封路 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOWFZUYVo1RHpBcERCcUxjVldLcWMwdDEyZkxCbElLYjR5MUE0THNzV2lRYUxsVmp2S2lEUGtkT0I4azVwRUFJa0x6QS1kZ05BcW1qR1FnSW8zSUN3T3BNcWNjUEdRd01GNEhBTXo2eV8wSFVqc2c1RVgtYzhNd3dldTZCX1ZPd2hyYUZmTE5MRGRtcGNGUGFTb2hLZEozQjV4QnRUNWZlN3M1V25KZ2pFeEZ4eTBsVTFHZU1KRklRU0VLclBpQlRkcjh1OE1ZeFFVRU9qdW96eDJCQUQ5V1BMc2F4dmFKRW9Sem9uNDd0WDRxc3E3X2h6ZmZpeG5iaGJqQ2RvckhqRW5vN1RwXy1pQWlvTmw3SWJXOVRaaDU1QmhtcXB6R1dRV0hCYVI5TGMwV0lyaVRfdWdicmdaUGZjRzctWFhrb3dmRlJjdzJXbHhtTU10RzktUEUxWQ?oc=5",
+            "published_at": "2026-12-28T03:33:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "除夕夜尖沙咀傍晚6時起分階段封路 蘭桂坊等地點按需要額外封路",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883073-20261228.htm",
+            "published_at": "2026-12-28T03:28:39+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "除夕倒數煙花2027︱除夕夜維港兩岸傍晚6時起分階段封路 一文睇清各區改道安排 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNNlpMeEZYYzRUUEdMSnRSSjF1UjdzS3p6cTlYdW42Q0tYeHhSMWZCNU1fcU5aQXNodjRnVXEzcG9UVERaZ1ZDSEhJUFJqaTZqSXdpc205NnBIRXdCbUtEUXBwdTFUMGZ2Zk4zZDlldDd1THliOWxRTU9kX05jOThTYnlsV2lkUUw4c25YUnJUcEltUGlEWHlvbXg2NXdvSkRHMFd3ZnhHNDhORGljOTc1eEc3VVFuNC0tTmxRU0NLWlpTQ3JmNHBONGItT3U1MGNPS1RTMkFGdnliX2JHRUZJWWpyMjltbGxGQ1B2QTR3azNsbmltcUlWR2FMQ0thVnQ1ZEVZT2FoOTRMNk9ySXlRWWJOeG5Xa0VWVE5NaUltVjdDX1hCUWlDak42OFQ4WUlDSExobDlvUjVXYUpVNUs0UnR4aFJOQjVaZnJaV3FXbmVmd2k4bHpqMXM5Nm8ydHllSVF4QTVzZXRwNlVGNUphYy1sQnRBalVtMmhSSUExSGxjSk9xZFJRTFdCTzZHWmdTcUZCYkRsQ184ZmxHbHNSMnZxaFh2ME5iSi1JaTlaOGZWMkNweDNDbE02NTdhZ0NSX3VXeTlQRHlqMElWQzNNMEp1Zzh3SnV3RjYzWmdn?oc=5",
+            "published_at": "2026-12-28T05:29:18+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Google News HK",
+            "title": "香港焦點一分鐘 ：除夕尖沙咀傍晚6點起封路 - 堅料網",
+            "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQamtKSWs4cENZX3RFc2pEYTJ3elV4MTR3NjNqMzZpaGNlTlRIYlVFTktqMVBFSE05Z1FKVTBpM2QwclZsNFo2QWt2RlhoaXU3bWx0cUpfdVpab1FDdzIxc2VTaGFEUlo3aUhvdHhPb2VnUURIZ2k5aXB3SG5xaTgzRzdPM1QtS1BXNXVnbG1ZSWJ1aHUwdjBGN1lBTjBnWDRfam1XcVNIc3JuZ0ZiZEtlSzVyUXlFUl90RjJwZjlEcXV1VkFybTNXQ1B4cVVMTllXcDN0ZXJrSUJURGxiSUotSm5KOV9CNEk1WVBLLWNhMFladzZGclVZMEltdDh5RzR5UWZRaEphMUkyLXdGb2FFMG0tUFRweUhiZUU2bkw3VWo1UFhYNlhBV251bnh6OWtoNUI5SVhRR2hjUTJDb001TEVJRzEzZS1CT1l6aE02ZDFQZVVKcjExd3hwXzF1NHdsT0F0cTJhZldpeF8tTVU1Zk1zVXRxR2loenZXb0NyWnQ1TE5BaE1SbWFmbkNNRjdCOFFQS3Q4QzViMHRUVjlj?oc=5",
+            "published_at": "2026-12-28T09:04:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "TVB 無綫新聞",
+          "RTHK 本地新聞",
+          "星島頭條",
+          "Google News HK"
         ]
       }
     },
@@ -632,6 +1015,39 @@ window.WISER_NEWS_DATA = {
             "title": "中央廣播電視總台港澳台節目中心聯合亞太總站，攜手香港特區政府新聞處推出六集系列微紀錄片《香江新跨越》，記錄香港第一個五年規劃從藍圖走向實景。立即觀看首集《勠力同心築北都》，了解北部都會區建設如何如火如荼地進行。✨ 影片：中央廣播電視總台 #香港 #香港品牌 #亞洲國際都會 #五年規劃 #北部都會區 - Facebook",
             "url": "https://news.google.com/rss/articles/CBMirghBVV95cUxNREYtdTNoWGk1TlpyTmZLY0pwb3RlX1pIYlYtbGJJTXFGRkJsSFF4ZUdQYUR4THR0WVlMcDNUMUlDTjhQblhLMFNTX29ZU3dBQjR2RmZJOXBVUVFQRkM5YUVFQlVwZW1sb0lyZElvcVZkUER2cGR0U24yRndWR2VJSUZBa3laR3RENFo0cl80THlEaE84bGx3aktlT1QxRG9WT011eTdidVpYU2xFbWJxalVwUlMzNEZvd24wZjIyeFliOXhVNmxsN2JlV0F4cUFKdzVhYmdfS1hxejIxYnRsSTBOTEtibjBzbGlzcWZZZl85ZW9sS2JYT2pCX1c4ek1tWENwLVlGOVRwcEh5NC1IYXExVWNVUi1vQ1daOEpMVkpsSkEzal84NUxlMXdNY1RWU242X0dTem1nbmpuaFA0LS1WZUtqb19aSXJFaXpmNnNvOGxWWHY1TkpPeWZlcjc4SDJBZGNHNXZTQjI3djJQRVBSUDZWTnd4LXNUcTR6cTdUT1VCNi1FTlFpSXp1N0NiVGt5WEJSNm5UX2oyRVVybkNhUTlaTmVNUFg0dklLTnFWUUh0ZnhYQTlaVTkzUzRtbjZUbmxxMm5hR2REUGNSd3g1YmFyUjB2VDlkSlZDeG1ZS2NUMUZfNWJUbzBjRnBERFNWeC1EX092Z252alppVzBUb1BZOWVzbUFvZTd5WERZaFJyaWt1VXVoaTBPdjdUT05Ia3ptdmhkTHg5MXpXNHpSYkNIQXB2UGh5NTlQVThlNmMxb0ZSSjFNYUZ4dzhmdXFYc3VYNUd4eDlGYTFDWS1IeHF4aWVwODVreGx5VGdBMm02eFloZ1RDb2xyOW9CdFZwODNrTlkxeHduN2FyZzFTUGVEa0hpdm9ZR0RWZHhGem9OMmstbjExZXBTeHBVYVl4TU5oUXo0ZjRJQVJnb0xpWmNsQVRPeG9ocDk3eG5NdHdETlBoVGNmYUFXT0hmTjZnZ1ZqZkp6cWtDSFZycm5GWmcyV0pod3lDeTNqMlc5bXo5SjZSdFBNQ3Qtb2huSHNvYlE3Uk5xdlBBcHZlWnVRWEx4ajlhRm1RbmNmMnNVemNVb0RfbGFkdGdTRVZuMHdhT2Qtdnl4enhmbXB0N0IyMlo0dGIycFhKTGUzcWlQNDJidmp0U2hZd3FmNjlLd0FfdzZVWXZDelF4d3BRcGZjVnQtWFRRMG9QcE5sNXZQRHRZSGlrdVJKRnhUakxuY0Z0UmY5WFZZVjBIMUFZSTFqVnhKLWJRVW5vbGk5dTJSMEFqcGJiYTNrVVZoOHB0OWtVaUZOSWZTZGhQd0NYSlEwZWZWU0RodEc3dnBxaDM4d3Z2czNpSmR0NXRqbDRkbTBJQ3FrTHNhb3MxcG5FcGFORi1leVRCMGV2YUxObVZrbzNWOS1GTURqVFBWQQ?oc=5",
             "published_at": "2026-12-28T08:05:39+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "a71549bcd47417d6",
+        "title": "2026年香港的經濟表現勝預期、金融創科動能強勁。隨着特區迎來成立30周年及國家「十五五」開局，北部都會區建設、產業升級、民生基建均已取得顯著成果，香港未來的發展將更值得期盼。 閱讀全文：https://www.master-insight.com/article/51245 - Facebook",
+        "summary": "2026年香港的經濟表現勝預期、金融創科動能強勁。隨着特區迎來成立30周年及國家「十五五」開局，北部都會區建設、產業升級、民生基建均已取得顯著成果，香港未來的發展將更值得期盼。 閱讀全文：https:",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMi6AdBVV95cUxPUDYzN3VjcEZ1aUFNNEZmbWE0b2RuWkxmbm5BYnNJRFY5RzVydGdwbE1YS0JJWkNkdE1kbUZ5dWZTdk5KRmhEUFFVQ1VRbVdqeERPMGJVMmhqYzFSWnB5am5LOTEzVDAyYzNlVXhYTXpjRXVkTk1JU2QtcW1JYlA2SjFKTlo3Wkw1WUwzZEJ0cDFuNEhMcV9PVlJLZXJzSTloVGhUbG8yaFNJZHFWSVBmTm9JVldqMDZodHhkQjVlN1dsaG5JcU4tOEc0UnF6QkVvTklJRklPbTY4NVBzaGtjUnlsMHhNdTNFQWl3cDFmckNwV0l1TlNwQkNZODN6VlpmOVZINVZxZHg4UDdGSnhoWWFiWTh0NW41LXh3b2l1UTZ2bnlDUWlUR2NXeFJWVWlUYTkybTZBVHpFdjJQWmtvZV9jN0M4Q0ZrR0FLVTRhSkVoNDlTeUVpTU9XeXd5XzJzYzVlWC1ibWp5V0xvQ1VEZ1p4VUV3cXFnVy10R1RyeDhSU3ZmTEt1SlVidWpkMWxYSWhabGZ2bk81cWlIOGNHT0s1eVhrT00ycWZlY0daaVRCMXNOanpINXdkckF0dm9VekhDbVdkREZGY0MzVmZFenJtMnVHX3h2QkgtODVzQkRONklxQlE0NUhlMkY2eV84NUd1TkdHc3YzcS1BZUpPV0NNMEg1Q2FPcDJtcUdUeFM4WTZmVXNaWnJIRTREeU0ySjROUDdmVExjeGJ1WEdlOE5Sd19GOFRsZmRoZHhvUkJqUjMtdUlDQWFteTNBWGpTYlZjdDl6YkYzekpHZmc4WkhzVVFBTzB6LXk2UjZGWENFVzhGMEJMSkdRYzd1VnJPZGk0RFdkbkprbjRXVDRjWmR2Rkk1V2Rlc21NYjB5QllCMDBGVTJaNXJRdlBITlUzTlN6UzBYY281Xzk1U1lBQ0RkRnBnQ0VZR3VsMmpDNlo1NjhWYXYxTTVEYk9vOHB3c3g2SllUc2hFRjZpWF9BZWE4b3RnTDB6VGpMYnM2SzJ4N0pSMUVxMTFHbmJqRkc3OUZhRG9hXzlTOF9sYlJOM3hnZ0hmWVZRVGlESzZ6dzJ6Q21TWEZsclhpQnJDSENvNENLNHVITUdJT1pmYVdfazZwaXdNajljbDdiRnJYXy1oaVpXZ0V5UmV6N2QyUmE3VVp1dGFiRDdhbmVoYTZnV3lkTmdmOVp6SWR5ZGZXdko1V0hzaUh3Y2ctY1ctTTZ2TDBzUk5ObHU3LVRnOHNGZlVjV2dsekJGTms2MDJUZDFRNlVfUW0waUctbnhwZHVQRDZ3MjM2WHlBRnlYajFJcTJGN0owVVdC?oc=5",
+        "published_at": "2026-12-28T07:57:52+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "2026年香港的經濟表現勝預期、金融創科動能強勁。隨着特區迎來成立30周年及國家「十五五」開局，北部都會區建設、產業升級、民生基建均已取得顯著成果，香港未來的發展將更值得期盼。 閱讀全文：https://www.master-insight.com/article/51245 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi6AdBVV95cUxPUDYzN3VjcEZ1aUFNNEZmbWE0b2RuWkxmbm5BYnNJRFY5RzVydGdwbE1YS0JJWkNkdE1kbUZ5dWZTdk5KRmhEUFFVQ1VRbVdqeERPMGJVMmhqYzFSWnB5am5LOTEzVDAyYzNlVXhYTXpjRXVkTk1JU2QtcW1JYlA2SjFKTlo3Wkw1WUwzZEJ0cDFuNEhMcV9PVlJLZXJzSTloVGhUbG8yaFNJZHFWSVBmTm9JVldqMDZodHhkQjVlN1dsaG5JcU4tOEc0UnF6QkVvTklJRklPbTY4NVBzaGtjUnlsMHhNdTNFQWl3cDFmckNwV0l1TlNwQkNZODN6VlpmOVZINVZxZHg4UDdGSnhoWWFiWTh0NW41LXh3b2l1UTZ2bnlDUWlUR2NXeFJWVWlUYTkybTZBVHpFdjJQWmtvZV9jN0M4Q0ZrR0FLVTRhSkVoNDlTeUVpTU9XeXd5XzJzYzVlWC1ibWp5V0xvQ1VEZ1p4VUV3cXFnVy10R1RyeDhSU3ZmTEt1SlVidWpkMWxYSWhabGZ2bk81cWlIOGNHT0s1eVhrT00ycWZlY0daaVRCMXNOanpINXdkckF0dm9VekhDbVdkREZGY0MzVmZFenJtMnVHX3h2QkgtODVzQkRONklxQlE0NUhlMkY2eV84NUd1TkdHc3YzcS1BZUpPV0NNMEg1Q2FPcDJtcUdUeFM4WTZmVXNaWnJIRTREeU0ySjROUDdmVExjeGJ1WEdlOE5Sd19GOFRsZmRoZHhvUkJqUjMtdUlDQWFteTNBWGpTYlZjdDl6YkYzekpHZmc4WkhzVVFBTzB6LXk2UjZGWENFVzhGMEJMSkdRYzd1VnJPZGk0RFdkbkprbjRXVDRjWmR2Rkk1V2Rlc21NYjB5QllCMDBGVTJaNXJRdlBITlUzTlN6UzBYY281Xzk1U1lBQ0RkRnBnQ0VZR3VsMmpDNlo1NjhWYXYxTTVEYk9vOHB3c3g2SllUc2hFRjZpWF9BZWE4b3RnTDB6VGpMYnM2SzJ4N0pSMUVxMTFHbmJqRkc3OUZhRG9hXzlTOF9sYlJOM3hnZ0hmWVZRVGlESzZ6dzJ6Q21TWEZsclhpQnJDSENvNENLNHVITUdJT1pmYVdfazZwaXdNajljbDdiRnJYXy1oaVpXZ0V5UmV6N2QyUmE3VVp1dGFiRDdhbmVoYTZnV3lkTmdmOVp6SWR5ZGZXdko1V0hzaUh3Y2ctY1ctTTZ2TDBzUk5ObHU3LVRnOHNGZlVjV2dsekJGTms2MDJUZDFRNlVfUW0waUctbnhwZHVQRDZ3MjM2WHlBRnlYajFJcTJGN0owVVdC?oc=5",
+            "published_at": "2026-12-28T07:57:52+00:00",
             "tier": "social"
           }
         ]
@@ -871,72 +1287,6 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-28T05:31:21+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1722,
-          22.29742
-        ]
-      },
-      "properties": {
-        "id": "e0c1c9a2f7e3b86f",
-        "title": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
-        "summary": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
-        "category": "traffic",
-        "priority": "P2",
-        "department": "運輸署 (TD)",
-        "location_name": "尖沙咀一帶傍晚六時分四階段封路",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 817609,
-        "hk80_easting": 835786,
-        "nearest_lamppost": "DF2052 (39m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228115800282-1228_00822_001.html",
-        "published_at": "2026-12-28T05:29:18+00:00",
-        "report_count": 4,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "除夕煙花匯演 尖沙咀12.31傍晚起分階段封路",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228115800282-1228_00822_001.html",
-            "published_at": "2026-12-28T04:58:35.932297+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "TVB 無綫新聞",
-            "title": "本港除夕舉行跨年煙花匯演 當晚維港兩岸分階段封路 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOWFZUYVo1RHpBcERCcUxjVldLcWMwdDEyZkxCbElLYjR5MUE0THNzV2lRYUxsVmp2S2lEUGtkT0I4azVwRUFJa0x6QS1kZ05BcW1qR1FnSW8zSUN3T3BNcWNjUEdRd01GNEhBTXo2eV8wSFVqc2c1RVgtYzhNd3dldTZCX1ZPd2hyYUZmTE5MRGRtcGNGUGFTb2hLZEozQjV4QnRUNWZlN3M1V25KZ2pFeEZ4eTBsVTFHZU1KRklRU0VLclBpQlRkcjh1OE1ZeFFVRU9qdW96eDJCQUQ5V1BMc2F4dmFKRW9Sem9uNDd0WDRxc3E3X2h6ZmZpeG5iaGJqQ2RvckhqRW5vN1RwXy1pQWlvTmw3SWJXOVRaaDU1QmhtcXB6R1dRV0hCYVI5TGMwV0lyaVRfdWdicmdaUGZjRzctWFhrb3dmRlJjdzJXbHhtTU10RzktUEUxWQ?oc=5",
-            "published_at": "2026-12-28T03:33:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "RTHK 本地新聞",
-            "title": "除夕夜尖沙咀傍晚6時起分階段封路 蘭桂坊等地點按需要額外封路",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883073-20261228.htm",
-            "published_at": "2026-12-28T03:28:39+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "星島頭條",
-            "title": "除夕倒數煙花2027︱除夕夜維港兩岸傍晚6時起分階段封路 一文睇清各區改道安排 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNNlpMeEZYYzRUUEdMSnRSSjF1UjdzS3p6cTlYdW42Q0tYeHhSMWZCNU1fcU5aQXNodjRnVXEzcG9UVERaZ1ZDSEhJUFJqaTZqSXdpc205NnBIRXdCbUtEUXBwdTFUMGZ2Zk4zZDlldDd1THliOWxRTU9kX05jOThTYnlsV2lkUUw4c25YUnJUcEltUGlEWHlvbXg2NXdvSkRHMFd3ZnhHNDhORGljOTc1eEc3VVFuNC0tTmxRU0NLWlpTQ3JmNHBONGItT3U1MGNPS1RTMkFGdnliX2JHRUZJWWpyMjltbGxGQ1B2QTR3azNsbmltcUlWR2FMQ0thVnQ1ZEVZT2FoOTRMNk9ySXlRWWJOeG5Xa0VWVE5NaUltVjdDX1hCUWlDak42OFQ4WUlDSExobDlvUjVXYUpVNUs0UnR4aFJOQjVaZnJaV3FXbmVmd2k4bHpqMXM5Nm8ydHllSVF4QTVzZXRwNlVGNUphYy1sQnRBalVtMmhSSUExSGxjSk9xZFJRTFdCTzZHWmdTcUZCYkRsQ184ZmxHbHNSMnZxaFh2ME5iSi1JaTlaOGZWMkNweDNDbE02NTdhZ0NSX3VXeTlQRHlqMElWQzNNMEp1Zzh3SnV3RjYzWmdn?oc=5",
-            "published_at": "2026-12-28T05:29:18+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "TVB 無綫新聞",
-          "RTHK 本地新聞",
-          "星島頭條"
         ]
       }
     },
@@ -9927,6 +10277,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-08-25T07:00:00+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "Google News HK"
         ]
       }
     },
@@ -9991,6 +10344,39 @@ window.WISER_NEWS_DATA = {
             "title": "讓機器人獨自巡邏？香港水務署的“新同事”這麼厲害！ - www.hkcna.hk",
             "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8taGRtcjgtSy14bGJOT1FGbVhhcjNNQThOZnhIaFJWYXJfczBsdWJPQzZGZzNoekY0RTJYT3I0aWFuOXdqY0gwZUNEcHdPWEFJT2hWS1BON3o4LWlRN3hTRlRGTFJHbDFwa3RhRWw5cw?oc=5",
             "published_at": "2026-07-28T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "2301299d6541bf2f",
+        "title": "香港渠務署清理多區水浸情況 - hkcna.hk",
+        "summary": "香港渠務署清理多區水浸情況 &nbsp;&nbsp; hkcna.hk",
+        "category": "flooding",
+        "priority": "P1",
+        "department": "渠務署 (DSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LQm1PMjVTQ0NDTW04N2s1WHIxYXM4ZzhXMUk3N3pXazBRMUFOZDBsV1BFSUFnTENjX2xOYkRHMW4zUTNMZE5sTk1tc3FYaWJVWmhHb3hfWnpGME5QTUdJaXVPdC12OGNMdnhfemR5UQ?oc=5",
+        "published_at": "2026-07-26T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "香港渠務署清理多區水浸情況 - hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LQm1PMjVTQ0NDTW04N2s1WHIxYXM4ZzhXMUk3N3pXazBRMUFOZDBsV1BFSUFnTENjX2xOYkRHMW4zUTNMZE5sTk1tc3FYaWJVWmhHb3hfWnpGME5QTUdJaXVPdC12OGNMdnhfemR5UQ?oc=5",
+            "published_at": "2026-07-26T07:00:00+00:00",
             "tier": "media"
           }
         ]
