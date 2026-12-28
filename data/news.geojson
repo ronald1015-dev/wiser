@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-28T18:40:35.431449+00:00",
-    "total_records": 270,
+    "generated_at": "2026-12-28T20:32:15.744880+00:00",
+    "total_records": 271,
     "mapped_records": 183,
-    "unmapped_records": 87,
+    "unmapped_records": 88,
     "new_events": 1,
-    "merged_reports": 22,
+    "merged_reports": 15,
     "ai_enabled": true
   },
   "features": [
@@ -782,6 +782,39 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "18bbfe422c18bef7",
+        "title": "【從「藍圖」到「實景」：北部都會區這一年，正在跑出香港發展的「新加速度」】 最近，香港北部都會區統籌辦事處總結了 2026 年的工作成果，釋放出一個非常清晰的信號：隨著 9 個新發展區全面開動，北都正在告別「紙面規劃」，迎來全面提速的一年。面向即將到來的 2027 - Instagram",
+        "summary": "【從「藍圖」到「實景」：北部都會區這一年，正在跑出香港發展的「新加速度」】 最近，香港北部都會區統籌辦事處總結了 2026 年的工作成果，釋放出一個非常清晰的信號：隨著 9 個新發展區全面開動，北都正",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16ZDhMbkF2UzN0enBJNml2M3QzdHlpOE1HSmxnQk9Bb3JNczd2WEQzRFV4Q3hfeWVQamNLTW5YdmwwclF0SWUtOUtVRkhDTV9LNGc?oc=5",
+        "published_at": "2026-12-28T11:00:10+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【從「藍圖」到「實景」：北部都會區這一年，正在跑出香港發展的「新加速度」】 最近，香港北部都會區統籌辦事處總結了 2026 年的工作成果，釋放出一個非常清晰的信號：隨著 9 個新發展區全面開動，北都正在告別「紙面規劃」，迎來全面提速的一年。面向即將到來的 2027 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16ZDhMbkF2UzN0enBJNml2M3QzdHlpOE1HSmxnQk9Bb3JNczd2WEQzRFV4Q3hfeWVQamNLTW5YdmwwclF0SWUtOUtVRkhDTV9LNGc?oc=5",
+            "published_at": "2026-12-28T11:00:10+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1500,8 +1533,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.99559,
-          22.43294
+          113.9762,
+          22.4074
         ]
       },
       "properties": {
@@ -1511,18 +1544,18 @@
         "category": "traffic",
         "priority": "P2",
         "department": "運輸署 (TD)",
-        "location_name": "洪水橋",
+        "location_name": "屯門醫院",
         "has_location": true,
-        "loc_precision": "district",
+        "loc_precision": "exact",
         "hk80_northing": 832628,
         "hk80_easting": 817606,
         "nearest_lamppost": "AD2834 (75m)",
         "source": "on.cc 東網",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228072115535-1228_00822_001.html",
-        "published_at": "2026-12-28T07:01:47+00:00",
-        "report_count": 3,
+        "published_at": "2026-12-28T07:28:31+00:00",
+        "report_count": 4,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -1544,12 +1577,20 @@
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1883111-20261228.htm",
             "published_at": "2026-12-28T07:01:47+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "屯門發生交通意外，一輛私家車與一輛電單車相撞，電單車司機受傷，送院治理。事發在早上6時許，68歲男子駕駛私家車沿屯門青山公路藍地段往元朗方向行駛，當駛至近順風圍時，懷疑與相反方向行駛的電單車相撞，30歲電單車司機頭及手受傷，送往屯門醫院治理。 👇詳情見內文 https://portal.sina.com.hk/?p=2027263 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMijwhBVV95cUxQMFpNcXBSeTVnRVZCbmxObDFUbjlHY0dYUmNBZS0xajFUY2ZxMi1iWTdwTlBNeDhYd28wcHYtY3QzRzkxMDM1bzBBMHotRFJ3aXhyR3RxN0lnTnhGZlpoSDgzUjVaaUViTTlISWlId2Y3dGM0YTFrVnpmNWFKNnJTNXh2UE1tT3RZUF9VR08yTXhtMk5wYTFMdldiNE1VR1dZWW5vbG9KZ1Uxb192ckd2cFctMllMSEtRbXkxYXNUY1lDek55U2JwZ0hFMjRPcHVRYW5TWHdpd3pra3drRGxBRUNqWEZaeHRhVEZ4eW9qdnBiOUozMEpWSVZfRUxMNjZxSkRZeFNQclBJR1h5YXNRYTBBZXJkSWlzNk9hOGRGb1E1ak1EMGpsZVppUGNubkJPQjc4NjUtQzdnVG1OTWFiOTNjT1VGZm5ocEZvbEVUZk1PZlllZ293cnN6Q0R4aVpaY1VwN2RKcjlMV05QdS1UdDZ4QUpkVkxfVjB1bW0zank0UkYzMF8tMzNJX0x6RlM0NC1QMFl2cGRnd2dVZjNSdmxURmJFbXcyYWR1T1pid1hPVEotREtFaU9IOTJScjVwc0R5TDlzcDA4dGwxazM4Q1dseGxmU21reklfeHFiMmNZUHZVSExlVXp3cHJsU2ZwNGNVTUdmeTcyX19NbGlUdkczX0QwNGduWF9VSW1abUFnV3YyUjVxRXJvaDNRMjJlT19TOTQ5ZHpqMXJiN1E0WWhPbGVtVVg5T3dCZmlOYVJmSjJyM0lNSXU1LXBFa3FZeTFYUEJybTlrNElfNHRqMm1OYVRTbV9lZ2ZsalRDMnVTeG5VN1NoeV9LZHFSQ2pBT0cyYlBaNnE2UmJ5UGxvYl93bTJnR2NhM1lKVE1oVzBkZXF4bzdLSzZaX3ZSZWR4LUdhQTNudFI4NG9QZ1pRSXFEOFpSbEJGVGhndlZTWWo1aW1UeWp1ZnFDMGhzWU81YWNBcUFoQm1pTDFwVTZLMDlnMWd5NWIxWF9WdHhSNE1uNzdkTWZ2RkJJWUJQUXVzZnlfckdTa1Y3aEFaSjNEV2l6SGJYOXpCazQ4OGc2ZE1uWm50d1E3aGpRaUt6NnZfNl9aa1JiemIyTUthdFVJZEZaM2I3VUNKWmZwOENWODdSS2E0T2J4SG5xZFlQdXJpZTZwNjRBRC05ZVJQbXJkMDQxOUdVMzBPMU9ZM1BMTjNSeGxaOGQzclR1d0YwMVJvWVJDaHhWQVJ4ZERxbks1QnVUR0ZaRWxQUDlmdHNVY0VvWmZwQzdvN1ZmU1lZZGMxdXZRNHQ4emRUWXdFTXV2VjZtNWEyV052emY3QXB0cVItNHg0YVNmNlA1T05jc2FBY2FTVVoyVThPUHdUQUhF?oc=5",
+            "published_at": "2026-12-28T07:28:31+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "on.cc 東網",
           "HK01 香港01",
-          "RTHK 本地新聞"
+          "RTHK 本地新聞",
+          "Facebook 公開貼文"
         ]
       }
     },
