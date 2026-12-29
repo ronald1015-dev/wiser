@@ -1,15 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-29T14:42:30.874933+00:00",
-    "total_records": 316,
-    "mapped_records": 209,
-    "unmapped_records": 107,
-    "new_events": 5,
-    "merged_reports": 28,
+    "generated_at": "2026-12-29T16:42:56.791196+00:00",
+    "total_records": 318,
+    "mapped_records": 210,
+    "unmapped_records": 108,
+    "new_events": 2,
+    "merged_reports": 39,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19086,
+          22.34248
+        ]
+      },
+      "properties": {
+        "id": "11052c0011e032b6",
+        "title": "黃大仙工業意外改列誤殺案",
+        "summary": "警方昨日（十二月二十九日）將十二月二十八日在黃大仙發生的一宗工業意外改列為誤殺案。 警方十二月二十八日下午五時接獲報案，指黃大仙飛鵝山芙蓉泌村一幅私人斜坡倒塌，並壓中一位男子。該名五十歲內地男子其後現",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "黃大仙",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822600,
+        "hk80_easting": 837709,
+        "nearest_lamppost": "AF1960 (119m)",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000014.htm",
+        "published_at": "2026-12-29T16:17:21+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "黃大仙工業意外改列誤殺案",
+            "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000014.htm",
+            "published_at": "2026-12-29T16:17:21+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -36,8 +75,8 @@
         "source_tier": "media",
         "has_social": false,
         "url": "https://www.hk01.com/突發/60427083/葵涌邨映葵樓單位起火-床褥焚毀-約200人自行疏散-有片",
-        "published_at": "2026-12-29T14:41:50.115858+00:00",
-        "report_count": 2,
+        "published_at": "2026-12-29T15:30:00+00:00",
+        "report_count": 3,
         "reports": [
           {
             "source": "HK01 香港01",
@@ -52,11 +91,71 @@
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229201920999-1229_00822_001.html",
             "published_at": "2026-12-29T14:41:50.115858+00:00",
             "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "葵涌邨有單位火警無人傷 涉流動充電器起火波及床褥 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPd0ZERHJwTHBNOXlZTFctLU1FWkhlcXBQV1dZMkZVMHF3UWlBWGhtTGx2ZDctZl81ZzFmLVdlSFRfVGliZXY3ZmV0cHd3ZERDdnVsN2tiZGg5ME12VWI1Z1NTcXRKRzBYemstYUJlU2FHeW9IMUpoQnMzQlVXZGpmRjFUSXRYbTdNQjBiOVg4dnBpa1Y1bS1xQkpjS1VYRzNRZXEwSjN2bmtZUkNRTUVLUGNOWEplcng2V3hJUHNEVFVkd2VxamRibnVydmRwV1I4YXJ4OWNMeUx0R3Vfa19aaHNDSTlRVXJDS1hvdDNKVHZoRkhkVDM0SE5Oell1N1dhZC0wNy0zcDJWZkR0QVVLZ0tXeVRXempYamdKRV8wYXNPUDZRbjBsWnlGTzVqQnpFbDFtVDNpT0hGSHUwM3VUZk53ZmJvbUpZWHRsWnZHN1ZKY0pNa0hVLW8tWQ?oc=5",
+            "published_at": "2026-12-29T15:30:00+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "HK01 香港01",
-          "on.cc 東網"
+          "on.cc 東網",
+          "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "5215030efd8f2b86",
+        "title": "【#2026香港大事回顧】 政府今年公布首份五年規劃，除了訂立22項主要指標，更提到要加快北部都會區建設。 報道：https://news.tvb.com/tc/programme/154/episode/13719 ------------------------------- 【立即下載】全新《TVB 新聞＋》App https://bit.ly/49N7kYD 跨越新聞領域，緊貼生活娛樂！24小時資訊一手掌握 📲 - Facebook",
+        "summary": "【#2026香港大事回顧】 政府今年公布首份五年規劃，除了訂立22項主要指標，更提到要加快北部都會區建設。 報道：https://news.tvb.com/tc/programme/154/episo",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "media",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMi8wZBVV95cUxPR0pVelVXaDhVTEVLNjBTTGhKR0VkTnNSUkZmSEdYUFAzbEY1TEliSFRPTFA4b2VNZndNNldwZFdSVWJKbU52NDQzR0t1a3BNU3VSdWRIN1l1QVpNTTBINEw5cGxrdnh4R3BGQlA1TVktR3RBeDVTd25aMGlNWE5SejZXaVNQZVpKNlVKT2taMFpoa1lwUW5xUEhYaW14LWZxWDJDc0VDUFQ3S3VwYjlONFN6MUc4UUl3cUlkUDQ3UWFzaGRxUmpjMVBacUxwVHZvcXo0Y0Jqa0x0bDJGU25JOHl1dThqdlpWQURLVUJDMGF1N2NuMDVJaWt1V2VnMVRfcFpPVVNoSVQ4TS03Qm9HOTlIQmxhV1d3ZVpJMWNKaUJoRzItUURUa3d6dGtzT3pBaWdRNU9WaUxlbXZTaXdBc0o2Mi03SUVzSHY4bjN2SW5nNEVoMXFqNVMxMkQtQlBSdnVUOWJXQ0haajBiakJ5VVdKRkZpMldsUFJkMlVMOXN2em1YWjVZUU05dm9JUWtxcGVwZURGeDdfN3dDRjFSVG0xalFjeHBZTjJQLU80dWE3aVVXTHRHV18yNWdOSmZMdU1ZXzdVX1ZjejFHampVUTRhVm5oMmx0Y3Rmb1h5Y3FPUzFZalZnT1c2X180eDBWdlVlWG5XcmoybHhWekp0X1FZMnQ4djFvdlBmNWJzbWlBVklkTlBqZmJXYnhzY1REZTdSU2VvM1ZWX0l4bDlhS25vUHJEemZoOE1laDJiaWptaFQ2RkZ2SGVvQldCUjhrbkxfQXpaZWVLTnBESDdPLWZ1U19tN0J4T002MEJoaDhwOEtfcWpFTkJVNnFfOUJuRW9DVHg5VUprZGdkUE1CZnJyOFhpOVQ0QmlHcE50cHl5M0RSWHJFQS1seFpOQ29RS0Nhdy1vZ0wyWlJLVEExNWlRYTF0U3BTWkx1dkM3bzdIQ3otY0ZTWDZLaDhzWlRKeHRzUTNIWFRrbUlBak1ucWdRLTBvNXlKZkJsM2tLMnNwSUh2YkI4QmxHSkdwXzhKWXFmWFZTeUp2NzZRVF9qd3ZHYmxsRm1tRmFMOHRhbFB1NHdFZ2dDRVBJWk9OU1otZ3NNcll6OTJlUTdjNEx0LXZBSF81SnZVbDVJYldVdGxSdEpDV2VFSkFzSWp1RnZnTnZ3?oc=5",
+        "published_at": "2026-12-29T14:58:01+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【#2026香港大事回顧】 政府今年公布首份五年規劃，除了訂立22項主要指標，更提到要加快北部都會區建設。 報道：https://news.tvb.com/tc/programme/154/episode/13719 ------------------------------- 【立即下載】全新《TVB 新聞＋》App https://bit.ly/49N7kYD 跨越新聞領域，緊貼生活娛樂！24小時資訊一手掌握 📲 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi8wZBVV95cUxPR0pVelVXaDhVTEVLNjBTTGhKR0VkTnNSUkZmSEdYUFAzbEY1TEliSFRPTFA4b2VNZndNNldwZFdSVWJKbU52NDQzR0t1a3BNU3VSdWRIN1l1QVpNTTBINEw5cGxrdnh4R3BGQlA1TVktR3RBeDVTd25aMGlNWE5SejZXaVNQZVpKNlVKT2taMFpoa1lwUW5xUEhYaW14LWZxWDJDc0VDUFQ3S3VwYjlONFN6MUc4UUl3cUlkUDQ3UWFzaGRxUmpjMVBacUxwVHZvcXo0Y0Jqa0x0bDJGU25JOHl1dThqdlpWQURLVUJDMGF1N2NuMDVJaWt1V2VnMVRfcFpPVVNoSVQ4TS03Qm9HOTlIQmxhV1d3ZVpJMWNKaUJoRzItUURUa3d6dGtzT3pBaWdRNU9WaUxlbXZTaXdBc0o2Mi03SUVzSHY4bjN2SW5nNEVoMXFqNVMxMkQtQlBSdnVUOWJXQ0haajBiakJ5VVdKRkZpMldsUFJkMlVMOXN2em1YWjVZUU05dm9JUWtxcGVwZURGeDdfN3dDRjFSVG0xalFjeHBZTjJQLU80dWE3aVVXTHRHV18yNWdOSmZMdU1ZXzdVX1ZjejFHampVUTRhVm5oMmx0Y3Rmb1h5Y3FPUzFZalZnT1c2X180eDBWdlVlWG5XcmoybHhWekp0X1FZMnQ4djFvdlBmNWJzbWlBVklkTlBqZmJXYnhzY1REZTdSU2VvM1ZWX0l4bDlhS25vUHJEemZoOE1laDJiaWptaFQ2RkZ2SGVvQldCUjhrbkxfQXpaZWVLTnBESDdPLWZ1U19tN0J4T002MEJoaDhwOEtfcWpFTkJVNnFfOUJuRW9DVHg5VUprZGdkUE1CZnJyOFhpOVQ0QmlHcE50cHl5M0RSWHJFQS1seFpOQ29RS0Nhdy1vZ0wyWlJLVEExNWlRYTF0U3BTWkx1dkM3bzdIQ3otY0ZTWDZLaDhzWlRKeHRzUTNIWFRrbUlBak1ucWdRLTBvNXlKZkJsM2tLMnNwSUh2YkI4QmxHSkdwXzhKWXFmWFZTeUp2NzZRVF9qd3ZHYmxsRm1tRmFMOHRhbFB1NHdFZ2dDRVBJWk9OU1otZ3NNcll6OTJlUTdjNEx0LXZBSF81SnZVbDVJYldVdGxSdEpDV2VFSkFzSWp1RnZnTnZ3?oc=5",
+            "published_at": "2026-12-29T11:00:14+00:00",
+            "tier": "social"
+          },
+          {
+            "source": "香港基建工程新聞",
+            "title": "北部都會區考察 - وزارة الخارجية الإماراتية",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOG9SMVRjTmdmSm4wbm80TGZEUmF4YU5iZzFDVUllczY3UjAwZk1HWFlFM1kwc01tdzhzcVVZcWZLMkpVcVlWek9FUGZvOW5saUVLMkFYeU9MbmZrYnN4cEFXeXdJMmVsb3hkSXJuUER5bHpJck5Ea0xNMFc2NzZCN3loTXM4My0tM0FMOEFfd3N5V25M?oc=5",
+            "published_at": "2026-12-29T14:58:01+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【#2026香港大事回顧】 政府今年公布首份五年規劃，除了訂立22項主要指標，更提到要加快北部都會區建設。 點擊 Bio 立即下載TVB 新聞＋App 足本收看 #2026香港大事回顧 #五年規劃 #北部都會區 #北部大學城 #新聞 #TVBnews #無綫新聞 #香港 #香港新聞 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HNm1iZ0VmNG5NMXQ1Ym5zWW91YkViUjJ6bkJNNk1RcmtQNHgweVRlQThESnFwNXo2WUtPNXN5QWJ1bzRkTC1LdHI1VVVWTjdDTVl1MXV3?oc=5",
+            "published_at": "2026-12-29T11:01:10+00:00",
+            "tier": "social"
+          }
+        ],
+        "sources_list": [
+          "Facebook 公開貼文",
+          "香港基建工程新聞",
+          "Instagram 公開貼文"
         ]
       }
     },
@@ -438,39 +537,6 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
-        "id": "5215030efd8f2b86",
-        "title": "【#2026香港大事回顧】 政府今年公布首份五年規劃，除了訂立22項主要指標，更提到要加快北部都會區建設。 報道：https://news.tvb.com/tc/programme/154/episode/13719 ------------------------------- 【立即下載】全新《TVB 新聞＋》App https://bit.ly/49N7kYD 跨越新聞領域，緊貼生活娛樂！24小時資訊一手掌握 📲 - Facebook",
-        "summary": "【#2026香港大事回顧】 政府今年公布首份五年規劃，除了訂立22項主要指標，更提到要加快北部都會區建設。 報道：https://news.tvb.com/tc/programme/154/episo",
-        "category": "construction",
-        "priority": "P3",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMi8wZBVV95cUxPR0pVelVXaDhVTEVLNjBTTGhKR0VkTnNSUkZmSEdYUFAzbEY1TEliSFRPTFA4b2VNZndNNldwZFdSVWJKbU52NDQzR0t1a3BNU3VSdWRIN1l1QVpNTTBINEw5cGxrdnh4R3BGQlA1TVktR3RBeDVTd25aMGlNWE5SejZXaVNQZVpKNlVKT2taMFpoa1lwUW5xUEhYaW14LWZxWDJDc0VDUFQ3S3VwYjlONFN6MUc4UUl3cUlkUDQ3UWFzaGRxUmpjMVBacUxwVHZvcXo0Y0Jqa0x0bDJGU25JOHl1dThqdlpWQURLVUJDMGF1N2NuMDVJaWt1V2VnMVRfcFpPVVNoSVQ4TS03Qm9HOTlIQmxhV1d3ZVpJMWNKaUJoRzItUURUa3d6dGtzT3pBaWdRNU9WaUxlbXZTaXdBc0o2Mi03SUVzSHY4bjN2SW5nNEVoMXFqNVMxMkQtQlBSdnVUOWJXQ0haajBiakJ5VVdKRkZpMldsUFJkMlVMOXN2em1YWjVZUU05dm9JUWtxcGVwZURGeDdfN3dDRjFSVG0xalFjeHBZTjJQLU80dWE3aVVXTHRHV18yNWdOSmZMdU1ZXzdVX1ZjejFHampVUTRhVm5oMmx0Y3Rmb1h5Y3FPUzFZalZnT1c2X180eDBWdlVlWG5XcmoybHhWekp0X1FZMnQ4djFvdlBmNWJzbWlBVklkTlBqZmJXYnhzY1REZTdSU2VvM1ZWX0l4bDlhS25vUHJEemZoOE1laDJiaWptaFQ2RkZ2SGVvQldCUjhrbkxfQXpaZWVLTnBESDdPLWZ1U19tN0J4T002MEJoaDhwOEtfcWpFTkJVNnFfOUJuRW9DVHg5VUprZGdkUE1CZnJyOFhpOVQ0QmlHcE50cHl5M0RSWHJFQS1seFpOQ29RS0Nhdy1vZ0wyWlJLVEExNWlRYTF0U3BTWkx1dkM3bzdIQ3otY0ZTWDZLaDhzWlRKeHRzUTNIWFRrbUlBak1ucWdRLTBvNXlKZkJsM2tLMnNwSUh2YkI4QmxHSkdwXzhKWXFmWFZTeUp2NzZRVF9qd3ZHYmxsRm1tRmFMOHRhbFB1NHdFZ2dDRVBJWk9OU1otZ3NNcll6OTJlUTdjNEx0LXZBSF81SnZVbDVJYldVdGxSdEpDV2VFSkFzSWp1RnZnTnZ3?oc=5",
-        "published_at": "2026-12-29T11:00:14+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "【#2026香港大事回顧】 政府今年公布首份五年規劃，除了訂立22項主要指標，更提到要加快北部都會區建設。 報道：https://news.tvb.com/tc/programme/154/episode/13719 ------------------------------- 【立即下載】全新《TVB 新聞＋》App https://bit.ly/49N7kYD 跨越新聞領域，緊貼生活娛樂！24小時資訊一手掌握 📲 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMi8wZBVV95cUxPR0pVelVXaDhVTEVLNjBTTGhKR0VkTnNSUkZmSEdYUFAzbEY1TEliSFRPTFA4b2VNZndNNldwZFdSVWJKbU52NDQzR0t1a3BNU3VSdWRIN1l1QVpNTTBINEw5cGxrdnh4R3BGQlA1TVktR3RBeDVTd25aMGlNWE5SejZXaVNQZVpKNlVKT2taMFpoa1lwUW5xUEhYaW14LWZxWDJDc0VDUFQ3S3VwYjlONFN6MUc4UUl3cUlkUDQ3UWFzaGRxUmpjMVBacUxwVHZvcXo0Y0Jqa0x0bDJGU25JOHl1dThqdlpWQURLVUJDMGF1N2NuMDVJaWt1V2VnMVRfcFpPVVNoSVQ4TS03Qm9HOTlIQmxhV1d3ZVpJMWNKaUJoRzItUURUa3d6dGtzT3pBaWdRNU9WaUxlbXZTaXdBc0o2Mi03SUVzSHY4bjN2SW5nNEVoMXFqNVMxMkQtQlBSdnVUOWJXQ0haajBiakJ5VVdKRkZpMldsUFJkMlVMOXN2em1YWjVZUU05dm9JUWtxcGVwZURGeDdfN3dDRjFSVG0xalFjeHBZTjJQLU80dWE3aVVXTHRHV18yNWdOSmZMdU1ZXzdVX1ZjejFHampVUTRhVm5oMmx0Y3Rmb1h5Y3FPUzFZalZnT1c2X180eDBWdlVlWG5XcmoybHhWekp0X1FZMnQ4djFvdlBmNWJzbWlBVklkTlBqZmJXYnhzY1REZTdSU2VvM1ZWX0l4bDlhS25vUHJEemZoOE1laDJiaWptaFQ2RkZ2SGVvQldCUjhrbkxfQXpaZWVLTnBESDdPLWZ1U19tN0J4T002MEJoaDhwOEtfcWpFTkJVNnFfOUJuRW9DVHg5VUprZGdkUE1CZnJyOFhpOVQ0QmlHcE50cHl5M0RSWHJFQS1seFpOQ29RS0Nhdy1vZ0wyWlJLVEExNWlRYTF0U3BTWkx1dkM3bzdIQ3otY0ZTWDZLaDhzWlRKeHRzUTNIWFRrbUlBak1ucWdRLTBvNXlKZkJsM2tLMnNwSUh2YkI4QmxHSkdwXzhKWXFmWFZTeUp2NzZRVF9qd3ZHYmxsRm1tRmFMOHRhbFB1NHdFZ2dDRVBJWk9OU1otZ3NNcll6OTJlUTdjNEx0LXZBSF81SnZVbDVJYldVdGxSdEpDV2VFSkFzSWp1RnZnTnZ3?oc=5",
-            "published_at": "2026-12-29T11:00:14+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
         "id": "1c467ba2a1f3eac3",
         "title": "​運輸及物流局局長出席低空經濟「監管沙盒X」非傳統航空器項目傳媒展示活動致辭（只有中文）",
         "summary": "以下是運輸及物流局局長陳美寶今日（十二月二十九日）出席低空經濟「監管沙盒X」非傳統航空器項目傳媒展示活動的致辭全文： 葛珮帆議員EQ（大灣區低空經濟聯盟創會會長、立法會議員）、民航處處長Clara（民",
@@ -678,6 +744,39 @@
             "title": "飛鵝山道山泥傾瀉奪命事故 暫拘17人 地主公司一股東涉誤殺 - on.cc東網",
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTklMWUU4VkhWeF8xMjJKYUU4ZVlZYlV2N05MeHgyMkpQQzVGOGNCTGU4YURyRFFsSUNTbmFrd1NEZVlialJYZk5QZUZ6c0RMRUZfakUzY2NtV1I5RjN6N0FRZFFteXhtVThqTDQybmV5VUZHQkNQbmtMM1REN2hYZTRKYjNNMDdzaGsw?oc=5",
             "published_at": "2026-12-29T09:44:52+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "34c80307bc20fb7f",
+        "title": "雨雪風暴襲美東70萬戶停電 新澤西州有公園變水塘 - TVB",
+        "summary": "雨雪風暴襲美東70萬戶停電 新澤西州有公園變水塘 &nbsp;&nbsp; TVB",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPMlZNeC1hNDIwWU9QblJYQkdHQk1OMFctRENiNlE5emotTGE4MlpRSHVKN0lOTS1iZTJjZWdqRHp5aHJ3NjU5NnZuakJtNF9ESjh4SUl5YnFsUmNNVG02LWJJWFFBT2F6UUdLUnNFNTVBYTZndkl0UUx3ZDZjTHdJRnhZNVVjODExR1pKUlh6S0d6bWhlY2ZmcVdPWjAycFRDLVd0OFlPdDJGbEJ2QTdWV2twaFBidFFqV1JiTm1aMmZRQTNEcHdYcldMNmhFcFo5aVNTVG9pWjJycUVzellNTC1pbEJZTWxEN0VqbFpmRUx1ZDVoT0JGLW9pTHA4TVlpQXdJbFVOeHVxX1FyS3I3S0VVRExILS1iVHdYLUtReHVicDkwNkpkVTJFbVFPY2pIOFpBQ0puZUNUcjNUdUh3VXZ1NzROUQ?oc=5",
+        "published_at": "2026-12-29T09:35:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "雨雪風暴襲美東70萬戶停電 新澤西州有公園變水塘 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPMlZNeC1hNDIwWU9QblJYQkdHQk1OMFctRENiNlE5emotTGE4MlpRSHVKN0lOTS1iZTJjZWdqRHp5aHJ3NjU5NnZuakJtNF9ESjh4SUl5YnFsUmNNVG02LWJJWFFBT2F6UUdLUnNFNTVBYTZndkl0UUx3ZDZjTHdJRnhZNVVjODExR1pKUlh6S0d6bWhlY2ZmcVdPWjAycFRDLVd0OFlPdDJGbEJ2QTdWV2twaFBidFFqV1JiTm1aMmZRQTNEcHdYcldMNmhFcFo5aVNTVG9pWjJycUVzellNTC1pbEJZTWxEN0VqbFpmRUx1ZDVoT0JGLW9pTHA4TVlpQXdJbFVOeHVxX1FyS3I3S0VVRExILS1iVHdYLUtReHVicDkwNkpkVTJFbVFPY2pIOFpBQ0puZUNUcjNUdUh3VXZ1NzROUQ?oc=5",
+            "published_at": "2026-12-29T09:35:00+00:00",
             "tier": "media"
           }
         ]
@@ -4040,6 +4139,9 @@
             "published_at": "2026-12-27T13:39:00+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞"
         ]
       }
     },
