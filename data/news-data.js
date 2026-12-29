@@ -1,15 +1,159 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-29T08:49:10.760368+00:00",
-    "total_records": 294,
-    "mapped_records": 198,
-    "unmapped_records": 96,
-    "new_events": 3,
-    "merged_reports": 30,
+    "generated_at": "2026-12-29T10:45:23.049834+00:00",
+    "total_records": 304,
+    "mapped_records": 203,
+    "unmapped_records": 101,
+    "new_events": 10,
+    "merged_reports": 28,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13381,
+          22.34338
+        ]
+      },
+      "properties": {
+        "id": "d2d0e5fe8c6a7530",
+        "title": "葵涌17歲青年服藥尋短 神志迷糊送院救治",
+        "summary": "葵涌17歲青年服藥尋短 神志迷糊送院救治",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "葵涌",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822700,
+        "hk80_easting": 831832,
+        "nearest_lamppost": "VC0579 (135m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229183141395-1229_00822_001.html",
+        "published_at": "2026-12-29T10:44:12.309612+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "葵涌17歲青年服藥尋短 神志迷糊送院救治",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229183141395-1229_00822_001.html",
+            "published_at": "2026-12-29T10:44:12.309612+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "de6c2eff5bda3434",
+        "title": "飛鵝山冧山泥奪命工傷拘17人 一公司董事涉誤殺 另緝兩股東",
+        "summary": "飛鵝山冧山泥奪命工傷拘17人 一公司董事涉誤殺 另緝兩股東",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229170005190-1229_00822_001.html",
+        "published_at": "2026-12-29T10:44:12.309582+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "飛鵝山冧山泥奪命工傷拘17人 一公司董事涉誤殺 另緝兩股東",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229170005190-1229_00822_001.html",
+            "published_at": "2026-12-29T10:44:12.309582+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b414819bc46f143e",
+        "title": "銀髮族一機走天涯的暢快，與香港數字基建的「青黃不接」 - unwire.pro",
+        "summary": "銀髮族一機走天涯的暢快，與香港數字基建的「青黃不接」 &nbsp;&nbsp; unwire.pro",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUzFKRVJlb2NRaFd3NnZ1NFVJVnBWNnMtX1ZDZllldFF5Nkh3bDBRVENlcno4SjR2TXAzVV9ya2dhY0h4eEQ1cHBoSFQxN1oxMnh4dUo5U2UyNmRabkdvZnRVSE5EZ2N0eWJHaGFTOG14TU03M0lsamNEeHIzSWI2U1F2SWRHeDJ4V3poX3RMT3Z5akhRRkNwX1lXMDdYV1hPWWUtSkd1VEVLVU1F?oc=5",
+        "published_at": "2026-12-29T10:12:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "銀髮族一機走天涯的暢快，與香港數字基建的「青黃不接」 - unwire.pro",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUzFKRVJlb2NRaFd3NnZ1NFVJVnBWNnMtX1ZDZllldFF5Nkh3bDBRVENlcno4SjR2TXAzVV9ya2dhY0h4eEQ1cHBoSFQxN1oxMnh4dUo5U2UyNmRabkdvZnRVSE5EZ2N0eWJHaGFTOG14TU03M0lsamNEeHIzSWI2U1F2SWRHeDJ4V3poX3RMT3Z5akhRRkNwX1lXMDdYV1hPWWUtSkd1VEVLVU1F?oc=5",
+            "published_at": "2026-12-29T10:12:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1742,
+          22.27583
+        ]
+      },
+      "properties": {
+        "id": "d62b455a067119e0",
+        "title": "灣仔百萬行活動一月三日特別交通及運輸安排",
+        "summary": "運輸署今日（十二月二十九日）提醒市民，為配合2026/2027年度港島、九龍區百萬行，銅鑼灣、渣甸山及灣仔峽公園一帶於二○二七年一月三日將實施以下特別交通及運輸安排： &nbsp; 交通安排 &nbs",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "灣仔",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 815219,
+        "hk80_easting": 835992,
+        "nearest_lamppost": "33819 (21m)",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900517.htm",
+        "published_at": "2026-12-29T10:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "灣仔百萬行活動一月三日特別交通及運輸安排",
+            "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900517.htm",
+            "published_at": "2026-12-29T10:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -36,7 +180,7 @@ window.WISER_NEWS_DATA = {
         "source_tier": "media",
         "has_social": false,
         "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-        "published_at": "2026-12-29T08:37:58+00:00",
+        "published_at": "2026-12-29T09:59:43+00:00",
         "report_count": 1,
         "reports": [
           {
@@ -49,6 +193,150 @@ window.WISER_NEWS_DATA = {
         ],
         "sources_list": [
           "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22908,
+          22.33621
+        ]
+      },
+      "properties": {
+        "id": "8bd8886745475902",
+        "title": "飛鵝山道山泥傾瀉奪命事故 暫拘17人 地主公司一股東涉誤殺 - on.cc東網",
+        "summary": "飛鵝山道山泥傾瀉奪命事故 暫拘17人 地主公司一股東涉誤殺 &nbsp;&nbsp; on.cc東網",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "飛鵝山道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821906,
+        "hk80_easting": 841646,
+        "nearest_lamppost": "K9912 (33m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTklMWUU4VkhWeF8xMjJKYUU4ZVlZYlV2N05MeHgyMkpQQzVGOGNCTGU4YURyRFFsSUNTbmFrd1NEZVlialJYZk5QZUZ6c0RMRUZfakUzY2NtV1I5RjN6N0FRZFFteXhtVThqTDQybmV5VUZHQkNQbmtMM1REN2hYZTRKYjNNMDdzaGsw?oc=5",
+        "published_at": "2026-12-29T09:44:52+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "飛鵝山道山泥傾瀉奪命事故 暫拘17人 地主公司一股東涉誤殺 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTklMWUU4VkhWeF8xMjJKYUU4ZVlZYlV2N05MeHgyMkpQQzVGOGNCTGU4YURyRFFsSUNTbmFrd1NEZVlialJYZk5QZUZ6c0RMRUZfakUzY2NtV1I5RjN6N0FRZFFteXhtVThqTDQybmV5VUZHQkNQbmtMM1REN2hYZTRKYjNNMDdzaGsw?oc=5",
+            "published_at": "2026-12-29T09:44:52+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "6883d5312c2adf75",
+        "title": "飛鵝山斜坡倒塌事故 警方拘17人包括一人涉誤殺另通緝兩人",
+        "summary": "飛鵝山芙蓉泌村一幅私人斜坡昨日倒塌，一名50歲懷疑非法勞工死亡。警方至今拘捕17人，包括一名公司董事涉嫌誤殺等、7名持雙程證內地人及7名外籍家庭傭工涉嫌違反逗留條件。 警方及相關部門仍繼續調查，不排除",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883272-20261229.htm",
+        "published_at": "2026-12-29T09:22:03+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "飛鵝山斜坡倒塌事故 警方拘17人包括一人涉誤殺另通緝兩人",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883272-20261229.htm",
+            "published_at": "2026-12-29T09:22:03+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b600aff932f13530",
+        "title": "飛鵝山工業意外．現場｜49歲男子涉誤殺及僱用黑工 為涉事地段公司董事 - TVB",
+        "summary": "飛鵝山工業意外．現場｜49歲男子涉誤殺及僱用黑工 為涉事地段公司董事 &nbsp;&nbsp; TVB",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOVDNzNG9ldmxxMkxnSUpjS1NQM3BnSUlnbmVxSHYyd2xSVXU2VXJCay1GZUdsQzNKb0x1UDRVYzVKaUFnMU5HWUNsTVVKQ01ydWlzUGVkTXFEZWVCaXFHcUNSZWcyQ2xmcnNxTkVRY29BQ3Fwd3ZUSlQzZnFBZkt1dkNYMGFfMTlaUHdHVFVBTmxjOUJzRE5DZTRBeXJxdVA5OUFxR2FDcTBwLXdhdkxVRjBFZlBsOVFsZV90M2VfY1NjNnItNXZlU0FjeWhLVmlRVWNTeER6V2xMSWVGb1RkX3NGbDIzSlVRTjBpWklWb2UwU2x4TlR2a01zdlJ0TGhWLXNXYnVjTURXVmFrZm9WU240cVNMeWZ4dDczRzlTRWE1OWVnLUdFX2xZSUp0Y2w4VFJHMkJhaU1MWHJjWHZSNWZBRW4xTXhMRlBWTTJiVklWSHVHczdSdUJnSXdva2RweTlnRXI4M0F2NzhBcEJzX04wR0ZCZmhQUG5BQUVKNHY5VE85Y29RRU1pTUlfY3BKZlNjYVRFMGNZcVM5elllTWppSzZYZw?oc=5",
+        "published_at": "2026-12-29T09:13:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外．現場｜49歲男子涉誤殺及僱用黑工 為涉事地段公司董事 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOVDNzNG9ldmxxMkxnSUpjS1NQM3BnSUlnbmVxSHYyd2xSVXU2VXJCay1GZUdsQzNKb0x1UDRVYzVKaUFnMU5HWUNsTVVKQ01ydWlzUGVkTXFEZWVCaXFHcUNSZWcyQ2xmcnNxTkVRY29BQ3Fwd3ZUSlQzZnFBZkt1dkNYMGFfMTlaUHdHVFVBTmxjOUJzRE5DZTRBeXJxdVA5OUFxR2FDcTBwLXdhdkxVRjBFZlBsOVFsZV90M2VfY1NjNnItNXZlU0FjeWhLVmlRVWNTeER6V2xMSWVGb1RkX3NGbDIzSlVRTjBpWklWb2UwU2x4TlR2a01zdlJ0TGhWLXNXYnVjTURXVmFrZm9WU240cVNMeWZ4dDczRzlTRWE1OWVnLUdFX2xZSUp0Y2w4VFJHMkJhaU1MWHJjWHZSNWZBRW4xTXhMRlBWTTJiVklWSHVHczdSdUJnSXdva2RweTlnRXI4M0F2NzhBcEJzX04wR0ZCZmhQUG5BQUVKNHY5VE85Y29RRU1pTUlfY3BKZlNjYVRFMGNZcVM5elllTWppSzZYZw?oc=5",
+            "published_at": "2026-12-29T09:13:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9586,
+          22.23495
+        ]
+      },
+      "properties": {
+        "id": "5d1ed7fa26072252",
+        "title": "「監管沙盒X」兩款無人機首亮相 分別適合中長距離及高載荷運輸",
+        "summary": "政府發展低空經濟工作組聯同幾間私營機構，在大嶼山梅窩示範「監管沙盒X」項目下，兩款首次亮相的無人機，包括適合偏遠建築工地等中長距離物資運輸、最高載重量達400公斤的重型垂直起降貨運航空器，以及可將淤泥",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "大嶼山",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 810709,
+        "hk80_easting": 813766,
+        "nearest_lamppost": "VC0167 (16m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883265-20261229.htm",
+        "published_at": "2026-12-29T08:33:54+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "「監管沙盒X」兩款無人機首亮相 分別適合中長距離及高載荷運輸",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883265-20261229.htm",
+            "published_at": "2026-12-29T08:33:54+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -82,6 +370,42 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-29T08:25:00+00:00",
             "tier": "media"
           }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "888b18f578c385c4",
+        "title": "【香港「興」觀察｜香港由北向「新」——北部都會區建設加速度】「我們的目標是讓『香港製造』的品牌走向世界。」在河套深港科技創新合作區香港園區（簡稱「河套香港園區」）的濕實驗室大樓裡，元化智能科技（香港）有限公司董事長李艾俐談及公司自主研發的手術機器人時說。 經香港特區政府重點引進，元化智能在河套香港園區布局國際總部及研發、生產業務。一批批「香港製造」的高端醫療器械將從這裡走向本地醫院與海外市場，成為北部都會區科創生態加速成型的生動縮影。 如今的北都，建設提速，法例落地，生態初顯。香港特區政府發展局局長寧漢豪表示，今年北都發展「落地創新，全面推進」。正如2026年施政報告所言，北都「已經不只是一張藍圖，而是開始落地見效，陸續進入收成期」。（記者舒娜、賀小童） 詳細閱讀：http://xhtxs.cn/bhzx #新華社 #新華香港 #香港 #北部都會區 #香港製造 #河套 #深港 - Facebook",
+        "summary": "【香港「興」觀察｜香港由北向「新」——北部都會區建設加速度】「我們的目標是讓『香港製造』的品牌走向世界。」在河套深港科技創新合作區香港園區（簡稱「河套香港園區」）的濕實驗室大樓裡，元化智能科技（香港）",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMinwhBVV95cUxOLWVVSWs2OTR4SHlOOURlZHdvX2UyekJWUXV4cUFXUHpCOHd1RnZwa0FNaFB3LVcxNmhXMkVEUlZmUXRlTXppX2l4UXJHcWxGd1R5TmpiZ09IOHJpelc4VUZzaFhMeDdXS0EzZFpncHRqM080UEI5V3hudzllZjBZRWpPTFRUWHJRVklSWnFDTm5UMTVDNjZvMzV4d3ZFQ1p5enFVSWhsRzhNMDY0UjM0RzhBZUJpZW5NWGV2cE1zTkd2YzlQcXAySGhuX1Bld25vbkRSZk9UTXpjVk1kN2dsZDc2LWF1dDhFZ1N3M05PbHBRUDh4UHF1YUpxU3dLZ2JQSFNEdnNsR0hZcm1CVGR4RmVPcjJzZU10V3JZUjUtcFpRRUk1ZHJLUG5LVEhpelk2Umd2TzR6dC1wd3kwT2JsNGNac3o5dUZNOWN2aGptZHhCWGlRN1hGRDhuQThhZGtSVGNvRVcwaXJ1Sk9JTWs1TXNoUmZ5N1J5UTE0YjkzdnBCaWZxWjhndGw4ZFlpRHlEZ1RHRmY5cC1Hd3UzeHhGbUs2WVZ2dnhQamRWUXE0VjM1cl9kc09FR1pxYzdMWV9tSTJMTkpSVldlY0djM3NlZUVWRDkxRGhlcTdzV044QnBZd3FVNmVhNTg1a183OFBIaUtkemw5UXRLNUtnUDJ1c21Ub1dUZF85WENjZWRKekE0OWZObkxZck5UazJGbVZEMy1yZDZGeXkwc3d4ejgyOGh3U0lwSVZ2d3A5bmpHekZCdzYxSjdWVTc3SFlISnRTTWJYWnZtSzVneGw2UzN2T2EzN3kxUDFzNUtOZURJYVEtZWdhb2pXUk8tbmUtOFFRQzlYVldfZEdTdW84Y0tqNDh5cEhFVkJXU0s4eFBpQ3EzOUxQUzlzRElLb25qY1VyYkxQWXJuYzRQNjhrd3psdmdZSGZiTWFhNm8zRmpqS2ZNb2tmN2RpWUVVY1oxYVNtLURQZGdYUm9xeHhYU19Rd1pRWHhrbkl2eEkxSmxuNHc3dExVUEFTRWVrV0F5Y1VjYUxLOUNybk93VE1DdUtMYl9aalEzaG8xMFg1ZmFkTE1JOU05WnpRc2JqU0JOYWRiVW05Q1htWjZJQlI4U2RQUHJteWJwZlEzbXFSdVpwU1pGSWlkWU00Zm5KVjl3aTlPSFAtRVJlY2plYUNFWnJKRXI5emdPejNOSUxNT0txZXlQVHFGVFkyd2k3cUVkNmFlZDJrUk1aVUN4R2lnZ19wM0lwUmYwRG1yU19pZ0xERHppTlI1N3F3N0pQNTZEOXZvWF9vQi0xTzFSclVqTkNlNFpUcWV1UnFIcVd5a1NTa3BxNHgyWXZyLVYtZGNfOUozS2tQc2Z5ck1VTHRGdElPSmM0cXlTc1dVN3M4SE9sYw?oc=5",
+        "published_at": "2026-12-29T08:00:01+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【香港「興」觀察｜香港由北向「新」——北部都會區建設加速度】「我們的目標是讓『香港製造』的品牌走向世界。」在河套深港科技創新合作區香港園區（簡稱「河套香港園區」）的濕實驗室大樓裡，元化智能科技（香港）有限公司董事長李艾俐談及公司自主研發的手術機器人時說。 經香港特區政府重點引進，元化智能在河套香港園區布局國際總部及研發、生產業務。一批批「香港製造」的高端醫療器械將從這裡走向本地醫院與海外市場，成為北部都會區科創生態加速成型的生動縮影。 如今的北都，建設提速，法例落地，生態初顯。香港特區政府發展局局長寧漢豪表示，今年北都發展「落地創新，全面推進」。正如2026年施政報告所言，北都「已經不只是一張藍圖，而是開始落地見效，陸續進入收成期」。（記者舒娜、賀小童） 詳細閱讀：http://xhtxs.cn/bhzx #新華社 #新華香港 #香港 #北部都會區 #香港製造 #河套 #深港 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMinwhBVV95cUxOLWVVSWs2OTR4SHlOOURlZHdvX2UyekJWUXV4cUFXUHpCOHd1RnZwa0FNaFB3LVcxNmhXMkVEUlZmUXRlTXppX2l4UXJHcWxGd1R5TmpiZ09IOHJpelc4VUZzaFhMeDdXS0EzZFpncHRqM080UEI5V3hudzllZjBZRWpPTFRUWHJRVklSWnFDTm5UMTVDNjZvMzV4d3ZFQ1p5enFVSWhsRzhNMDY0UjM0RzhBZUJpZW5NWGV2cE1zTkd2YzlQcXAySGhuX1Bld25vbkRSZk9UTXpjVk1kN2dsZDc2LWF1dDhFZ1N3M05PbHBRUDh4UHF1YUpxU3dLZ2JQSFNEdnNsR0hZcm1CVGR4RmVPcjJzZU10V3JZUjUtcFpRRUk1ZHJLUG5LVEhpelk2Umd2TzR6dC1wd3kwT2JsNGNac3o5dUZNOWN2aGptZHhCWGlRN1hGRDhuQThhZGtSVGNvRVcwaXJ1Sk9JTWs1TXNoUmZ5N1J5UTE0YjkzdnBCaWZxWjhndGw4ZFlpRHlEZ1RHRmY5cC1Hd3UzeHhGbUs2WVZ2dnhQamRWUXE0VjM1cl9kc09FR1pxYzdMWV9tSTJMTkpSVldlY0djM3NlZUVWRDkxRGhlcTdzV044QnBZd3FVNmVhNTg1a183OFBIaUtkemw5UXRLNUtnUDJ1c21Ub1dUZF85WENjZWRKekE0OWZObkxZck5UazJGbVZEMy1yZDZGeXkwc3d4ejgyOGh3U0lwSVZ2d3A5bmpHekZCdzYxSjdWVTc3SFlISnRTTWJYWnZtSzVneGw2UzN2T2EzN3kxUDFzNUtOZURJYVEtZWdhb2pXUk8tbmUtOFFRQzlYVldfZEdTdW84Y0tqNDh5cEhFVkJXU0s4eFBpQ3EzOUxQUzlzRElLb25qY1VyYkxQWXJuYzRQNjhrd3psdmdZSGZiTWFhNm8zRmpqS2ZNb2tmN2RpWUVVY1oxYVNtLURQZGdYUm9xeHhYU19Rd1pRWHhrbkl2eEkxSmxuNHc3dExVUEFTRWVrV0F5Y1VjYUxLOUNybk93VE1DdUtMYl9aalEzaG8xMFg1ZmFkTE1JOU05WnpRc2JqU0JOYWRiVW05Q1htWjZJQlI4U2RQUHJteWJwZlEzbXFSdVpwU1pGSWlkWU00Zm5KVjl3aTlPSFAtRVJlY2plYUNFWnJKRXI5emdPejNOSUxNT0txZXlQVHFGVFkyd2k3cUVkNmFlZDJrUk1aVUN4R2lnZ19wM0lwUmYwRG1yU19pZ0xERHppTlI1N3F3N0pQNTZEOXZvWF9vQi0xTzFSclVqTkNlNFpUcWV1UnFIcVd5a1NTa3BxNHgyWXZyLVYtZGNfOUozS2tQc2Z5ck1VTHRGdElPSmM0cXlTc1dVN3M4SE9sYw?oc=5",
+            "published_at": "2026-12-29T08:00:01+00:00",
+            "tier": "social"
+          }
+        ],
+        "sources_list": [
+          "Facebook 公開貼文"
         ]
       }
     },
@@ -1388,6 +1712,45 @@ window.WISER_NEWS_DATA = {
             "title": "勞工處調查沙田致命工作意外",
             "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800592.htm",
             "published_at": "2026-12-28T11:30:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99203,
+          22.30998
+        ]
+      },
+      "properties": {
+        "id": "62674f051e8ca08b",
+        "title": "除夕賞煙花注意！港九大封路港鐵通宵、15條特別巴士路線齊出動- 香港 - 香港文匯報",
+        "summary": "除夕賞煙花注意！港九大封路港鐵通宵、15條特別巴士路線齊出動- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "條特別巴士路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819012,
+        "hk80_easting": 817222,
+        "nearest_lamppost": "AC0630 (81m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wNmlBU3VQczBmazVpeFNXT29BYVRranVNNml1NjF3dmRTS3F3dFVuUm1zZEdvYWVEcnZ5RWtxcVJ4OTE4aTFJRnlnVlV1TS11UXU5MGhWZy04MXpkTmtWSkpvZ1VaVjZUejFWTDZIN0V5VFFOWkx3?oc=5",
+        "published_at": "2026-12-28T11:21:32+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "除夕賞煙花注意！港九大封路港鐵通宵、15條特別巴士路線齊出動- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wNmlBU3VQczBmazVpeFNXT29BYVRranVNNml1NjF3dmRTS3F3dFVuUm1zZEdvYWVEcnZ5RWtxcVJ4OTE4aTFJRnlnVlV1TS11UXU5MGhWZy04MXpkTmtWSkpvZ1VaVjZUejFWTDZIN0V5VFFOWkx3?oc=5",
+            "published_at": "2026-12-28T11:21:32+00:00",
             "tier": "media"
           }
         ]
