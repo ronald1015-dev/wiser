@@ -1,15 +1,356 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-29T10:45:23.049834+00:00",
-    "total_records": 304,
-    "mapped_records": 203,
-    "unmapped_records": 101,
-    "new_events": 10,
-    "merged_reports": 28,
+    "generated_at": "2026-12-29T12:47:12.603170+00:00",
+    "total_records": 311,
+    "mapped_records": 207,
+    "unmapped_records": 104,
+    "new_events": 7,
+    "merged_reports": 24,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.20066,
+          22.3443
+        ]
+      },
+      "properties": {
+        "id": "6f29efab817e9b8c",
+        "title": "鳳德邨中年漢浴室內燒炭亡 原因待查",
+        "summary": "鳳德邨中年漢浴室內燒炭亡 原因待查",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "鳳德邨",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 822802,
+        "hk80_easting": 838718,
+        "nearest_lamppost": "AA2593 (50m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229190156518-1229_00822_001.html",
+        "published_at": "2026-12-29T12:46:27.513246+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "鳳德邨中年漢浴室內燒炭亡 原因待查",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229190156518-1229_00822_001.html",
+            "published_at": "2026-12-29T12:46:27.513246+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1331,
+          22.37538
+        ]
+      },
+      "properties": {
+        "id": "01c3c08886f63ee9",
+        "title": "葵涌邨映葵樓單位起火　床褥焚毀　約200人自行疏散｜有片",
+        "summary": "葵涌邨今晚（29日）發生火警。晚上7時45分，消防處接獲多個報案，指葵涌邨映葵樓一單位冒出濃煙。消防將派搜救隊到場支援。火警期間，大廈約200名 在Google 追蹤《香港01》 港聞 突發 葵涌邨映",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌邨",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 826244,
+        "hk80_easting": 831760,
+        "nearest_lamppost": "VC2211 (10m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60427083/葵涌邨映葵樓單位起火-床褥焚毀-約200人自行疏散-有片",
+        "published_at": "2026-12-29T12:38:35+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "葵涌邨映葵樓單位起火　床褥焚毀　約200人自行疏散｜有片",
+            "url": "https://www.hk01.com/突發/60427083/葵涌邨映葵樓單位起火-床褥焚毀-約200人自行疏散-有片",
+            "published_at": "2026-12-29T12:38:35+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19693,
+          22.34301
+        ]
+      },
+      "properties": {
+        "id": "afb3713c2856c851",
+        "title": "珍惜生命｜黃大仙鳳德邨男子倒斃浴室　身旁遺一盆炭　警列自殺案",
+        "summary": "今日（29日）下午5時27分，一名姓蔡（40歲）男子，在黃大仙鳳德邨斑鳳樓一單位內被家人發現暈倒，家人報案求助。救援人員接報到場，發現事主倒臥在 在Google 追蹤《香港01》 港聞 突發 珍惜生命",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "黃大仙鳳德邨",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 822659,
+        "hk80_easting": 838334,
+        "nearest_lamppost": "AA7321 (39m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60427079/珍惜生命-黃大仙鳳德邨男子倒斃浴室-身旁遺一盆炭-警列自殺案",
+        "published_at": "2026-12-29T12:20:36+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "珍惜生命｜黃大仙鳳德邨男子倒斃浴室　身旁遺一盆炭　警列自殺案",
+            "url": "https://www.hk01.com/突發/60427079/珍惜生命-黃大仙鳳德邨男子倒斃浴室-身旁遺一盆炭-警列自殺案",
+            "published_at": "2026-12-29T12:20:36+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16631,
+          22.24391
+        ]
+      },
+      "properties": {
+        "id": "d28a8eb32e77121c",
+        "title": "飛鵝山工傷．一文看｜福建黑工客死異鄉　$1.3億深山農地有古怪？",
+        "summary": "飛鵝山芙蓉泌村昨日（12月28日）發生奪命工業意外，一幅違例進行工程的斜坡突然塌下沙泥，活埋一名50歲福建籍非法勞工，他被救出時證實當場死亡。 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "綜合多篇報道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 811685,
+        "hk80_easting": 835179,
+        "nearest_lamppost": "38404 (44m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60427038/飛鵝山工傷-一文看-福建黑工客死異鄉-1-3億深山農地有古怪",
+        "published_at": "2026-12-29T12:09:07+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷．一文看｜福建黑工客死異鄉　$1.3億深山農地有古怪？",
+            "url": "https://www.hk01.com/突發/60427038/飛鵝山工傷-一文看-福建黑工客死異鄉-1-3億深山農地有古怪",
+            "published_at": "2026-12-29T12:09:07+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18265,
+          22.33464
+        ]
+      },
+      "properties": {
+        "id": "254558aa0435585c",
+        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "九龍塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 821732,
+        "hk80_easting": 836863,
+        "nearest_lamppost": "AA3112 (28m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+        "published_at": "2026-12-29T11:53:02+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+            "published_at": "2026-12-29T03:43:50+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "29adb8b6ba74201d",
+        "title": "何啟明籲工友如發現僱主取得外勞配額後裁減本地工人向勞工處舉報",
+        "summary": "署理勞工及福利局局長何啟明與飲食業職工會聯合會及飲食業職工總會代表會面，了解飲食業從業員的就業情況。 局方在社交專頁引述何啟明說，補充勞工優化計劃的核心原則是本地工人優先就業，勞工處設有全面的機制監察",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883293-20261229.htm",
+        "published_at": "2026-12-29T11:49:10+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "何啟明籲工友如發現僱主取得外勞配額後裁減本地工人向勞工處舉報",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883293-20261229.htm",
+            "published_at": "2026-12-29T11:49:10+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "6e4ed120f8822b4c",
+        "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
+        "summary": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 &nbsp;&nbsp; TVB",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
+        "published_at": "2026-12-29T11:21:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
+            "published_at": "2026-12-28T13:10:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Google News HK",
+            "title": "香港飛鵝山發生致命工業意外 一死者疑為非法勞工 - www.hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54d0tiVFlKdGVxdEFtS3RfNG1RbVVFRWVkaDFibnktdWdBRmlYcDdTeElZYmRqanl2bVc4NTZsUF9BY05SRnE3YVJwV1ZMNkdfbk9FR0hLUGlfbmZmeU9PVngxZnhhU2Frb2wtQ2dSSQ?oc=5",
+            "published_at": "2026-12-28T13:38:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞",
+          "Google News HK"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b13518ca33a4ec8f",
+        "title": "黑工身亡能否獲賠　勞工處：如法庭判僱主有責　需按相關條例作補償",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674946",
+        "published_at": "2026-12-29T11:07:34+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "黑工身亡能否獲賠　勞工處：如法庭判僱主有責　需按相關條例作補償",
+            "url": "https://news.now.com/home/local/player?newsId=674946",
+            "published_at": "2026-12-29T11:07:34+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "1c467ba2a1f3eac3",
+        "title": "​運輸及物流局局長出席低空經濟「監管沙盒X」非傳統航空器項目傳媒展示活動致辭（只有中文）",
+        "summary": "以下是運輸及物流局局長陳美寶今日（十二月二十九日）出席低空經濟「監管沙盒X」非傳統航空器項目傳媒展示活動的致辭全文： 葛珮帆議員EQ（大灣區低空經濟聯盟創會會長、立法會議員）、民航處處長Clara（民",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900567.htm",
+        "published_at": "2026-12-29T11:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "​運輸及物流局局長出席低空經濟「監管沙盒X」非傳統航空器項目傳媒展示活動致辭（只有中文）",
+            "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900567.htm",
+            "published_at": "2026-12-29T11:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -151,48 +492,6 @@
             "published_at": "2026-12-29T10:00:00+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.18265,
-          22.33464
-        ]
-      },
-      "properties": {
-        "id": "254558aa0435585c",
-        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "九龍塘",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 821732,
-        "hk80_easting": 836863,
-        "nearest_lamppost": "AA3112 (28m)",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-        "published_at": "2026-12-29T09:59:43+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-            "published_at": "2026-12-29T03:43:50+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "HK01 香港01"
         ]
       }
     },
@@ -478,50 +777,6 @@
             "published_at": "2026-12-29T07:29:25+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "6e4ed120f8822b4c",
-        "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
-        "summary": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 &nbsp;&nbsp; TVB",
-        "category": "industrial",
-        "priority": "P1",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
-        "published_at": "2026-12-29T06:12:00+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
-            "published_at": "2026-12-28T13:10:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Google News HK",
-            "title": "香港飛鵝山發生致命工業意外 一死者疑為非法勞工 - www.hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54d0tiVFlKdGVxdEFtS3RfNG1RbVVFRWVkaDFibnktdWdBRmlYcDdTeElZYmRqanl2bVc4NTZsUF9BY05SRnE3YVJwV1ZMNkdfbk9FR0hLUGlfbmZmeU9PVngxZnhhU2Frb2wtQ2dSSQ?oc=5",
-            "published_at": "2026-12-28T13:38:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "TVB 無綫新聞",
-          "Google News HK"
         ]
       }
     },
