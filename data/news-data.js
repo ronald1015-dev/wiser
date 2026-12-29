@@ -1,15 +1,201 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-29T01:09:10.443593+00:00",
-    "total_records": 276,
-    "mapped_records": 187,
-    "unmapped_records": 89,
-    "new_events": 1,
-    "merged_reports": 25,
+    "generated_at": "2026-12-29T03:56:52.486015+00:00",
+    "total_records": 284,
+    "mapped_records": 192,
+    "unmapped_records": 92,
+    "new_events": 9,
+    "merged_reports": 24,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "254558aa0435585c",
+        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+        "published_at": "2026-12-29T03:43:50+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+            "published_at": "2026-12-29T03:43:50+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.98037,
+          22.40899
+        ]
+      },
+      "properties": {
+        "id": "a48aab0430488930",
+        "title": "飛鵝山工傷．現場曝光｜斜坡頂上有多間平房　遺挖泥車及工具等",
+        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一幅違例維修的斜坡突然有泥石塌下，活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷．",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "通往涉事工地的泥路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 829978,
+        "hk80_easting": 816035,
+        "nearest_lamppost": "DD4116 (36m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426732/飛鵝山工傷-現場曝光-斜坡頂上有多間平房-遺挖泥車及工具等",
+        "published_at": "2026-12-29T03:20:15+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷．現場曝光｜斜坡頂上有多間平房　遺挖泥車及工具等",
+            "url": "https://www.hk01.com/突發/60426732/飛鵝山工傷-現場曝光-斜坡頂上有多間平房-遺挖泥車及工具等",
+            "published_at": "2026-12-29T03:20:15+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1877,
+          22.3821
+        ]
+      },
+      "properties": {
+        "id": "75d11977cd20d836",
+        "title": "飛鵝山斜坡倒塌致命意外 據悉5名涉事工人被捕疑屬非法勞工",
+        "summary": "飛鵝山芙蓉泌村一幅私人斜坡倒塌，一名年約50歲工人死亡。據了解，有5名工人被捕，連同死者在內，他們均持雙程證，相信屬非法勞工。警方正通緝一名男子，他為香港身份證持有人。 據了解，死者與另外5名工人同為",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "飛鵝山道",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822600,
+        "hk80_easting": 837709,
+        "nearest_lamppost": "AF1960 (119m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883175-20261228.htm",
+        "published_at": "2026-12-29T01:57:45+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "飛鵝山斜坡倒塌致命意外 據悉5名涉事工人被捕疑屬非法勞工",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883175-20261228.htm",
+            "published_at": "2026-12-28T15:28:46+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1812,
+          22.3014
+        ]
+      },
+      "properties": {
+        "id": "10786b2e1195977d",
+        "title": "賽馬日跑馬地特別交通措施",
+        "summary": "警方今日（十二月二十九日）將在跑馬地實施特別交通措施，直至賽事完結觀眾離場，交通恢復正常。 （甲）首場賽事前的交通安排 以下封路及交通改道安排將於日間賽馬日中午十二時起，或於晚間賽馬日晚上六時起開始實",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "跑馬地",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 818050,
+        "hk80_easting": 836714,
+        "nearest_lamppost": "AA6550 (54m)",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900174.htm",
+        "published_at": "2026-12-29T01:15:14+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "賽馬日跑馬地特別交通措施",
+            "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900174.htm",
+            "published_at": "2026-12-29T01:15:14+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "cd2f411b25d2faa5",
+        "title": "2027年香港經濟預測： GDP增長約3–3.5% 根據多個機構最新預測： • UBS：3.5% • Citi：3.7% • 香港總商會（HKGCC）：約3% 2027年重點轉變： → 增長動力由外需轉向內需同基建 → 北部都會區投資加速 → AI相關出口高基數後放緩（HKTDC預測出口增長約10%） → 中小企轉型關鍵年 分行業機會： • 零售業：零售銷售預計增長約4%（HKGCC） • 製造業：出口增長約10%（HKTDC） • 飲食業：訪港旅客有望突破5500萬 • 美容健康：藥物及化妝品持續受惠內需 準備好嘅企業，會走得更遠。 Follow BCM 掌握更多中小企實用策略。 - Facebook",
+        "summary": "2027年香港經濟預測： GDP增長約3–3.5% 根據多個機構最新預測： • UBS：3.5% • Citi：3.7% • 香港總商會（HKGCC）：約3% 2027年重點轉變： → 增長動力由外需",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmNDZGVJQ1ZDbzZSSTJnV2xrNHhHZElSN1ZQVVlRT2VSVXhVcFpBXzExZi1sa0dTNXZmUmRkeUQwNTk0Y2tNTGpVSWttOWxrZ1g2YlNweXRLM18wS05QMnl2WmVqTzA5clVYNldSMzgwRDl6aGZBZTZhUElXNjhTNXFkYlN5MXN3ZDZ0YWZn?oc=5",
+        "published_at": "2026-12-28T23:53:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "2027年香港經濟預測： GDP增長約3–3.5% 根據多個機構最新預測： • UBS：3.5% • Citi：3.7% • 香港總商會（HKGCC）：約3% 2027年重點轉變： → 增長動力由外需轉向內需同基建 → 北部都會區投資加速 → AI相關出口高基數後放緩（HKTDC預測出口增長約10%） → 中小企轉型關鍵年 分行業機會： • 零售業：零售銷售預計增長約4%（HKGCC） • 製造業：出口增長約10%（HKTDC） • 飲食業：訪港旅客有望突破5500萬 • 美容健康：藥物及化妝品持續受惠內需 準備好嘅企業，會走得更遠。 Follow BCM 掌握更多中小企實用策略。 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmNDZGVJQ1ZDbzZSSTJnV2xrNHhHZElSN1ZQVVlRT2VSVXhVcFpBXzExZi1sa0dTNXZmUmRkeUQwNTk0Y2tNTGpVSWttOWxrZ1g2YlNweXRLM18wS05QMnl2WmVqTzA5clVYNldSMzgwRDl6aGZBZTZhUElXNjhTNXFkYlN5MXN3ZDZ0YWZn?oc=5",
+            "published_at": "2026-12-28T23:53:00+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -140,6 +326,39 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "65ba9c6828feddaa",
+        "title": "違例斜坡工程仲疑似請 #黑工 全文：https://www.hk01.com/sns/article/60426700?utm_medium=Social&utm_source=fbpost&utm_campaign=news #飛鵝山 #護土牆 #屋宇署 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
+        "summary": "違例斜坡工程仲疑似請 #黑工 全文：https://www.hk01.com/sns/article/60426700?utm_medium=Social&utm_source=fbpost&utm_",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxPU3RWMkY0VXZIQkJIbVpCMnZQekc5anAxT0x2WU1PdHE3ZDN6T2UyV0hadktfLXBMekQ0amtKanA3cTVwWnhUN1ZIU21qSGRZaUtVdm1acVNRaEZValhmQWV5UlF3Q0E3UEtYd3Y3ajVmVm9VWm5maFUyNzJMRXd1S0RWRHZkRk1mM2pvcER2X2IxU0dzdkcyWlhLY0hyc2N4XzRJUExoVDZrekJHWlVlaURxa1JGZGl6WU0tX2xnTFR1UHI4TFZ4eVZnTjFfUGpQRlk5T3FHLUdhVWswbGNRQW5SUUdjWUJHU0FUeTk5SU9pRGFMeHZVNUZtbDlVVmFwXzRRX2NZUUFnR2NMaFZuN2lYbUlPTlNiOGFNWXZNZWwzMWZfTWx5alUwaW1ycWJ1cU5IVjExYnRiY2U3RHo4YWF6cFVXdklpMWJNRkR5NHJoWVpWOUc1dGRSQnlLcmsyM0N2QU41ZmtCSnBpTE45T1VRLUdyN0taQTVILWZ6R2lIWkZyQnU0a1dzY3k4YjJyOHRqajZKS0liTzlkeUF4QllaallmWF9TNDlaeHpoc2xMTWJuWWlHdFZza0k2ckdRNmZzQUJfR2N3Rmhld245VXkwRjYxeGZ4eUIzc25MSmhYd2VYRlFEaktHdHVlRUVwVDlPbTktOVlES1psVzhUZUpDM1pTck0xbmdpOUFySkxLMTd6ZTZWRUFTeDExTlljbHRKaWR4d3ZQem1hRmRYeWpJN0xwMGNJZUs5dGdmWnVRa0dHcjAxbE0zOF9LLUJoUnZXM2YtV3FHaXVnVkhZMjV4NDlKME1hdU1iQld0WkhZd3AwbW9Vb1M5OEJEd25ScEVXUzkyOTVvTmlFX2daMHA5bEVOUkFPM0pJVDBwc2NCNFQwOVp1Q0RqRnlHT0EtSll2VG9KNGI5ek9fMVdna0MzbEpxaWxVLXJN?oc=5",
+        "published_at": "2026-12-28T16:58:53+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "違例斜坡工程仲疑似請 #黑工 全文：https://www.hk01.com/sns/article/60426700?utm_medium=Social&utm_source=fbpost&utm_campaign=news #飛鵝山 #護土牆 #屋宇署 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxPU3RWMkY0VXZIQkJIbVpCMnZQekc5anAxT0x2WU1PdHE3ZDN6T2UyV0hadktfLXBMekQ0amtKanA3cTVwWnhUN1ZIU21qSGRZaUtVdm1acVNRaEZValhmQWV5UlF3Q0E3UEtYd3Y3ajVmVm9VWm5maFUyNzJMRXd1S0RWRHZkRk1mM2pvcER2X2IxU0dzdkcyWlhLY0hyc2N4XzRJUExoVDZrekJHWlVlaURxa1JGZGl6WU0tX2xnTFR1UHI4TFZ4eVZnTjFfUGpQRlk5T3FHLUdhVWswbGNRQW5SUUdjWUJHU0FUeTk5SU9pRGFMeHZVNUZtbDlVVmFwXzRRX2NZUUFnR2NMaFZuN2lYbUlPTlNiOGFNWXZNZWwzMWZfTWx5alUwaW1ycWJ1cU5IVjExYnRiY2U3RHo4YWF6cFVXdklpMWJNRkR5NHJoWVpWOUc1dGRSQnlLcmsyM0N2QU41ZmtCSnBpTE45T1VRLUdyN0taQTVILWZ6R2lIWkZyQnU0a1dzY3k4YjJyOHRqajZKS0liTzlkeUF4QllaallmWF9TNDlaeHpoc2xMTWJuWWlHdFZza0k2ckdRNmZzQUJfR2N3Rmhld245VXkwRjYxeGZ4eUIzc25MSmhYd2VYRlFEaktHdHVlRUVwVDlPbTktOVlES1psVzhUZUpDM1pTck0xbmdpOUFySkxLMTd6ZTZWRUFTeDExTlljbHRKaWR4d3ZQem1hRmRYeWpJN0xwMGNJZUs5dGdmWnVRa0dHcjAxbE0zOF9LLUJoUnZXM2YtV3FHaXVnVkhZMjV4NDlKME1hdU1iQld0WkhZd3AwbW9Vb1M5OEJEd25ScEVXUzkyOTVvTmlFX2daMHA5bEVOUkFPM0pJVDBwc2NCNFQwOVp1Q0RqRnlHT0EtSll2VG9KNGI5ek9fMVdna0MzbEpxaWxVLXJN?oc=5",
+            "published_at": "2026-12-28T16:58:53+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -229,48 +448,6 @@ window.WISER_NEWS_DATA = {
           "Now 新聞",
           "TVB 無綫新聞",
           "HK01 香港01"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1877,
-          22.3821
-        ]
-      },
-      "properties": {
-        "id": "75d11977cd20d836",
-        "title": "飛鵝山斜坡倒塌致命意外 據悉5名涉事工人被捕疑屬非法勞工",
-        "summary": "飛鵝山芙蓉泌村一幅私人斜坡倒塌，一名年約50歲工人死亡。據了解，有5名工人被捕，連同死者在內，他們均持雙程證，相信屬非法勞工。警方正通緝一名男子，他為香港身份證持有人。 據了解，死者與另外5名工人同為",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "飛鵝山道",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 822600,
-        "hk80_easting": 837709,
-        "nearest_lamppost": "AF1960 (119m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883175-20261228.htm",
-        "published_at": "2026-12-28T15:28:46+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "飛鵝山斜坡倒塌致命意外 據悉5名涉事工人被捕疑屬非法勞工",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883175-20261228.htm",
-            "published_at": "2026-12-28T15:28:46+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "RTHK 本地新聞"
         ]
       }
     },
@@ -918,10 +1095,10 @@ window.WISER_NEWS_DATA = {
         "nearest_lamppost": "VC0579 (135m)",
         "source": "RTHK 本地新聞",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1883138-20261228.htm",
         "published_at": "2026-12-28T11:08:31+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -936,11 +1113,19 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.now.com/home/local/player?newsId=674821",
             "published_at": "2026-12-28T11:08:31+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【荃灣及葵青區一帶電壓驟降 消防處完成救援及跟進行動】 荃灣、葵涌、青衣及梨木樹一帶今日（12月28日）發生電壓驟降。消防處共接獲21宗有人被困升降機及4宗火警鐘鳴響報告，救援及跟進行動現已全部完成。 #被困升降機 #火警鐘鳴響 #香港消防處 #HKFSD - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi2gdBVV95cUxNNENnN1VlaFV4WHRxelBGRVVEdjdQeVlpSldkcVdIRHdIdy1CYms3NTBYNGZvX3JXUXR2Qmo5R3I4NnV0NnpYdDRaSFE0U0F2VjR6VWR6NVVnQTF3S3ZjdGVkWUFBTFpQa1lfdzd1bTgwZ0owOWp2QmZVUjJlMDg0OHBWWE1tTHBQZkJrMmwzU29MYmRUcGE2cjFpOEdmLWtWZ1g5V1IxTE9RREZqSjlyN3hzdS1DZTV3RVZwb1RHbzZnbHZiYWVacVdOeDFDLVkyb0pHekJLVjQ1eW85RzFxSEh6Rmo4WnMxX1VfRHQxOVR4WDFIZm5nd2hiOExNYjVUQ0pSa294WTZjRUh6NUN0WWNsWFNDT0hGd1NCd0VIUmJ2Z3VkVVk0ME12Vjhrb0NMTEVaTjJWSjNqcjdzRXpvcUNGVHdnWFY3TEF6bHNSM0o0b1RzRmpwVEhOc0paVFBQbmpxQWNfb0c2TC15NFBoUWVpWF9Kay0xOWFpNnZUWlNJd2M0dE9WMkdwYWN6N01VYVNhZ3dOLVJIUHdGcF9RYlYzaDA2OXFCd0ZPWFJ4cnRZZmpnMjlHSVpZSTE4eWhidmJZWGNUejFuWkFFd0ZZcjl6b2xUcWpBZ2xKYWZSQU5DV3g2OVAxZ0NHRlFqR2ZqOXRLOUJUV2dnWl9fbDJsd0tUbjFRbURiYXVqSV9mQzVyZTh2aVhzTDZSM2MtQzRrLVRUNVY3NFVzaXBoZllfTW04a0pla0I0MGJjeWFiaHVIaHZiOW8zOXd3YjFCVE9QLUViX0NlUV9GbXphcHBaMElLb1NXNHhjdjZMSVVXTlg3MXF2TlZOYUkwN2tkM2ZMY19vNFo0dVdVajJZd21jSDMydXJpSWxyeHBzSVVtcUdfMU43dndQQ3o4T19aVE1OUnFSUWJVemh5MS1HX3ViSG5uZUUzRF9HSWltZzdLVDFGRktIenVtUmVnRW1DR2FMYVNPVkNrWmZvd213TVNlb0FVQkdnVkRkTVVSY1NWbm9JY3Y1bUI5djJTUjBNdFFRYnZPOGNRdHdMcjE3Rk1CZkZlbnZ0OVNjdUFHbzdsUUR1ZWNGREhUWlBQa3RXZlNZYk1kdlUzZkkyN3BqSU5GeEZZY2RWSmI4SkRoaVJtQWtveldsSFpvMy1nZVhrc2N4R2xqWHhjbTRKbXN3YkZJUXdhenBFdGhKbFBPWl9BZzZnYTExNk4xVGNDMnEzS2IzR0Y2TFlfSC15cDRVWE9BOWlYQ2tudlloSmEwcy0wczJKQ2Y3aXVBbkNIMnhNSFRnX1I1UTJwTlV6Zw?oc=5",
+            "published_at": "2026-12-28T09:38:06+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "RTHK 本地新聞",
-          "Now 新聞"
+          "Now 新聞",
+          "Facebook 公開貼文"
         ]
       }
     },
@@ -2422,7 +2607,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
         "published_at": "2026-12-27T19:00:00+00:00",
-        "report_count": 3,
+        "report_count": 4,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -2444,12 +2629,20 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM0Y1bkJIb0R4dnlBdHpmOWFfN1ZZd1JUNmhnTi1udEVWUWd6aTlXc0tsU2FMRzNFU3YtdjJHaHNmRjdQaXFidTBVT2tPNXhGY2Y1QmhueEgtdi14VDFTWE91ckNpc1VETWVtNTMxYjRfZGo2XzVyQ2wxMG8yN05kM29zRjg3S0tSajctY2l6SnRNNTFnWXRjMXdoUDFmWXRVMXg3XzRuZXNWdm9EMHFCelFLaVlFWXN6ZkVCWnVhTFBKbWpsMW9rRFJJVUJaZlY3VmJZWkdzU3E1NF9PZjhUQjJBOHE?oc=5",
             "published_at": "2026-12-27T19:00:00+00:00",
             "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227092806185-1227_00822_001.html",
+            "published_at": "2026-12-27T16:01:09+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "RTHK 本地新聞",
           "Now 新聞",
-          "星島頭條"
+          "星島頭條",
+          "on.cc 東網"
         ]
       }
     },
@@ -2546,51 +2739,32 @@ window.WISER_NEWS_DATA = {
         ]
       },
       "properties": {
-        "id": "4f9dffa4950f4f3d",
-        "title": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀",
-        "summary": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀",
+        "id": "6ccdb8ce864d2114",
+        "title": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀 - on.cc東網",
+        "summary": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀 &nbsp;&nbsp; on.cc東網",
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "洪水橋洪亮路",
+        "location_name": "洪水橋",
         "has_location": true,
-        "loc_precision": "exact",
+        "loc_precision": "district",
         "hk80_northing": 832628,
         "hk80_easting": 817606,
         "nearest_lamppost": "AD2834 (75m)",
         "source": "on.cc 東網",
         "source_tier": "media",
         "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227092806185-1227_00822_001.html",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQkNobF82TlJBTmJpemNHRmZ6T0h3c3hRa2ZraDRJeEhTUDRnNkJ6Mi1rdFJMd05MakFDZTRLV0xWYXRWZl9HSXc4bnJBdzhJQzV3dlVjMFRnazBycElvVmVjQmhMT0dvRUFkY19GNGF1U0JJcjNtaEtNWmpYU1dWa2VVWFRIdGllRldn?oc=5",
         "published_at": "2026-12-27T16:01:09+00:00",
-        "report_count": 3,
+        "report_count": 1,
         "reports": [
           {
             "source": "on.cc 東網",
-            "title": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227092806185-1227_00822_001.html",
-            "published_at": "2026-12-27T04:42:51.171423+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Yahoo 香港新聞",
-            "title": "洪水橋洪亮路車房起火波及兩車 10人疏散無人傷",
-            "url": "https://hk.news.yahoo.com/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E6%B4%AA%E4%BA%AE%E8%B7%AF%E8%BB%8A%E6%88%BF%E8%B5%B7%E7%81%AB%E6%B3%A2%E5%8F%8A%E5%85%A9%E8%BB%8A-10%E4%BA%BA%E7%96%8F%E6%95%A3%E7%84%A1%E4%BA%BA%E5%82%B7-040000975.html",
-            "published_at": "2026-12-26T20:00:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "洪水橋洪亮路車庫起火　至少兩車被波及燒毀熏黑　10人自行疏散",
-            "url": "https://www.hk01.com/突發/60426160/洪水橋洪亮路車庫起火-至少兩車被波及燒毀熏黑-10人自行疏散",
-            "published_at": "2026-12-27T02:59:44+00:00",
+            "title": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQkNobF82TlJBTmJpemNHRmZ6T0h3c3hRa2ZraDRJeEhTUDRnNkJ6Mi1rdFJMd05MakFDZTRLV0xWYXRWZl9HSXc4bnJBdzhJQzV3dlVjMFRnazBycElvVmVjQmhMT0dvRUFkY19GNGF1U0JJcjNtaEtNWmpYU1dWa2VVWFRIdGllRldn?oc=5",
+            "published_at": "2026-12-27T16:01:09+00:00",
             "tier": "media"
           }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "Yahoo 香港新聞",
-          "HK01 香港01"
         ]
       }
     },
@@ -9994,6 +10168,84 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1908,
+          22.31786
+        ]
+      },
+      "properties": {
+        "id": "cc6dc62a1f93669f",
+        "title": "土瓜灣爆水管｜供水無影響 水務署抽積水續搶修 兩條行車線重開 - 香港01",
+        "summary": "土瓜灣爆水管｜供水無影響 水務署抽積水續搶修 兩條行車線重開 &nbsp;&nbsp; 香港01",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "土瓜灣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819874,
+        "hk80_easting": 837703,
+        "nearest_lamppost": "BF0808 (20m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNNEIzRHVBNU1lRV83TzhROFlXeHhIVllCaS1vVy1Qa3FOeXJGQXBJbm81elpScHJJVjlSVWtCVUdrNTFkSVBRLW1BZTZsNzBSZ3BmZWhKNFlKQWhScDhwTldNN3BwODlYRnFCMUNjUWtscmZXZzl2ai1ZMXU1VUU5REtWUkM5YzBDU3ZPTHVWWEpYbXFWUlUwOEd0VEx0Ym5nR2loVXN6SmE5dEJjX1FERDJ4Y3p3NEFkcG5VYWJFWUt1am1WLWEzdkFJYlRsdldrQ1U4cFBmMktGeGRIUl9MTlRPMW1KTnBUZmRQQmNuMTJBdENFdHhHVmg5U005X0lNVXhxdTJfc1RneDlURWFESFdVYlNuRFYwZzd2RG5MMHI2T2lRZ3NXSDJ2ZVVOeENiZWpfRGFZeFNHT2hKdVZhbThwMnVvUkIzR3cxQTBEUVJrNGNGemdVZWRCMnh6Vy1iVVRKRFhnT0ZHQTlsSjBMcFI5MExUWGpQVlpOUkhUZGVlWmZQVFg0TGg2aFFaNHZ5Nmt4UW9DMDhLbnM5NEtkem50d2Vxdw?oc=5",
+        "published_at": "2026-12-10T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "土瓜灣爆水管｜供水無影響 水務署抽積水續搶修 兩條行車線重開 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNNEIzRHVBNU1lRV83TzhROFlXeHhIVllCaS1vVy1Qa3FOeXJGQXBJbm81elpScHJJVjlSVWtCVUdrNTFkSVBRLW1BZTZsNzBSZ3BmZWhKNFlKQWhScDhwTldNN3BwODlYRnFCMUNjUWtscmZXZzl2ai1ZMXU1VUU5REtWUkM5YzBDU3ZPTHVWWEpYbXFWUlUwOEd0VEx0Ym5nR2loVXN6SmE5dEJjX1FERDJ4Y3p3NEFkcG5VYWJFWUt1am1WLWEzdkFJYlRsdldrQ1U4cFBmMktGeGRIUl9MTlRPMW1KTnBUZmRQQmNuMTJBdENFdHhHVmg5U005X0lNVXhxdTJfc1RneDlURWFESFdVYlNuRFYwZzd2RG5MMHI2T2lRZ3NXSDJ2ZVVOeENiZWpfRGFZeFNHT2hKdVZhbThwMnVvUkIzR3cxQTBEUVJrNGNGemdVZWRCMnh6Vy1iVVRKRFhnT0ZHQTlsSjBMcFI5MExUWGpQVlpOUkhUZGVlWmZQVFg0TGg2aFFaNHZ5Nmt4UW9DMDhLbnM5NEtkem50d2Vxdw?oc=5",
+            "published_at": "2026-12-10T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1908,
+          22.31786
+        ]
+      },
+      "properties": {
+        "id": "eef168a7c9a465ff",
+        "title": "土瓜灣爆水管大水浸行車變行舟交通擠塞- 香港 - 香港文匯報",
+        "summary": "土瓜灣爆水管大水浸行車變行舟交通擠塞- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "土瓜灣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819874,
+        "hk80_easting": 837703,
+        "nearest_lamppost": "BF0808 (20m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82VERkSEtJODY0blpmeUoyNWpSSkhUU2h5SE5MaUs0Y1Y3X1RIREQ5MmxzZDJKampFSFZFbWZnSnFNMGxRMVJseDE5S1lfNmhrZlFVLWVhdHJLUG92d0dJNHV5SXdLSlBwVmNReWNKdnFHT3pCU2NV?oc=5",
+        "published_at": "2026-12-09T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "土瓜灣爆水管大水浸行車變行舟交通擠塞- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82VERkSEtJODY0blpmeUoyNWpSSkhUU2h5SE5MaUs0Y1Y3X1RIREQ5MmxzZDJKampFSFZFbWZnSnFNMGxRMVJseDE5S1lfNmhrZlFVLWVhdHJLUG92d0dJNHV5SXdLSlBwVmNReWNKdnFHT3pCU2NV?oc=5",
+            "published_at": "2026-12-09T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "bf17d2293c44a41a",
@@ -10095,6 +10347,45 @@ window.WISER_NEWS_DATA = {
             "title": "有片｜香港仔華富邨爆水管 鹹水柱噴射逾3米高 未有影響行車線 - 香港01",
             "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQdEROMWlmNU53STFzb3RWdGZQRGRDY3V3NUgtNlAtTUgxUXRJTllFQVpPeUJuRFNscFhJYTBIRzhwM3BpS0M2VThCWkt0NkNka28tV3R3b2ZMc3RLdlluUDI5aGZ1U0VNdjhnVUpXelkwdWdhZU5Qa2JKdzhNVXZ3NmdTclBDVFhqSVFtSkoxVTdnSnRWVkxFME83d2N2OF80eGUzUXN2c0dMMVhWSEZBT3Yzb2xudG5pblFjV1h3cjRrRlNWUzRxLWVnTS1IX0VHaGdvd1VNOVJDaktCMDhhLWNUVVFPTjhwQ0txa3hqQnQtelFRTWNlTUd6Y09lVVRyM0U3eTlZbkJ1c3NRdzRjajRESGJ2akQ0UG42Y0xtZmtSVnVUNUlVMmx4NXdQRkpxMVBwOWpTcnBILXRUQVo3YWRVMTl5aHVxZUVxSDduVGFDd1l5S3dKdXBlMzY3dFEtODBfek16WWtpek5jclpxaHF0LThiTmpKeEFNbHhMemlkdnlZT3pZelFJakNMODhyTUFfLU1Vd3J2QXc?oc=5",
             "published_at": "2026-12-05T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2006,
+          22.29046
+        ]
+      },
+      "properties": {
+        "id": "81538a39741007b5",
+        "title": "鰂魚涌七姊妹道爆水管｜水務署：沖廁水供應同晚恢復正常 - 香港01",
+        "summary": "鰂魚涌七姊妹道爆水管｜水務署：沖廁水供應同晚恢復正常 &nbsp;&nbsp; 香港01",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "鰂魚涌七姊妹道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 816840,
+        "hk80_easting": 838713,
+        "nearest_lamppost": "35262 (101m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNTGdfdzVja09kSmQwRlQxbzV3WDJldEJHZUJISWxMMThkY2FlczBmcnVVU2JrWVpTdnhjVmJYei04SG4tWFV3TFA1OGI3MkpDRHAwYlBWdGZGYXBUdXV6RUVWbzR2Q2N1c1pyRDFzMklwdGlrOW9GTDNxcjdoaWRTbmV6MzlMM2Q5d3I2WUw4V1JjZW9QNHY1NzNEcmNFMjh1em54SDI0VmlIVnBva3RCV0phUER6Mzk4WlFVSDZYTVFYQW5ia2pJbl9YLWhPZTlYMDB6c1NQQkxlMjNUajF1aDZNUENNN0NKOEtNQTViWmtodnZ0OGkwdFI2TDNXMEc4ZXhFejBuRU4zd0RBUTZheWhaQTA4dkd2dExlZHlqaWNocEtQVzN1TDdOYkxkV2FuQ19NQkMzRE84LUVUMUNUV1VlTC1XdGVNUlg5QWZSckxLMl9ybUVHa25uOFRLUHEzbC0tU2hEZV81clNIZXlzaFdPaWhaUTgyUGZXbXY0dEY?oc=5",
+        "published_at": "2026-12-04T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "鰂魚涌七姊妹道爆水管｜水務署：沖廁水供應同晚恢復正常 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNTGdfdzVja09kSmQwRlQxbzV3WDJldEJHZUJISWxMMThkY2FlczBmcnVVU2JrWVpTdnhjVmJYei04SG4tWFV3TFA1OGI3MkpDRHAwYlBWdGZGYXBUdXV6RUVWbzR2Q2N1c1pyRDFzMklwdGlrOW9GTDNxcjdoaWRTbmV6MzlMM2Q5d3I2WUw4V1JjZW9QNHY1NzNEcmNFMjh1em54SDI0VmlIVnBva3RCV0phUER6Mzk4WlFVSDZYTVFYQW5ia2pJbl9YLWhPZTlYMDB6c1NQQkxlMjNUajF1aDZNUENNN0NKOEtNQTViWmtodnZ0OGkwdFI2TDNXMEc4ZXhFejBuRU4zd0RBUTZheWhaQTA4dkd2dExlZHlqaWNocEtQVzN1TDdOYkxkV2FuQ19NQkMzRE84LUVUMUNUV1VlTC1XdGVNUlg5QWZSckxLMl9ybUVHa25uOFRLUHEzbC0tU2hEZV81clNIZXlzaFdPaWhaUTgyUGZXbXY0dEY?oc=5",
+            "published_at": "2026-12-04T08:00:00+00:00",
             "tier": "media"
           }
         ]
