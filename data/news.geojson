@@ -1,15 +1,179 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-29T12:47:12.603170+00:00",
-    "total_records": 311,
-    "mapped_records": 207,
-    "unmapped_records": 104,
-    "new_events": 7,
-    "merged_reports": 24,
+    "generated_at": "2026-12-29T14:42:30.874933+00:00",
+    "total_records": 316,
+    "mapped_records": 209,
+    "unmapped_records": 107,
+    "new_events": 5,
+    "merged_reports": 28,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1331,
+          22.37538
+        ]
+      },
+      "properties": {
+        "id": "01c3c08886f63ee9",
+        "title": "葵涌邨映葵樓單位起火　床褥焚毀　約200人自行疏散｜有片",
+        "summary": "葵涌邨今晚（29日）發生火警。晚上7時45分，消防處接獲多個報案，指葵涌邨映葵樓一單位冒出濃煙。消防將派搜救隊到場支援。火警期間，大廈約200名 在Google 追蹤《香港01》 港聞 突發 葵涌邨映",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌邨",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 826244,
+        "hk80_easting": 831760,
+        "nearest_lamppost": "VC2211 (10m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60427083/葵涌邨映葵樓單位起火-床褥焚毀-約200人自行疏散-有片",
+        "published_at": "2026-12-29T14:41:50.115858+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "葵涌邨映葵樓單位起火　床褥焚毀　約200人自行疏散｜有片",
+            "url": "https://www.hk01.com/突發/60427083/葵涌邨映葵樓單位起火-床褥焚毀-約200人自行疏散-有片",
+            "published_at": "2026-12-29T12:38:35+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "葵涌邨單位失火噴烈燄 疑「尿袋」首先起火釀禍",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229201920999-1229_00822_001.html",
+            "published_at": "2026-12-29T14:41:50.115858+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "on.cc 東網"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18265,
+          22.33464
+        ]
+      },
+      "properties": {
+        "id": "254558aa0435585c",
+        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "九龍塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 821732,
+        "hk80_easting": 836863,
+        "nearest_lamppost": "AA3112 (28m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+        "published_at": "2026-12-29T14:12:51+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+            "published_at": "2026-12-29T03:43:50+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9586,
+          22.23495
+        ]
+      },
+      "properties": {
+        "id": "8990ca8ef0c4a763",
+        "title": "高載荷無人機將淤泥運至梅窩污水廠 發展局稱研究在其他離島使用",
+        "summary": "運輸及物流局低空經濟「監管沙盒 X」的兩個項目，在大嶼山梅窩進行示範，是這兩款無人機首次在本港亮相。 其中一個項目是利用高載荷無人機將脫水淤泥，由坪洲吊運至梅窩污水處理廠。發展局首席助理秘書長廖運輝表",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "大嶼山",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 810709,
+        "hk80_easting": 813766,
+        "nearest_lamppost": "VC0167 (16m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883297-20261229.htm",
+        "published_at": "2026-12-29T13:03:35+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "高載荷無人機將淤泥運至梅窩污水廠 發展局稱研究在其他離島使用",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883297-20261229.htm",
+            "published_at": "2026-12-29T13:03:35+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "48194734af1749db",
+        "title": "飛鵝山黑工活埋死｜一文睇清時序及涉案人 奪命工傷揭深山工程無王管 - 星島頭條",
+        "summary": "飛鵝山黑工活埋死｜一文睇清時序及涉案人 奪命工傷揭深山工程無王管 &nbsp;&nbsp; 星島頭條",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOTXRfNDNtSndibVhocTREdTMwM2N4ZXQxVVVVSFc2dFdIVHB6MUFTcTE3blRYNXlLaE54QThFWmxqdGhDbTFoSXhhTnM1MTlWUS1pbkF1aFN6SzQwNDRvUjJPTWN5d0VoR0QwcDRQd2VlNl84YWZuaExDeFhKN1VpeXlUblJxdDhhNXUtcEtSX1hRMjZmS1lienczRkJFa2hwc3RCekFzdDBiZlBZamJhdlNlbFU3bXgtaDZ6OVNlLU1Hbl9kbmtycDRVMW9qQjJUX2R4WDl2eGg0T2pQMzNVSkQ4cmh4N2tVbWFaUlhwTXVjTUNkWGMwZU5YUnhtTVQtb1RlaG9kZzV1RkZudU8xZ1NRZm56VDMtZmNxNGwxbTRRUXJxcTBGLVZsQ1QwZksyVklkbXk4NW9sWjdVM2FQQmlBQ20xVl9HVW0wQTk0Vzl2ZU5sMTZqRk5oZXJkOGpJQkdLbUJ1SEFmSzhTWk5wUUEtSGE0N29FS2RVQ0JxWXdGTVc0d1VRQlc3VjItazhwcmNxMHR2c25BR0VvOGd2MGpGR1kyamdDelhYUTdoY1B3dGlXV0JLclRxOUdtbnhjOE9hd2VLbw?oc=5",
+        "published_at": "2026-12-29T12:58:51+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "飛鵝山黑工活埋死｜一文睇清時序及涉案人 奪命工傷揭深山工程無王管 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOTXRfNDNtSndibVhocTREdTMwM2N4ZXQxVVVVSFc2dFdIVHB6MUFTcTE3blRYNXlLaE54QThFWmxqdGhDbTFoSXhhTnM1MTlWUS1pbkF1aFN6SzQwNDRvUjJPTWN5d0VoR0QwcDRQd2VlNl84YWZuaExDeFhKN1VpeXlUblJxdDhhNXUtcEtSX1hRMjZmS1lienczRkJFa2hwc3RCekFzdDBiZlBZamJhdlNlbFU3bXgtaDZ6OVNlLU1Hbl9kbmtycDRVMW9qQjJUX2R4WDl2eGg0T2pQMzNVSkQ4cmh4N2tVbWFaUlhwTXVjTUNkWGMwZU5YUnhtTVQtb1RlaG9kZzV1RkZudU8xZ1NRZm56VDMtZmNxNGwxbTRRUXJxcTBGLVZsQ1QwZksyVklkbXk4NW9sWjdVM2FQQmlBQ20xVl9HVW0wQTk0Vzl2ZU5sMTZqRk5oZXJkOGpJQkdLbUJ1SEFmSzhTWk5wUUEtSGE0N29FS2RVQ0JxWXdGTVc0d1VRQlc3VjItazhwcmNxMHR2c25BR0VvOGd2MGpGR1kyamdDelhYUTdoY1B3dGlXV0JLclRxOUdtbnhjOE9hd2VLbw?oc=5",
+            "published_at": "2026-12-29T12:58:51+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -44,45 +208,6 @@
             "title": "鳳德邨中年漢浴室內燒炭亡 原因待查",
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229190156518-1229_00822_001.html",
             "published_at": "2026-12-29T12:46:27.513246+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1331,
-          22.37538
-        ]
-      },
-      "properties": {
-        "id": "01c3c08886f63ee9",
-        "title": "葵涌邨映葵樓單位起火　床褥焚毀　約200人自行疏散｜有片",
-        "summary": "葵涌邨今晚（29日）發生火警。晚上7時45分，消防處接獲多個報案，指葵涌邨映葵樓一單位冒出濃煙。消防將派搜救隊到場支援。火警期間，大廈約200名 在Google 追蹤《香港01》 港聞 突發 葵涌邨映",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "葵涌邨",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 826244,
-        "hk80_easting": 831760,
-        "nearest_lamppost": "VC2211 (10m)",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60427083/葵涌邨映葵樓單位起火-床褥焚毀-約200人自行疏散-有片",
-        "published_at": "2026-12-29T12:38:35+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "葵涌邨映葵樓單位起火　床褥焚毀　約200人自行疏散｜有片",
-            "url": "https://www.hk01.com/突發/60427083/葵涌邨映葵樓單位起火-床褥焚毀-約200人自行疏散-有片",
-            "published_at": "2026-12-29T12:38:35+00:00",
             "tier": "media"
           }
         ]
@@ -168,48 +293,6 @@
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.18265,
-          22.33464
-        ]
-      },
-      "properties": {
-        "id": "254558aa0435585c",
-        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "九龍塘",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 821732,
-        "hk80_easting": 836863,
-        "nearest_lamppost": "AA3112 (28m)",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-        "published_at": "2026-12-29T11:53:02+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-            "published_at": "2026-12-29T03:43:50+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "HK01 香港01"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "29adb8b6ba74201d",
@@ -236,6 +319,39 @@
             "title": "何啟明籲工友如發現僱主取得外勞配額後裁減本地工人向勞工處舉報",
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1883293-20261229.htm",
             "published_at": "2026-12-29T11:49:10+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "83e01c753a2b92cd",
+        "title": "理大建高速量子晶片加密網絡 可為金融機構及基建提供多重安全防護 - TVB",
+        "summary": "理大建高速量子晶片加密網絡 可為金融機構及基建提供多重安全防護 &nbsp;&nbsp; TVB",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOUTdJVmdVMmZEUS1RTmltNDg3WUlSLXh1ZkRfMmJzSVJoOWJKaUtBWWdxMjVBbHZ3OFFodng1Yk1jVDNhalQzSXVMU3A4MXloQ1Q5SVcyWC1NcGh0T3Ywc1ZsUnBfWTJ4aDNWazFvZWJKYm9LNzgycUI0dDN1TnJWNi1aUnA2ZU1RVDV6LWo5WXBMdXVmckVTelM1b0VMRG1oeHFxeU53d0JkMDZ3N0JBWlAzSzkzbmxlY0hBekphOE8wREttWjFmVlFqZDJqd2pxQ2RvT05XUzE2VGpWZUpmLW40c0VUa1NfeHpKUmJXQzNORHFyd1l4Sk9uSXJjdkxPNDY3cEpaekVMN0xRQ3kyYm5oQ0o0aHhFV3BEWFY1dGlWNGJBazMyTGkzM2FzdlRzTHBHWVRaVXByaUhORDFJQmJLakd6OGVDRF9Lc1dxcTJMSkV5NXpvZThjaVk3bmtSclNjRkwtcGcwNzd4dlRzazN2Y3k3d0IzOFVsVkRuaTJYUk94WnRzZjl2QkFFZUZQem43THRTZnpnSkFIUEF0d3pxR2V5SjAwTWxYblVGaw?oc=5",
+        "published_at": "2026-12-29T11:27:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "理大建高速量子晶片加密網絡 可為金融機構及基建提供多重安全防護 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOUTdJVmdVMmZEUS1RTmltNDg3WUlSLXh1ZkRfMmJzSVJoOWJKaUtBWWdxMjVBbHZ3OFFodng1Yk1jVDNhalQzSXVMU3A4MXloQ1Q5SVcyWC1NcGh0T3Ywc1ZsUnBfWTJ4aDNWazFvZWJKYm9LNzgycUI0dDN1TnJWNi1aUnA2ZU1RVDV6LWo5WXBMdXVmckVTelM1b0VMRG1oeHFxeU53d0JkMDZ3N0JBWlAzSzkzbmxlY0hBekphOE8wREttWjFmVlFqZDJqd2pxQ2RvT05XUzE2VGpWZUpmLW40c0VUa1NfeHpKUmJXQzNORHFyd1l4Sk9uSXJjdkxPNDY3cEpaekVMN0xRQ3kyYm5oQ0o0aHhFV3BEWFY1dGlWNGJBazMyTGkzM2FzdlRzTHBHWVRaVXByaUhORDFJQmJLakd6OGVDRF9Lc1dxcTJMSkV5NXpvZThjaVk3bmtSclNjRkwtcGcwNzd4dlRzazN2Y3k3d0IzOFVsVkRuaTJYUk94WnRzZjl2QkFFZUZQem43THRTZnpnSkFIUEF0d3pxR2V5SjAwTWxYblVGaw?oc=5",
+            "published_at": "2026-12-29T11:27:00+00:00",
             "tier": "media"
           }
         ]
@@ -314,6 +430,39 @@
             "url": "https://news.now.com/home/local/player?newsId=674946",
             "published_at": "2026-12-29T11:07:34+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "5215030efd8f2b86",
+        "title": "【#2026香港大事回顧】 政府今年公布首份五年規劃，除了訂立22項主要指標，更提到要加快北部都會區建設。 報道：https://news.tvb.com/tc/programme/154/episode/13719 ------------------------------- 【立即下載】全新《TVB 新聞＋》App https://bit.ly/49N7kYD 跨越新聞領域，緊貼生活娛樂！24小時資訊一手掌握 📲 - Facebook",
+        "summary": "【#2026香港大事回顧】 政府今年公布首份五年規劃，除了訂立22項主要指標，更提到要加快北部都會區建設。 報道：https://news.tvb.com/tc/programme/154/episo",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMi8wZBVV95cUxPR0pVelVXaDhVTEVLNjBTTGhKR0VkTnNSUkZmSEdYUFAzbEY1TEliSFRPTFA4b2VNZndNNldwZFdSVWJKbU52NDQzR0t1a3BNU3VSdWRIN1l1QVpNTTBINEw5cGxrdnh4R3BGQlA1TVktR3RBeDVTd25aMGlNWE5SejZXaVNQZVpKNlVKT2taMFpoa1lwUW5xUEhYaW14LWZxWDJDc0VDUFQ3S3VwYjlONFN6MUc4UUl3cUlkUDQ3UWFzaGRxUmpjMVBacUxwVHZvcXo0Y0Jqa0x0bDJGU25JOHl1dThqdlpWQURLVUJDMGF1N2NuMDVJaWt1V2VnMVRfcFpPVVNoSVQ4TS03Qm9HOTlIQmxhV1d3ZVpJMWNKaUJoRzItUURUa3d6dGtzT3pBaWdRNU9WaUxlbXZTaXdBc0o2Mi03SUVzSHY4bjN2SW5nNEVoMXFqNVMxMkQtQlBSdnVUOWJXQ0haajBiakJ5VVdKRkZpMldsUFJkMlVMOXN2em1YWjVZUU05dm9JUWtxcGVwZURGeDdfN3dDRjFSVG0xalFjeHBZTjJQLU80dWE3aVVXTHRHV18yNWdOSmZMdU1ZXzdVX1ZjejFHampVUTRhVm5oMmx0Y3Rmb1h5Y3FPUzFZalZnT1c2X180eDBWdlVlWG5XcmoybHhWekp0X1FZMnQ4djFvdlBmNWJzbWlBVklkTlBqZmJXYnhzY1REZTdSU2VvM1ZWX0l4bDlhS25vUHJEemZoOE1laDJiaWptaFQ2RkZ2SGVvQldCUjhrbkxfQXpaZWVLTnBESDdPLWZ1U19tN0J4T002MEJoaDhwOEtfcWpFTkJVNnFfOUJuRW9DVHg5VUprZGdkUE1CZnJyOFhpOVQ0QmlHcE50cHl5M0RSWHJFQS1seFpOQ29RS0Nhdy1vZ0wyWlJLVEExNWlRYTF0U3BTWkx1dkM3bzdIQ3otY0ZTWDZLaDhzWlRKeHRzUTNIWFRrbUlBak1ucWdRLTBvNXlKZkJsM2tLMnNwSUh2YkI4QmxHSkdwXzhKWXFmWFZTeUp2NzZRVF9qd3ZHYmxsRm1tRmFMOHRhbFB1NHdFZ2dDRVBJWk9OU1otZ3NNcll6OTJlUTdjNEx0LXZBSF81SnZVbDVJYldVdGxSdEpDV2VFSkFzSWp1RnZnTnZ3?oc=5",
+        "published_at": "2026-12-29T11:00:14+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【#2026香港大事回顧】 政府今年公布首份五年規劃，除了訂立22項主要指標，更提到要加快北部都會區建設。 報道：https://news.tvb.com/tc/programme/154/episode/13719 ------------------------------- 【立即下載】全新《TVB 新聞＋》App https://bit.ly/49N7kYD 跨越新聞領域，緊貼生活娛樂！24小時資訊一手掌握 📲 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi8wZBVV95cUxPR0pVelVXaDhVTEVLNjBTTGhKR0VkTnNSUkZmSEdYUFAzbEY1TEliSFRPTFA4b2VNZndNNldwZFdSVWJKbU52NDQzR0t1a3BNU3VSdWRIN1l1QVpNTTBINEw5cGxrdnh4R3BGQlA1TVktR3RBeDVTd25aMGlNWE5SejZXaVNQZVpKNlVKT2taMFpoa1lwUW5xUEhYaW14LWZxWDJDc0VDUFQ3S3VwYjlONFN6MUc4UUl3cUlkUDQ3UWFzaGRxUmpjMVBacUxwVHZvcXo0Y0Jqa0x0bDJGU25JOHl1dThqdlpWQURLVUJDMGF1N2NuMDVJaWt1V2VnMVRfcFpPVVNoSVQ4TS03Qm9HOTlIQmxhV1d3ZVpJMWNKaUJoRzItUURUa3d6dGtzT3pBaWdRNU9WaUxlbXZTaXdBc0o2Mi03SUVzSHY4bjN2SW5nNEVoMXFqNVMxMkQtQlBSdnVUOWJXQ0haajBiakJ5VVdKRkZpMldsUFJkMlVMOXN2em1YWjVZUU05dm9JUWtxcGVwZURGeDdfN3dDRjFSVG0xalFjeHBZTjJQLU80dWE3aVVXTHRHV18yNWdOSmZMdU1ZXzdVX1ZjejFHampVUTRhVm5oMmx0Y3Rmb1h5Y3FPUzFZalZnT1c2X180eDBWdlVlWG5XcmoybHhWekp0X1FZMnQ4djFvdlBmNWJzbWlBVklkTlBqZmJXYnhzY1REZTdSU2VvM1ZWX0l4bDlhS25vUHJEemZoOE1laDJiaWptaFQ2RkZ2SGVvQldCUjhrbkxfQXpaZWVLTnBESDdPLWZ1U19tN0J4T002MEJoaDhwOEtfcWpFTkJVNnFfOUJuRW9DVHg5VUprZGdkUE1CZnJyOFhpOVQ0QmlHcE50cHl5M0RSWHJFQS1seFpOQ29RS0Nhdy1vZ0wyWlJLVEExNWlRYTF0U3BTWkx1dkM3bzdIQ3otY0ZTWDZLaDhzWlRKeHRzUTNIWFRrbUlBak1ucWdRLTBvNXlKZkJsM2tLMnNwSUh2YkI4QmxHSkdwXzhKWXFmWFZTeUp2NzZRVF9qd3ZHYmxsRm1tRmFMOHRhbFB1NHdFZ2dDRVBJWk9OU1otZ3NNcll6OTJlUTdjNEx0LXZBSF81SnZVbDVJYldVdGxSdEpDV2VFSkFzSWp1RnZnTnZ3?oc=5",
+            "published_at": "2026-12-29T11:00:14+00:00",
+            "tier": "social"
           }
         ]
       }
@@ -776,6 +925,45 @@
             "url": "https://www.hk01.com/突發/60426908/車cam-粉嶺公路3分鐘內兩宗撞車-密斗貨車狂撞前車釀-串燒",
             "published_at": "2026-12-29T07:29:25+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16247,
+          22.27854
+        ]
+      },
+      "properties": {
+        "id": "27a76dae7782cce4",
+        "title": "【公路及鐵路國際會議2027現已接受報名🎉】 由路政署及香港公路及運輸學會主辦，匯聚全球運輸基建專家及業界翹楚的「公路及鐵路國際會議2027」（ICRR 2027），將於 2027年4月26至28日舉行。今屆主題為「聯通世界・增值未來 — 運輸基建新願景」，現已接受報名。🎉 - Instagram",
+        "summary": "【公路及鐵路國際會議2027現已接受報名🎉】 由路政署及香港公路及運輸學會主辦，匯聚全球運輸基建專家及業界翹楚的「公路及鐵路國際會議2027」（ICRR 2027），將於 2027年4月26至28日舉",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "路政署及香港公路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 815520,
+        "hk80_easting": 834784,
+        "nearest_lamppost": "32604 (59m)",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KUHlHT0hYT3VaTExhcjYzcDdqRUFPMG9rYTdnajBpS3NTYzlPMTRXRzRPQ1NjZ1pJWk5aclpBM1JyM0xvQnlxTGwwTUpxSldBT2c?oc=5",
+        "published_at": "2026-12-29T07:00:02+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【公路及鐵路國際會議2027現已接受報名🎉】 由路政署及香港公路及運輸學會主辦，匯聚全球運輸基建專家及業界翹楚的「公路及鐵路國際會議2027」（ICRR 2027），將於 2027年4月26至28日舉行。今屆主題為「聯通世界・增值未來 — 運輸基建新願景」，現已接受報名。🎉 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KUHlHT0hYT3VaTExhcjYzcDdqRUFPMG9rYTdnajBpS3NTYzlPMTRXRzRPQ1NjZ1pJWk5aclpBM1JyM0xvQnlxTGwwTUpxSldBT2c?oc=5",
+            "published_at": "2026-12-29T07:00:02+00:00",
+            "tier": "social"
           }
         ]
       }
