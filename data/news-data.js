@@ -1,15 +1,104 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-28T22:33:07.976177+00:00",
-    "total_records": 275,
-    "mapped_records": 186,
+    "generated_at": "2026-12-29T01:09:10.443593+00:00",
+    "total_records": 276,
+    "mapped_records": 187,
     "unmapped_records": 89,
-    "new_events": 4,
-    "merged_reports": 21,
+    "new_events": 1,
+    "merged_reports": 25,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16743,
+          22.3207
+        ]
+      },
+      "properties": {
+        "id": "20ffc11f1407661d",
+        "title": "旺角一輛的士與私家車相撞　三人受傷",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "旺角",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 820188,
+        "hk80_easting": 835295,
+        "nearest_lamppost": "AF2273 (131m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674850",
+        "published_at": "2026-12-28T23:09:34+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "旺角一輛的士與私家車相撞　三人受傷",
+            "url": "https://news.now.com/home/local/player?newsId=674850",
+            "published_at": "2026-12-28T23:09:34+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.97482,
+          22.39848
+        ]
+      },
+      "properties": {
+        "id": "150cb485398177e9",
+        "title": "屯門避風塘對開有貨船起火 初步懷疑機房電器短路引發火警 - TVB",
+        "summary": "屯門避風塘對開有貨船起火 初步懷疑機房電器短路引發火警 &nbsp;&nbsp; TVB",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "屯門",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 828815,
+        "hk80_easting": 815462,
+        "nearest_lamppost": "FB2734 (56m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQNENhUnR5amRoeHVZX2NOWVA0R3ZoT1V4b3JSdV8wSTlzc0lXWmlXZGs5RTlNeElfN2dLUmptT2ZvMU83Q1dyeTdYcTFHUWxFV1pTdjZ0bm1nSl9hLTQ2VFF3bWdPMEw0TkROREYtVUVuZUFYaldRQ0gyNVBjWm1TUkZrUDdUUUYtNWpHQVFPM0t3RjRJQkR4emFsajBMVGE1LTF6cnktMi1KNzBHSXhDWVZBUFhGN0hZenN1MFlvaDZkc0V6QXdVTE5ueGptZ1JlVGQ1WE94MEtPRHdmZUg0MUpaSHNWamhxMUlEWjlvZTU4NHFtb1BQdkRHYjE4OEVibkZaZE5SOWk4Z0pXbUZoZmNyRGxQWUpKV1pOOHBnTjR3OUNpcF9ER2RHelhyUkpvaWxpUUZyRVVjeDZJRk1HRlg1cDJjN05ZQTVqcTNPak9hZ2NRaGhUN2xKV0pQNTRESlFoNXlTQnFPVE1wYWJWUXlzTm95RC1NUThfYUhsSQ?oc=5",
+        "published_at": "2026-12-28T23:09:33+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "屯門避風塘對開有貨船起火 初步懷疑機房電器短路引發火警 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQNENhUnR5amRoeHVZX2NOWVA0R3ZoT1V4b3JSdV8wSTlzc0lXWmlXZGs5RTlNeElfN2dLUmptT2ZvMU83Q1dyeTdYcTFHUWxFV1pTdjZ0bm1nSl9hLTQ2VFF3bWdPMEw0TkROREYtVUVuZUFYaldRQ0gyNVBjWm1TUkZrUDdUUUYtNWpHQVFPM0t3RjRJQkR4emFsajBMVGE1LTF6cnktMi1KNzBHSXhDWVZBUFhGN0hZenN1MFlvaDZkc0V6QXdVTE5ueGptZ1JlVGQ1WE94MEtPRHdmZUg0MUpaSHNWamhxMUlEWjlvZTU4NHFtb1BQdkRHYjE4OEVibkZaZE5SOWk4Z0pXbUZoZmNyRGxQWUpKV1pOOHBnTjR3OUNpcF9ER2RHelhyUkpvaWxpUUZyRVVjeDZJRk1HRlg1cDJjN05ZQTVqcTNPak9hZ2NRaGhUN2xKV0pQNTRESlFoNXlTQnFPVE1wYWJWUXlzTm95RC1NUThfYUhsSQ?oc=5",
+            "published_at": "2026-12-28T19:05:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "屯門一艘貨船起火　無人受傷",
+            "url": "https://news.now.com/home/local/player?newsId=674849",
+            "published_at": "2026-12-28T23:09:33+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞",
+          "Now 新聞"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -54,45 +143,6 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.97482,
-          22.39848
-        ]
-      },
-      "properties": {
-        "id": "150cb485398177e9",
-        "title": "屯門避風塘對開有貨船起火 初步懷疑機房電器短路引發火警 - TVB",
-        "summary": "屯門避風塘對開有貨船起火 初步懷疑機房電器短路引發火警 &nbsp;&nbsp; TVB",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "屯門",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 828815,
-        "hk80_easting": 815462,
-        "nearest_lamppost": "FB2734 (56m)",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQNENhUnR5amRoeHVZX2NOWVA0R3ZoT1V4b3JSdV8wSTlzc0lXWmlXZGs5RTlNeElfN2dLUmptT2ZvMU83Q1dyeTdYcTFHUWxFV1pTdjZ0bm1nSl9hLTQ2VFF3bWdPMEw0TkROREYtVUVuZUFYaldRQ0gyNVBjWm1TUkZrUDdUUUYtNWpHQVFPM0t3RjRJQkR4emFsajBMVGE1LTF6cnktMi1KNzBHSXhDWVZBUFhGN0hZenN1MFlvaDZkc0V6QXdVTE5ueGptZ1JlVGQ1WE94MEtPRHdmZUg0MUpaSHNWamhxMUlEWjlvZTU4NHFtb1BQdkRHYjE4OEVibkZaZE5SOWk4Z0pXbUZoZmNyRGxQWUpKV1pOOHBnTjR3OUNpcF9ER2RHelhyUkpvaWxpUUZyRVVjeDZJRk1HRlg1cDJjN05ZQTVqcTNPak9hZ2NRaGhUN2xKV0pQNTRESlFoNXlTQnFPVE1wYWJWUXlzTm95RC1NUThfYUhsSQ?oc=5",
-        "published_at": "2026-12-28T19:05:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "屯門避風塘對開有貨船起火 初步懷疑機房電器短路引發火警 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQNENhUnR5amRoeHVZX2NOWVA0R3ZoT1V4b3JSdV8wSTlzc0lXWmlXZGs5RTlNeElfN2dLUmptT2ZvMU83Q1dyeTdYcTFHUWxFV1pTdjZ0bm1nSl9hLTQ2VFF3bWdPMEw0TkROREYtVUVuZUFYaldRQ0gyNVBjWm1TUkZrUDdUUUYtNWpHQVFPM0t3RjRJQkR4emFsajBMVGE1LTF6cnktMi1KNzBHSXhDWVZBUFhGN0hZenN1MFlvaDZkc0V6QXdVTE5ueGptZ1JlVGQ1WE94MEtPRHdmZUg0MUpaSHNWamhxMUlEWjlvZTU4NHFtb1BQdkRHYjE4OEVibkZaZE5SOWk4Z0pXbUZoZmNyRGxQWUpKV1pOOHBnTjR3OUNpcF9ER2RHelhyUkpvaWxpUUZyRVVjeDZJRk1HRlg1cDJjN05ZQTVqcTNPak9hZ2NRaGhUN2xKV0pQNTRESlFoNXlTQnFPVE1wYWJWUXlzTm95RC1NUThfYUhsSQ?oc=5",
-            "published_at": "2026-12-28T19:05:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           113.97836,
           22.38068
         ]
@@ -124,6 +174,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-28T16:03:27+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01"
         ]
       }
     },
@@ -2488,6 +2541,64 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "4f9dffa4950f4f3d",
+        "title": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀",
+        "summary": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "洪水橋洪亮路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227092806185-1227_00822_001.html",
+        "published_at": "2026-12-27T16:01:09+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227092806185-1227_00822_001.html",
+            "published_at": "2026-12-27T04:42:51.171423+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "洪水橋洪亮路車房起火波及兩車 10人疏散無人傷",
+            "url": "https://hk.news.yahoo.com/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E6%B4%AA%E4%BA%AE%E8%B7%AF%E8%BB%8A%E6%88%BF%E8%B5%B7%E7%81%AB%E6%B3%A2%E5%8F%8A%E5%85%A9%E8%BB%8A-10%E4%BA%BA%E7%96%8F%E6%95%A3%E7%84%A1%E4%BA%BA%E5%82%B7-040000975.html",
+            "published_at": "2026-12-26T20:00:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "洪水橋洪亮路車庫起火　至少兩車被波及燒毀熏黑　10人自行疏散",
+            "url": "https://www.hk01.com/突發/60426160/洪水橋洪亮路車庫起火-至少兩車被波及燒毀熏黑-10人自行疏散",
+            "published_at": "2026-12-27T02:59:44+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "Yahoo 香港新聞",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.2136,
           22.2878
         ]
@@ -2862,10 +2973,10 @@ window.WISER_NEWS_DATA = {
         "nearest_lamppost": "EA9363 (30m)",
         "source": "香港基建工程新聞",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTWhua0lVMlVMOThtMUptUnNTbm5tazRuWV9mNVkzOHRqQTNsUmd4bExfZzNZTE5UQi1qSEVjd2w0UTNRc0k4UHpHSHdVQWRMa3hpdDRVU3I0LW5oTXlwVV9hSThuUjNVTUJNSUc0VS01V1JUUk5jMU9YVDFDelJFb1BqZHZaWm1rV0tDdXEyd3MxNnR1UkZpZllCUDI0YjA1SHRZMHR1b3E?oc=5",
-        "published_at": "2026-12-27T08:22:34+00:00",
-        "report_count": 1,
+        "published_at": "2026-12-27T09:06:29+00:00",
+        "report_count": 2,
         "reports": [
           {
             "source": "香港基建工程新聞",
@@ -2873,7 +2984,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTWhua0lVMlVMOThtMUptUnNTbm5tazRuWV9mNVkzOHRqQTNsUmd4bExfZzNZTE5UQi1qSEVjd2w0UTNRc0k4UHpHSHdVQWRMa3hpdDRVU3I0LW5oTXlwVV9hSThuUjNVTUJNSUc0VS01V1JUUk5jMU9YVDFDelJFb1BqZHZaWm1rV0tDdXEyd3MxNnR1UkZpZllCUDI0YjA1SHRZMHR1b3E?oc=5",
             "published_at": "2026-12-27T08:22:34+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【香港北都辦：明年加快推動土地建設 加強對外聯繫】 香港北部都會區統籌辦事處27日在社交平台發文指出，隨着9個新發展區全面開動，各個項目有序落實，多間企業陸續進駐，北都迎來騰飛的一年。展望2027年，北都辦將繼往開來，加快推動土地建設，加強對外聯繫。 北都辦總結今年的發展成果。年內，為北都訂立的專屬法例《北部都會區發展條例》，獲三讀通過並刊憲，在法律層面為北都“拆牆鬆綁”。首個“片區開發”試點已批出標書，以產業為導向的洪水橋片區成功引入龍頭企業進駐。“洪水橋產業園有限公司”及“新田科技城有限公司”相繼成立，加快匯聚重點企業。洪水橋、新田及打鼓嶺三個大學城的最新規劃亦已公布，首批洪水橋大學用地已完成平整，供院校明年進駐。 另外，兩億港元“北都城鄉共融基金”獲立法會通過撥款，進一步推動城鄉共融。多個運輸基建項目均全速推進，包括北都首個落成的大型運輸基建項目粉嶺繞道（東段）已經通車，北都公路（新田段）、港深西部鐵路、洪水橋／厦村智慧綠色集體運輸系統有序落實，為北都建設提供新動能。 年內，北都辦組織及參與超過130次實地考察，帶領各界走訪洪水橋／厦村、古洞北／粉嶺北，以及新田科技城和河套等不同新發展區；出席合共近80場活動及論壇，介紹北都規劃藍圖與最新發展。連續四年舉辦北都學校外展計劃，接觸超過4000名師生，講解北都發展藍圖；亦通過講座或導賞，讓不同年齡層年輕人及建造業學員都有機會認識北都。 另一方面，北都辦舉辦攝影及短片比賽，誠邀市民走進北都，通過鏡頭捕捉區內多元風貌，吸引超過3000人次參觀。位於粉嶺北、洪水橋／厦村和河套的三個北都衛星展館，今年合共錄得約20000人次到訪，是不少訪客認識北都的重要平台。（來源：香港新聞網） 詳情：https://pse.is/a34amd - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi-AdBVV95cUxOamJiMF9OUzRnbGxmYjRrTzF5dzZ0dlpuNUphaEhKWmV2X3d2WU5CcVRtcUFNOXJfLVI4U21BN1lSNzItWm12QWxmMTFfcmtZYXF2WnVkWE5YOUY5T05CNXJqbU1oTVk0TFF0VFUxVEN5R2E0X0dRMXkzTU5nM0xzOVZyRlhZRXc3WnFpaE84TlBBQ0FXWEgxR2hTQ2VCYzRmQzhBcFl4QVZMaUFKaTgxbEc5bjJCYWo4Y09RLThnYk1PUUFTckoxdG9ZTmV2R0hPYkFsMXp2RUkyd2hyVWlFZXlSOGRTdzN6a09QRnRUVUFFdEI1V1prWmgzTVFDcGtfTm1qRXVDMzR3UHRDZEVicUpxbGs5QXlLNDdPZklNNnVDUnlSdGlOQmw5VU9FVExKYVVWQl9vMm1PeWlBVTVhS3p4cTZaM2h1M0w0QVBFaEtqXzR4SEtVV1FoemJkdzFMYjFSM2RONDN3OHl4dTJoMHc3dkZIMFhTN05DMWpNeHdydWlrbGtndVF3QWdXUUdITG82UVBKVVVPckhSRzNCdjlNNjcyYVFiOVFSdS1JbkJRYzRzYS1DSE5lWjIxdDJsa2Z5STA5RHgyVjA3RUZkU1ZkSTZwMUxkaXpVNXFtZVplbk1nTklWSmxNXzQweW4tYzk4YmFkOXFlNnktSjNmX0dHRklSaXhBQW10b29QLU84NzdDcXUyNlRQUlFsOFZoVnVoQV9kdkdETFMxNDBiZmZIOEFrNEo2SWNOdEJRUGhHZDhPYWNtTGYtLUtoNXd0UFJkbDd5dll6eUtrZUZFeFdfSFRUOUlQZWUtVEtkdG1rZkJldW96T0VoQ2x0cFE1eEFoUjBzdkV0cXdWMWo4RjlxTDFpNUNVVG1IZGI1dTVrOTFyUlpnMk9ER0RLejZ5VmNVTGJiOUptT2hDWTNheFFxTUVtcWhZRjdocmlFVWl0U3lJSjduTmpmTHM5MXVESXhiaTBwZ0F0RktKYnNzTHlaSks5dnVQMlJlNHRnV0Z1X0RjQ09ySWhIaFFVWVlNUzNDa2hzZWVSZm1Ma0NEdFgyc21UM3c0eU9WWlN1aUpmdGdBbmtIWk5WZ0c0M1pfOTNkSklybFRycTJOdXh6MkdYY2ZvRkxSZU02QmRKb3RZOFQtaXhLVFhPRGhxRkQ4Vk5BSU95TUZDOXJQTXg5aW9LQjVERDJjYVZtb2lDSGg5U09SUmFtcGEyZGl6YThDUzhTS3BUbkppTWsydmtUMkl1RjFrRGNVdnFBRzBxR1RqM01VMkpEWmhfVXFtY2x2bV9iV1BsNUlqak5lSzdDTFZnak1HOTJETG92VURuVlFseWpuTENYOQ?oc=5",
+            "published_at": "2026-12-27T09:06:29+00:00",
+            "tier": "social"
           }
+        ],
+        "sources_list": [
+          "香港基建工程新聞",
+          "Facebook 公開貼文"
         ]
       }
     },
@@ -3088,64 +3210,6 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-27T05:37:24+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.99559,
-          22.43294
-        ]
-      },
-      "properties": {
-        "id": "4f9dffa4950f4f3d",
-        "title": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀",
-        "summary": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "洪水橋洪亮路",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 832628,
-        "hk80_easting": 817606,
-        "nearest_lamppost": "AD2834 (75m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227092806185-1227_00822_001.html",
-        "published_at": "2026-12-27T04:42:51.171423+00:00",
-        "report_count": 3,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "洪水橋汽車維修場起火 10人疏散兩私家車焚毀",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227092806185-1227_00822_001.html",
-            "published_at": "2026-12-27T04:42:51.171423+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Yahoo 香港新聞",
-            "title": "洪水橋洪亮路車房起火波及兩車 10人疏散無人傷",
-            "url": "https://hk.news.yahoo.com/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E6%B4%AA%E4%BA%AE%E8%B7%AF%E8%BB%8A%E6%88%BF%E8%B5%B7%E7%81%AB%E6%B3%A2%E5%8F%8A%E5%85%A9%E8%BB%8A-10%E4%BA%BA%E7%96%8F%E6%95%A3%E7%84%A1%E4%BA%BA%E5%82%B7-040000975.html",
-            "published_at": "2026-12-26T20:00:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "洪水橋洪亮路車庫起火　至少兩車被波及燒毀熏黑　10人自行疏散",
-            "url": "https://www.hk01.com/突發/60426160/洪水橋洪亮路車庫起火-至少兩車被波及燒毀熏黑-10人自行疏散",
-            "published_at": "2026-12-27T02:59:44+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "Yahoo 香港新聞",
-          "HK01 香港01"
         ]
       }
     },
