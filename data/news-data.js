@@ -1,15 +1,131 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-29T18:41:57.120605+00:00",
-    "total_records": 319,
-    "mapped_records": 210,
-    "unmapped_records": 109,
-    "new_events": 1,
+    "generated_at": "2026-12-29T20:37:32.212426+00:00",
+    "total_records": 322,
+    "mapped_records": 211,
+    "unmapped_records": 111,
+    "new_events": 3,
     "merged_reports": 34,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.00071,
+          22.4654
+        ]
+      },
+      "properties": {
+        "id": "5ae8f132b801dc86",
+        "title": "天水圍天秀路傳疑似爆炸聲 市民慌忙報案 暫未有發現",
+        "summary": "天水圍天秀路傳疑似爆炸聲 市民慌忙報案 暫未有發現",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "天水圍天秀路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 836222,
+        "hk80_easting": 818137,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230041310868-1230_00822_001.html",
+        "published_at": "2026-12-29T20:36:41.543640+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "天水圍天秀路傳疑似爆炸聲 市民慌忙報案 暫未有發現",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230041310868-1230_00822_001.html",
+            "published_at": "2026-12-29T20:36:41.543640+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "天水圍天秀路一帶疑傳出爆炸聲　驚動街坊報案　消防到場調查",
+            "url": "https://www.hk01.com/突發/60427128/天水圍天秀路一帶疑傳出爆炸聲-驚動街坊報案-消防到場調查",
+            "published_at": "2026-12-29T19:23:51+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "21cc412f795845be",
+        "title": "【北都智網聯城之基建先行 算電協同】對接國家「六張網」 中電總裁羅嘉進：港前瞻部署「算電協同」 北都新型電網已成形 準備好承載AI綠色算力 - 香港文匯報",
+        "summary": "【北都智網聯城之基建先行 算電協同】對接國家「六張網」 中電總裁羅嘉進：港前瞻部署「算電協同」 北都新型電網已成形 準備好承載AI綠色算力 &nbsp;&nbsp; 香港文匯報",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82UGJsWk96UXJhb1RYTk1BWFRwMlZnRUYtbmpSSGh2OW9wcFFzdk5Bb2xaTkQyNmRoVXE1dEVidUc0QWxEaVFJWklFTks3bzdYN1Noa3pWUy12QUxmLW1sNGpUVklPalRmTnZlX29CRmVyQ25Xc0s4?oc=5",
+        "published_at": "2026-12-29T20:32:32+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "【北都智網聯城之基建先行 算電協同】對接國家「六張網」 中電總裁羅嘉進：港前瞻部署「算電協同」 北都新型電網已成形 準備好承載AI綠色算力 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82UGJsWk96UXJhb1RYTk1BWFRwMlZnRUYtbmpSSGh2OW9wcFFzdk5Bb2xaTkQyNmRoVXE1dEVidUc0QWxEaVFJWklFTks3bzdYN1Noa3pWUy12QUxmLW1sNGpUVklPalRmTnZlX29CRmVyQ25Xc0s4?oc=5",
+            "published_at": "2026-12-29T20:32:32+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "6e59b9e67a2d9683",
+        "title": "正論：鄉郊基建無王管黑工活埋山泥間｜評論｜港澳｜on.cc東網 - on.cc東網",
+        "summary": "正論：鄉郊基建無王管黑工活埋山泥間｜評論｜港澳｜on.cc東網 &nbsp;&nbsp; on.cc東網",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWUpJTXpTZXJhdUJjYlZKaEM2bnp2QlUwaE00MVFEUk8zeG1OZThvTUZUQnpDanlRcThINFhMOWNqNlNWU3ZyU3ZHdXdzQ3lCUzB3aXFnMjdLRS1kVWxLTVFhSUd6a3pGemV4dlpmZ0tvZ1k1NWp3Nk5LU3V0WXR0WmhxTmlnTG9MT3FuZk9QWnhrSGs?oc=5",
+        "published_at": "2026-12-29T19:09:36+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "正論：鄉郊基建無王管黑工活埋山泥間｜評論｜港澳｜on.cc東網 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWUpJTXpTZXJhdUJjYlZKaEM2bnp2QlUwaE00MVFEUk8zeG1OZThvTUZUQnpDanlRcThINFhMOWNqNlNWU3ZyU3ZHdXdzQ3lCUzB3aXFnMjdLRS1kVWxLTVFhSUd6a3pGemV4dlpmZ0tvZ1k1NWp3Nk5LU3V0WXR0WmhxTmlnTG9MT3FuZk9QWnhrSGs?oc=5",
+            "published_at": "2026-12-29T19:09:36+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -205,6 +321,50 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "6e4ed120f8822b4c",
+        "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
+        "summary": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 &nbsp;&nbsp; TVB",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
+        "published_at": "2026-12-29T14:13:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
+            "published_at": "2026-12-28T13:10:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Google News HK",
+            "title": "香港飛鵝山發生致命工業意外 一死者疑為非法勞工 - www.hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54d0tiVFlKdGVxdEFtS3RfNG1RbVVFRWVkaDFibnktdWdBRmlYcDdTeElZYmRqanl2bVc4NTZsUF9BY05SRnE3YVJwV1ZMNkdfbk9FR0hLUGlfbmZmeU9PVngxZnhhU2Frb2wtQ2dSSQ?oc=5",
+            "published_at": "2026-12-28T13:38:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞",
+          "Google News HK"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -314,6 +474,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-29T12:58:51+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "星島頭條"
         ]
       }
     },
@@ -464,50 +627,6 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-29T11:49:10+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "6e4ed120f8822b4c",
-        "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
-        "summary": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 &nbsp;&nbsp; TVB",
-        "category": "industrial",
-        "priority": "P1",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
-        "published_at": "2026-12-29T11:29:54+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
-            "published_at": "2026-12-28T13:10:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Google News HK",
-            "title": "香港飛鵝山發生致命工業意外 一死者疑為非法勞工 - www.hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54d0tiVFlKdGVxdEFtS3RfNG1RbVVFRWVkaDFibnktdWdBRmlYcDdTeElZYmRqanl2bVc4NTZsUF9BY05SRnE3YVJwV1ZMNkdfbk9FR0hLUGlfbmZmeU9PVngxZnhhU2Frb2wtQ2dSSQ?oc=5",
-            "published_at": "2026-12-28T13:38:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "TVB 無綫新聞",
-          "Google News HK"
         ]
       }
     },
