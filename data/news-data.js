@@ -1,15 +1,226 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-29T03:56:52.486015+00:00",
-    "total_records": 284,
-    "mapped_records": 192,
-    "unmapped_records": 92,
-    "new_events": 9,
-    "merged_reports": 24,
+    "generated_at": "2026-12-29T05:46:19.946259+00:00",
+    "total_records": 289,
+    "mapped_records": 196,
+    "unmapped_records": 93,
+    "new_events": 5,
+    "merged_reports": 27,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.97482,
+          22.39848
+        ]
+      },
+      "properties": {
+        "id": "5fdaceebdd2d6918",
+        "title": "地盤工藤打繼子令其背留傷痕　官問可否對人多點寬容　判感化1年",
+        "summary": "地盤工疑因不滿同居女友的8歲兒子不願上學，趁繼子更衣時用藤條鞭打其背部，令其背留下兩條傷痕，繼子回校告知社工。地盤工早前承認1項虐兒罪，案 在Google 追蹤《香港01》 港聞 社會新聞 地盤工藤打",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "屯門",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 828815,
+        "hk80_easting": 815462,
+        "nearest_lamppost": "FB2734 (56m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/社會新聞/60426848/地盤工藤打繼子令其背留傷痕-官問可否對人多點寬容-判感化1年",
+        "published_at": "2026-12-29T05:32:55+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "地盤工藤打繼子令其背留傷痕　官問可否對人多點寬容　判感化1年",
+            "url": "https://www.hk01.com/社會新聞/60426848/地盤工藤打繼子令其背留傷痕-官問可否對人多點寬容-判感化1年",
+            "published_at": "2026-12-29T05:32:55+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16843,
+          22.44724
+        ]
+      },
+      "properties": {
+        "id": "5d3a6865bc59ca9a",
+        "title": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
+        "summary": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "大埔廣安大廈",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 834201,
+        "hk80_easting": 835399,
+        "nearest_lamppost": "AE0242 (72m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229050454547-1229_00822_001.html",
+        "published_at": "2026-12-29T05:15:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229050454547-1229_00822_001.html",
+            "published_at": "2026-12-28T22:31:59.521195+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "大埔廣安大廈停電逾一日 護老院局部復電 居民出入「撐樓梯」叫苦 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNU094dVJLcWdDcGV0bTlnR3VZbmh5aFhUSUg2N1JpTTFoUUR6SndFRXdrM2owWXd3SnhmSHJwWWZUcU1FaHFmWUtQUmZPaFA3Vl84ZlROMk5zbmVRQkhmSmlzeGgtLVZiYlljQ1VWeGZIeFVrQ2FMS3Y3MFpZTmNuZi1NdEhfYjBIajkxclBoZzZiWE1mT2g1SVVJRWcxWkRveVUxLWFJMTNXOWRveXFnenhJV2g5bmxtYXhvclMyQldYQUtIY05Xc0hsREQyY1dFa2puMHRVYXZsdkVSMkFFWi01SlBXV3V5bDMwV1NoRW0wTUtsTkJSWFJ5Y0gwdkZEZU9GWjhPdFF1TzJ6S3FMRUZva1gxLWF2OWRoODhFdGVZYTUxd1MyV0VGNFZOM0c1R2R6QnZSenlnQXpUMkxNQ0hjRlNlMDIwS05hWGZVMFhrblFUdUZiREpsOVM0NzVfNWFMTjBRdWVOcXhtSVhaN3pIMEdyR1lCOXp3OTMtWVZhODlkTndPQU1vdG1JTzdQcWQ5cjAxdDFJaklJOWxib292eVJKT1RzSEFRZTdLUzJOVjZlOUVYTnRaYUw?oc=5",
+            "published_at": "2026-12-29T04:35:39+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "星島頭條"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "8a1c474c52f7d916",
+        "title": "「大學城籌劃及建設組」正式提升為「大學城建設及發展委員會」",
+        "summary": "行政長官在二○二六年《施政報告》宣布「北都發展委員會」轄下的「大學城籌劃及建設組」將提升為「大學城建設及發展委員會」（委員會），並加入專家非官方委員，為北都大學城的長遠策略發展提供高層督導，推動跨部門",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "洪水橋",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900239.htm",
+        "published_at": "2026-12-29T04:20:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "「大學城籌劃及建設組」正式提升為「大學城建設及發展委員會」",
+            "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900239.htm",
+            "published_at": "2026-12-29T04:20:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16843,
+          22.44724
+        ]
+      },
+      "properties": {
+        "id": "052f98ec49e3d1a2",
+        "title": "大埔廣安大廈電錶房爆總掣斷電逾28小時　11樓八旬翁寧北上消遣",
+        "summary": "大埔運頭街廣安大廈昨日早上懷疑因電錶房滲水，滴中電掣引致輕微爆炸，全幢大廈停電，至今日中午已經超過28小時。事件影響全幢逾50個單位，包括佔 在Google 追蹤《香港01》 港聞 突發 大埔廣安大廈",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "大埔廣安大廈",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 834201,
+        "hk80_easting": 835399,
+        "nearest_lamppost": "AE0242 (72m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426730/大埔廣安大廈電錶房爆總掣斷電逾28小時-11樓八旬翁寧北上消遣",
+        "published_at": "2026-12-29T03:59:25+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "大埔廣安大廈電錶房爆總掣斷電逾28小時　11樓八旬翁寧北上消遣",
+            "url": "https://www.hk01.com/突發/60426730/大埔廣安大廈電錶房爆總掣斷電逾28小時-11樓八旬翁寧北上消遣",
+            "published_at": "2026-12-29T03:59:25+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "8653b2fe1e3c4ebd",
+        "title": "飛鵝山黑工遭活埋死｜屋宇署指現場屬違例斜坡工程 正調查是誰人指示 - 星島頭條",
+        "summary": "飛鵝山黑工遭活埋死｜屋宇署指現場屬違例斜坡工程 正調查是誰人指示 &nbsp;&nbsp; 星島頭條",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPWnd0QjNDWGpHNjNlMUdJN1ZJcHNTWEdQM1hleW5lQnhhbzZxZVFrcWVvaUlmNndiWjVxMmlIMUFrRGdRN1pDSlZ5Rlhac2plZENLUlpjRGFkUk5TMm15UDZHNlJVUEVZMGpTcHd3NEsxNlZsUm8xWktWY2o2cVJpeno1bVQtZzJ6YXZWSW5VQzY3OEcyQkFINnk3UFoxVTVYRVYxaUROSW9tQWdScnNMVFZOOHFyMHRuZVN0aWRhMEVES2RvOEZGYk1NaTdYT2gxa1YxUzRKbzVuX3YtNFdNT3FMWHFyMGw3ZExhOXJsYW93R3RCQy1yZ0FRTkpjSTI4Mk5zRXplSEdQVFprdEFQZmZDV2NGQ1dvRmFhaklOaW9CMGNYZXJjYkFwN0lUdnZSY2lRQkdCVU9zU2VxMWMwUW5sZDkyVWRZRHF5RTdLektDcC1IN1VMblNLc0FWMjZhV0NtdFl3THVIRThsQUNoQTJEczgtYkNwUGw3eWV6QWVYS1h5RThINTZDUkVqS2p6djFOMktJM21zNGNKMEF6aExLNXBuS3hVRVRsdmNZX2NEQ2FjRUUyanZvdEd6aDFKazJRS1VxNA?oc=5",
+        "published_at": "2026-12-29T03:50:42+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "飛鵝山黑工遭活埋死｜屋宇署指現場屬違例斜坡工程 正調查是誰人指示 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPWnd0QjNDWGpHNjNlMUdJN1ZJcHNTWEdQM1hleW5lQnhhbzZxZVFrcWVvaUlmNndiWjVxMmlIMUFrRGdRN1pDSlZ5Rlhac2plZENLUlpjRGFkUk5TMm15UDZHNlJVUEVZMGpTcHd3NEsxNlZsUm8xWktWY2o2cVJpeno1bVQtZzJ6YXZWSW5VQzY3OEcyQkFINnk3UFoxVTVYRVYxaUROSW9tQWdScnNMVFZOOHFyMHRuZVN0aWRhMEVES2RvOEZGYk1NaTdYT2gxa1YxUzRKbzVuX3YtNFdNT3FMWHFyMGw3ZExhOXJsYW93R3RCQy1yZ0FRTkpjSTI4Mk5zRXplSEdQVFprdEFQZmZDV2NGQ1dvRmFhaklOaW9CMGNYZXJjYkFwN0lUdnZSY2lRQkdCVU9zU2VxMWMwUW5sZDkyVWRZRHF5RTdLektDcC1IN1VMblNLc0FWMjZhV0NtdFl3THVIRThsQUNoQTJEczgtYkNwUGw3eWV6QWVYS1h5RThINTZDUkVqS2p6djFOMktJM21zNGNKMEF6aExLNXBuS3hVRVRsdmNZX2NEQ2FjRUUyanZvdEd6aDFKazJRS1VxNA?oc=5",
+            "published_at": "2026-12-28T14:31:20+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "屋宇署正調查飛鵝山私人斜坡倒塌事件 指屬違例斜坡工程",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883168-20261228.htm",
+            "published_at": "2026-12-28T14:25:14+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "星島頭條",
+          "RTHK 本地新聞"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -40,6 +251,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-29T03:43:50+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01"
         ]
       }
     },
@@ -287,45 +501,6 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.16843,
-          22.44724
-        ]
-      },
-      "properties": {
-        "id": "5d3a6865bc59ca9a",
-        "title": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
-        "summary": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
-        "category": "power",
-        "priority": "P2",
-        "department": "機電工程署 / 中電 / 港燈",
-        "location_name": "大埔廣安大廈",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 834201,
-        "hk80_easting": 835399,
-        "nearest_lamppost": "AE0242 (72m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229050454547-1229_00822_001.html",
-        "published_at": "2026-12-28T22:31:59.521195+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229050454547-1229_00822_001.html",
-            "published_at": "2026-12-28T22:31:59.521195+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "65ba9c6828feddaa",
@@ -341,11 +516,11 @@ window.WISER_NEWS_DATA = {
         "hk80_easting": null,
         "nearest_lamppost": "",
         "source": "Facebook 公開貼文",
-        "source_tier": "social",
+        "source_tier": "media",
         "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxPU3RWMkY0VXZIQkJIbVpCMnZQekc5anAxT0x2WU1PdHE3ZDN6T2UyV0hadktfLXBMekQ0amtKanA3cTVwWnhUN1ZIU21qSGRZaUtVdm1acVNRaEZValhmQWV5UlF3Q0E3UEtYd3Y3ajVmVm9VWm5maFUyNzJMRXd1S0RWRHZkRk1mM2pvcER2X2IxU0dzdkcyWlhLY0hyc2N4XzRJUExoVDZrekJHWlVlaURxa1JGZGl6WU0tX2xnTFR1UHI4TFZ4eVZnTjFfUGpQRlk5T3FHLUdhVWswbGNRQW5SUUdjWUJHU0FUeTk5SU9pRGFMeHZVNUZtbDlVVmFwXzRRX2NZUUFnR2NMaFZuN2lYbUlPTlNiOGFNWXZNZWwzMWZfTWx5alUwaW1ycWJ1cU5IVjExYnRiY2U3RHo4YWF6cFVXdklpMWJNRkR5NHJoWVpWOUc1dGRSQnlLcmsyM0N2QU41ZmtCSnBpTE45T1VRLUdyN0taQTVILWZ6R2lIWkZyQnU0a1dzY3k4YjJyOHRqajZKS0liTzlkeUF4QllaallmWF9TNDlaeHpoc2xMTWJuWWlHdFZza0k2ckdRNmZzQUJfR2N3Rmhld245VXkwRjYxeGZ4eUIzc25MSmhYd2VYRlFEaktHdHVlRUVwVDlPbTktOVlES1psVzhUZUpDM1pTck0xbmdpOUFySkxLMTd6ZTZWRUFTeDExTlljbHRKaWR4d3ZQem1hRmRYeWpJN0xwMGNJZUs5dGdmWnVRa0dHcjAxbE0zOF9LLUJoUnZXM2YtV3FHaXVnVkhZMjV4NDlKME1hdU1iQld0WkhZd3AwbW9Vb1M5OEJEd25ScEVXUzkyOTVvTmlFX2daMHA5bEVOUkFPM0pJVDBwc2NCNFQwOVp1Q0RqRnlHT0EtSll2VG9KNGI5ek9fMVdna0MzbEpxaWxVLXJN?oc=5",
         "published_at": "2026-12-28T16:58:53+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "Facebook 公開貼文",
@@ -353,7 +528,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxPU3RWMkY0VXZIQkJIbVpCMnZQekc5anAxT0x2WU1PdHE3ZDN6T2UyV0hadktfLXBMekQ0amtKanA3cTVwWnhUN1ZIU21qSGRZaUtVdm1acVNRaEZValhmQWV5UlF3Q0E3UEtYd3Y3ajVmVm9VWm5maFUyNzJMRXd1S0RWRHZkRk1mM2pvcER2X2IxU0dzdkcyWlhLY0hyc2N4XzRJUExoVDZrekJHWlVlaURxa1JGZGl6WU0tX2xnTFR1UHI4TFZ4eVZnTjFfUGpQRlk5T3FHLUdhVWswbGNRQW5SUUdjWUJHU0FUeTk5SU9pRGFMeHZVNUZtbDlVVmFwXzRRX2NZUUFnR2NMaFZuN2lYbUlPTlNiOGFNWXZNZWwzMWZfTWx5alUwaW1ycWJ1cU5IVjExYnRiY2U3RHo4YWF6cFVXdklpMWJNRkR5NHJoWVpWOUc1dGRSQnlLcmsyM0N2QU41ZmtCSnBpTE45T1VRLUdyN0taQTVILWZ6R2lIWkZyQnU0a1dzY3k4YjJyOHRqajZKS0liTzlkeUF4QllaallmWF9TNDlaeHpoc2xMTWJuWWlHdFZza0k2ckdRNmZzQUJfR2N3Rmhld245VXkwRjYxeGZ4eUIzc25MSmhYd2VYRlFEaktHdHVlRUVwVDlPbTktOVlES1psVzhUZUpDM1pTck0xbmdpOUFySkxLMTd6ZTZWRUFTeDExTlljbHRKaWR4d3ZQem1hRmRYeWpJN0xwMGNJZUs5dGdmWnVRa0dHcjAxbE0zOF9LLUJoUnZXM2YtV3FHaXVnVkhZMjV4NDlKME1hdU1iQld0WkhZd3AwbW9Vb1M5OEJEd25ScEVXUzkyOTVvTmlFX2daMHA5bEVOUkFPM0pJVDBwc2NCNFQwOVp1Q0RqRnlHT0EtSll2VG9KNGI5ek9fMVdna0MzbEpxaWxVLXJN?oc=5",
             "published_at": "2026-12-28T16:58:53+00:00",
             "tier": "social"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "飛鵝山護土牆山泥傾瀉疑黑工亡　屋宇署指工程違例",
+            "url": "https://news.now.com/home/local/player?newsId=674845",
+            "published_at": "2026-12-28T15:39:32+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "Facebook 公開貼文",
+          "Now 新聞"
         ]
       }
     },
@@ -636,50 +822,6 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-28T14:37:30+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "8653b2fe1e3c4ebd",
-        "title": "飛鵝山黑工遭活埋死｜屋宇署指現場屬違例斜坡工程 正調查是誰人指示 - 星島頭條",
-        "summary": "飛鵝山黑工遭活埋死｜屋宇署指現場屬違例斜坡工程 正調查是誰人指示 &nbsp;&nbsp; 星島頭條",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "星島頭條",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPWnd0QjNDWGpHNjNlMUdJN1ZJcHNTWEdQM1hleW5lQnhhbzZxZVFrcWVvaUlmNndiWjVxMmlIMUFrRGdRN1pDSlZ5Rlhac2plZENLUlpjRGFkUk5TMm15UDZHNlJVUEVZMGpTcHd3NEsxNlZsUm8xWktWY2o2cVJpeno1bVQtZzJ6YXZWSW5VQzY3OEcyQkFINnk3UFoxVTVYRVYxaUROSW9tQWdScnNMVFZOOHFyMHRuZVN0aWRhMEVES2RvOEZGYk1NaTdYT2gxa1YxUzRKbzVuX3YtNFdNT3FMWHFyMGw3ZExhOXJsYW93R3RCQy1yZ0FRTkpjSTI4Mk5zRXplSEdQVFprdEFQZmZDV2NGQ1dvRmFhaklOaW9CMGNYZXJjYkFwN0lUdnZSY2lRQkdCVU9zU2VxMWMwUW5sZDkyVWRZRHF5RTdLektDcC1IN1VMblNLc0FWMjZhV0NtdFl3THVIRThsQUNoQTJEczgtYkNwUGw3eWV6QWVYS1h5RThINTZDUkVqS2p6djFOMktJM21zNGNKMEF6aExLNXBuS3hVRVRsdmNZX2NEQ2FjRUUyanZvdEd6aDFKazJRS1VxNA?oc=5",
-        "published_at": "2026-12-28T14:31:20+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "星島頭條",
-            "title": "飛鵝山黑工遭活埋死｜屋宇署指現場屬違例斜坡工程 正調查是誰人指示 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPWnd0QjNDWGpHNjNlMUdJN1ZJcHNTWEdQM1hleW5lQnhhbzZxZVFrcWVvaUlmNndiWjVxMmlIMUFrRGdRN1pDSlZ5Rlhac2plZENLUlpjRGFkUk5TMm15UDZHNlJVUEVZMGpTcHd3NEsxNlZsUm8xWktWY2o2cVJpeno1bVQtZzJ6YXZWSW5VQzY3OEcyQkFINnk3UFoxVTVYRVYxaUROSW9tQWdScnNMVFZOOHFyMHRuZVN0aWRhMEVES2RvOEZGYk1NaTdYT2gxa1YxUzRKbzVuX3YtNFdNT3FMWHFyMGw3ZExhOXJsYW93R3RCQy1yZ0FRTkpjSTI4Mk5zRXplSEdQVFprdEFQZmZDV2NGQ1dvRmFhaklOaW9CMGNYZXJjYkFwN0lUdnZSY2lRQkdCVU9zU2VxMWMwUW5sZDkyVWRZRHF5RTdLektDcC1IN1VMblNLc0FWMjZhV0NtdFl3THVIRThsQUNoQTJEczgtYkNwUGw3eWV6QWVYS1h5RThINTZDUkVqS2p6djFOMktJM21zNGNKMEF6aExLNXBuS3hVRVRsdmNZX2NEQ2FjRUUyanZvdEd6aDFKazJRS1VxNA?oc=5",
-            "published_at": "2026-12-28T14:31:20+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "RTHK 本地新聞",
-            "title": "屋宇署正調查飛鵝山私人斜坡倒塌事件 指屬違例斜坡工程",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883168-20261228.htm",
-            "published_at": "2026-12-28T14:25:14+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "星島頭條",
-          "RTHK 本地新聞"
         ]
       }
     },
@@ -2917,6 +3059,39 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "456db178e952d62b",
+        "title": "香港北部都會區加速發展 進入收成期 - 富途牛牛",
+        "summary": "香港北部都會區加速發展 進入收成期 &nbsp;&nbsp; 富途牛牛",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjFfRWRSbVlVUTQ3dzlTYUx6eEktU0ppUzd3WHdTLUJLY0RFYXhUWWFjOUVOTHpuemljNUYyLUR6RGgxLS1GSnVNakdjTjZXbjNlYTQ1ZU9hNFcxVXJybXAtbkw4ZG80UWVrZlJ5aXJpa3F0dDRKdFJjR01hYUU3OFVNeFNnYmM1UngtLXhnQ1AtVks4dDA5dldaODg3eVlNVGR3NXVoWVlmTnp4S3pCMXVGdGdSNWJG?oc=5",
+        "published_at": "2026-12-27T11:43:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "香港北部都會區加速發展 進入收成期 - 富途牛牛",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjFfRWRSbVlVUTQ3dzlTYUx6eEktU0ppUzd3WHdTLUJLY0RFYXhUWWFjOUVOTHpuemljNUYyLUR6RGgxLS1GSnVNakdjTjZXbjNlYTQ1ZU9hNFcxVXJybXAtbkw4ZG80UWVrZlJ5aXJpa3F0dDRKdFJjR01hYUU3OFVNeFNnYmM1UngtLXhnQ1AtVks4dDA5dldaODg3eVlNVGR3NXVoWVlmTnp4S3pCMXVGdGdSNWJG?oc=5",
+            "published_at": "2026-12-27T11:43:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -3565,6 +3740,48 @@ window.WISER_NEWS_DATA = {
             "title": "葵涌發生交通意外 一人受傷昏迷送院搶救 - TVB",
             "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWVF6alM1VUhoRnJMa1R0bGNnSmljeVNNdEVjT2tHR3VNaHloa2YzeDJyRjhSZlRDSGFHbW8wbENIQXYwV283R2UtZHlIY09DdVhKc3ZUTXdiaUFzSkJGRmpxSGFLNkNESXNiTUNkR0h3Ti01OW9rSmw3dk5TZzZVelUzbk1COFcxTElmZ0hGQXV0X3gwTm80T0hYZEJSOFVTb0xqcHlUQU1ua3o4MllxWDhYcXR5SDEwV0QzMkJBQXRLNzFEeFRiYkhzZ2pTZ3ZYRWhYTnRGN0RoNzM0UnVQcFRkUkNRLUxKbUl4RGx4ZVVOMURFWDVsemF4QWNXeFA1amM3SENBSnlPbzVQeUU4RkFtTDRIVFB1ek1yT0xqSQ?oc=5",
             "published_at": "2026-12-26T20:20:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "4e46f4f38255312e",
+        "title": "洪水橋洪亮路車房起火波及兩車 10人疏散無人傷",
+        "summary": "洪水橋今日（27日）早上發生火警。上午9時許，警方接獲多人報案，指洪亮路一個車房突然起火，現場冒出大量濃煙。火勢一度迅速蔓延，濃煙席捲半空，並波及附近的公廁及草地。消防及警員接報趕抵現場，消防員隨即開",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "洪水橋洪亮路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "Yahoo 香港新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.news.yahoo.com/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E6%B4%AA%E4%BA%AE%E8%B7%AF%E8%BB%8A%E6%88%BF%E8%B5%B7%E7%81%AB%E6%B3%A2%E5%8F%8A%E5%85%A9%E8%BB%8A-10%E4%BA%BA%E7%96%8F%E6%95%A3%E7%84%A1%E4%BA%BA%E5%82%B7-040000975.html",
+        "published_at": "2026-12-26T20:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "洪水橋洪亮路車房起火波及兩車 10人疏散無人傷",
+            "url": "https://hk.news.yahoo.com/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E6%B4%AA%E4%BA%AE%E8%B7%AF%E8%BB%8A%E6%88%BF%E8%B5%B7%E7%81%AB%E6%B3%A2%E5%8F%8A%E5%85%A9%E8%BB%8A-10%E4%BA%BA%E7%96%8F%E6%95%A3%E7%84%A1%E4%BA%BA%E5%82%B7-040000975.html",
+            "published_at": "2026-12-26T20:00:00+00:00",
             "tier": "media"
           }
         ]
