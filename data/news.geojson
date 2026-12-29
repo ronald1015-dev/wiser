@@ -1,15 +1,128 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-29T05:46:19.946259+00:00",
-    "total_records": 289,
+    "generated_at": "2026-12-29T07:07:30.517781+00:00",
+    "total_records": 291,
     "mapped_records": 196,
-    "unmapped_records": 93,
-    "new_events": 5,
+    "unmapped_records": 95,
+    "new_events": 2,
     "merged_reports": 27,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "254558aa0435585c",
+        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+        "published_at": "2026-12-29T07:00:10+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+            "published_at": "2026-12-29T03:43:50+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "6e4ed120f8822b4c",
+        "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
+        "summary": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 &nbsp;&nbsp; TVB",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
+        "published_at": "2026-12-29T06:12:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
+            "published_at": "2026-12-28T13:10:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Google News HK",
+            "title": "香港飛鵝山發生致命工業意外 一死者疑為非法勞工 - www.hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54d0tiVFlKdGVxdEFtS3RfNG1RbVVFRWVkaDFibnktdWdBRmlYcDdTeElZYmRqanl2bVc4NTZsUF9BY05SRnE3YVJwV1ZMNkdfbk9FR0hLUGlfbmZmeU9PVngxZnhhU2Frb2wtQ2dSSQ?oc=5",
+            "published_at": "2026-12-28T13:38:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞",
+          "Google News HK"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "46914c262fcbe618",
+        "title": "飛鵝山致命工傷｜涉事平房住戶入伙兩月拒交流　村長：以前冇斜坡",
+        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例斜坡工程突然有泥石塌下，活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉事 在Google 追蹤《香港01》 港聞 突發 飛鵝山致命工",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426834/飛鵝山致命工傷-涉事平房住戶入伙兩月拒交流-村長-以前冇斜坡",
+        "published_at": "2026-12-29T05:57:46+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山致命工傷｜涉事平房住戶入伙兩月拒交流　村長：以前冇斜坡",
+            "url": "https://www.hk01.com/突發/60426834/飛鵝山致命工傷-涉事平房住戶入伙兩月拒交流-村長-以前冇斜坡",
+            "published_at": "2026-12-29T05:57:46+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -223,42 +336,6 @@
     },
     {
       "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "254558aa0435585c",
-        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-        "published_at": "2026-12-29T03:43:50+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-            "published_at": "2026-12-29T03:43:50+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "HK01 香港01"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -373,6 +450,39 @@
             "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900174.htm",
             "published_at": "2026-12-29T01:15:14+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "295f66b21ea8acf0",
+        "title": "收到「危險斜坡修葺令」，業主第一步要做咩？ 土木工程拓展署轄下的土力工程處在「長遠防治山泥傾瀉計劃」下會抽樣對私人斜坡進行安全篩選。當有表面證據確立斜坡為危險或可能變得危險，屋宇署會在土力工程處的建議下，根據《建築物條例》向私人斜坡業主發出危 - Instagram",
+        "summary": "收到「危險斜坡修葺令」，業主第一步要做咩？ 土木工程拓展署轄下的土力工程處在「長遠防治山泥傾瀉計劃」下會抽樣對私人斜坡進行安全篩選。當有表面證據確立斜坡為危險或可能變得危險，屋宇署會在土力工程處的建議",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9keXI2bGhURUJSQkJUUEtVbS04YlQyWHVkaDFxcEgyb3RjV3d0YWFPa083Y1gzeGRWdG1fNzAwVzA0YW1EQ2FDWlFxSXlJMWNSS2c?oc=5",
+        "published_at": "2026-12-29T00:00:35+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "收到「危險斜坡修葺令」，業主第一步要做咩？ 土木工程拓展署轄下的土力工程處在「長遠防治山泥傾瀉計劃」下會抽樣對私人斜坡進行安全篩選。當有表面證據確立斜坡為危險或可能變得危險，屋宇署會在土力工程處的建議下，根據《建築物條例》向私人斜坡業主發出危 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9keXI2bGhURUJSQkJUUEtVbS04YlQyWHVkaDFxcEgyb3RjV3d0YWFPa083Y1gzeGRWdG1fNzAwVzA0YW1EQ2FDWlFxSXlJMWNSS2c?oc=5",
+            "published_at": "2026-12-29T00:00:35+00:00",
+            "tier": "social"
           }
         ]
       }
@@ -958,50 +1068,6 @@
         ],
         "sources_list": [
           "RTHK 本地新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "6e4ed120f8822b4c",
-        "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
-        "summary": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 &nbsp;&nbsp; TVB",
-        "category": "industrial",
-        "priority": "P1",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
-        "published_at": "2026-12-28T13:38:00+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
-            "published_at": "2026-12-28T13:10:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Google News HK",
-            "title": "香港飛鵝山發生致命工業意外 一死者疑為非法勞工 - www.hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54d0tiVFlKdGVxdEFtS3RfNG1RbVVFRWVkaDFibnktdWdBRmlYcDdTeElZYmRqanl2bVc4NTZsUF9BY05SRnE3YVJwV1ZMNkdfbk9FR0hLUGlfbmZmeU9PVngxZnhhU2Frb2wtQ2dSSQ?oc=5",
-            "published_at": "2026-12-28T13:38:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "TVB 無綫新聞",
-          "Google News HK"
         ]
       }
     },
