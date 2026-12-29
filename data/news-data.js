@@ -1,18 +1,24 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-29T07:07:30.517781+00:00",
-    "total_records": 291,
-    "mapped_records": 196,
-    "unmapped_records": 95,
-    "new_events": 2,
-    "merged_reports": 27,
+    "generated_at": "2026-12-29T08:49:10.760368+00:00",
+    "total_records": 294,
+    "mapped_records": 198,
+    "unmapped_records": 96,
+    "new_events": 3,
+    "merged_reports": 30,
     "ai_enabled": true
   },
   "features": [
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18265,
+          22.33464
+        ]
+      },
       "properties": {
         "id": "254558aa0435585c",
         "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
@@ -20,17 +26,17 @@ window.WISER_NEWS_DATA = {
         "category": "slope",
         "priority": "P1",
         "department": "土木工程拓展署 (CEDD)",
-        "location_name": "",
-        "has_location": false,
+        "location_name": "九龍塘",
+        "has_location": true,
         "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
+        "hk80_northing": 821732,
+        "hk80_easting": 836863,
+        "nearest_lamppost": "AA3112 (28m)",
         "source": "HK01 香港01",
         "source_tier": "media",
         "has_social": false,
         "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-        "published_at": "2026-12-29T07:00:10+00:00",
+        "published_at": "2026-12-29T08:37:58+00:00",
         "report_count": 1,
         "reports": [
           {
@@ -43,6 +49,111 @@ window.WISER_NEWS_DATA = {
         ],
         "sources_list": [
           "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "561398ca44ca238b",
+        "title": "「智企理」數碼企業身份平台正式推出",
+        "summary": "數字政策辦公室（數字辦）今日（十二月二十九日）宣布，「智企理」數碼企業身份平台正式推出，為本地企業提供安全、可信的數碼企業身分。 「智企理」主要功能及接達服務 作為企業版的「智方便」，「智企理」具備企",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900214.htm",
+        "published_at": "2026-12-29T08:25:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "「智企理」數碼企業身份平台正式推出",
+            "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900214.htm",
+            "published_at": "2026-12-29T08:25:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "3ef21f6ceccb78e0",
+        "title": "警方聯同多個部門舉行記者會 交代芙蓉泌村私人斜坡倒塌調查進展",
+        "summary": "飛鵝山芙蓉泌村一幅私人斜坡昨日倒塌，導致一名50歲工人死亡。警方聯同勞工處、入境處及屋宇署下午5時將舉行記者會交代調查進度。 涉事斜坡大約8米高，有關工地今日繼續圍封受調查，土力工程處人員早上到場。屋",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883257-20261229.htm",
+        "published_at": "2026-12-29T07:47:47+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "警方聯同多個部門舉行記者會 交代芙蓉泌村私人斜坡倒塌調查進展",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883257-20261229.htm",
+            "published_at": "2026-12-29T07:47:47+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13737,
+          22.49656
+        ]
+      },
+      "properties": {
+        "id": "a6df319fcf20e3e7",
+        "title": "車cam｜粉嶺公路3分鐘內兩宗撞車　密斗貨車狂撞前車釀「串燒」",
+        "summary": "粉嶺公路往上水方向今日（29日）下午3分鐘內先後發生兩宗交通意外，分別涉及5車及3車，各有一人不適。其中網上流傳的車Cam片段顯示，一輛藍色貨車 在Google 追蹤《香港01》 港聞 突發 車cam",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "粉嶺公路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 839663,
+        "hk80_easting": 832203,
+        "nearest_lamppost": "VD0594 (44m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426908/車cam-粉嶺公路3分鐘內兩宗撞車-密斗貨車狂撞前車釀-串燒",
+        "published_at": "2026-12-29T07:29:25+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "車cam｜粉嶺公路3分鐘內兩宗撞車　密斗貨車狂撞前車釀「串燒」",
+            "url": "https://www.hk01.com/突發/60426908/車cam-粉嶺公路3分鐘內兩宗撞車-密斗貨車狂撞前車釀-串燒",
+            "published_at": "2026-12-29T07:29:25+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -375,6 +486,42 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "cd2f411b25d2faa5",
+        "title": "2027年香港經濟預測： GDP增長約3–3.5% 根據多個機構最新預測： • UBS：3.5% • Citi：3.7% • 香港總商會（HKGCC）：約3% 2027年重點轉變： → 增長動力由外需轉向內需同基建 → 北部都會區投資加速 → AI相關出口高基數後放緩（HKTDC預測出口增長約10%） → 中小企轉型關鍵年 分行業機會： • 零售業：零售銷售預計增長約4%（HKGCC） • 製造業：出口增長約10%（HKTDC） • 飲食業：訪港旅客有望突破5500萬 • 美容健康：藥物及化妝品持續受惠內需 準備好嘅企業，會走得更遠。 Follow BCM 掌握更多中小企實用策略。 - Facebook",
+        "summary": "2027年香港經濟預測： GDP增長約3–3.5% 根據多個機構最新預測： • UBS：3.5% • Citi：3.7% • 香港總商會（HKGCC）：約3% 2027年重點轉變： → 增長動力由外需",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmNDZGVJQ1ZDbzZSSTJnV2xrNHhHZElSN1ZQVVlRT2VSVXhVcFpBXzExZi1sa0dTNXZmUmRkeUQwNTk0Y2tNTGpVSWttOWxrZ1g2YlNweXRLM18wS05QMnl2WmVqTzA5clVYNldSMzgwRDl6aGZBZTZhUElXNjhTNXFkYlN5MXN3ZDZ0YWZn?oc=5",
+        "published_at": "2026-12-29T02:35:01+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "2027年香港經濟預測： GDP增長約3–3.5% 根據多個機構最新預測： • UBS：3.5% • Citi：3.7% • 香港總商會（HKGCC）：約3% 2027年重點轉變： → 增長動力由外需轉向內需同基建 → 北部都會區投資加速 → AI相關出口高基數後放緩（HKTDC預測出口增長約10%） → 中小企轉型關鍵年 分行業機會： • 零售業：零售銷售預計增長約4%（HKGCC） • 製造業：出口增長約10%（HKTDC） • 飲食業：訪港旅客有望突破5500萬 • 美容健康：藥物及化妝品持續受惠內需 準備好嘅企業，會走得更遠。 Follow BCM 掌握更多中小企實用策略。 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmNDZGVJQ1ZDbzZSSTJnV2xrNHhHZElSN1ZQVVlRT2VSVXhVcFpBXzExZi1sa0dTNXZmUmRkeUQwNTk0Y2tNTGpVSWttOWxrZ1g2YlNweXRLM18wS05QMnl2WmVqTzA5clVYNldSMzgwRDl6aGZBZTZhUElXNjhTNXFkYlN5MXN3ZDZ0YWZn?oc=5",
+            "published_at": "2026-12-28T23:53:00+00:00",
+            "tier": "social"
+          }
+        ],
+        "sources_list": [
+          "Facebook 公開貼文"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -482,39 +629,6 @@ window.WISER_NEWS_DATA = {
             "title": "收到「危險斜坡修葺令」，業主第一步要做咩？ 土木工程拓展署轄下的土力工程處在「長遠防治山泥傾瀉計劃」下會抽樣對私人斜坡進行安全篩選。當有表面證據確立斜坡為危險或可能變得危險，屋宇署會在土力工程處的建議下，根據《建築物條例》向私人斜坡業主發出危 - Instagram",
             "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9keXI2bGhURUJSQkJUUEtVbS04YlQyWHVkaDFxcEgyb3RjV3d0YWFPa083Y1gzeGRWdG1fNzAwVzA0YW1EQ2FDWlFxSXlJMWNSS2c?oc=5",
             "published_at": "2026-12-29T00:00:35+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "cd2f411b25d2faa5",
-        "title": "2027年香港經濟預測： GDP增長約3–3.5% 根據多個機構最新預測： • UBS：3.5% • Citi：3.7% • 香港總商會（HKGCC）：約3% 2027年重點轉變： → 增長動力由外需轉向內需同基建 → 北部都會區投資加速 → AI相關出口高基數後放緩（HKTDC預測出口增長約10%） → 中小企轉型關鍵年 分行業機會： • 零售業：零售銷售預計增長約4%（HKGCC） • 製造業：出口增長約10%（HKTDC） • 飲食業：訪港旅客有望突破5500萬 • 美容健康：藥物及化妝品持續受惠內需 準備好嘅企業，會走得更遠。 Follow BCM 掌握更多中小企實用策略。 - Facebook",
-        "summary": "2027年香港經濟預測： GDP增長約3–3.5% 根據多個機構最新預測： • UBS：3.5% • Citi：3.7% • 香港總商會（HKGCC）：約3% 2027年重點轉變： → 增長動力由外需",
-        "category": "construction",
-        "priority": "P3",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmNDZGVJQ1ZDbzZSSTJnV2xrNHhHZElSN1ZQVVlRT2VSVXhVcFpBXzExZi1sa0dTNXZmUmRkeUQwNTk0Y2tNTGpVSWttOWxrZ1g2YlNweXRLM18wS05QMnl2WmVqTzA5clVYNldSMzgwRDl6aGZBZTZhUElXNjhTNXFkYlN5MXN3ZDZ0YWZn?oc=5",
-        "published_at": "2026-12-28T23:53:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "2027年香港經濟預測： GDP增長約3–3.5% 根據多個機構最新預測： • UBS：3.5% • Citi：3.7% • 香港總商會（HKGCC）：約3% 2027年重點轉變： → 增長動力由外需轉向內需同基建 → 北部都會區投資加速 → AI相關出口高基數後放緩（HKTDC預測出口增長約10%） → 中小企轉型關鍵年 分行業機會： • 零售業：零售銷售預計增長約4%（HKGCC） • 製造業：出口增長約10%（HKTDC） • 飲食業：訪港旅客有望突破5500萬 • 美容健康：藥物及化妝品持續受惠內需 準備好嘅企業，會走得更遠。 Follow BCM 掌握更多中小企實用策略。 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmNDZGVJQ1ZDbzZSSTJnV2xrNHhHZElSN1ZQVVlRT2VSVXhVcFpBXzExZi1sa0dTNXZmUmRkeUQwNTk0Y2tNTGpVSWttOWxrZ1g2YlNweXRLM18wS05QMnl2WmVqTzA5clVYNldSMzgwRDl6aGZBZTZhUElXNjhTNXFkYlN5MXN3ZDZ0YWZn?oc=5",
-            "published_at": "2026-12-28T23:53:00+00:00",
             "tier": "social"
           }
         ]
