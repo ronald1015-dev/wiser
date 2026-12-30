@@ -1,15 +1,134 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-30T08:48:42.115474+00:00",
-    "total_records": 347,
-    "mapped_records": 225,
-    "unmapped_records": 122,
-    "new_events": 6,
-    "merged_reports": 34,
+    "generated_at": "2026-12-30T10:41:24.542589+00:00",
+    "total_records": 352,
+    "mapped_records": 228,
+    "unmapped_records": 124,
+    "new_events": 5,
+    "merged_reports": 38,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "27618057e953276e",
+        "title": "福建最高摩天輪起火 民眾憂影響元旦開業",
+        "summary": "福建最高摩天輪起火 民眾憂影響元旦開業",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230170107477-1230_00822_001.html",
+        "published_at": "2026-12-30T10:40:16.549568+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "福建最高摩天輪起火 民眾憂影響元旦開業",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230170107477-1230_00822_001.html",
+            "published_at": "2026-12-30T10:40:16.549568+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "6e4ed120f8822b4c",
+        "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
+        "summary": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 &nbsp;&nbsp; TVB",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
+        "published_at": "2026-12-30T10:12:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
+            "published_at": "2026-12-28T13:10:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Google News HK",
+            "title": "香港飛鵝山發生致命工業意外 一死者疑為非法勞工 - www.hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54d0tiVFlKdGVxdEFtS3RfNG1RbVVFRWVkaDFibnktdWdBRmlYcDdTeElZYmRqanl2bVc4NTZsUF9BY05SRnE3YVJwV1ZMNkdfbk9FR0hLUGlfbmZmeU9PVngxZnhhU2Frb2wtQ2dSSQ?oc=5",
+            "published_at": "2026-12-28T13:38:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞",
+          "Google News HK"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18265,
+          22.33464
+        ]
+      },
+      "properties": {
+        "id": "46d378661af1626c",
+        "title": "港鐵︰為配合警方行動 九龍塘站A1、A2及E出入口暫關閉",
+        "summary": "警方表示，早上約11時35分接報，在港鐵九龍塘站大堂發現可疑行李，警方爆炸品處理課人員到場了解。 港鐵為配合警方行動，九龍塘站A1、A2及E出入口暫時關閉，呼籲乘客使用其他出入口。 編輯：黃佩珊",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "九龍塘站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821732,
+        "hk80_easting": 836863,
+        "nearest_lamppost": "AA3112 (28m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883376-20261230.htm",
+        "published_at": "2026-12-30T09:10:03+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "港鐵︰為配合警方行動 九龍塘站A1、A2及E出入口暫關閉",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883376-20261230.htm",
+            "published_at": "2026-12-30T04:07:18+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -90,6 +209,45 @@ window.WISER_NEWS_DATA = {
         "sources_list": [
           "on.cc 東網",
           "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0757,
+          22.5023
+        ]
+      },
+      "properties": {
+        "id": "99b286dc0d242e65",
+        "title": "地政總署收回49幅土地地下層建北環綫支綫",
+        "summary": "地政總署根據《鐵路條例》張貼公告，將收回49幅涉及面積約0.8公頃私人土地的地下地層，興建北環綫支綫香港段。 有關公告張貼後三個月，即明年3月31日復歸政府所有。港鐵公司在北環綫支綫的詳細設計階段，已",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "新田站",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "AD0895 (71m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883407-20261230.htm",
+        "published_at": "2026-12-30T08:45:39+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "地政總署收回49幅土地地下層建北環綫支綫",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883407-20261230.htm",
+            "published_at": "2026-12-30T08:45:39+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -200,45 +358,40 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17325,
+          22.29685
+        ]
+      },
       "properties": {
-        "id": "6e4ed120f8822b4c",
-        "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
-        "summary": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 &nbsp;&nbsp; TVB",
-        "category": "industrial",
-        "priority": "P1",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
+        "id": "93ed5fdf6a0eb75f",
+        "title": "6號幹線全綫通車效應 外區客618.8萬購怡心園套3房戶|香港經濟日報 - 地產站",
+        "summary": "6號幹線全綫通車效應 外區客618.8萬購怡心園套3房戶|香港經濟日報 &nbsp;&nbsp; 地產站",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "地產站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817547,
+        "hk80_easting": 835895,
+        "nearest_lamppost": "AA5907 (53m)",
+        "source": "香港基建工程新聞",
         "source_tier": "media",
         "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
-        "published_at": "2026-12-30T06:58:00+00:00",
-        "report_count": 2,
+        "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQTTJWOEJXb0l5TGhrSVdmeDNfY1ByNEdLanJQZkZrSURGOWtDQzFjRzgzWC1GaEczY1VWVDRKUHk1QlpHWE5YTUdQbFBQTnU0UVNMNVRXdTVQMldtRVRHVkJJanY4Z0dIWVNKVnY2OHpGanVsbURJRHZxcjRCNnVDUzhDTnZ4NXJKNFVla2ZSWDRIV0QzMEtlVksxSE53SWNiM281WDlVa3NWS2VwVkpHUVprWmItOWJKZENvREtIRmxxcUVGQ09qM0s5cXRtbEZVaF9YdVRuNjMyX0RQYTV4dDdWcEhXY094b25GMDZ3WWtVekN0QmJHbUVMYm1IbXk0WkNFcGJpNHF6ZEVjOXZ3RTROSFhNUWxVX2ZaTHNrQUlmNHhocmwyVG1XS0pwb21fZlNOaDFqOGlJZ1B5Y0xaOGk5Q2dxdV9WMERENi1oc2Y2dw?oc=5",
+        "published_at": "2026-12-30T07:49:00+00:00",
+        "report_count": 1,
         "reports": [
           {
-            "source": "TVB 無綫新聞",
-            "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
-            "published_at": "2026-12-28T13:10:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Google News HK",
-            "title": "香港飛鵝山發生致命工業意外 一死者疑為非法勞工 - www.hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54d0tiVFlKdGVxdEFtS3RfNG1RbVVFRWVkaDFibnktdWdBRmlYcDdTeElZYmRqanl2bVc4NTZsUF9BY05SRnE3YVJwV1ZMNkdfbk9FR0hLUGlfbmZmeU9PVngxZnhhU2Frb2wtQ2dSSQ?oc=5",
-            "published_at": "2026-12-28T13:38:00+00:00",
+            "source": "香港基建工程新聞",
+            "title": "6號幹線全綫通車效應 外區客618.8萬購怡心園套3房戶|香港經濟日報 - 地產站",
+            "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQTTJWOEJXb0l5TGhrSVdmeDNfY1ByNEdLanJQZkZrSURGOWtDQzFjRzgzWC1GaEczY1VWVDRKUHk1QlpHWE5YTUdQbFBQTnU0UVNMNVRXdTVQMldtRVRHVkJJanY4Z0dIWVNKVnY2OHpGanVsbURJRHZxcjRCNnVDUzhDTnZ4NXJKNFVla2ZSWDRIV0QzMEtlVksxSE53SWNiM281WDlVa3NWS2VwVkpHUVprWmItOWJKZENvREtIRmxxcUVGQ09qM0s5cXRtbEZVaF9YdVRuNjMyX0RQYTV4dDdWcEhXY094b25GMDZ3WWtVekN0QmJHbUVMYm1IbXk0WkNFcGJpNHF6ZEVjOXZ3RTROSFhNUWxVX2ZaTHNrQUlmNHhocmwyVG1XS0pwb21fZlNOaDFqOGlJZ1B5Y0xaOGk5Q2dxdV9WMERENi1oc2Y2dw?oc=5",
+            "published_at": "2026-12-30T07:49:00+00:00",
             "tier": "media"
           }
-        ],
-        "sources_list": [
-          "TVB 無綫新聞",
-          "Google News HK"
         ]
       }
     },
@@ -366,48 +519,6 @@ window.WISER_NEWS_DATA = {
         ]
       },
       "properties": {
-        "id": "46d378661af1626c",
-        "title": "港鐵︰為配合警方行動 九龍塘站A1、A2及E出入口暫關閉",
-        "summary": "警方表示，早上約11時35分接報，在港鐵九龍塘站大堂發現可疑行李，警方爆炸品處理課人員到場了解。 港鐵為配合警方行動，九龍塘站A1、A2及E出入口暫時關閉，呼籲乘客使用其他出入口。 編輯：黃佩珊",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "九龍塘站",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 821732,
-        "hk80_easting": 836863,
-        "nearest_lamppost": "AA3112 (28m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883376-20261230.htm",
-        "published_at": "2026-12-30T05:49:21+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "港鐵︰為配合警方行動 九龍塘站A1、A2及E出入口暫關閉",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883376-20261230.htm",
-            "published_at": "2026-12-30T04:07:18+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "RTHK 本地新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.18265,
-          22.33464
-        ]
-      },
-      "properties": {
         "id": "254558aa0435585c",
         "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
         "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
@@ -487,6 +598,39 @@ window.WISER_NEWS_DATA = {
         "sources_list": [
           "RTHK 本地新聞",
           "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "1f0da93f87c84e99",
+        "title": "香港由北向「新」——北部都會區建設加速度 - 中央政府驻港联络办",
+        "summary": "香港由北向「新」——北部都會區建設加速度 &nbsp;&nbsp; 中央政府驻港联络办",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZnpCZ0RlQngxVlpia05rc0lGR2ZjZmU3ajFrSjJKa3A1azU1MENfZ3ExZkVic2tzcDQyRG42amhRX3RrZllmWGFZNVpVZkJrdFhlZ2NYX1hQUjFuOG1PbkdRRUVuajdFc0pBdVQ0ZDg4Vkx2MFVVUkJuSG5NLWpuUzVHajFabU1qMXdFbXVQdGZLSjJGdzVQMXFHWktFLTBQVlE?oc=5",
+        "published_at": "2026-12-30T02:51:30+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "香港由北向「新」——北部都會區建設加速度 - 中央政府驻港联络办",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZnpCZ0RlQngxVlpia05rc0lGR2ZjZmU3ajFrSjJKa3A1azU1MENfZ3ExZkVic2tzcDQyRG42amhRX3RrZllmWGFZNVpVZkJrdFhlZ2NYX1hQUjFuOG1PbkdRRUVuajdFc0pBdVQ0ZDg4Vkx2MFVVUkJuSG5NLWpuUzVHajFabU1qMXdFbXVQdGZLSjJGdzVQMXFHWktFLTBQVlE?oc=5",
+            "published_at": "2026-12-30T02:51:30+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -1044,6 +1188,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-29T20:30:34+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "Yahoo 香港新聞"
         ]
       }
     },
@@ -1278,6 +1425,42 @@ window.WISER_NEWS_DATA = {
           "Facebook 公開貼文",
           "香港基建工程新聞",
           "Instagram 公開貼文"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "41094740d7efb7af",
+        "title": "飛鵝山工業意外｜據悉六名黑工來自福建 工程師指擋土牆底部被偷空致塌下 - TVB",
+        "summary": "飛鵝山工業意外｜據悉六名黑工來自福建 工程師指擋土牆底部被偷空致塌下 &nbsp;&nbsp; TVB",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPREkzSHY1cjdwOHdtSjNzNTJHQnlXZ0ZENWpiX0RuSUZXellxUlg1VDZWQnBfVkl2Nng0aWhleTNtdW5IZVRTRHMxek1mSnJXQ19lb2ZBcHNaSUd3V0hyckk1ODYxTVI4VjVYZlFCZXhEcms2MjNhYTBIdDg3UEVEU3AwN2RZTXp0eTlMcmM5aURadG5TSV9DTG8wUGtRYWRKXzE0TUQ2SWNNN09MRHdCRU5OWHRacndYVWljQnhQSThhM3hsTGlsTHFsV3Q1Q3hZMHJ0Yks1MU81WFVjdkx6cGN2ZGV5eThQeHpKTlZHajBmbVg0SjI1cC0xbkw2WVFDeHdreHFoWlZvWF96NzRyN1V3STJWZGhGaldHbEI5OGhjM2YzYXdJaExtazdLbjRZelZscXNXaDFWbmRJT2xvem50QzdDQWhGVEpvbkprVTNuMHMwNFFycXJxRmhWd0w2a0VEeWNQWGtMcW8xSVlHZnpNTFlSU0R0NmdFaFo0OU1iSk5GM0hMai1aUFVPUnd1c2s2ZXBLdUh0S29qbXM4dXNMU2FtcXRfb1ZBejBuckU0c0pRV05wdlUxMDlCcTRob0dwWVhpMA?oc=5",
+        "published_at": "2026-12-29T14:13:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外｜據悉六名黑工來自福建 工程師指擋土牆底部被偷空致塌下 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPREkzSHY1cjdwOHdtSjNzNTJHQnlXZ0ZENWpiX0RuSUZXellxUlg1VDZWQnBfVkl2Nng0aWhleTNtdW5IZVRTRHMxek1mSnJXQ19lb2ZBcHNaSUd3V0hyckk1ODYxTVI4VjVYZlFCZXhEcms2MjNhYTBIdDg3UEVEU3AwN2RZTXp0eTlMcmM5aURadG5TSV9DTG8wUGtRYWRKXzE0TUQ2SWNNN09MRHdCRU5OWHRacndYVWljQnhQSThhM3hsTGlsTHFsV3Q1Q3hZMHJ0Yks1MU81WFVjdkx6cGN2ZGV5eThQeHpKTlZHajBmbVg0SjI1cC0xbkw2WVFDeHdreHFoWlZvWF96NzRyN1V3STJWZGhGaldHbEI5OGhjM2YzYXdJaExtazdLbjRZelZscXNXaDFWbmRJT2xvem50QzdDQWhGVEpvbkprVTNuMHMwNFFycXJxRmhWd0w2a0VEeWNQWGtMcW8xSVlHZnpNTFlSU0R0NmdFaFo0OU1iSk5GM0hMai1aUFVPUnd1c2s2ZXBLdUh0S29qbXM4dXNMU2FtcXRfb1ZBejBuckU0c0pRV05wdlUxMDlCcTRob0dwWVhpMA?oc=5",
+            "published_at": "2026-12-29T08:13:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞"
         ]
       }
     },
@@ -2008,42 +2191,6 @@ window.WISER_NEWS_DATA = {
       "type": "Feature",
       "geometry": null,
       "properties": {
-        "id": "41094740d7efb7af",
-        "title": "飛鵝山工業意外｜據悉六名黑工來自福建 工程師指擋土牆底部被偷空致塌下 - TVB",
-        "summary": "飛鵝山工業意外｜據悉六名黑工來自福建 工程師指擋土牆底部被偷空致塌下 &nbsp;&nbsp; TVB",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPREkzSHY1cjdwOHdtSjNzNTJHQnlXZ0ZENWpiX0RuSUZXellxUlg1VDZWQnBfVkl2Nng0aWhleTNtdW5IZVRTRHMxek1mSnJXQ19lb2ZBcHNaSUd3V0hyckk1ODYxTVI4VjVYZlFCZXhEcms2MjNhYTBIdDg3UEVEU3AwN2RZTXp0eTlMcmM5aURadG5TSV9DTG8wUGtRYWRKXzE0TUQ2SWNNN09MRHdCRU5OWHRacndYVWljQnhQSThhM3hsTGlsTHFsV3Q1Q3hZMHJ0Yks1MU81WFVjdkx6cGN2ZGV5eThQeHpKTlZHajBmbVg0SjI1cC0xbkw2WVFDeHdreHFoWlZvWF96NzRyN1V3STJWZGhGaldHbEI5OGhjM2YzYXdJaExtazdLbjRZelZscXNXaDFWbmRJT2xvem50QzdDQWhGVEpvbkprVTNuMHMwNFFycXJxRmhWd0w2a0VEeWNQWGtMcW8xSVlHZnpNTFlSU0R0NmdFaFo0OU1iSk5GM0hMai1aUFVPUnd1c2s2ZXBLdUh0S29qbXM4dXNMU2FtcXRfb1ZBejBuckU0c0pRV05wdlUxMDlCcTRob0dwWVhpMA?oc=5",
-        "published_at": "2026-12-29T08:13:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "飛鵝山工業意外｜據悉六名黑工來自福建 工程師指擋土牆底部被偷空致塌下 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPREkzSHY1cjdwOHdtSjNzNTJHQnlXZ0ZENWpiX0RuSUZXellxUlg1VDZWQnBfVkl2Nng0aWhleTNtdW5IZVRTRHMxek1mSnJXQ19lb2ZBcHNaSUd3V0hyckk1ODYxTVI4VjVYZlFCZXhEcms2MjNhYTBIdDg3UEVEU3AwN2RZTXp0eTlMcmM5aURadG5TSV9DTG8wUGtRYWRKXzE0TUQ2SWNNN09MRHdCRU5OWHRacndYVWljQnhQSThhM3hsTGlsTHFsV3Q1Q3hZMHJ0Yks1MU81WFVjdkx6cGN2ZGV5eThQeHpKTlZHajBmbVg0SjI1cC0xbkw2WVFDeHdreHFoWlZvWF96NzRyN1V3STJWZGhGaldHbEI5OGhjM2YzYXdJaExtazdLbjRZelZscXNXaDFWbmRJT2xvem50QzdDQWhGVEpvbkprVTNuMHMwNFFycXJxRmhWd0w2a0VEeWNQWGtMcW8xSVlHZnpNTFlSU0R0NmdFaFo0OU1iSk5GM0hMai1aUFVPUnd1c2s2ZXBLdUh0S29qbXM4dXNMU2FtcXRfb1ZBejBuckU0c0pRV05wdlUxMDlCcTRob0dwWVhpMA?oc=5",
-            "published_at": "2026-12-29T08:13:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "TVB 無綫新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
         "id": "888b18f578c385c4",
         "title": "【香港「興」觀察｜香港由北向「新」——北部都會區建設加速度】「我們的目標是讓『香港製造』的品牌走向世界。」在河套深港科技創新合作區香港園區（簡稱「河套香港園區」）的濕實驗室大樓裡，元化智能科技（香港）有限公司董事長李艾俐談及公司自主研發的手術機器人時說。 經香港特區政府重點引進，元化智能在河套香港園區布局國際總部及研發、生產業務。一批批「香港製造」的高端醫療器械將從這裡走向本地醫院與海外市場，成為北部都會區科創生態加速成型的生動縮影。 如今的北都，建設提速，法例落地，生態初顯。香港特區政府發展局局長寧漢豪表示，今年北都發展「落地創新，全面推進」。正如2026年施政報告所言，北都「已經不只是一張藍圖，而是開始落地見效，陸續進入收成期」。（記者舒娜、賀小童） 詳細閱讀：http://xhtxs.cn/bhzx #新華社 #新華香港 #香港 #北部都會區 #香港製造 #河套 #深港 - Facebook",
         "summary": "【香港「興」觀察｜香港由北向「新」——北部都會區建設加速度】「我們的目標是讓『香港製造』的品牌走向世界。」在河套深港科技創新合作區香港園區（簡稱「河套香港園區」）的濕實驗室大樓裡，元化智能科技（香港）",
@@ -2189,6 +2336,45 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9964,
+          22.36691
+        ]
+      },
+      "properties": {
+        "id": "d552d74ac9319394",
+        "title": "青龍大橋「大橋旅遊」元素曝光 研開放升降機 人工島設餐飲配套 從專訪可看到政府研究方向為透過執整既有設施變成向公眾開放，而且集中在需要在大興土木的青龍頭一端，北大嶼一端未見著墨 至於需要額外興建的新設施，政府似乎沒有甚麼誘因 //…路政署署長邱國 - Instagram",
+        "summary": "青龍大橋「大橋旅遊」元素曝光 研開放升降機 人工島設餐飲配套 從專訪可看到政府研究方向為透過執整既有設施變成向公眾開放，而且集中在需要在大興土木的青龍頭一端，北大嶼一端未見著墨 至於需要額外興建的新設",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "青龍大橋",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 825316,
+        "hk80_easting": 817680,
+        "nearest_lamppost": "FA3859 (80m)",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VR3k1YTJUSm04TE5DZ1czTDBBcFoyQUMzLUpaUGZ2X0FHOEd2TXd6NXJoQWo2Ui04T3gzNVFoVmdtMXFNa2MzZExkMVQwRVA3RFE?oc=5",
+        "published_at": "2026-12-29T06:57:51+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "青龍大橋「大橋旅遊」元素曝光 研開放升降機 人工島設餐飲配套 從專訪可看到政府研究方向為透過執整既有設施變成向公眾開放，而且集中在需要在大興土木的青龍頭一端，北大嶼一端未見著墨 至於需要額外興建的新設施，政府似乎沒有甚麼誘因 //…路政署署長邱國 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VR3k1YTJUSm04TE5DZ1czTDBBcFoyQUMzLUpaUGZ2X0FHOEd2TXd6NXJoQWo2Ui04T3gzNVFoVmdtMXFNa2MzZExkMVQwRVA3RFE?oc=5",
+            "published_at": "2026-12-29T06:57:51+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "46914c262fcbe618",
@@ -2217,6 +2403,56 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-29T05:57:46+00:00",
             "tier": "media"
           }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16843,
+          22.44724
+        ]
+      },
+      "properties": {
+        "id": "5d3a6865bc59ca9a",
+        "title": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
+        "summary": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "大埔廣安大廈",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 834201,
+        "hk80_easting": 835399,
+        "nearest_lamppost": "AE0242 (72m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229050454547-1229_00822_001.html",
+        "published_at": "2026-12-29T05:34:42+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229050454547-1229_00822_001.html",
+            "published_at": "2026-12-28T22:31:59.521195+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "大埔廣安大廈停電逾一日 護老院局部復電 居民出入「撐樓梯」叫苦 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNU094dVJLcWdDcGV0bTlnR3VZbmh5aFhUSUg2N1JpTTFoUUR6SndFRXdrM2owWXd3SnhmSHJwWWZUcU1FaHFmWUtQUmZPaFA3Vl84ZlROMk5zbmVRQkhmSmlzeGgtLVZiYlljQ1VWeGZIeFVrQ2FMS3Y3MFpZTmNuZi1NdEhfYjBIajkxclBoZzZiWE1mT2g1SVVJRWcxWkRveVUxLWFJMTNXOWRveXFnenhJV2g5bmxtYXhvclMyQldYQUtIY05Xc0hsREQyY1dFa2puMHRVYXZsdkVSMkFFWi01SlBXV3V5bDMwV1NoRW0wTUtsTkJSWFJ5Y0gwdkZEZU9GWjhPdFF1TzJ6S3FMRUZva1gxLWF2OWRoODhFdGVZYTUxd1MyV0VGNFZOM0c1R2R6QnZSenlnQXpUMkxNQ0hjRlNlMDIwS05hWGZVMFhrblFUdUZiREpsOVM0NzVfNWFMTjBRdWVOcXhtSVhaN3pIMEdyR1lCOXp3OTMtWVZhODlkTndPQU1vdG1JTzdQcWQ5cjAxdDFJaklJOWxib292eVJKT1RzSEFRZTdLUzJOVjZlOUVYTnRaYUw?oc=5",
+            "published_at": "2026-12-29T04:35:39+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "星島頭條"
         ]
       }
     },
@@ -2256,56 +2492,6 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-29T05:32:55+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.16843,
-          22.44724
-        ]
-      },
-      "properties": {
-        "id": "5d3a6865bc59ca9a",
-        "title": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
-        "summary": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
-        "category": "power",
-        "priority": "P2",
-        "department": "機電工程署 / 中電 / 港燈",
-        "location_name": "大埔廣安大廈",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 834201,
-        "hk80_easting": 835399,
-        "nearest_lamppost": "AE0242 (72m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229050454547-1229_00822_001.html",
-        "published_at": "2026-12-29T05:15:00+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "大埔廣安大廈停電逾20句鐘供電無期 3層老人院過百長者捱夜凍冰冰",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229050454547-1229_00822_001.html",
-            "published_at": "2026-12-28T22:31:59.521195+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "星島頭條",
-            "title": "大埔廣安大廈停電逾一日 護老院局部復電 居民出入「撐樓梯」叫苦 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNU094dVJLcWdDcGV0bTlnR3VZbmh5aFhUSUg2N1JpTTFoUUR6SndFRXdrM2owWXd3SnhmSHJwWWZUcU1FaHFmWUtQUmZPaFA3Vl84ZlROMk5zbmVRQkhmSmlzeGgtLVZiYlljQ1VWeGZIeFVrQ2FMS3Y3MFpZTmNuZi1NdEhfYjBIajkxclBoZzZiWE1mT2g1SVVJRWcxWkRveVUxLWFJMTNXOWRveXFnenhJV2g5bmxtYXhvclMyQldYQUtIY05Xc0hsREQyY1dFa2puMHRVYXZsdkVSMkFFWi01SlBXV3V5bDMwV1NoRW0wTUtsTkJSWFJ5Y0gwdkZEZU9GWjhPdFF1TzJ6S3FMRUZva1gxLWF2OWRoODhFdGVZYTUxd1MyV0VGNFZOM0c1R2R6QnZSenlnQXpUMkxNQ0hjRlNlMDIwS05hWGZVMFhrblFUdUZiREpsOVM0NzVfNWFMTjBRdWVOcXhtSVhaN3pIMEdyR1lCOXp3OTMtWVZhODlkTndPQU1vdG1JTzdQcWQ5cjAxdDFJaklJOWxib292eVJKT1RzSEFRZTdLUzJOVjZlOUVYTnRaYUw?oc=5",
-            "published_at": "2026-12-29T04:35:39+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "星島頭條"
         ]
       }
     },
@@ -9160,10 +9346,10 @@ window.WISER_NEWS_DATA = {
         "nearest_lamppost": "DF2052 (39m)",
         "source": "星島頭條",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNRDdJbWswemtvcmc2M1dFSG5QeFpZQnM2dk5md3A5TS1MTXNJaDE1alAyenExVDVkWFN2YzlJVXh0NUppWjNDR29HMC0yX1lOWDAwSFJ1TFdrendzY1N2cWpqdTczWTJPcFZwa2g1X3AtYUE4X2FTUE1PR3Y2eTJRZXNTMkxTYlJaVEhDVWdXcVh0eFFsZjZkaEV1YllSaDVXajVTZHpWT2QtcGdlVkNybEZJaDZLMzVYUm40QkwxUFVDZ21nLThvWllLbkJLajVVU3djMWo5RDJpU2RfRzJXU2tqa1dSVUltaWZyWnc2aVkzWjg0NkM3LUt0Q3pXdGI1QzNFOWZaR3RmMkJDNzlnUVpLOWlhRnFHMU9tQk9XMW5pZ0ZQcmxIb1BqUDFZXzQ1N2dZbEh0WUF4S0NWbFZRdTlIVFZiOTlGMloxTU45aGNmOWRFZlAwYXBQN0dwQ1h0T3ViYUQtWmF4U3hucF93NVNVUlVnVFFjVFpmQjBOakFoRlQyNVJTMnlaUzk2ODRxZzhBR1VubDg5MkRzNE9lcUdzZWNpMG5lZEh2Zkw2bVhSdHBoSjVWeGtiN1RLR3JoWl9JVEc2eGljRFBvWmpNZjJScFV2TlJFYUd1T1JOeEJfelNpUDk2TnR3VXMtX25DUFJPQ0ZKcDFEWnYzY1ZTNXc2MnZmN2FidDBXZmg4SXNTdVFva0E?oc=5",
         "published_at": "2026-12-24T03:10:43+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "星島頭條",
@@ -9171,7 +9357,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNRDdJbWswemtvcmc2M1dFSG5QeFpZQnM2dk5md3A5TS1MTXNJaDE1alAyenExVDVkWFN2YzlJVXh0NUppWjNDR29HMC0yX1lOWDAwSFJ1TFdrendzY1N2cWpqdTczWTJPcFZwa2g1X3AtYUE4X2FTUE1PR3Y2eTJRZXNTMkxTYlJaVEhDVWdXcVh0eFFsZjZkaEV1YllSaDVXajVTZHpWT2QtcGdlVkNybEZJaDZLMzVYUm40QkwxUFVDZ21nLThvWllLbkJLajVVU3djMWo5RDJpU2RfRzJXU2tqa1dSVUltaWZyWnc2aVkzWjg0NkM3LUt0Q3pXdGI1QzNFOWZaR3RmMkJDNzlnUVpLOWlhRnFHMU9tQk9XMW5pZ0ZQcmxIb1BqUDFZXzQ1N2dZbEh0WUF4S0NWbFZRdTlIVFZiOTlGMloxTU45aGNmOWRFZlAwYXBQN0dwQ1h0T3ViYUQtWmF4U3hucF93NVNVUlVnVFFjVFpmQjBOakFoRlQyNVJTMnlaUzk2ODRxZzhBR1VubDg5MkRzNE9lcUdzZWNpMG5lZEh2Zkw2bVhSdHBoSjVWeGtiN1RLR3JoWl9JVEc2eGljRFBvWmpNZjJScFV2TlJFYUd1T1JOeEJfelNpUDk2TnR3VXMtX25DUFJPQ0ZKcDFEWnYzY1ZTNXc2MnZmN2FidDBXZmg4SXNTdVFva0E?oc=5",
             "published_at": "2026-12-24T03:10:43+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "港鐵通宵巴士延長服務 中環/尖沙咀/西九封路 平安夜交通安排一文睇 運輸署提醒市民，為配合平安夜及聖誕節的節慶活動，12月24及25日將實施特別交通及運輸安排。點新聞梳理道路封閉、公共運輸服務調整詳情，一文睇清。 道路封閉 中環、尖沙咀及西九文化區一帶 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EaXlLT3I4aTVQZHNUaUxDcW51akdYTDV0RnZXZFdwQXhpY0RFejNVY0l2QjVpa3dJaTZRVTBCU0dJX3N1ZFVVbnVYVy1WMDh6VHc?oc=5",
+            "published_at": "2026-12-24T02:30:05+00:00",
+            "tier": "social"
           }
+        ],
+        "sources_list": [
+          "星島頭條",
+          "Instagram 公開貼文"
         ]
       }
     },
