@@ -1,15 +1,129 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-30T02:45:36.931836+00:00",
-    "total_records": 334,
-    "mapped_records": 218,
-    "unmapped_records": 116,
-    "new_events": 8,
-    "merged_reports": 37,
+    "generated_at": "2026-12-30T04:50:13.163100+00:00",
+    "total_records": 337,
+    "mapped_records": 219,
+    "unmapped_records": 118,
+    "new_events": 3,
+    "merged_reports": 38,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18265,
+          22.33464
+        ]
+      },
+      "properties": {
+        "id": "46d378661af1626c",
+        "title": "港鐵︰為配合警方行動 九龍塘站A1、A2及E出入口暫關閉",
+        "summary": "警方表示，早上約11時35分接報，在港鐵九龍塘站大堂發現可疑行李，警方爆炸品處理課人員到場了解。 港鐵為配合警方行動，九龍塘站A1、A2及E出入口暫時關閉，呼籲乘客使用其他出入口。 編輯：黃佩珊",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "九龍塘站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821732,
+        "hk80_easting": 836863,
+        "nearest_lamppost": "AA3112 (28m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883376-20261230.htm",
+        "published_at": "2026-12-30T04:07:18+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "港鐵︰為配合警方行動 九龍塘站A1、A2及E出入口暫關閉",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883376-20261230.htm",
+            "published_at": "2026-12-30T04:07:18+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18265,
+          22.33464
+        ]
+      },
+      "properties": {
+        "id": "254558aa0435585c",
+        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "九龍塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 821732,
+        "hk80_easting": 836863,
+        "nearest_lamppost": "AA3112 (28m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+        "published_at": "2026-12-30T03:04:20+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+            "published_at": "2026-12-29T03:43:50+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "ba7eb873a83c096c",
+        "title": "公司與芙蓉泌村集團同一地址註冊 吳傑莊稱近年已沒參與營運",
+        "summary": "飛鵝山芙蓉泌村日前發生致命工業意外，一名懷疑非法勞工死亡，持有涉事地段的「芙蓉泌村集團」，與立法會議員吳傑莊出任股東的「高諾國際」為同一註冊地址。吳傑莊表示，「高諾國際」是多年前已成立的一家創投科技孵",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883364-20261230.htm",
+        "published_at": "2026-12-30T02:54:59+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "公司與芙蓉泌村集團同一地址註冊 吳傑莊稱近年已沒參與營運",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883364-20261230.htm",
+            "published_at": "2026-12-30T02:54:59+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -301,7 +415,7 @@
         "has_social": false,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1883352-20261230.htm",
         "published_at": "2026-12-30T01:35:39+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -309,6 +423,50 @@
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1883352-20261230.htm",
             "published_at": "2026-12-30T01:35:39+00:00",
             "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷｜ 芙蓉泌村集團與吳傑莊公司共用辦公室　股東有關聯",
+            "url": "https://www.hk01.com/01偵查/60427096/飛鵝山工傷-芙蓉泌村集團與吳傑莊公司共用辦公室-股東有關聯",
+            "published_at": "2026-12-29T14:12:51+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b1c23c2df4fe51d7",
+        "title": "（突發！！！）動漫節捽碟個女仔琴晚自殺 - LIHKG 討論區",
+        "summary": "（突發！！！）動漫節捽碟個女仔琴晚自殺 &nbsp;&nbsp; LIHKG 討論區",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "LIHKG 連登",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MQkFmTEF5QTdNM19LRDVSM2xMbDhEU0hDbU1XSWhRbWhYeEVnWXBVaTM2Z0FpUVNhRzZoQlVIU2RaYTBWUjUwSnVscEZycjBm?oc=5",
+        "published_at": "2026-12-30T01:20:28+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "LIHKG 連登",
+            "title": "（突發！！！）動漫節捽碟個女仔琴晚自殺 - LIHKG 討論區",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MQkFmTEF5QTdNM19LRDVSM2xMbDhEU0hDbU1XSWhRbWhYeEVnWXBVaTM2Z0FpUVNhRzZoQlVIU2RaYTBWUjUwSnVscEZycjBm?oc=5",
+            "published_at": "2026-12-30T01:20:28+00:00",
+            "tier": "social"
           }
         ]
       }
@@ -624,10 +782,10 @@
         "nearest_lamppost": "AF1960 (119m)",
         "source": "政府新聞公報",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000014.htm",
-        "published_at": "2026-12-29T16:17:21+00:00",
-        "report_count": 2,
+        "published_at": "2026-12-29T16:26:19+00:00",
+        "report_count": 3,
         "reports": [
           {
             "source": "政府新聞公報",
@@ -642,11 +800,19 @@
             "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOSVhwNzNLWmJtM2ZSdTJTYlJoXzczTTZpanQyYkhyWFVWS0dYTUdYdDNlNGkwd0dOUEVBaXEzTjVWdmNQYkJOek81QXFrWHBaRkU3TVVydjRIbC0tdnBFUVRuMU5iTXFUY3FIdGNvMEcxSnVleWRNMUdfQjBOQW5QY1JkbW1XN2YxRk5vSmZJd3Q2SjJJaThfdUt4bDkzTjJ3RDh6VGYzVGtwdFVVaUVsZHdCMkEwYjlEWlZQTnVSVUw1QkdCWVhsZXN6bnhRNGJHbTFnNnFiVUZjRWxpSy1Ra3piZnJDTHRTMDdZZ1BNTzE0Y2ZPM2MwMXA0MFNYT2p6MlVOMS1pQ0Vkc2lrcXVISXlXczE4QzdCYnBYdjdCYmRjbHlkZVJjS0V4Zk5RazJOYnpOY1RRb25pTWt0UUFDOW5nYk1mSVpKRWtzQkZRa3hEd3hES1R6dHlyN04tNHFUbFpOdmFCUXBjaThvNkFjVHlpNWlpYS1RY2kzYlZWbm9LRUtHdVI0UnVUbkhjTzEyUVJHbElXTlB4VDEwNXRrNTRqR3FpSERQdTFpek50WGZZZw?oc=5",
             "published_at": "2026-12-29T11:21:00+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【飛鵝山黑工亡 地主涉詐騙園區】 飛鵝山芙蓉泌村奪命工業意外，有六名黑工進行未經批准的斜坡工程，致一名黑工被活埋。警方以涉嫌誤殺等罪名，拘捕涉事土地的業主為「芙蓉泌村集團有限公司」唯一董事王丁本（WANG Benson），並通緝公司另外兩名股東。《香港01》 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwYVp4cGx5Y0N6Q09vZUtZRkNXc3RnOGs5S3VxNFBqV1dYSERiSUh1aVUyZ0I4VkMxVVF6VDFnQ1R0M3B5Z2dtSUFjWnlZSzVaeHc?oc=5",
+            "published_at": "2026-12-29T16:26:19+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "政府新聞公報",
-          "TVB 無綫新聞"
+          "TVB 無綫新聞",
+          "Instagram 公開貼文"
         ]
       }
     },
@@ -801,48 +967,6 @@
         "sources_list": [
           "TVB 無綫新聞",
           "Google News HK"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.18265,
-          22.33464
-        ]
-      },
-      "properties": {
-        "id": "254558aa0435585c",
-        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "九龍塘",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 821732,
-        "hk80_easting": 836863,
-        "nearest_lamppost": "AA3112 (28m)",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-        "published_at": "2026-12-29T14:12:51+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-            "published_at": "2026-12-29T03:43:50+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "HK01 香港01"
         ]
       }
     },
