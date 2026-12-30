@@ -1,15 +1,153 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-29T22:29:43.841223+00:00",
-    "total_records": 322,
-    "mapped_records": 211,
-    "unmapped_records": 111,
-    "new_events": 0,
-    "merged_reports": 11,
+    "generated_at": "2026-12-30T00:41:40.089827+00:00",
+    "total_records": 326,
+    "mapped_records": 212,
+    "unmapped_records": 114,
+    "new_events": 4,
+    "merged_reports": 33,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "a4e6438e50870ceb",
+        "title": "立法會議員譚鎮國：北部都會區發展成果漸現 聚焦惠民實務 - Singtaousa",
+        "summary": "立法會議員譚鎮國：北部都會區發展成果漸現 聚焦惠民實務 &nbsp;&nbsp; Singtaousa",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaEstdzloZzNpVWQ0R3lMcUp2blNRYUpmSnNEUHlZeHJYOGJFQ29PcDVCOV9PRUVUSndFTnNrOHpiZFVUNGdZQVVMdG81S3FRTkdEdnJrd2RKSGdOYlNTYXZ2aXdhUDhObVBzbTRoWGpPNUN5UUhfalZrUDl0LUVNN2pTYzAyTlh5Z3UzQ1VkbXNaTEJmckZPMg?oc=5",
+        "published_at": "2026-12-30T00:22:37+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "立法會議員譚鎮國：北部都會區發展成果漸現 聚焦惠民實務 - Singtaousa",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaEstdzloZzNpVWQ0R3lMcUp2blNRYUpmSnNEUHlZeHJYOGJFQ29PcDVCOV9PRUVUSndFTnNrOHpiZFVUNGdZQVVMdG81S3FRTkdEdnJrd2RKSGdOYlNTYXZ2aXdhUDhObVBzbTRoWGpPNUN5UUhfalZrUDl0LUVNN2pTYzAyTlh5Z3UzQ1VkbXNaTEJmckZPMg?oc=5",
+            "published_at": "2026-12-30T00:22:37+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "f83b602851e40216",
+        "title": "好多疑團 【緊貼 01新聞 】全文：https://www.hk01.com/sns/article/60427038?utm_medium=Social&utm_source=fbpost&utm_campaign=mama #飛鵝山工傷 #芙蓉泌 #黑工 #01突發 #01新聞 #香港01 ---------------------------------------------------- 下載《香港01》App，瀏覽更多中外政經時事、廣集評論、深入偵查！ 立即下載 →https://hk01.app.link/App_FBHK01 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
+        "summary": "好多疑團 【緊貼 01新聞 】全文：https://www.hk01.com/sns/article/60427038?utm_medium=Social&utm_source=fbpost&utm_",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiowZBVV95cUxPVWRySzZIN1VadFlWNi1uOWkyamw1RFJBUTRpMlctMzR2OHhfTmNFeGxmbGE5VXNnVm9mWDZHTElUQVhLaXhxNTJWRF9vS0RXVnB3ams5bnk0endHN1FndTNlZW9uUER3cm9CTzBuN3NBbTZvUUNhQUdQcWpNQk5XVFllQ3o5Wm5ZSEZWM1NKWWV6U2N2cnMxVVZvazZJUlRuZ2RlOWpKRVRFVUxLV3ZycFpTSTVmSHZubHVZYXlSNTM1Y3BESG5wbmJmSmxudjh2VUY3RGNtSlVpcEVrMVBtOFdLc0tuekVHby0xRzJIaFFXdWZMVzRqLUV6QkNLdl85bVpoXzRaSTllSEY3bDJ0U1lxbzJEQXBlTk5jVzN0WXpHSVl1WkRNZGltNG13d1NISmswRER3clEySTRHcEtzWUU0WXU2cjBhQ0pIb3hEVU5RbjIzV25WSmRvTW9YZk15Z1prMmE3S3QyR1FNUENhaDRQajlib21XcnVlMXltY2NoeU5BZW1CRXVCTGRKcks3NXB1YVRtYlQ4ZW9Dc2NsSUtlZHl1UjhnZDZjT3UwMkRkUHFxQ1cwYUxmNTRBNVdWYTR2RFhhM29kUlBlTXBtaWhtV2tfWDN6eFdfY1ZINlp0RUpCWGkyWmlHR1RwZ0JQMUpZVTloVUdEUm43ak4wSF9zY01TMTFGOEtwVkQtcTRVc0ZPZU9zVGFiQmZORzc5SFJyMkM0SzZpNlQ2cWpmMjdyQVJ3dlZ2eTJHdWd3bHFhclNzX0U4SHVsVnVNS2NSR0FMQ3dkWDJsRDhCdEh4aFVoX1ZYVjA1LVhjb2VRUURDZE5Dc3Uwd0FCekhuX3VlS0UwXzlnTlhHMklrRVZuZXpVOEVaS1REY1pGN0lmUGhZSzRHLUJoWmNXeG5EeFNqMTN4NGd2M0psajFma2JNZG1TNHpCNHFwaFV0dGNuN0NLVHZIV0FoQk5xMHpESEpsM01HcGR4Q25TdFdEZk13UDNQUEJSd2NudDh3ZVF4ZDM3anNzanhyMHFONF9FekdzWXU0ODdsUzNpbVBOTjRYOFo2VQ?oc=5",
+        "published_at": "2026-12-30T00:20:02+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "好多疑團 【緊貼 01新聞 】全文：https://www.hk01.com/sns/article/60427038?utm_medium=Social&utm_source=fbpost&utm_campaign=mama #飛鵝山工傷 #芙蓉泌 #黑工 #01突發 #01新聞 #香港01 ---------------------------------------------------- 下載《香港01》App，瀏覽更多中外政經時事、廣集評論、深入偵查！ 立即下載 →https://hk01.app.link/App_FBHK01 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiowZBVV95cUxPVWRySzZIN1VadFlWNi1uOWkyamw1RFJBUTRpMlctMzR2OHhfTmNFeGxmbGE5VXNnVm9mWDZHTElUQVhLaXhxNTJWRF9vS0RXVnB3ams5bnk0endHN1FndTNlZW9uUER3cm9CTzBuN3NBbTZvUUNhQUdQcWpNQk5XVFllQ3o5Wm5ZSEZWM1NKWWV6U2N2cnMxVVZvazZJUlRuZ2RlOWpKRVRFVUxLV3ZycFpTSTVmSHZubHVZYXlSNTM1Y3BESG5wbmJmSmxudjh2VUY3RGNtSlVpcEVrMVBtOFdLc0tuekVHby0xRzJIaFFXdWZMVzRqLUV6QkNLdl85bVpoXzRaSTllSEY3bDJ0U1lxbzJEQXBlTk5jVzN0WXpHSVl1WkRNZGltNG13d1NISmswRER3clEySTRHcEtzWUU0WXU2cjBhQ0pIb3hEVU5RbjIzV25WSmRvTW9YZk15Z1prMmE3S3QyR1FNUENhaDRQajlib21XcnVlMXltY2NoeU5BZW1CRXVCTGRKcks3NXB1YVRtYlQ4ZW9Dc2NsSUtlZHl1UjhnZDZjT3UwMkRkUHFxQ1cwYUxmNTRBNVdWYTR2RFhhM29kUlBlTXBtaWhtV2tfWDN6eFdfY1ZINlp0RUpCWGkyWmlHR1RwZ0JQMUpZVTloVUdEUm43ak4wSF9zY01TMTFGOEtwVkQtcTRVc0ZPZU9zVGFiQmZORzc5SFJyMkM0SzZpNlQ2cWpmMjdyQVJ3dlZ2eTJHdWd3bHFhclNzX0U4SHVsVnVNS2NSR0FMQ3dkWDJsRDhCdEh4aFVoX1ZYVjA1LVhjb2VRUURDZE5Dc3Uwd0FCekhuX3VlS0UwXzlnTlhHMklrRVZuZXpVOEVaS1REY1pGN0lmUGhZSzRHLUJoWmNXeG5EeFNqMTN4NGd2M0psajFma2JNZG1TNHpCNHFwaFV0dGNuN0NLVHZIV0FoQk5xMHpESEpsM01HcGR4Q25TdFdEZk13UDNQUEJSd2NudDh3ZVF4ZDM3anNzanhyMHFONF9FekdzWXU0ODdsUzNpbVBOTjRYOFo2VQ?oc=5",
+            "published_at": "2026-12-30T00:20:02+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.04598,
+          22.36402
+        ]
+      },
+      "properties": {
+        "id": "ae8452762f247f69",
+        "title": "今年截至上月84宗外置充電器火警較去年增42％ 事主猶有餘悸",
+        "summary": "消防處回覆本台，指今年首11個月初步接獲84宗外置充電器起火事故，較去年全年增加42%，與2024年相比更增加1.3倍。處方說，火警事故成因主要因為電池故障，例如短路或者過熱等。 市民Michelle",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "例如短路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 824991,
+        "hk80_easting": 822786,
+        "nearest_lamppost": "V3830 (28m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883339-20261230.htm",
+        "published_at": "2026-12-30T00:09:51+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "今年截至上月84宗外置充電器火警較去年增42％ 事主猶有餘悸",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883339-20261230.htm",
+            "published_at": "2026-12-30T00:09:51+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "f781f7863939e07a",
+        "title": "全球首條！基建安全有它守護香港建成150公里量子網- 香港 - 香港文匯報",
+        "summary": "全球首條！基建安全有它守護香港建成150公里量子網- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FclBUN2ZGRnlnUnppRTZKdlFQcDlWVW1aQ1p5ZWcxOEVUMGxnU0pDS0ZQamdQMVlvVUN5QTJZWmUtWGFXWWVURjlMSFRJaDNRMkE3T2pDbDJLcGRQSFI4Nmx1S0NnOWNNVmU2TExJdzRKVlU3Z1hn?oc=5",
+        "published_at": "2026-12-30T00:09:21+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "全球首條！基建安全有它守護香港建成150公里量子網- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FclBUN2ZGRnlnUnppRTZKdlFQcDlWVW1aQ1p5ZWcxOEVUMGxnU0pDS0ZQamdQMVlvVUN5QTJZWmUtWGFXWWVURjlMSFRJaDNRMkE3T2pDbDJLcGRQSFI4Nmx1S0NnOWNNVmU2TExJdzRKVlU3Z1hn?oc=5",
+            "published_at": "2026-12-30T00:09:21+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
