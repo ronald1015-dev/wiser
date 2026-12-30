@@ -1,15 +1,247 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-30T06:54:58.562647+00:00",
-    "total_records": 342,
-    "mapped_records": 224,
-    "unmapped_records": 118,
-    "new_events": 5,
-    "merged_reports": 40,
+    "generated_at": "2026-12-30T08:48:42.115474+00:00",
+    "total_records": 347,
+    "mapped_records": 225,
+    "unmapped_records": 122,
+    "new_events": 6,
+    "merged_reports": 34,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "d9b7d92deec7fba7",
+        "title": "中山市橫欄鎮吊臂車翻側 壓毀3貨車",
+        "summary": "中山市橫欄鎮吊臂車翻側 壓毀3貨車",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230160517946-1230_00822_001.html",
+        "published_at": "2026-12-30T08:47:44.617160+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "中山市橫欄鎮吊臂車翻側 壓毀3貨車",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230160517946-1230_00822_001.html",
+            "published_at": "2026-12-30T08:47:44.617160+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1753,
+          22.3089
+        ]
+      },
+      "properties": {
+        "id": "f20b09615cb060e1",
+        "title": "觀塘裕民坊2專線小巴相撞 1車衝上站台撞冧更亭釀2傷",
+        "summary": "觀塘裕民坊2專線小巴相撞 1車衝上站台撞冧更亭釀2傷",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "觀塘裕民坊運輸交匯處",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819639,
+        "hk80_easting": 840357,
+        "nearest_lamppost": "AB6195 (86m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230161256821-1230_00822_001.html",
+        "published_at": "2026-12-30T08:47:44.617073+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "觀塘裕民坊2專線小巴相撞 1車衝上站台撞冧更亭釀2傷",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230161256821-1230_00822_001.html",
+            "published_at": "2026-12-30T08:47:44.617073+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "觀塘裕民坊運輸交匯處兩小巴相撞　一車剷行人路　兩人受傷",
+            "url": "https://www.hk01.com/突發/60427401/觀塘裕民坊運輸交匯處兩小巴相撞-一車剷行人路-兩人受傷",
+            "published_at": "2026-12-30T08:13:45+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "3bd985aade60721f",
+        "title": "久慧說法｜公私攜手解決爆水管頻發 - dotdotnews",
+        "summary": "久慧說法｜公私攜手解決爆水管頻發 &nbsp;&nbsp; dotdotnews",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1la3BESXg2ai1fbzF4OWRqOFg5clUtZkNBVzFxemJRWmlOaFo3b2NuRWp0QVVCZ3B2elZ1RnZtbzcxMUxpaVNtSEthbmt4a0hydjZoRDYtRXpUVU93b3lBYlZwR0xoLTktLWNjRGU1V0hRZ2dsZE1ORHdn?oc=5",
+        "published_at": "2026-12-30T08:29:14+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "久慧說法｜公私攜手解決爆水管頻發 - dotdotnews",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1la3BESXg2ai1fbzF4OWRqOFg5clUtZkNBVzFxemJRWmlOaFo3b2NuRWp0QVVCZ3B2elZ1RnZtbzcxMUxpaVNtSEthbmt4a0hydjZoRDYtRXpUVU93b3lBYlZwR0xoLTktLWNjRGU1V0hRZ2dsZE1ORHdn?oc=5",
+            "published_at": "2026-12-30T08:29:14+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "7281f466caab7d03",
+        "title": "有議員稱接獲數十宗發現懷疑「黑工」舉報 主要涉建造業及飲食業",
+        "summary": "飛鵝山芙蓉泌村日前發生致命工業意外，一名非法勞工死亡。勞工界立法會議員林偉江表示，近一年收到數十宗發現懷疑「黑工」的舉報，當中大部分涉及建造業和飲食業，亦有小部分來自運輸業，懷疑有內地人來港駕駛「白牌",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883398-20261230.htm",
+        "published_at": "2026-12-30T08:05:17+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "有議員稱接獲數十宗發現懷疑「黑工」舉報 主要涉建造業及飲食業",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883398-20261230.htm",
+            "published_at": "2026-12-30T08:05:17+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16108,
+          22.27785
+        ]
+      },
+      "properties": {
+        "id": "3ce427ba2132d5dd",
+        "title": "除夕及元旦特別交通安排　港九多處實施封路及改道一文睇晒",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "港九多處實施封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 815443,
+        "hk80_easting": 834640,
+        "nearest_lamppost": "32614 (35m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=675048",
+        "published_at": "2026-12-30T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "除夕及元旦特別交通安排　港九多處實施封路及改道一文睇晒",
+            "url": "https://news.now.com/home/local/player?newsId=675048",
+            "published_at": "2026-12-30T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "6e4ed120f8822b4c",
+        "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
+        "summary": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 &nbsp;&nbsp; TVB",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
+        "published_at": "2026-12-30T06:58:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
+            "published_at": "2026-12-28T13:10:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Google News HK",
+            "title": "香港飛鵝山發生致命工業意外 一死者疑為非法勞工 - www.hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54d0tiVFlKdGVxdEFtS3RfNG1RbVVFRWVkaDFibnktdWdBRmlYcDdTeElZYmRqanl2bVc4NTZsUF9BY05SRnE3YVJwV1ZMNkdfbk9FR0hLUGlfbmZmeU9PVngxZnhhU2Frb2wtQ2dSSQ?oc=5",
+            "published_at": "2026-12-28T13:38:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞",
+          "Google News HK"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -519,56 +751,6 @@
             "published_at": "2026-12-30T01:40:20+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.14921,
-          22.28667
-        ]
-      },
-      "properties": {
-        "id": "829ef89947d0c86c",
-        "title": "高諾國際強調不知芙蓉泌村集團與公司用同一註冊地址亦不知其業務",
-        "summary": "飛鵝山芙蓉泌村日前發生致命工業意外，一名懷疑非法勞工死亡，警方以涉嫌誤殺等罪名，拘捕涉案的土地業主「芙蓉泌村集團有限公司」一名董事。有傳媒報道，「芙蓉泌村集團」公司註冊地址與「凱銀證券」及「高諾國際」",
-        "category": "industrial",
-        "priority": "P1",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "上環",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 816420,
-        "hk80_easting": 833417,
-        "nearest_lamppost": "24643 (15m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883352-20261230.htm",
-        "published_at": "2026-12-30T01:35:39+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "高諾國際強調不知芙蓉泌村集團與公司用同一註冊地址亦不知其業務",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883352-20261230.htm",
-            "published_at": "2026-12-30T01:35:39+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "飛鵝山工傷｜ 芙蓉泌村集團與吳傑莊公司共用辦公室　股東有關聯",
-            "url": "https://www.hk01.com/01偵查/60427096/飛鵝山工傷-芙蓉泌村集團與吳傑莊公司共用辦公室-股東有關聯",
-            "published_at": "2026-12-29T14:12:51+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "RTHK 本地新聞",
-          "HK01 香港01"
         ]
       }
     },
@@ -1101,50 +1283,6 @@
     },
     {
       "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "6e4ed120f8822b4c",
-        "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
-        "summary": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 &nbsp;&nbsp; TVB",
-        "category": "industrial",
-        "priority": "P1",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
-        "published_at": "2026-12-29T14:13:00+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "飛鵝山工業意外｜據悉死亡男工持中國護照 疑為非法勞工 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNY0p4WlJnWWVpc0hBOVVBMVNqd1JBR3Z2TTUwNUh0TjlYNXF4ZmVrRElOZEhPLVNRc2pMTy1Ic2x1OEg3cGhaUWV0cmlNRVJvNTBpb0U1aGpKTERSZ0hkQkluOGJubUtjeUZrcTE4ZDdReWp2dWxhLUJWV3E5S2ExUVZ4RUJUV080VG5tcFRpSWpnT1Zzd3Q5eVh5NmxidVJ5Nl9xTnBwWFVrRUdiWkVIOVhRQ1YxSXA3OERzY3JSLVc2bHNmdTNPSlZJSktiNVhtN3Z0VU9sem9DXzlGUTV6UHlkakVHVkFEMm9qcHkyOEp1RkdGdjYzdlhGZ2xnOFcyZG5LT2FuOEFIVWwzV2lvTFlTN3gzU254ZkZ5MWkxLWlENHpQWEhnQ3pCbVVxMDVpTVc3VVBybURmOWZoSkVuelVGak1fVWNSTWpmVjRNX2tZWE81R0hrM3hYWVUtbERtWVlIczlzcw?oc=5",
-            "published_at": "2026-12-28T13:10:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Google News HK",
-            "title": "香港飛鵝山發生致命工業意外 一死者疑為非法勞工 - www.hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54d0tiVFlKdGVxdEFtS3RfNG1RbVVFRWVkaDFibnktdWdBRmlYcDdTeElZYmRqanl2bVc4NTZsUF9BY05SRnE3YVJwV1ZMNkdfbk9FR0hLUGlfbmZmeU9PVngxZnhhU2Frb2wtQ2dSSQ?oc=5",
-            "published_at": "2026-12-28T13:38:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "TVB 無綫新聞",
-          "Google News HK"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1368,6 +1506,42 @@
             "published_at": "2026-12-29T11:49:10+00:00",
             "tier": "media"
           }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b600aff932f13530",
+        "title": "飛鵝山工業意外．現場｜49歲男子涉誤殺及僱用黑工 為涉事地段公司董事 - TVB",
+        "summary": "飛鵝山工業意外．現場｜49歲男子涉誤殺及僱用黑工 為涉事地段公司董事 &nbsp;&nbsp; TVB",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOVDNzNG9ldmxxMkxnSUpjS1NQM3BnSUlnbmVxSHYyd2xSVXU2VXJCay1GZUdsQzNKb0x1UDRVYzVKaUFnMU5HWUNsTVVKQ01ydWlzUGVkTXFEZWVCaXFHcUNSZWcyQ2xmcnNxTkVRY29BQ3Fwd3ZUSlQzZnFBZkt1dkNYMGFfMTlaUHdHVFVBTmxjOUJzRE5DZTRBeXJxdVA5OUFxR2FDcTBwLXdhdkxVRjBFZlBsOVFsZV90M2VfY1NjNnItNXZlU0FjeWhLVmlRVWNTeER6V2xMSWVGb1RkX3NGbDIzSlVRTjBpWklWb2UwU2x4TlR2a01zdlJ0TGhWLXNXYnVjTURXVmFrZm9WU240cVNMeWZ4dDczRzlTRWE1OWVnLUdFX2xZSUp0Y2w4VFJHMkJhaU1MWHJjWHZSNWZBRW4xTXhMRlBWTTJiVklWSHVHczdSdUJnSXdva2RweTlnRXI4M0F2NzhBcEJzX04wR0ZCZmhQUG5BQUVKNHY5VE85Y29RRU1pTUlfY3BKZlNjYVRFMGNZcVM5elllTWppSzZYZw?oc=5",
+        "published_at": "2026-12-29T11:29:54+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外．現場｜49歲男子涉誤殺及僱用黑工 為涉事地段公司董事 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOVDNzNG9ldmxxMkxnSUpjS1NQM3BnSUlnbmVxSHYyd2xSVXU2VXJCay1GZUdsQzNKb0x1UDRVYzVKaUFnMU5HWUNsTVVKQ01ydWlzUGVkTXFEZWVCaXFHcUNSZWcyQ2xmcnNxTkVRY29BQ3Fwd3ZUSlQzZnFBZkt1dkNYMGFfMTlaUHdHVFVBTmxjOUJzRE5DZTRBeXJxdVA5OUFxR2FDcTBwLXdhdkxVRjBFZlBsOVFsZV90M2VfY1NjNnItNXZlU0FjeWhLVmlRVWNTeER6V2xMSWVGb1RkX3NGbDIzSlVRTjBpWklWb2UwU2x4TlR2a01zdlJ0TGhWLXNXYnVjTURXVmFrZm9WU240cVNMeWZ4dDczRzlTRWE1OWVnLUdFX2xZSUp0Y2w4VFJHMkJhaU1MWHJjWHZSNWZBRW4xTXhMRlBWTTJiVklWSHVHczdSdUJnSXdva2RweTlnRXI4M0F2NzhBcEJzX04wR0ZCZmhQUG5BQUVKNHY5VE85Y29RRU1pTUlfY3BKZlNjYVRFMGNZcVM5elllTWppSzZYZw?oc=5",
+            "published_at": "2026-12-29T09:13:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞"
         ]
       }
     },
@@ -1760,39 +1934,6 @@
     },
     {
       "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "b600aff932f13530",
-        "title": "飛鵝山工業意外．現場｜49歲男子涉誤殺及僱用黑工 為涉事地段公司董事 - TVB",
-        "summary": "飛鵝山工業意外．現場｜49歲男子涉誤殺及僱用黑工 為涉事地段公司董事 &nbsp;&nbsp; TVB",
-        "category": "industrial",
-        "priority": "P1",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOVDNzNG9ldmxxMkxnSUpjS1NQM3BnSUlnbmVxSHYyd2xSVXU2VXJCay1GZUdsQzNKb0x1UDRVYzVKaUFnMU5HWUNsTVVKQ01ydWlzUGVkTXFEZWVCaXFHcUNSZWcyQ2xmcnNxTkVRY29BQ3Fwd3ZUSlQzZnFBZkt1dkNYMGFfMTlaUHdHVFVBTmxjOUJzRE5DZTRBeXJxdVA5OUFxR2FDcTBwLXdhdkxVRjBFZlBsOVFsZV90M2VfY1NjNnItNXZlU0FjeWhLVmlRVWNTeER6V2xMSWVGb1RkX3NGbDIzSlVRTjBpWklWb2UwU2x4TlR2a01zdlJ0TGhWLXNXYnVjTURXVmFrZm9WU240cVNMeWZ4dDczRzlTRWE1OWVnLUdFX2xZSUp0Y2w4VFJHMkJhaU1MWHJjWHZSNWZBRW4xTXhMRlBWTTJiVklWSHVHczdSdUJnSXdva2RweTlnRXI4M0F2NzhBcEJzX04wR0ZCZmhQUG5BQUVKNHY5VE85Y29RRU1pTUlfY3BKZlNjYVRFMGNZcVM5elllTWppSzZYZw?oc=5",
-        "published_at": "2026-12-29T09:13:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "飛鵝山工業意外．現場｜49歲男子涉誤殺及僱用黑工 為涉事地段公司董事 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOVDNzNG9ldmxxMkxnSUpjS1NQM3BnSUlnbmVxSHYyd2xSVXU2VXJCay1GZUdsQzNKb0x1UDRVYzVKaUFnMU5HWUNsTVVKQ01ydWlzUGVkTXFEZWVCaXFHcUNSZWcyQ2xmcnNxTkVRY29BQ3Fwd3ZUSlQzZnFBZkt1dkNYMGFfMTlaUHdHVFVBTmxjOUJzRE5DZTRBeXJxdVA5OUFxR2FDcTBwLXdhdkxVRjBFZlBsOVFsZV90M2VfY1NjNnItNXZlU0FjeWhLVmlRVWNTeER6V2xMSWVGb1RkX3NGbDIzSlVRTjBpWklWb2UwU2x4TlR2a01zdlJ0TGhWLXNXYnVjTURXVmFrZm9WU240cVNMeWZ4dDczRzlTRWE1OWVnLUdFX2xZSUp0Y2w4VFJHMkJhaU1MWHJjWHZSNWZBRW4xTXhMRlBWTTJiVklWSHVHczdSdUJnSXdva2RweTlnRXI4M0F2NzhBcEJzX04wR0ZCZmhQUG5BQUVKNHY5VE85Y29RRU1pTUlfY3BKZlNjYVRFMGNZcVM5elllTWppSzZYZw?oc=5",
-            "published_at": "2026-12-29T09:13:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1860,6 +2001,42 @@
             "published_at": "2026-12-29T08:25:00+00:00",
             "tier": "media"
           }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "41094740d7efb7af",
+        "title": "飛鵝山工業意外｜據悉六名黑工來自福建 工程師指擋土牆底部被偷空致塌下 - TVB",
+        "summary": "飛鵝山工業意外｜據悉六名黑工來自福建 工程師指擋土牆底部被偷空致塌下 &nbsp;&nbsp; TVB",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPREkzSHY1cjdwOHdtSjNzNTJHQnlXZ0ZENWpiX0RuSUZXellxUlg1VDZWQnBfVkl2Nng0aWhleTNtdW5IZVRTRHMxek1mSnJXQ19lb2ZBcHNaSUd3V0hyckk1ODYxTVI4VjVYZlFCZXhEcms2MjNhYTBIdDg3UEVEU3AwN2RZTXp0eTlMcmM5aURadG5TSV9DTG8wUGtRYWRKXzE0TUQ2SWNNN09MRHdCRU5OWHRacndYVWljQnhQSThhM3hsTGlsTHFsV3Q1Q3hZMHJ0Yks1MU81WFVjdkx6cGN2ZGV5eThQeHpKTlZHajBmbVg0SjI1cC0xbkw2WVFDeHdreHFoWlZvWF96NzRyN1V3STJWZGhGaldHbEI5OGhjM2YzYXdJaExtazdLbjRZelZscXNXaDFWbmRJT2xvem50QzdDQWhGVEpvbkprVTNuMHMwNFFycXJxRmhWd0w2a0VEeWNQWGtMcW8xSVlHZnpNTFlSU0R0NmdFaFo0OU1iSk5GM0hMai1aUFVPUnd1c2s2ZXBLdUh0S29qbXM4dXNMU2FtcXRfb1ZBejBuckU0c0pRV05wdlUxMDlCcTRob0dwWVhpMA?oc=5",
+        "published_at": "2026-12-29T08:13:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外｜據悉六名黑工來自福建 工程師指擋土牆底部被偷空致塌下 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPREkzSHY1cjdwOHdtSjNzNTJHQnlXZ0ZENWpiX0RuSUZXellxUlg1VDZWQnBfVkl2Nng0aWhleTNtdW5IZVRTRHMxek1mSnJXQ19lb2ZBcHNaSUd3V0hyckk1ODYxTVI4VjVYZlFCZXhEcms2MjNhYTBIdDg3UEVEU3AwN2RZTXp0eTlMcmM5aURadG5TSV9DTG8wUGtRYWRKXzE0TUQ2SWNNN09MRHdCRU5OWHRacndYVWljQnhQSThhM3hsTGlsTHFsV3Q1Q3hZMHJ0Yks1MU81WFVjdkx6cGN2ZGV5eThQeHpKTlZHajBmbVg0SjI1cC0xbkw2WVFDeHdreHFoWlZvWF96NzRyN1V3STJWZGhGaldHbEI5OGhjM2YzYXdJaExtazdLbjRZelZscXNXaDFWbmRJT2xvem50QzdDQWhGVEpvbkprVTNuMHMwNFFycXJxRmhWd0w2a0VEeWNQWGtMcW8xSVlHZnpNTFlSU0R0NmdFaFo0OU1iSk5GM0hMai1aUFVPUnd1c2s2ZXBLdUh0S29qbXM4dXNMU2FtcXRfb1ZBejBuckU0c0pRV05wdlUxMDlCcTRob0dwWVhpMA?oc=5",
+            "published_at": "2026-12-29T08:13:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞"
         ]
       }
     },
