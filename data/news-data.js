@@ -1,15 +1,129 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-30T04:50:13.163100+00:00",
-    "total_records": 337,
-    "mapped_records": 219,
+    "generated_at": "2026-12-30T06:54:58.562647+00:00",
+    "total_records": 342,
+    "mapped_records": 224,
     "unmapped_records": 118,
-    "new_events": 3,
-    "merged_reports": 38,
+    "new_events": 5,
+    "merged_reports": 40,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.02056,
+          22.4407
+        ]
+      },
+      "properties": {
+        "id": "2ad3926dfa9d3c20",
+        "title": "元朗公路貨車起火冒煙 人員到場開喉救熄",
+        "summary": "元朗公路貨車起火冒煙 人員到場開喉救熄",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "元朗公路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 833485,
+        "hk80_easting": 820177,
+        "nearest_lamppost": "DD0678 (46m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230132435365-1230_00822_001.html",
+        "published_at": "2026-12-30T06:53:42.626532+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "元朗公路貨車起火冒煙 人員到場開喉救熄",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230132435365-1230_00822_001.html",
+            "published_at": "2026-12-30T06:53:42.626532+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.23352,
+          22.31677
+        ]
+      },
+      "properties": {
+        "id": "8bf21e8cfee085ba",
+        "title": "秀茂坪七旬翁疑橫過馬路遭的士撞飛　留醫4日終告不治",
+        "summary": "上周六（26日）秀茂坪道近寶琳路交界、寶達邨對開發生交通意外。一輛的士撞倒一名72歲姓譚老翁。救援人員接報到場，發現傷者頭部受傷昏迷，隨即將 在Google 追蹤《香港01》 港聞 突發 秀茂坪七旬翁",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "秀茂坪七旬翁疑橫過馬路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819754,
+        "hk80_easting": 842104,
+        "nearest_lamppost": "AA0863 (132m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60427331/秀茂坪七旬翁疑橫過馬路遭的士撞飛-留醫4日終告不治",
+        "published_at": "2026-12-30T06:47:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "秀茂坪七旬翁疑橫過馬路遭的士撞飛　留醫4日終告不治",
+            "url": "https://www.hk01.com/突發/60427331/秀茂坪七旬翁疑橫過馬路遭的士撞飛-留醫4日終告不治",
+            "published_at": "2026-12-30T06:47:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "6e7015ac68d3d07e",
+        "title": "時事全方位｜飛鵝山致命工傷(二)",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674998",
+        "published_at": "2026-12-30T06:46:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "時事全方位｜飛鵝山致命工傷(二)",
+            "url": "https://news.now.com/home/local/player?newsId=674998",
+            "published_at": "2026-12-30T06:46:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Now 新聞"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -36,7 +150,7 @@ window.WISER_NEWS_DATA = {
         "source_tier": "media",
         "has_social": false,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1883376-20261230.htm",
-        "published_at": "2026-12-30T04:07:18+00:00",
+        "published_at": "2026-12-30T05:49:21+00:00",
         "report_count": 1,
         "reports": [
           {
@@ -46,6 +160,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-30T04:07:18+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞"
         ]
       }
     },
@@ -75,7 +192,7 @@ window.WISER_NEWS_DATA = {
         "source_tier": "media",
         "has_social": false,
         "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-        "published_at": "2026-12-30T03:04:20+00:00",
+        "published_at": "2026-12-30T05:12:38+00:00",
         "report_count": 1,
         "reports": [
           {
@@ -93,7 +210,13 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.14921,
+          22.28667
+        ]
+      },
       "properties": {
         "id": "ba7eb873a83c096c",
         "title": "公司與芙蓉泌村集團同一地址註冊 吳傑莊稱近年已沒參與營運",
@@ -101,18 +224,18 @@ window.WISER_NEWS_DATA = {
         "category": "industrial",
         "priority": "P1",
         "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "",
-        "has_location": false,
+        "location_name": "上環",
+        "has_location": true,
         "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
+        "hk80_northing": 816420,
+        "hk80_easting": 833417,
+        "nearest_lamppost": "24643 (15m)",
         "source": "RTHK 本地新聞",
         "source_tier": "media",
         "has_social": false,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1883364-20261230.htm",
         "published_at": "2026-12-30T02:54:59+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -120,7 +243,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1883364-20261230.htm",
             "published_at": "2026-12-30T02:54:59+00:00",
             "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山黑工｜吳傑莊任股東公司稱不知與芙蓉泌村集團同址　將搬離",
+            "url": "https://www.hk01.com/突發/60427147/飛鵝山黑工-吳傑莊任股東公司稱不知與芙蓉泌村集團同址-將搬離",
+            "published_at": "2026-12-30T01:12:30+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "HK01 香港01"
         ]
       }
     },
@@ -687,6 +821,45 @@ window.WISER_NEWS_DATA = {
             "title": "【北都智網聯城之基建先行 算電協同】對接國家「六張網」 中電總裁羅嘉進：港前瞻部署「算電協同」 北都新型電網已成形 準備好承載AI綠色算力 - 香港文匯報",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82UGJsWk96UXJhb1RYTk1BWFRwMlZnRUYtbmpSSGh2OW9wcFFzdk5Bb2xaTkQyNmRoVXE1dEVidUc0QWxEaVFJWklFTks3bzdYN1Noa3pWUy12QUxmLW1sNGpUVklPalRmTnZlX29CRmVyQ25Xc0s4?oc=5",
             "published_at": "2026-12-29T20:32:32+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18265,
+          22.33464
+        ]
+      },
+      "properties": {
+        "id": "7a61f0b07607d9f2",
+        "title": "港鐵九龍塘站發現可疑行李 部分出入口及月台一度封閉",
+        "summary": "今日(30日)早上11時許，港鐵宣布，因站內發現可疑行李，九龍塘站A1、A2及E出口暫時封閉，請乘客使用其他出入口。站內大堂有大批乘客疏散，消防在站外開喉戒備，處理爆炸品人員接報到場，派出拆彈機械人當",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "九龍塘站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821732,
+        "hk80_easting": 836863,
+        "nearest_lamppost": "AA3112 (28m)",
+        "source": "Yahoo 香港新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.news.yahoo.com/%E6%B8%AF%E9%90%B5%E4%B9%9D%E9%BE%8D%E5%A1%98%E7%AB%99%E7%99%BC%E7%8F%BE%E5%8F%AF%E7%96%91%E8%A1%8C%E6%9D%8E-%E9%83%A8%E5%88%86%E5%87%BA%E5%85%A5%E5%8F%A3%E5%8F%8A%E6%9C%88%E5%8F%B0%E4%B8%80%E5%BA%A6%E5%B0%81%E9%96%89-052018570.html",
+        "published_at": "2026-12-29T20:30:34+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "港鐵九龍塘站發現可疑行李 部分出入口及月台一度封閉",
+            "url": "https://hk.news.yahoo.com/%E6%B8%AF%E9%90%B5%E4%B9%9D%E9%BE%8D%E5%A1%98%E7%AB%99%E7%99%BC%E7%8F%BE%E5%8F%AF%E7%96%91%E8%A1%8C%E6%9D%8E-%E9%83%A8%E5%88%86%E5%87%BA%E5%85%A5%E5%8F%A3%E5%8F%8A%E6%9C%88%E5%8F%B0%E4%B8%80%E5%BA%A6%E5%B0%81%E9%96%89-052018570.html",
+            "published_at": "2026-12-29T20:30:34+00:00",
             "tier": "media"
           }
         ]
@@ -1364,6 +1537,45 @@ window.WISER_NEWS_DATA = {
             "title": "飛鵝山冧山泥奪命工傷拘17人 一公司董事涉誤殺 另緝兩股東",
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229170005190-1229_00822_001.html",
             "published_at": "2026-12-29T10:44:12.309582+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.97457,
+          22.40611
+        ]
+      },
+      "properties": {
+        "id": "0f4225a281055dad",
+        "title": "除夕倒數料逾40萬人參與 除夕煙花8大觀賞位與封路安排一文看清 - 香港01",
+        "summary": "除夕倒數料逾40萬人參與 除夕煙花8大觀賞位與封路安排一文看清 &nbsp;&nbsp; 香港01",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "大觀賞位與封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 829660,
+        "hk80_easting": 815438,
+        "nearest_lamppost": "AD9676 (26m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPcEwyTk4wMlNrX0pMY2h0Mi1kZHRhWjFtSnlDNXRIRlhGbEdOejZPc2JOUVNCc2JDMEdMdTJwVnZVOWh3R1JXZ1JhUmxINXlMb2stQmxHV3RkTVpZNU55ZzY3U09SaktEWHFtNE40Y0piSnpYU3ByNDFsNFhsZjhrbzJvb0o0Z0hxeE5ZTHhwS3d4QV9zdG1CZWZVMUlhWWhMNVlzV2NIdk5LdlY5R2ZBWXRoa1NQaExBNEVScGVfWUljSWMzRWw4cmZnS3U0dlJuNUJBaGdXaE1KY25ETEFQSkhiN3V6Z2N5dFhhZ3pqYjd6YTMtRkpISVNoaG52UGpRN3FzMWZ0dW55UmdJc2lzdWZyWHVIZ2RjbS1Cc1Q0WWZhYndjeHFvM3RQd0tSZEV4TS1ZSnJjSkpzZGhiNmJyNl9sTDJHTkdNQjZpbWMxcmhUZzk1bVpONVdpeVFKUGlYdllWNmJhSVJDczRVcnI1MEhRUGFDcUJiRGNGMUN3dHJ5YXJDV1BzWm1XRWpPMnBWTEV1YVZFRVpQeEhlWjBHQTlUeF9sSFRRMFV2eDZ5VnlEYjB5MmRYelB6OGJjSW8?oc=5",
+        "published_at": "2026-12-29T10:38:04+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "除夕倒數料逾40萬人參與 除夕煙花8大觀賞位與封路安排一文看清 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPcEwyTk4wMlNrX0pMY2h0Mi1kZHRhWjFtSnlDNXRIRlhGbEdOejZPc2JOUVNCc2JDMEdMdTJwVnZVOWh3R1JXZ1JhUmxINXlMb2stQmxHV3RkTVpZNU55ZzY3U09SaktEWHFtNE40Y0piSnpYU3ByNDFsNFhsZjhrbzJvb0o0Z0hxeE5ZTHhwS3d4QV9zdG1CZWZVMUlhWWhMNVlzV2NIdk5LdlY5R2ZBWXRoa1NQaExBNEVScGVfWUljSWMzRWw4cmZnS3U0dlJuNUJBaGdXaE1KY25ETEFQSkhiN3V6Z2N5dFhhZ3pqYjd6YTMtRkpISVNoaG52UGpRN3FzMWZ0dW55UmdJc2lzdWZyWHVIZ2RjbS1Cc1Q0WWZhYndjeHFvM3RQd0tSZEV4TS1ZSnJjSkpzZGhiNmJyNl9sTDJHTkdNQjZpbWMxcmhUZzk1bVpONVdpeVFKUGlYdllWNmJhSVJDczRVcnI1MEhRUGFDcUJiRGNGMUN3dHJ5YXJDV1BzWm1XRWpPMnBWTEV1YVZFRVpQeEhlWjBHQTlUeF9sSFRRMFV2eDZ5VnlEYjB5MmRYelB6OGJjSW8?oc=5",
+            "published_at": "2026-12-29T10:38:04+00:00",
             "tier": "media"
           }
         ]
