@@ -1,15 +1,54 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-30T16:40:07.184657+00:00",
-    "total_records": 363,
-    "mapped_records": 235,
-    "unmapped_records": 128,
-    "new_events": 0,
-    "merged_reports": 37,
+    "generated_at": "2026-12-30T18:40:48.157974+00:00",
+    "total_records": 365,
+    "mapped_records": 236,
+    "unmapped_records": 129,
+    "new_events": 2,
+    "merged_reports": 24,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.03204,
+          22.44517
+        ]
+      },
+      "properties": {
+        "id": "79d0e6766144a0df",
+        "title": "車Cam｜元朗單車友遭私家車撞　凌空飛起雙腳落地　網民：好身手",
+        "summary": "Facebook群組「交通意外求片區」昨日（30日）流傳一段車Cam影片，當晚（30日）大約10時04分，影片開首可見，最左方有一名單車友，未知背着背囊還是 在Google 追蹤《香港01》 港聞 突",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "元朗",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 833978,
+        "hk80_easting": 821359,
+        "nearest_lamppost": "FA8567 (46m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60427538/車cam-元朗單車友遭私家車撞-凌空飛起雙腳落地-網民-好身手",
+        "published_at": "2026-12-30T17:52:29+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "車Cam｜元朗單車友遭私家車撞　凌空飛起雙腳落地　網民：好身手",
+            "url": "https://www.hk01.com/突發/60427538/車cam-元朗單車友遭私家車撞-凌空飛起雙腳落地-網民-好身手",
+            "published_at": "2026-12-30T17:52:29+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -585,6 +624,39 @@ window.WISER_NEWS_DATA = {
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230170107477-1230_00822_001.html",
             "published_at": "2026-12-30T10:40:16.549568+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b8622706863eadc1",
+        "title": "[🌏地理網誌：守護山坡，「順應」自然⛰️] 上回拆解完天然山坡山泥傾瀉嘅成因同三大傾瀉模式，嶼小編忍唔住問：「天然山坡範圍咁大、變數又多，到底點樣減低山泥傾瀉風險呢？🤔」 工程獅飲啖茶，氣定神閒咁解答：「天然山坡唔同人造斜坡，如果大興土木進行鞏固工程，唔 - Instagram",
+        "summary": "[🌏地理網誌：守護山坡，「順應」自然⛰️] 上回拆解完天然山坡山泥傾瀉嘅成因同三大傾瀉模式，嶼小編忍唔住問：「天然山坡範圍咁大、變數又多，到底點樣減低山泥傾瀉風險呢？🤔」 工程獅飲啖茶，氣定神閒咁解答",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WN2xFYWFNb0FUUWZtbGVxYjJyaVNEanc0UVAyanp0UXMtcjg0ZzlacUg0ZzlOelNxUGljU0ZIeUNYUktOcjFhSnl5YkQ1RElnQ1E?oc=5",
+        "published_at": "2026-12-30T10:23:35+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "[🌏地理網誌：守護山坡，「順應」自然⛰️] 上回拆解完天然山坡山泥傾瀉嘅成因同三大傾瀉模式，嶼小編忍唔住問：「天然山坡範圍咁大、變數又多，到底點樣減低山泥傾瀉風險呢？🤔」 工程獅飲啖茶，氣定神閒咁解答：「天然山坡唔同人造斜坡，如果大興土木進行鞏固工程，唔 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WN2xFYWFNb0FUUWZtbGVxYjJyaVNEanc0UVAyanp0UXMtcjg0ZzlacUg0ZzlOelNxUGljU0ZIeUNYUktOcjFhSnl5YkQ1RElnQ1E?oc=5",
+            "published_at": "2026-12-30T10:23:35+00:00",
+            "tier": "social"
           }
         ]
       }
