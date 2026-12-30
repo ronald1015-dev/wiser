@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-30T20:37:53.625784+00:00",
-    "total_records": 366,
-    "mapped_records": 236,
+    "generated_at": "2026-12-30T22:33:28.693822+00:00",
+    "total_records": 367,
+    "mapped_records": 237,
     "unmapped_records": 130,
     "new_events": 1,
-    "merged_reports": 37,
+    "merged_reports": 34,
     "ai_enabled": true
   },
   "features": [
@@ -9799,6 +9799,45 @@
             "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNU3VpZ2p0ZWFkQ1Y0UkJEajdZVzVjc1UyMFNyVXF1UjlvTHpyM0xwaXA2UjUxYi1Rbno5U0xzODltWFNUcW1UZ2hEak9LSTEyd05ZcjdVano4cC1oWmptVEoxMU1ncVl2cUF1WC01al9JcTdwLUVsMjlGNXpSODJYYTF5NXMtR2NDT1QzRWVLMGh4NGJuMlpocjNGNjZWOU56bEcwR1Rwck9YcXZ4S21RX0tQRTNVZll0WU1Jam1nNzRMYW9zbk5rMFU0RXJ4UWRGcEpJMlhrQXpHd2NjcFlOOU1pci1naFpLNUZHRG9kRWpJdjFjUkZ1b3RQQVV6MzVWM3UtNGc3YzNlNE9TSjRsYmZHRTRYamZ1cFV1SDJ3YkFZRDBWVTR2UTM3Y1BybkVnTnlNbG1zUjBFR29YcU9UclIxTzNwaExmN2VEaGJNLUVyZWtuNnYzZmpMOFVBLUtuUk1rSTlWX0lKUHlha09DbWV1RmpFdFR6WnAzUHhlcUJibGlaOUhDVFhnTGRuZ21WVHVTNmtMcF9tUWdmWUk0OXBtTUluS24yZzR5c2d3Yk_SAYwBQVVfeXFMTmxaeTZacTlLWmQ0VVBqU21CU2xDZWRvTS12cnducEpZTTV6MnlnVTlrUVpkS1M5NFBTWks3V2xOZ0FwbUZKREV0N2hxX29yZERFOHgtZjNhdG9YMjVQVjYxT21YWldKTG9GRHQ2Q0s3eW9GVFhqblpDbWZtUjZjQnF6d2RPY0FlVWJYelQ?oc=5",
             "published_at": "2026-12-24T05:37:30+00:00",
             "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19782,
+          22.33413
+        ]
+      },
+      "properties": {
+        "id": "bdbb684ea1631dfa",
+        "title": "本期《教育建言》由香港教育大學校長李子建教授主持，特邀立法會議員李家駒探討青年發展出路。 李家駒議員提到大灣區及北部都會區為青年開闢新的就業空間，鼓勵年輕人要「敢闖敢試」。 完整視頻，點擊收看：https://youtu.be/iTtuiOXzSeg #eduhk #香港教育大學 #教育建言 #青年就業 - Facebook",
+        "summary": "本期《教育建言》由香港教育大學校長李子建教授主持，特邀立法會議員李家駒探討青年發展出路。 李家駒議員提到大灣區及北部都會區為青年開闢新的就業空間，鼓勵年輕人要「敢闖敢試」。 完整視頻，點擊收看：htt",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "駒探討青年發展出路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821675,
+        "hk80_easting": 838426,
+        "nearest_lamppost": "DF4158 (83m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiqghBVV95cUxQOW03djRrM1k5ZkFzXzZTbHAwYUxkTzBFS0Vwc1hRZ1RGT2dXemFDZWdZd0lwSkw0dV9QVVc3czZhZm9CWm9MU2xManFnbXFUWHc0cUpSSF84ZFlJZUJ6TjByZGdJcGVTZlM4WGt4dnZIV01DUmw2T0M5S2VNZmtrTXdYODFMOS0xNFVqOFNLS2xWNHdsNDFqbUJNRm9XRU8yTmcxNkd3NUNXQ0dvRnk4X0g1Q2JkeTlmMUJHUWZocDg0dGdhMFE5Wi1OWnJwdXlkVGZmZXBabVZSaHBOYnlrTnBtSU1xSjAzUlpUQkxFNkJFYjczckY2aEtFX0JSQ1V1S1VzX3RSU0NhVk9uTGNVeTQxV1NsdU9fZGlqN056Wlh4LTFGb3I5Q3c5UEtfRGtqdGJSX092MTltbmQxS3RVVGphcDFSVXF6R2gwYVlWQ3Y3NUxRTTIwRVdhTEt4UjBNbkp5OEJTVnNkYzJvQVBxWGFTNzU4cHdnUlNNblp6M2Z0VnJRNC1Zdl9OTlFlY01JOHlqZE9VdGxSYmhrOUJ4X0J3WUZLa3hEaXpoOG5SX1BYU1V5aFZuTk9xRFA4bmw4dUktVkpLUFA2NUVpZnhiTDhwQjVERU83azV2Ui1oUXZVbk9ZZXBTTUp6OTRGLTQ1RHVZS01vYzcxd1hHakt3YklQS0lRczNOVHZiZE5tNVpnLVFYTU5ycEcweVlSN0drR2hjLXZNWkNhdUxSbmhhTkV6VC00b0RQT2d5RTJwM3VaUU4wRnFvMy1lLTNlUFNxSzgyd1VpZHh3OTNtVHVldWh6ZGNuX3haMVB5RW9ITW9qYU9WVUFjazhsTXVRN0dHUEVqYnlOMEotSlpCblRaSWhGV3V1QW5jOGdrOGRUa05Uc0ZxVkE4a3lXNGV2M2pJUWE2eHFaZl9YVkZQQ1IzaVh2bEUydjdXMHZxRGxPRnFoZUk1clEyTWo4Q2c4RjBJOFMzdFFsc1hNYlBZX0NfRDhhc25VRVAyMTVKdGFyc1luZXJkN3AxZzJRTk1JcXpoS2Z0RDQ3YVI2SHhFUFJEeVpPRm1vT2xsLU51eHdqd2YwQ0MzODBXeFVCQ3owbHRXZnRNbUxsYllNOGRwdWl4ZGRDNHAzaWNLUElGdjlWOUVzMTdKOEtNeEdzVGlCT25rM3diUmw1WVU1NjBSQllKb01wallCU2djOWx4MkkyS0F4cEx0MFRHeTFDUGlrd3JPaC1iLXpCTW9xbXlMRzVPZXNpNkw1QU5xVFdPZUJxQWNRMWwxVlhXVVJDUXJ2UXNMZ1RsOGdQSzcwejJYUW5FZkxIN056MlZrbGV6T2xHVzNwMFVtbkpxaDlVTXg2bW1tVjBzenRPM215SmJnQVhWMEtMZG5RbUpqTUdqYnF6QlNKYUNjcHB6Qk9B?oc=5",
+        "published_at": "2026-12-24T05:29:26+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "本期《教育建言》由香港教育大學校長李子建教授主持，特邀立法會議員李家駒探討青年發展出路。 李家駒議員提到大灣區及北部都會區為青年開闢新的就業空間，鼓勵年輕人要「敢闖敢試」。 完整視頻，點擊收看：https://youtu.be/iTtuiOXzSeg #eduhk #香港教育大學 #教育建言 #青年就業 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiqghBVV95cUxQOW03djRrM1k5ZkFzXzZTbHAwYUxkTzBFS0Vwc1hRZ1RGT2dXemFDZWdZd0lwSkw0dV9QVVc3czZhZm9CWm9MU2xManFnbXFUWHc0cUpSSF84ZFlJZUJ6TjByZGdJcGVTZlM4WGt4dnZIV01DUmw2T0M5S2VNZmtrTXdYODFMOS0xNFVqOFNLS2xWNHdsNDFqbUJNRm9XRU8yTmcxNkd3NUNXQ0dvRnk4X0g1Q2JkeTlmMUJHUWZocDg0dGdhMFE5Wi1OWnJwdXlkVGZmZXBabVZSaHBOYnlrTnBtSU1xSjAzUlpUQkxFNkJFYjczckY2aEtFX0JSQ1V1S1VzX3RSU0NhVk9uTGNVeTQxV1NsdU9fZGlqN056Wlh4LTFGb3I5Q3c5UEtfRGtqdGJSX092MTltbmQxS3RVVGphcDFSVXF6R2gwYVlWQ3Y3NUxRTTIwRVdhTEt4UjBNbkp5OEJTVnNkYzJvQVBxWGFTNzU4cHdnUlNNblp6M2Z0VnJRNC1Zdl9OTlFlY01JOHlqZE9VdGxSYmhrOUJ4X0J3WUZLa3hEaXpoOG5SX1BYU1V5aFZuTk9xRFA4bmw4dUktVkpLUFA2NUVpZnhiTDhwQjVERU83azV2Ui1oUXZVbk9ZZXBTTUp6OTRGLTQ1RHVZS01vYzcxd1hHakt3YklQS0lRczNOVHZiZE5tNVpnLVFYTU5ycEcweVlSN0drR2hjLXZNWkNhdUxSbmhhTkV6VC00b0RQT2d5RTJwM3VaUU4wRnFvMy1lLTNlUFNxSzgyd1VpZHh3OTNtVHVldWh6ZGNuX3haMVB5RW9ITW9qYU9WVUFjazhsTXVRN0dHUEVqYnlOMEotSlpCblRaSWhGV3V1QW5jOGdrOGRUa05Uc0ZxVkE4a3lXNGV2M2pJUWE2eHFaZl9YVkZQQ1IzaVh2bEUydjdXMHZxRGxPRnFoZUk1clEyTWo4Q2c4RjBJOFMzdFFsc1hNYlBZX0NfRDhhc25VRVAyMTVKdGFyc1luZXJkN3AxZzJRTk1JcXpoS2Z0RDQ3YVI2SHhFUFJEeVpPRm1vT2xsLU51eHdqd2YwQ0MzODBXeFVCQ3owbHRXZnRNbUxsYllNOGRwdWl4ZGRDNHAzaWNLUElGdjlWOUVzMTdKOEtNeEdzVGlCT25rM3diUmw1WVU1NjBSQllKb01wallCU2djOWx4MkkyS0F4cEx0MFRHeTFDUGlrd3JPaC1iLXpCTW9xbXlMRzVPZXNpNkw1QU5xVFdPZUJxQWNRMWwxVlhXVVJDUXJ2UXNMZ1RsOGdQSzcwejJYUW5FZkxIN056MlZrbGV6T2xHVzNwMFVtbkpxaDlVTXg2bW1tVjBzenRPM215SmJnQVhWMEtMZG5RbUpqTUdqYnF6QlNKYUNjcHB6Qk9B?oc=5",
+            "published_at": "2026-12-24T05:29:26+00:00",
+            "tier": "social"
           }
         ]
       }
