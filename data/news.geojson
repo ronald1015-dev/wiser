@@ -1,15 +1,422 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-30T12:44:12.146125+00:00",
-    "total_records": 354,
-    "mapped_records": 230,
-    "unmapped_records": 124,
-    "new_events": 2,
-    "merged_reports": 38,
+    "generated_at": "2026-12-30T14:46:41.010316+00:00",
+    "total_records": 363,
+    "mapped_records": 235,
+    "unmapped_records": 128,
+    "new_events": 9,
+    "merged_reports": 39,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "cf01acdfd505377f",
+        "title": "西環男子因生活問題燒炭 老婆發現已太遲",
+        "summary": "西環男子因生活問題燒炭 老婆發現已太遲",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230204850467-1230_00822_001.html",
+        "published_at": "2026-12-30T14:45:18.315768+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "西環男子因生活問題燒炭 老婆發現已太遲",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230204850467-1230_00822_001.html",
+            "published_at": "2026-12-30T14:45:18.315768+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.21656,
+          22.31574
+        ]
+      },
+      "properties": {
+        "id": "7300c2111bbec1e3",
+        "title": "飛鵝山塌山泥活埋內地黑工 5被捕同鄉被控明觀塘法院提堂",
+        "summary": "飛鵝山塌山泥活埋內地黑工 5被捕同鄉被控明觀塘法院提堂",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "觀塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819639,
+        "hk80_easting": 840357,
+        "nearest_lamppost": "AB6195 (86m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230210332918-1230_00822_001.html",
+        "published_at": "2026-12-30T14:45:18.315714+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "飛鵝山塌山泥活埋內地黑工 5被捕同鄉被控明觀塘法院提堂",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230210332918-1230_00822_001.html",
+            "published_at": "2026-12-30T14:45:18.315714+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18265,
+          22.33464
+        ]
+      },
+      "properties": {
+        "id": "254558aa0435585c",
+        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "九龍塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 821732,
+        "hk80_easting": 836863,
+        "nearest_lamppost": "AA3112 (28m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+        "published_at": "2026-12-30T13:48:44+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+            "published_at": "2026-12-29T03:43:50+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15578,
+          22.28429
+        ]
+      },
+      "properties": {
+        "id": "793569124b5deb48",
+        "title": "中環寫字樓外置充電器起火 撲熄幸無人受傷",
+        "summary": "中環寫字樓外置充電器起火 撲熄幸無人受傷",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "中環",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 816156,
+        "hk80_easting": 834094,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230084817182-1230_00822_001.html",
+        "published_at": "2026-12-30T13:46:30+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "中環寫字樓外置充電器起火 撲熄幸無人受傷",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230084817182-1230_00822_001.html",
+            "published_at": "2026-12-30T02:44:07.766757+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "屯門康景花園一個發脹外置充電器短路起火 無人受傷",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883437-20261230.htm",
+            "published_at": "2026-12-30T13:46:30+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "ae825bc7cce7023a",
+        "title": "政府或勒令涉斜坡倒塌芙蓉泌村業權人中止違例發展 取消寮屋登記",
+        "summary": "飛鵝山芙蓉泌村日前有斜坡倒場，一名懷疑非法勞工死亡。發展局表示，規劃署及地政總署今早到場調查，而城規會至今無收到涉事用地及周邊地區的規劃申請，若確認有違例發展，規劃署會發出法定通知書，勒令業權人中止違",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883435-20261230.htm",
+        "published_at": "2026-12-30T13:34:35+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "政府或勒令涉斜坡倒塌芙蓉泌村業權人中止違例發展 取消寮屋登記",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883435-20261230.htm",
+            "published_at": "2026-12-30T13:34:35+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19058,
+          22.31695
+        ]
+      },
+      "properties": {
+        "id": "b204be5e324c53a0",
+        "title": "土瓜灣炮仗街有單位起火 消防正灌救 約20人疏散",
+        "summary": "土瓜灣炮仗街立基大廈一個單位傍晚發生火警，消防出動一條喉及一隊煙帽隊灌救，約20人自行疏散。 消防在傍晚6時41分接報，現場冒出大量濃煙，消防員開喉向起火樓層射水，救護車到場戒備。 編輯：鍾慧儀",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "土瓜灣有住宅大廈",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819773,
+        "hk80_easting": 837680,
+        "nearest_lamppost": "BF0640 (86m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883429-20261230.htm",
+        "published_at": "2026-12-30T13:23:30+00:00",
+        "report_count": 4,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "土瓜灣炮仗街有單位起火 消防正灌救 約20人疏散",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883429-20261230.htm",
+            "published_at": "2026-12-30T11:35:43+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜土瓜灣立基大廈單位起火　冒大量濃煙　消防升雲梯開喉救熄",
+            "url": "https://www.hk01.com/突發/60427494/有片-土瓜灣立基大廈單位起火-冒大量濃煙-消防升雲梯開喉救熄",
+            "published_at": "2026-12-30T11:23:54+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "土瓜灣炮仗街住宅起火　多個窗戶冒濃煙",
+            "url": "https://news.now.com/home/local/player?newsId=675086",
+            "published_at": "2026-12-30T13:23:30+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "土瓜灣有住宅大廈火警 一小時後救熄無人受傷 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOSkU2SWVRQUU0X0JyUU5maDJxbFlpbnJkZ3ZtanhoWTAxeFFhcThCdnVoX0ZjZWp6SW5MMTN4LXJ5YV9HV21sMndFNWM4ZVN6WUxZU2I5NDk1cWl1dmVJdWMyQW9USG5xVmFWZ1h6cWYxb3ZtS0wySzdtbUZyaENoZzJWS1RxcVlfM1hid0lYLXBGRHktRWgwOWJpOVRNd0xYRHZiTF9nWVNoU1JwZncyZGhncGJEQ1lKd3JueUM1ZEJjd0t5WHNSVXFmSTR6b1BYVVNPSmYwZmZ0NDdqbFZjaWs4cjhoT2ZManRPUXFaRHNFUTdZZDJ2RjlNVnFfRDZaWUR3a1BqbjhTN2tfZUJ6Wm0tWXd4ZW9LeHlGLU4tN19IeE5qWGV0eWw4cGRvc3BjZnlsUkNnNA?oc=5",
+            "published_at": "2026-12-30T12:43:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "HK01 香港01",
+          "Now 新聞",
+          "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "2fd199771bf57514",
+        "title": "教育局局長在雲南參與教師專業交流活動（附圖）",
+        "summary": "教育局局長蔡若蓮博士今日（十二月三十日）與約80位來自香港不同中學、小學、幼稚園及特殊學校的校長和教師組成的代表團，在雲南大理參加國家教育部主辦的第31屆華夏園丁活動，並參與會旗交接儀式，象徵下一屆華",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000262.htm",
+        "published_at": "2026-12-30T13:20:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "教育局局長在雲南參與教師專業交流活動（附圖）",
+            "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000262.htm",
+            "published_at": "2026-12-30T13:20:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.92035,
+          22.31356
+        ]
+      },
+      "properties": {
+        "id": "cc2d83e1d5b516ce",
+        "title": "加州世紀風暴｜三藩市機場水浸 洛杉磯取消跨年倒數 - 星島頭條",
+        "summary": "加州世紀風暴｜三藩市機場水浸 洛杉磯取消跨年倒數 &nbsp;&nbsp; 星島頭條",
+        "category": "flooding",
+        "priority": "P1",
+        "department": "渠務署 (DSD)",
+        "location_name": "機場",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819420,
+        "hk80_easting": 809837,
+        "nearest_lamppost": "",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQckVKQlRwTlJleGxLbkN1anQzNjJ5VmdpMTc5ckg2dzh5MEFfWFNuMzdJamw2ZWFIaXdQUy1oMmE4RUFFUjd4Wk12QW5fTVNZdF9yekZZeHE4a3BqUWhobjhQYXAyZ3VRbnp0NHVWOEFubGJsc2Ita2pLUkhXYmFUTGotcENjNF9VbGxiREtFcWt4RW5FM3JwRHg2LWNtZE9LVzM1S1RZYjNLcjFOTmttT2JjeE9LazBlcVNJaGk5XzRqV2ZzbGtFUjdYbkVSelkzb3l2akN1VlM3WWlhMUk2cVVqXzdxaDF4Y0JKWTBFcGlJeHl2aGMxSnkyX3E5UHlFSG0xQ2RmYzlIdVJWT2djcnAwZVhSVWM4YVZhQXNSYnFlUG1wSW1ENUdSbzh2dkJPQ0xrblFPRWhmam9iT0hwdUVzdGZVRkFSbXlhRTZUMFhXOC1EeVN5WGNiVnA1cnNFZ1ljd2d3QlU?oc=5",
+        "published_at": "2026-12-30T13:02:38+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "加州世紀風暴｜三藩市機場水浸 洛杉磯取消跨年倒數 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQckVKQlRwTlJleGxLbkN1anQzNjJ5VmdpMTc5ckg2dzh5MEFfWFNuMzdJamw2ZWFIaXdQUy1oMmE4RUFFUjd4Wk12QW5fTVNZdF9yekZZeHE4a3BqUWhobjhQYXAyZ3VRbnp0NHVWOEFubGJsc2Ita2pLUkhXYmFUTGotcENjNF9VbGxiREtFcWt4RW5FM3JwRHg2LWNtZE9LVzM1S1RZYjNLcjFOTmttT2JjeE9LazBlcVNJaGk5XzRqV2ZzbGtFUjdYbkVSelkzb3l2akN1VlM3WWlhMUk2cVVqXzdxaDF4Y0JKWTBFcGlJeHl2aGMxSnkyX3E5UHlFSG0xQ2RmYzlIdVJWT2djcnAwZVhSVWM4YVZhQXNSYnFlUG1wSW1ENUdSbzh2dkJPQ0xrblFPRWhmam9iT0hwdUVzdGZVRkFSbXlhRTZUMFhXOC1EeVN5WGNiVnA1cnNFZ1ljd2d3QlU?oc=5",
+            "published_at": "2026-12-30T13:02:38+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.14021,
+          22.28817
+        ]
+      },
+      "properties": {
+        "id": "0909c392549e162a",
+        "title": "珍惜生命｜西環均益大廈男子燒炭亡　妻子揭發報案惜太遲",
+        "summary": "西環有人燒炭身亡。今日（30日）晚上7時11分，警方接獲一名女子報案，指其丈夫懷疑於德輔道西430至440A號均益大廈住所內燒炭自殺。救援人員接報到 在Google 追蹤《香港01》 港聞 突發 珍惜",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "西環均益大廈",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 816586,
+        "hk80_easting": 832490,
+        "nearest_lamppost": "39388 (79m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60427504/珍惜生命-西環均益大廈男子燒炭亡-妻子揭發報案惜太遲",
+        "published_at": "2026-12-30T12:54:30+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "珍惜生命｜西環均益大廈男子燒炭亡　妻子揭發報案惜太遲",
+            "url": "https://www.hk01.com/突發/60427504/珍惜生命-西環均益大廈男子燒炭亡-妻子揭發報案惜太遲",
+            "published_at": "2026-12-30T12:54:30+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b0897a87c706029e",
+        "title": "Okta VS Palantir：哪隻基建軟件股更值得買入迎接2027？ - Yahoo 財經",
+        "summary": "Okta VS Palantir：哪隻基建軟件股更值得買入迎接2027？ &nbsp;&nbsp; Yahoo 財經",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONUpKREQwRk1Yd29zdkt5MjJobnltbnp4OGdJMExhVndLeEZZalVjR21iaW85Z0E0SjNwem1lV0MzUHoyTDZDaGNBMWZxLTdEMDctdHNyZXR1TzFjcVRDZmgxUWlSLXk5TFh4b1N1cC1FLTJNdThSYUxhOUdzcVBrWHYyalB3S1F5RGpXOFRwTGtFSnVRUll1b1pNRkNBRzBmZmNXdVNnZjJuVWtuM2tYMWJrVWNEUXliQWd2eEYxWjNIYTgwSlo4OVhzSjYwdU5xajJqY1pUSVkyWHhZMW84WU94VDRWT0VFd1FnaTJkWU8yNk1mX3o3MFdMMmU5SmJUV0taWEt1UFZielU0U1haQkd0eEEtNF9FM3RuTWNVc2xDdw?oc=5",
+        "published_at": "2026-12-30T12:35:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "Okta VS Palantir：哪隻基建軟件股更值得買入迎接2027？ - Yahoo 財經",
+            "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONUpKREQwRk1Yd29zdkt5MjJobnltbnp4OGdJMExhVndLeEZZalVjR21iaW85Z0E0SjNwem1lV0MzUHoyTDZDaGNBMWZxLTdEMDctdHNyZXR1TzFjcVRDZmgxUWlSLXk5TFh4b1N1cC1FLTJNdThSYUxhOUdzcVBrWHYyalB3S1F5RGpXOFRwTGtFSnVRUll1b1pNRkNBRzBmZmNXdVNnZjJuVWtuM2tYMWJrVWNEUXliQWd2eEYxWjNIYTgwSlo4OVhzSjYwdU5xajJqY1pUSVkyWHhZMW84WU94VDRWT0VFd1FnaTJkWU8yNk1mX3o3MFdMMmU5SmJUV0taWEt1UFZielU0U1haQkd0eEEtNF9FM3RuTWNVc2xDdw?oc=5",
+            "published_at": "2026-12-30T12:35:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -73,90 +480,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.19058,
-          22.31695
+          113.99559,
+          22.43294
         ]
       },
       "properties": {
-        "id": "b204be5e324c53a0",
-        "title": "土瓜灣炮仗街有單位起火 消防正灌救 約20人疏散",
-        "summary": "土瓜灣炮仗街立基大廈一個單位傍晚發生火警，消防出動一條喉及一隊煙帽隊灌救，約20人自行疏散。 消防在傍晚6時41分接報，現場冒出大量濃煙，消防員開喉向起火樓層射水，救護車到場戒備。 編輯：鍾慧儀",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "土瓜灣立基大廈",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 819773,
-        "hk80_easting": 837680,
-        "nearest_lamppost": "BF0640 (86m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883429-20261230.htm",
-        "published_at": "2026-12-30T11:35:43+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "土瓜灣炮仗街有單位起火 消防正灌救 約20人疏散",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883429-20261230.htm",
-            "published_at": "2026-12-30T11:35:43+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "有片｜土瓜灣立基大廈單位起火　冒大量濃煙　消防升雲梯開喉救熄",
-            "url": "https://www.hk01.com/突發/60427494/有片-土瓜灣立基大廈單位起火-冒大量濃煙-消防升雲梯開喉救熄",
-            "published_at": "2026-12-30T11:23:54+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "RTHK 本地新聞",
-          "HK01 香港01"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.18265,
-          22.33464
-        ]
-      },
-      "properties": {
-        "id": "254558aa0435585c",
-        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "九龍塘",
+        "id": "e684fba116c9bdde",
+        "title": "【嶺大正式申請進駐北都洪水橋大學城】 嶺南大學（嶺大）於今日（2026年12月30日）正式向香港特別行政區政府教育局遞交北部都會區（北都）洪水橋大學城校園區用地申請，以積極響應國家《第十五個五年規劃》及香港首份五年規劃的發展方向，貫徹香港作為「四中心、一 - Instagram",
+        "summary": "【嶺大正式申請進駐北都洪水橋大學城】 嶺南大學（嶺大）於今日（2026年12月30日）正式向香港特別行政區政府教育局遞交北部都會區（北都）洪水橋大學城校園區用地申請，以積極響應國家《第十五個五年規劃》",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "洪水橋",
         "has_location": true,
         "loc_precision": "district",
-        "hk80_northing": 821732,
-        "hk80_easting": 836863,
-        "nearest_lamppost": "AA3112 (28m)",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-        "published_at": "2026-12-30T11:33:21+00:00",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13WHNVYU1fc0RNUzFaMDlkRVF1MWJfYlJ6NGIyazRpY1JJZThqeHU3MjVjZFJLT2VzWjhqa0xjRmljNzRvWTZTWXk2RDBmd2tLWnc?oc=5",
+        "published_at": "2026-12-30T11:17:29+00:00",
         "report_count": 1,
         "reports": [
           {
-            "source": "HK01 香港01",
-            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-            "published_at": "2026-12-29T03:43:50+00:00",
-            "tier": "media"
+            "source": "Instagram 公開貼文",
+            "title": "【嶺大正式申請進駐北都洪水橋大學城】 嶺南大學（嶺大）於今日（2026年12月30日）正式向香港特別行政區政府教育局遞交北部都會區（北都）洪水橋大學城校園區用地申請，以積極響應國家《第十五個五年規劃》及香港首份五年規劃的發展方向，貫徹香港作為「四中心、一 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13WHNVYU1fc0RNUzFaMDlkRVF1MWJfYlJ6NGIyazRpY1JJZThqeHU3MjVjZFJLT2VzWjhqa0xjRmljNzRvWTZTWXk2RDBmd2tLWnc?oc=5",
+            "published_at": "2026-12-30T11:17:29+00:00",
+            "tier": "social"
           }
-        ],
-        "sources_list": [
-          "HK01 香港01"
         ]
       }
     },
@@ -687,45 +1041,6 @@
             "title": "香港由北向「新」——北部都會區建設加速度 - 中央政府驻港联络办",
             "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZnpCZ0RlQngxVlpia05rc0lGR2ZjZmU3ajFrSjJKa3A1azU1MENfZ3ExZkVic2tzcDQyRG42amhRX3RrZllmWGFZNVpVZkJrdFhlZ2NYX1hQUjFuOG1PbkdRRUVuajdFc0pBdVQ0ZDg4Vkx2MFVVUkJuSG5NLWpuUzVHajFabU1qMXdFbXVQdGZLSjJGdzVQMXFHWktFLTBQVlE?oc=5",
             "published_at": "2026-12-30T02:51:30+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.15578,
-          22.28429
-        ]
-      },
-      "properties": {
-        "id": "793569124b5deb48",
-        "title": "中環寫字樓外置充電器起火 撲熄幸無人受傷",
-        "summary": "中環寫字樓外置充電器起火 撲熄幸無人受傷",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "中環",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 816156,
-        "hk80_easting": 834094,
-        "nearest_lamppost": "",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230084817182-1230_00822_001.html",
-        "published_at": "2026-12-30T02:44:07.766757+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "中環寫字樓外置充電器起火 撲熄幸無人受傷",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230084817182-1230_00822_001.html",
-            "published_at": "2026-12-30T02:44:07.766757+00:00",
             "tier": "media"
           }
         ]
@@ -3756,6 +4071,45 @@
           "RTHK 本地新聞",
           "Now 新聞",
           "Facebook 公開貼文"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.00573,
+          22.46551
+        ]
+      },
+      "properties": {
+        "id": "7ea9f4bc74f1ab1f",
+        "title": "【天水圍火警檢獲3,500公升懷疑電油 消防處聯同地區力量持續打擊非法加油活動】 天水圍洪亮路一間用作車場的鐵皮屋昨日（12月27日）發生火警，火勢猛烈。消防人員迅速到場救熄後，發現六個油缸及一批入油工具，油缸載有約3,500公升懷疑電油，相信現場被用作經 - Instagram",
+        "summary": "【天水圍火警檢獲3,500公升懷疑電油 消防處聯同地區力量持續打擊非法加油活動】 天水圍洪亮路一間用作車場的鐵皮屋昨日（12月27日）發生火警，火勢猛烈。消防人員迅速到場救熄後，發現六個油缸及一批入油",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "天水圍洪亮路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 836234,
+        "hk80_easting": 818654,
+        "nearest_lamppost": "AD9780 (75m)",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xSlNVM2RWZ3hsM1ZNdlpQZ1hXS3Z3S1VBUmhZeUFrbTZ2QzBYNkR4RjZCRGVkQVR1TzVQQWxDWGxvWGpFSDMzZklnV1dJQTY2dmc?oc=5",
+        "published_at": "2026-12-28T11:06:15+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【天水圍火警檢獲3,500公升懷疑電油 消防處聯同地區力量持續打擊非法加油活動】 天水圍洪亮路一間用作車場的鐵皮屋昨日（12月27日）發生火警，火勢猛烈。消防人員迅速到場救熄後，發現六個油缸及一批入油工具，油缸載有約3,500公升懷疑電油，相信現場被用作經 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xSlNVM2RWZ3hsM1ZNdlpQZ1hXS3Z3S1VBUmhZeUFrbTZ2QzBYNkR4RjZCRGVkQVR1TzVQQWxDWGxvWGpFSDMzZklnV1dJQTY2dmc?oc=5",
+            "published_at": "2026-12-28T11:06:15+00:00",
+            "tier": "social"
+          }
         ]
       }
     },
