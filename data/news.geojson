@@ -1,15 +1,318 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-30T00:41:40.089827+00:00",
-    "total_records": 326,
-    "mapped_records": 212,
-    "unmapped_records": 114,
-    "new_events": 4,
-    "merged_reports": 33,
+    "generated_at": "2026-12-30T02:45:36.931836+00:00",
+    "total_records": 334,
+    "mapped_records": 218,
+    "unmapped_records": 116,
+    "new_events": 8,
+    "merged_reports": 37,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15578,
+          22.28429
+        ]
+      },
+      "properties": {
+        "id": "793569124b5deb48",
+        "title": "中環寫字樓外置充電器起火 撲熄幸無人受傷",
+        "summary": "中環寫字樓外置充電器起火 撲熄幸無人受傷",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "中環",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 816156,
+        "hk80_easting": 834094,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230084817182-1230_00822_001.html",
+        "published_at": "2026-12-30T02:44:07.766757+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "中環寫字樓外置充電器起火 撲熄幸無人受傷",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230084817182-1230_00822_001.html",
+            "published_at": "2026-12-30T02:44:07.766757+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.93488,
+          22.30512
+        ]
+      },
+      "properties": {
+        "id": "505dd83e5f6b7c6e",
+        "title": "2架F16機場跑道相撞起火 疑涉台駐美戰機飛官",
+        "summary": "2架F16機場跑道相撞起火 疑涉台駐美戰機飛官",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "機場跑道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 818483,
+        "hk80_easting": 811333,
+        "nearest_lamppost": "GC2866 (172m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230090326427-1230_00822_001.html",
+        "published_at": "2026-12-30T02:44:07.766739+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "2架F16機場跑道相撞起火 疑涉台駐美戰機飛官",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230090326427-1230_00822_001.html",
+            "published_at": "2026-12-30T02:44:07.766739+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.23296,
+          22.4201
+        ]
+      },
+      "properties": {
+        "id": "3ce8889f7aee6b89",
+        "title": "馬鞍山男子墮樓 昏迷送院搶救",
+        "summary": "馬鞍山男子墮樓 昏迷送院搶救",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "馬鞍山",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 831196,
+        "hk80_easting": 842042,
+        "nearest_lamppost": "EA4615 (84m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230091952562-1230_00822_001.html",
+        "published_at": "2026-12-30T02:44:07.766699+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "馬鞍山男子墮樓 昏迷送院搶救",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230091952562-1230_00822_001.html",
+            "published_at": "2026-12-30T02:44:07.766699+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.14921,
+          22.28667
+        ]
+      },
+      "properties": {
+        "id": "12039f35a430c917",
+        "title": "飛鵝山黑工｜建造工會促源頭打擊　卜國明倡科技偵察「無人之地」",
+        "summary": "飛鵝山芙蓉泌村一幅約8米高的私人斜坡日前倒塌，壓死一名50歲非法勞工，並揭發有人涉嫌聘用黑工進行違例斜坡工程。警方聯同多個政府部門截至昨日（ 在Google 追蹤《香港01》 港聞 社會新聞 飛鵝山黑",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "上環",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 816420,
+        "hk80_easting": 833417,
+        "nearest_lamppost": "24643 (15m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/社會新聞/60427159/飛鵝山黑工-建造工會促源頭打擊-卜國明倡科技偵察-無人之地",
+        "published_at": "2026-12-30T02:36:35+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山黑工｜建造工會促源頭打擊　卜國明倡科技偵察「無人之地」",
+            "url": "https://www.hk01.com/社會新聞/60427159/飛鵝山黑工-建造工會促源頭打擊-卜國明倡科技偵察-無人之地",
+            "published_at": "2026-12-30T02:36:35+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "925a0433757affee",
+        "title": "周思傑批評芙蓉泌村業主或僱主聘用「黑工」進行工程",
+        "summary": "飛鵝山芙蓉泌村一幅私人斜坡日前倒塌，一名50歲懷疑非法勞工死亡。香港建造業總工會理事長周思傑表示，工會對事故造成人命傷亡感遺憾及可惜。 周思傑在本台節目《千禧年代》表示，斜坡工程過往較少聽到有「黑工」",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883355-20261230.htm",
+        "published_at": "2026-12-30T02:09:20+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "周思傑批評芙蓉泌村業主或僱主聘用「黑工」進行工程",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883355-20261230.htm",
+            "published_at": "2026-12-30T02:09:20+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "4577d62f2c80a396",
+        "title": "芙蓉泌村黑工身亡｜議員指應即時加固斜坡　未來可借助科技巡查地盤",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=674992",
+        "published_at": "2026-12-30T02:07:32+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "芙蓉泌村黑工身亡｜議員指應即時加固斜坡　未來可借助科技巡查地盤",
+            "url": "https://news.now.com/home/local/player?newsId=674992",
+            "published_at": "2026-12-30T02:07:32+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1721,
+          22.28077
+        ]
+      },
+      "properties": {
+        "id": "76a2f5fb6181f112",
+        "title": "卜國明稱鑿山坡填土工程須聘專業人士評估 芙蓉泌村事件嚴重違規",
+        "summary": "飛鵝山芙蓉泌村一幅私人斜坡前日倒塌，一名50歲懷疑非法勞工死亡。屋宇署表示，有關工程進行前並未按《建築物條例》獲署方批准圖則及同意，屬於違例斜坡工程。工程界立法會議員卜國明表示，涉及開鑿山坡或填土工程",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "亦有機會影響周邊道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 815766,
+        "hk80_easting": 835776,
+        "nearest_lamppost": "39054 (84m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883353-20261230.htm",
+        "published_at": "2026-12-30T01:40:20+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "卜國明稱鑿山坡填土工程須聘專業人士評估 芙蓉泌村事件嚴重違規",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883353-20261230.htm",
+            "published_at": "2026-12-30T01:40:20+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.14921,
+          22.28667
+        ]
+      },
+      "properties": {
+        "id": "829ef89947d0c86c",
+        "title": "高諾國際強調不知芙蓉泌村集團與公司用同一註冊地址亦不知其業務",
+        "summary": "飛鵝山芙蓉泌村日前發生致命工業意外，一名懷疑非法勞工死亡，警方以涉嫌誤殺等罪名，拘捕涉案的土地業主「芙蓉泌村集團有限公司」一名董事。有傳媒報道，「芙蓉泌村集團」公司註冊地址與「凱銀證券」及「高諾國際」",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "上環",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 816420,
+        "hk80_easting": 833417,
+        "nearest_lamppost": "24643 (15m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883352-20261230.htm",
+        "published_at": "2026-12-30T01:35:39+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "高諾國際強調不知芙蓉泌村集團與公司用同一註冊地址亦不知其業務",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883352-20261230.htm",
+            "published_at": "2026-12-30T01:35:39+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -732,6 +1035,9 @@
             "published_at": "2026-12-29T12:09:07+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01"
         ]
       }
     },
