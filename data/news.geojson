@@ -1,15 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-30T22:33:28.693822+00:00",
-    "total_records": 367,
-    "mapped_records": 237,
-    "unmapped_records": 130,
-    "new_events": 1,
-    "merged_reports": 34,
+    "generated_at": "2026-12-31T00:39:46.710280+00:00",
+    "total_records": 370,
+    "mapped_records": 238,
+    "unmapped_records": 132,
+    "new_events": 3,
+    "merged_reports": 33,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19086,
+          22.34248
+        ]
+      },
+      "properties": {
+        "id": "1d44b27e5dfc5193",
+        "title": "學者稱外置充電器壽命約五年 環保署指無發脹充電器可回收",
+        "summary": "有學者提醒，外置充電器正常使用壽命一般約五年，一旦發現充電器發出異味或異常發熱，便應立即停用，並按安全指引妥善處理或回收。 理工大學建築環境及能源工程學系助理教授袁震然提醒，充電器放入手袋時要確保減少",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "黃大仙",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822600,
+        "hk80_easting": 837709,
+        "nearest_lamppost": "AF1960 (119m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883473-20261231.htm",
+        "published_at": "2026-12-31T00:16:53+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "學者稱外置充電器壽命約五年 環保署指無發脹充電器可回收",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883473-20261231.htm",
+            "published_at": "2026-12-31T00:16:53+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -30,7 +69,7 @@
         "source_tier": "media",
         "has_social": false,
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXU4cnV6WnhFM3U1ZVAtRDFHdTRzTlVQdWZlWWk1NE82eENCOHZNU1BqMm5lMm04b24tSWhsX25PQ05Na3g3aE5MNmxYMm9aZVJ4aGVEZk5vRnBiTGotQm5FNG9NMlFVaXJ2UzBTY2J2ZGZCSEQzWGFfNFRwT2pVeWpDQWtKX3hMb3l1ZGRvdndwR3UwRmJaTWhWZHQ3NkJP?oc=5",
-        "published_at": "2026-12-30T19:55:00+00:00",
+        "published_at": "2026-12-30T20:40:00+00:00",
         "report_count": 1,
         "reports": [
           {
@@ -38,6 +77,42 @@
             "title": "美股動向 | 亞馬遜債務2719億美元超越電訊巨頭，AI基建開支急增成主要推手 | 即時新聞 - 新聞 - etnet 經濟通",
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXU4cnV6WnhFM3U1ZVAtRDFHdTRzTlVQdWZlWWk1NE82eENCOHZNU1BqMm5lMm04b24tSWhsX25PQ05Na3g3aE5MNmxYMm9aZVJ4aGVEZk5vRnBiTGotQm5FNG9NMlFVaXJ2UzBTY2J2ZGZCSEQzWGFfNFRwT2pVeWpDQWtKX3hMb3l1ZGRvdndwR3UwRmJaTWhWZHQ3NkJP?oc=5",
             "published_at": "2026-12-30T19:55:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "香港基建工程新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "864f141fd7bb954b",
+        "title": "環球動態 | AI使用成本將降，基建投入反增，2027年行業迎分水嶺 - etnet 經濟通",
+        "summary": "環球動態 | AI使用成本將降，基建投入反增，2027年行業迎分水嶺 &nbsp;&nbsp; etnet 經濟通",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb3ZHd2JpTUdDM01JVy13SlR3TzRYZ05aYkVoN3h1dXNKbnRVY0FzeXhBUkRNWFpWUHlKc2h1T09OQ3lWeTMxdmhtQ1BRZnRfWmxBTF8tWk9DdUhIV3dlQ01zMUozRkFCaWs3YUR4TU80b3ZpaWg3VDdxT1h3QVZ2MGMzYTM4eG95a2JYc2M2UW1GaE9MbTc0MWtrMk9zeWlZ?oc=5",
+        "published_at": "2026-12-30T20:30:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "環球動態 | AI使用成本將降，基建投入反增，2027年行業迎分水嶺 - etnet 經濟通",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb3ZHd2JpTUdDM01JVy13SlR3TzRYZ05aYkVoN3h1dXNKbnRVY0FzeXhBUkRNWFpWUHlKc2h1T09OQ3lWeTMxdmhtQ1BRZnRfWmxBTF8tWk9DdUhIV3dlQ01zMUozRkFCaWs3YUR4TU80b3ZpaWg3VDdxT1h3QVZ2MGMzYTM4eG95a2JYc2M2UW1GaE9MbTc0MWtrMk9zeWlZ?oc=5",
+            "published_at": "2026-12-30T20:30:00+00:00",
             "tier": "media"
           }
         ]
@@ -82,6 +157,39 @@
         ],
         "sources_list": [
           "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "2e13c2817212d905",
+        "title": "大行報告｜高盛指標普500七成涉AI，基建及消費股成隱形贏家 - etnet 經濟通",
+        "summary": "大行報告｜高盛指標普500七成涉AI，基建及消費股成隱形贏家 &nbsp;&nbsp; etnet 經濟通",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2pFU3gxWk9jUUxDelE1VUFaRUpZYTNodDBqenlWcHR6MHd6MmFVbVUxcEtrWVdGNGZOaFNDOHQ5eE92eDJrS3hYSUdzemJnTU9aMGZEb2E1Nm5vM3RCdXMwb0JGOWNuS3pVYXBxQ2JzZUZwVHBrdzZMcDRvb0YzTGM1U1RmZzVLcWdvc3VybW1ldlFKRHhZTW5BdURIM29H?oc=5",
+        "published_at": "2026-12-30T18:50:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "大行報告｜高盛指標普500七成涉AI，基建及消費股成隱形贏家 - etnet 經濟通",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2pFU3gxWk9jUUxDelE1VUFaRUpZYTNodDBqenlWcHR6MHd6MmFVbVUxcEtrWVdGNGZOaFNDOHQ5eE92eDJrS3hYSUdzemJnTU9aMGZEb2E1Nm5vM3RCdXMwb0JGOWNuS3pVYXBxQ2JzZUZwVHBrdzZMcDRvb0YzTGM1U1RmZzVLcWdvc3VybW1ldlFKRHhZTW5BdURIM29H?oc=5",
+            "published_at": "2026-12-30T18:50:00+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
