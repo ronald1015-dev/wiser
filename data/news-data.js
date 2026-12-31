@@ -1,15 +1,372 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-31T04:49:09.181562+00:00",
-    "total_records": 380,
-    "mapped_records": 248,
-    "unmapped_records": 132,
-    "new_events": 6,
-    "merged_reports": 33,
+    "generated_at": "2026-12-31T06:56:20.546045+00:00",
+    "total_records": 387,
+    "mapped_records": 254,
+    "unmapped_records": 133,
+    "new_events": 7,
+    "merged_reports": 30,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15739,
+          22.50995
+        ]
+      },
+      "properties": {
+        "id": "c4f7acadbf81de31",
+        "title": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
+        "summary": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "粉嶺軍地北村",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 841145,
+        "hk80_easting": 834263,
+        "nearest_lamppost": "EA9363 (30m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": true,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231110408856-1231_00822_001.html",
+        "published_at": "2026-12-31T06:39:18+00:00",
+        "report_count": 5,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231110408856-1231_00822_001.html",
+            "published_at": "2026-12-31T04:47:53.279637+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜粉嶺軍地鐵皮屋起火傳爆炸聲　黑色濃煙席捲半空",
+            "url": "https://www.hk01.com/突發/60427623/有片-粉嶺軍地鐵皮屋起火傳爆炸聲-黑色濃煙席捲半空",
+            "published_at": "2026-12-31T03:19:22+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
+            "url": "https://hk.news.yahoo.com/%E7%B2%89%E5%B6%BA%E5%80%89%E5%BA%AB%E8%B5%B7%E7%81%AB%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E5%A4%A7%E9%87%8F%E9%BB%91%E7%85%99%E5%B8%AD%E6%8D%B2%E5%8D%8A%E7%A9%BA-033330549.html",
+            "published_at": "2026-12-30T19:33:30+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "粉嶺軍地北村鐵皮貨倉起火一度傳爆炸聲 約20人疏散暫無人受傷 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNakRFenlDRkdXekh1REFXYTJaX1I4QkpsUGVWbk1aNDhqdm9TR1RPVGpOc3gyQXEyRjNnMkFxdUFFQ1FKenFBRG1FZ1d0a1JyRE9nN2Y5ZVpicHlkM0lPWVNGNnRBRGt6ZGtMVE1pUFRNeklra2dtWVJrQTJXYnVWcF9IUk92cDFBT3NhQ3NuYUwxZkZFNy1XdHlpWmk4cjA5alhabGFMWTQzM1dZU0hCN3gxamNZV1NKd2pXZ1dsRER4eEVMNEpuMmVqVTJNUFhMMXA5QTFpTWdVclJyc2JIdXB6WUg1QTh1V3N2ZXRXMzhNcndYZUZLRzhSTVB0czM3RHgtU3VCRURjQ3UtMHBjVFBCZjJLQ2JLdDdMbXRTcVk1bmphRkQya1c0NWlUa2d5SHlkZlpmX1BhSXR3d1Z3aFhYWHQtRG1YTERJNi1hNWh6RjZwNUNJelI0ZzFKN3ZQVFBwNnJBVkMyem12bEl6LWMtTktpVFlaVjd1cGhJMEFNLVk4TmU3RzhGRkJwdw?oc=5",
+            "published_at": "2026-12-31T05:03:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【粉嶺火警特別通知】 消防處今日（12月31日）上午10時58分接獲報告，指粉嶺軍地北村一個貨倉發生火警。消防人員正進行滅火行動。 如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定。 #粉嶺軍地北村 #火警 #香港消防處 #HKFSD - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMixAdBVV95cUxQOFRmUUNCOHdMaWNPUVkyeVphNEEzVW5WQUpDY1BZaFNVVjdLTFVzSEtVVFI2R0FKU1RCQW5xbVFRTFpaVmdVNldlak5wbG1xMEtjZEE3ZlRmanFkM3pwMkczSExiZE5Qa2E4aHEwUFJwZ1ZzVDZHYUNuaXFWbjlmblJXS2pQM0tETzRhOS1saTg2bnNwd0VOa3V2SzdiTHhqbVR3RlJQNDRoWXQwdGlIWU4yTkEzVVhzTnc2WnZ4V1BWWk1peXZaZ1ZPNGVjQ29ZM1Zqbk54b3djU2FtN2dkcC0yWnZJRnI2TF8xbGVpZmprNjVQOVAwMnJhUlo2TlRDemNSNjlKaU9NWjl1TUJNc0V4VXp3bjJWSzFINWI5c1N4bGV3QmpBVjRaLXZSQ2Q1SUtHUHJUaTc1N1JQc0FNMmZ5X01QakhIYlRMaFAtWENHNUdTOVRuOFRrUFFhemNsd0lkZkNTMFU2S0VJcDcwTzUzMkU2dVpUU3MxQXpLVkthZzA3a2VaazhENk9vSEVUQWtzTnZtOUNYRTBMQ0JQSDh2VVlOQms2akhYLXA4cHBuekRfY3pBWXZWandQZkljVlY1T2RtNTJLRmpoV1J0N0NfWFBtMURWbkdUaHBvZkdnTC11OEo2UXREMmNDNXRjU3NnVFUwcHdaVWlFMVY3RmNwX2ctNHo3YVRXQUdTSjFPX1hJUjlOdEdKR05tY19oaHlrZVE4S0V6M0ZJbi1zUlFlMjdlUGphUENrcmNYdlBOcmhpVkRBRjRidEsyd0oxRDd0T2ZKVWNEMkRsOGc4NHpqclI5OUNuM3RjdXBnanNSSFJCQXU4TzM1S1J4YlVTTHNTT2pjemdIYmpva1hVRlhLU3ExN3hJX1pPYUJaS2cyTWFYdHhmeFVNRnJqekU4OFV1a01xNlNDZ0FXQUpoZWx3NC1XTG5wdWxfdE1aR1lVaHRXSnlLX0xIY1MtYTBJTzN4cUhLS3dtVkphZ054SWtpOTQxTnJlYUIycy1hUk9Jck5ONjl4TTN0WEpmVHhWUFRTMVQ3Z2k4VTBJcTNCaGVkWmZnX0x1Y0J3ZG1hSEtVU0U0NDdZRXdHbmZmd3hWYjkzeURCQ21oLVVsNEdUd29xcE1ldzVTS09VRzdpY1ZUTEhOamFTdGxiZ3ZUcnR5NFhSTnV2MTNEbmFCR0c0aVlkaXhqdU9QNEFnMWtQRzhQaTU5Umc5Smt4RDAxNlVEa3pYR29ydkJDN0k4T181eHpQX2dELVZmQ01kSTktUXJlYzVH?oc=5",
+            "published_at": "2026-12-31T03:59:05+00:00",
+            "tier": "social"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01",
+          "Yahoo 香港新聞",
+          "TVB 無綫新聞",
+          "Facebook 公開貼文"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18265,
+          22.33464
+        ]
+      },
+      "properties": {
+        "id": "254558aa0435585c",
+        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "九龍塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 821732,
+        "hk80_easting": 836863,
+        "nearest_lamppost": "AA3112 (28m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+        "published_at": "2026-12-31T06:33:36+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+            "published_at": "2026-12-29T03:43:50+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19058,
+          22.31695
+        ]
+      },
+      "properties": {
+        "id": "b204be5e324c53a0",
+        "title": "土瓜灣炮仗街有單位起火 消防正灌救 約20人疏散",
+        "summary": "土瓜灣炮仗街立基大廈一個單位傍晚發生火警，消防出動一條喉及一隊煙帽隊灌救，約20人自行疏散。 消防在傍晚6時41分接報，現場冒出大量濃煙，消防員開喉向起火樓層射水，救護車到場戒備。 編輯：鍾慧儀",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "土瓜灣有住宅大廈",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819773,
+        "hk80_easting": 837680,
+        "nearest_lamppost": "BF0640 (86m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883429-20261230.htm",
+        "published_at": "2026-12-31T05:48:26+00:00",
+        "report_count": 4,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "土瓜灣炮仗街有單位起火 消防正灌救 約20人疏散",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883429-20261230.htm",
+            "published_at": "2026-12-30T11:35:43+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜土瓜灣立基大廈單位起火　冒大量濃煙　消防升雲梯開喉救熄",
+            "url": "https://www.hk01.com/突發/60427494/有片-土瓜灣立基大廈單位起火-冒大量濃煙-消防升雲梯開喉救熄",
+            "published_at": "2026-12-30T11:23:54+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "土瓜灣炮仗街住宅起火　多個窗戶冒濃煙",
+            "url": "https://news.now.com/home/local/player?newsId=675086",
+            "published_at": "2026-12-30T13:23:30+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "土瓜灣有住宅大廈火警 一小時後救熄無人受傷 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOSkU2SWVRQUU0X0JyUU5maDJxbFlpbnJkZ3ZtanhoWTAxeFFhcThCdnVoX0ZjZWp6SW5MMTN4LXJ5YV9HV21sMndFNWM4ZVN6WUxZU2I5NDk1cWl1dmVJdWMyQW9USG5xVmFWZ1h6cWYxb3ZtS0wySzdtbUZyaENoZzJWS1RxcVlfM1hid0lYLXBGRHktRWgwOWJpOVRNd0xYRHZiTF9nWVNoU1JwZncyZGhncGJEQ1lKd3JueUM1ZEJjd0t5WHNSVXFmSTR6b1BYVVNPSmYwZmZ0NDdqbFZjaWs4cjhoT2ZManRPUXFaRHNFUTdZZDJ2RjlNVnFfRDZaWUR3a1BqbjhTN2tfZUJ6Wm0tWXd4ZW9LeHlGLU4tN19IeE5qWGV0eWw4cGRvc3BjZnlsUkNnNA?oc=5",
+            "published_at": "2026-12-30T12:43:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "HK01 香港01",
+          "Now 新聞",
+          "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.14039,
+          22.49601
+        ]
+      },
+      "properties": {
+        "id": "b34a8dcf2b391f22",
+        "title": "粉嶺軍地火警｜起火鋅鐵屋為膠袋工場 村民：從事批發運作數年 - 星島頭條",
+        "summary": "粉嶺軍地火警｜起火鋅鐵屋為膠袋工場 村民：從事批發運作數年 &nbsp;&nbsp; 星島頭條",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "粉嶺",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 839602,
+        "hk80_easting": 832514,
+        "nearest_lamppost": "EA9363 (30m)",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPZUdoSDFWb3g3ekd1MTJhdDQ2Y2docDlsc1pPOWx2U19LNnF6dWlIVkRJMEJFbjlxcmFwLWF4UWZwRmtwdURtWHVIYWVmdFRqZkJ0ckR5TmxkTE80YXJwQU1oM2lzdlRibENqZURSVi1QbU9RVWgtRnVLM1F3bGp2c0FZUmpnNDd0LXJHUGNKUnlyRlh4YUdzVl9FWHZoQ01vTjlKNmk2N2dEcC12X2M5N1lYSnFMcllXY3RBVUNGaUJHSm9saXdZYkhsbFFLNzd6UVY0dC14T2JDN1EwVWtPNVVqUDdrMm1aTS05VDZNN1JYRkZZdTJoWGdGMTVPVnpIQWRCc1VGbVdqNTFIT3J6ZzFodXdXeEtfbTRzSHZRdm1BT3VqSV9MWTJXOURtSmF1Rkk4TEJvYlJEWnBpNU1vNm9HWWFjZ2doRV84TWtFbW5mOHJHWlhhRDJ5WFA4WTBRZlhmbTFGSno3c1N5cXF2eWttNXhtc1JNaUxUS3FBZU1ELUJQV0dTejhoMmN4U3ozQU93NnNqcw?oc=5",
+        "published_at": "2026-12-31T05:45:12+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "粉嶺軍地火警｜起火鋅鐵屋為膠袋工場 村民：從事批發運作數年 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPZUdoSDFWb3g3ekd1MTJhdDQ2Y2docDlsc1pPOWx2U19LNnF6dWlIVkRJMEJFbjlxcmFwLWF4UWZwRmtwdURtWHVIYWVmdFRqZkJ0ckR5TmxkTE80YXJwQU1oM2lzdlRibENqZURSVi1QbU9RVWgtRnVLM1F3bGp2c0FZUmpnNDd0LXJHUGNKUnlyRlh4YUdzVl9FWHZoQ01vTjlKNmk2N2dEcC12X2M5N1lYSnFMcllXY3RBVUNGaUJHSm9saXdZYkhsbFFLNzd6UVY0dC14T2JDN1EwVWtPNVVqUDdrMm1aTS05VDZNN1JYRkZZdTJoWGdGMTVPVnpIQWRCc1VGbVdqNTFIT3J6ZzFodXdXeEtfbTRzSHZRdm1BT3VqSV9MWTJXOURtSmF1Rkk4TEJvYlJEWnBpNU1vNm9HWWFjZ2doRV84TWtFbW5mOHJHWlhhRDJ5WFA4WTBRZlhmbTFGSno3c1N5cXF2eWttNXhtc1JNaUxUS3FBZU1ELUJQV0dTejhoMmN4U3ozQU93NnNqcw?oc=5",
+            "published_at": "2026-12-31T05:45:12+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15739,
+          22.50995
+        ]
+      },
+      "properties": {
+        "id": "e7c25ec36b1c55e9",
+        "title": "粉嶺軍地北村有倉庫起火 消防到場灌救",
+        "summary": "粉嶺軍地北村發生火警，現時約20人疏散。 事發上午約11時，警方接獲多宗報案。消防表示，現場有一個倉庫起火，火場面積約25米乘25米，正出動一條喉及一隊煙帽隊灌救。 消防處表示，如市民受到隨風飄散的煙",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "粉嶺軍地北村",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 841145,
+        "hk80_easting": 834263,
+        "nearest_lamppost": "EA8802 (34m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": true,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883499-20261231.htm",
+        "published_at": "2026-12-31T05:23:38+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "粉嶺軍地北村有倉庫起火 消防到場灌救",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883499-20261231.htm",
+            "published_at": "2026-12-31T03:37:02+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "粉嶺軍地北村火警｜膠袋製造工場焚毀　存放有機器　起火原因待查",
+            "url": "https://www.hk01.com/突發/60427581/粉嶺軍地北村火警-膠袋製造工場焚毀-存放有機器-起火原因待查",
+            "published_at": "2026-12-31T05:23:38+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "粉嶺軍地北村發生火警，現時約20人疏散。 事發上午約11時，警方接獲多宗報案。消防表示，現場有一個倉庫起火，火場面積約25米乘25米，正出動一條喉及一隊煙帽隊灌救。 消防處表示，如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定。 編輯：汪溟曦 #香港電台 #RTHK #火警 #軍地北村 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiwgdBVV95cUxNNWpUY1pRU2toZnhZeGo2TXY4RFByaGZUQTFOSnUzRHZfa2wzTmVyUlh2Mmx0OXZvTlRSMmZKakZSaGVhVFo0cXNxNWhjMk5iRVJkcUlmaXQ0elNqRWJHZzRLOHdxQjhNd091Q3FzU19QbXJXd3lvbTZ6ZGFpelV1c2FjaTNHODdrWFpXbDU2dV9uTE9iaWU2d3lySkNnd01BZ0pSQ21mWE5DTk9aNUhMUlVBNk1ULWo2QjdiWkRnSnRobm5fOHFvcjhqeFFPZ0RmWWh2alRXRGxBazZKSjVIQ2F0R0tnMERQWTJYbUhiWWozU292MUVaM29Remp6Tl9scUlORFp3X1VPektEYjhTSnpmVk5TampsTlZHU1dTemxIMVlGRTBRMl9nMVpQeDN1UHByNThHaTJrNnlIN0Nva3ZSbjZ6TGdhczE4aWh6UGFyejByTTNCcTdmY1JXQVd0TVlERHM0UDFub2JsNFM1NTFjbFRscDFxT3J2S3dxdnpOYXo4eVE2WGg3VVdwNk9Zc0xDai1DZVJDMks0M3dQRkQzVHJ5NFIwbVBhQ3FzNWtlU1pqS0d5MzctdXllc3J6bFl5YXIycko2dTVtcjhEVGpvU29xRU45YklWcDBTVU1Bb0RMZGQycUFZYlM4cVNZaWJKUlNJRXBIZy05S1FXOHh3ZnhQNUZNbkVxcGxnLVc5cVVsb0ExT29NRkFFX1YzMFFFb3pnWnpRTW1Obno4bHBZQUpPbktsREdJZWo3ZlhMSVVSaHlVX1ZSTWdIZTFMLVRlYTlzWDJYbGVnbFdCMGtSeUdmb0JaUUxfRlBXdThpWUdyWVppeFhja0tuUW9NVzNraVVSNk1FQ1NEVS0zVldvQldVLVRQbkhuOUVybV9NYm50Mm1yWnFzZnU3T191YkVncU94ZGNodndyRUhYWFMwZUh5Tk8xTXp2Z3F0RmZZeHdQc19HaVI0N2pIWVctWFBQM0ozUjB2UUNIWG1fMzBNdTlvcEpIR2xSTVdMWFJDeXVmd0RXa09VMXFxVTcyanp4bW9EUmt0ODQ1Yk5aNjJZcTBoUEt3VWVacnE3dWFEWWJ5T2hkeXRvTmtvbzE4ZTdMd29TWVg0dUlDQUlscDBxMzRZS1ZnY2g2OW1FaVRfT0FCcWM4TWE3M2tWYzk0VDBxRWloZTgwcFk5OVVEdEpWVEZBVWhsclEzLTdkeHlZMUhjdE8yNGc1Wk1RdkJ5V001VUR6ZzZ3LWl4ZXRSaEVsdThsLVBYSmNqMUxBdUoxUQ?oc=5",
+            "published_at": "2026-12-31T05:07:34+00:00",
+            "tier": "social"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "HK01 香港01",
+          "Facebook 公開貼文"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.93657,
+          22.3005
+        ]
+      },
+      "properties": {
+        "id": "675dd49bfe8aff63",
+        "title": "學者提醒稱外置充電器放置時要避免受硬物撞擊或擠壓",
+        "summary": "有學者提醒，外置充電器正常使用壽命一般約五年，日常放置要避免受硬物撞擊或擠壓，否則風險會增加。 根據環保署指引，表面沒有發脹或者爆開的外置充電器，可以在「綠在區區」回收；至於已經發脹的外置充電器，就建",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "撞過程不會產生短路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817971,
+        "hk80_easting": 811506,
+        "nearest_lamppost": "GC2582 (151m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883517-20261231.htm",
+        "published_at": "2026-12-31T05:22:15+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "學者提醒稱外置充電器放置時要避免受硬物撞擊或擠壓",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883517-20261231.htm",
+            "published_at": "2026-12-31T05:22:15+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.92098,
+          22.31198
+        ]
+      },
+      "properties": {
+        "id": "845828296200d15d",
+        "title": "除夕倒數交通封路安排2027｜港鐵通宵?巴士服務+深圳口岸開放時間 - 香港01",
+        "summary": "除夕倒數交通封路安排2027｜港鐵通宵?巴士服務+深圳口岸開放時間 &nbsp;&nbsp; 香港01",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "除夕倒數交通封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819245,
+        "hk80_easting": 809902,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOQTFTSTUwTkRRRXRiazVqNVVnRXZ0RERqVUlIQS1ZYzJhbnJuMjJGYkl5ZGkzMjBFZTFrczM4SFg2SnMzQnJLQXFOZVNjUV9icWVNM3c5b1EzeG9ob1FLcVMzNUpVNkZad1BBY2RCTGhwRm9CUFJoVEtMT2p3VUlKQTJTSE52anBWdHE1ZUE5Zk9VY2QxQnVmbkloTU9xcElGOGZTRFRSUE1CcnlfQ2RLUENKM1hNek9XR2E0RHNMQkRmWVJwcTRrLWRjc2RvVlNlZ3pacVo4cDVnZHBKOHlkTFRoSTVESkYzaW5uRG9mazdQclpxZ3lHTGVwZjM2akxQUHVqc0tlZTNsb3czWkJvdUs0LTMtMS1seklNa0R3Wi1RYnlublQ1a0ZJbzlnYnJHZjZOb1RxRlRaSWZfVGkxb3BUQlh4LXMzVmpsUGtUck5YNUJsMWdtM19NWGFoWXk1aG5RcWpHZUhxOUFFYmViY29YOFN1ekc3Vm5pZlA1cjZoRy01d0xUbmYtNWFWdG8tdHRYcEJRWlhZd1BtVjNOWHdOODhzRmlQZ2I0?oc=5",
+        "published_at": "2026-12-31T05:05:46+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "除夕倒數交通封路安排2027｜港鐵通宵?巴士服務+深圳口岸開放時間 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOQTFTSTUwTkRRRXRiazVqNVVnRXZ0RERqVUlIQS1ZYzJhbnJuMjJGYkl5ZGkzMjBFZTFrczM4SFg2SnMzQnJLQXFOZVNjUV9icWVNM3c5b1EzeG9ob1FLcVMzNUpVNkZad1BBY2RCTGhwRm9CUFJoVEtMT2p3VUlKQTJTSE52anBWdHE1ZUE5Zk9VY2QxQnVmbkloTU9xcElGOGZTRFRSUE1CcnlfQ2RLUENKM1hNek9XR2E0RHNMQkRmWVJwcTRrLWRjc2RvVlNlZ3pacVo4cDVnZHBKOHlkTFRoSTVESkYzaW5uRG9mazdQclpxZ3lHTGVwZjM2akxQUHVqc0tlZTNsb3czWkJvdUs0LTMtMS1seklNa0R3Wi1RYnlublQ1a0ZJbzlnYnJHZjZOb1RxRlRaSWZfVGkxb3BUQlh4LXMzVmpsUGtUck5YNUJsMWdtM19NWGFoWXk1aG5RcWpHZUhxOUFFYmViY29YOFN1ekc3Vm5pZlA1cjZoRy01d0xUbmYtNWFWdG8tdHRYcEJRWlhZd1BtVjNOWHdOODhzRmlQZ2I0?oc=5",
+            "published_at": "2026-12-31T05:05:46+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -57,64 +414,6 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.14039,
-          22.49601
-        ]
-      },
-      "properties": {
-        "id": "c4f7acadbf81de31",
-        "title": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
-        "summary": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "粉嶺",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 839602,
-        "hk80_easting": 832514,
-        "nearest_lamppost": "EA9363 (30m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231110408856-1231_00822_001.html",
-        "published_at": "2026-12-31T04:47:53.279637+00:00",
-        "report_count": 3,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231110408856-1231_00822_001.html",
-            "published_at": "2026-12-31T04:47:53.279637+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "有片｜粉嶺軍地鐵皮屋起火傳爆炸聲　黑色濃煙席捲半空",
-            "url": "https://www.hk01.com/突發/60427623/有片-粉嶺軍地鐵皮屋起火傳爆炸聲-黑色濃煙席捲半空",
-            "published_at": "2026-12-31T03:19:22+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Yahoo 香港新聞",
-            "title": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
-            "url": "https://hk.news.yahoo.com/%E7%B2%89%E5%B6%BA%E5%80%89%E5%BA%AB%E8%B5%B7%E7%81%AB%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E5%A4%A7%E9%87%8F%E9%BB%91%E7%85%99%E5%B8%AD%E6%8D%B2%E5%8D%8A%E7%A9%BA-033330549.html",
-            "published_at": "2026-12-30T19:33:30+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "HK01 香港01",
-          "Yahoo 香港新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           114.21656,
           22.31574
         ]
@@ -151,43 +450,34 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.18265,
-          22.33464
-        ]
-      },
+      "geometry": null,
       "properties": {
-        "id": "254558aa0435585c",
-        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "九龍塘",
-        "has_location": true,
+        "id": "e96973938ce1d1f2",
+        "title": "短片《「AI+香港：數字賦能 智創香港」— AI工具：打造安全智慧基建》 - 紫荊網",
+        "summary": "短片《「AI+香港：數字賦能 智創香港」— AI工具：打造安全智慧基建》 &nbsp;&nbsp; 紫荊網",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
         "loc_precision": "district",
-        "hk80_northing": 821732,
-        "hk80_easting": 836863,
-        "nearest_lamppost": "AA3112 (28m)",
-        "source": "HK01 香港01",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
         "source_tier": "media",
         "has_social": false,
-        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-        "published_at": "2026-12-31T04:16:06+00:00",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWDFiX2s1WmJlOUgxSEFaZlpaSE02QjdKS1IwMVE0UFVKR1lZSjVVWkxVV1A0NllweU9lNjRON05KYW9TdUxid3gtbXpoSjhnM3NOdWtBTWVPS3RscVpMNURKWmlkT3NaNFhEdVRrZzIyS3VCNWh4bmVySkJ5NE5EbU01N293THkta1BXdTZqR1o?oc=5",
+        "published_at": "2026-12-31T04:17:45+00:00",
         "report_count": 1,
         "reports": [
           {
-            "source": "HK01 香港01",
-            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-            "published_at": "2026-12-29T03:43:50+00:00",
+            "source": "香港基建工程新聞",
+            "title": "短片《「AI+香港：數字賦能 智創香港」— AI工具：打造安全智慧基建》 - 紫荊網",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWDFiX2s1WmJlOUgxSEFaZlpaSE02QjdKS1IwMVE0UFVKR1lZSjVVWkxVV1A0NllweU9lNjRON05KYW9TdUxid3gtbXpoSjhnM3NOdWtBTWVPS3RscVpMNURKWmlkT3NaNFhEdVRrZzIyS3VCNWh4bmVySkJ5NE5EbU01N293THkta1BXdTZqR1o?oc=5",
+            "published_at": "2026-12-31T04:17:45+00:00",
             "tier": "media"
           }
-        ],
-        "sources_list": [
-          "HK01 香港01"
         ]
       }
     },
@@ -264,45 +554,6 @@ window.WISER_NEWS_DATA = {
             "title": "粉嶺火警特別通知",
             "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100314.htm",
             "published_at": "2026-12-31T03:40:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.15739,
-          22.50995
-        ]
-      },
-      "properties": {
-        "id": "e7c25ec36b1c55e9",
-        "title": "粉嶺軍地北村有倉庫起火 消防到場灌救",
-        "summary": "粉嶺軍地北村發生火警，現時約20人疏散。 事發上午約11時，警方接獲多宗報案。消防表示，現場有一個倉庫起火，火場面積約25米乘25米，正出動一條喉及一隊煙帽隊灌救。 消防處表示，如市民受到隨風飄散的煙",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "粉嶺軍地北村",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 841145,
-        "hk80_easting": 834263,
-        "nearest_lamppost": "EA8802 (34m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883499-20261231.htm",
-        "published_at": "2026-12-31T03:37:02+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "粉嶺軍地北村有倉庫起火 消防到場灌救",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883499-20261231.htm",
-            "published_at": "2026-12-31T03:37:02+00:00",
             "tier": "media"
           }
         ]
@@ -821,72 +1072,6 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.19058,
-          22.31695
-        ]
-      },
-      "properties": {
-        "id": "b204be5e324c53a0",
-        "title": "土瓜灣炮仗街有單位起火 消防正灌救 約20人疏散",
-        "summary": "土瓜灣炮仗街立基大廈一個單位傍晚發生火警，消防出動一條喉及一隊煙帽隊灌救，約20人自行疏散。 消防在傍晚6時41分接報，現場冒出大量濃煙，消防員開喉向起火樓層射水，救護車到場戒備。 編輯：鍾慧儀",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "土瓜灣有住宅大廈",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 819773,
-        "hk80_easting": 837680,
-        "nearest_lamppost": "BF0640 (86m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883429-20261230.htm",
-        "published_at": "2026-12-30T13:23:30+00:00",
-        "report_count": 4,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "土瓜灣炮仗街有單位起火 消防正灌救 約20人疏散",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883429-20261230.htm",
-            "published_at": "2026-12-30T11:35:43+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "有片｜土瓜灣立基大廈單位起火　冒大量濃煙　消防升雲梯開喉救熄",
-            "url": "https://www.hk01.com/突發/60427494/有片-土瓜灣立基大廈單位起火-冒大量濃煙-消防升雲梯開喉救熄",
-            "published_at": "2026-12-30T11:23:54+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Now 新聞",
-            "title": "土瓜灣炮仗街住宅起火　多個窗戶冒濃煙",
-            "url": "https://news.now.com/home/local/player?newsId=675086",
-            "published_at": "2026-12-30T13:23:30+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "TVB 無綫新聞",
-            "title": "土瓜灣有住宅大廈火警 一小時後救熄無人受傷 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOSkU2SWVRQUU0X0JyUU5maDJxbFlpbnJkZ3ZtanhoWTAxeFFhcThCdnVoX0ZjZWp6SW5MMTN4LXJ5YV9HV21sMndFNWM4ZVN6WUxZU2I5NDk1cWl1dmVJdWMyQW9USG5xVmFWZ1h6cWYxb3ZtS0wySzdtbUZyaENoZzJWS1RxcVlfM1hid0lYLXBGRHktRWgwOWJpOVRNd0xYRHZiTF9nWVNoU1JwZncyZGhncGJEQ1lKd3JueUM1ZEJjd0t5WHNSVXFmSTR6b1BYVVNPSmYwZmZ0NDdqbFZjaWs4cjhoT2ZManRPUXFaRHNFUTdZZDJ2RjlNVnFfRDZaWUR3a1BqbjhTN2tfZUJ6Wm0tWXd4ZW9LeHlGLU4tN19IeE5qWGV0eWw4cGRvc3BjZnlsUkNnNA?oc=5",
-            "published_at": "2026-12-30T12:43:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "RTHK 本地新聞",
-          "HK01 香港01",
-          "Now 新聞",
-          "TVB 無綫新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "2fd199771bf57514",
@@ -1048,6 +1233,45 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19058,
+          22.31695
+        ]
+      },
+      "properties": {
+        "id": "b3286730308f574c",
+        "title": "土瓜灣有住宅大廈火警 一小時後救熄無人受傷 - TVB",
+        "summary": "土瓜灣有住宅大廈火警 一小時後救熄無人受傷 &nbsp;&nbsp; TVB",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "土瓜灣有住宅大廈",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819773,
+        "hk80_easting": 837680,
+        "nearest_lamppost": "E6133 (101m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNVWtyM0FfdDN4WjMzbGVlUHB1aDIwdDFVLW4zVmVKTWlCSVRQUjJrRlNicUJoV0syOWNGSFZiNVRLMnZpczBLNFB4MXdGVWNkZENUbGYyUzQ1cVpZR3ZJTWFrS3hQV3Q3RHB4WEdlb3FDTDJQSFhYV1gyT0k4RnBBa0h2WGRmakhlcmVLWlhGblA2cmVVMERZa011R05jY3FYQWk0OUNySVhfODlob2N3aG5tdDVJRjR4TnpwT1p5SUNZclU3enhuNGZOZlpOaXBjMmFYc1c0WVFrVThpQjZidlBHek1qNURWaGlIM0xLQVhLaVlXWUtvUjVIU3FLQjFJUndIa2p3enpDOHlIVVVVY2RKTDNsQTI1QTRqNS1YV09tcndXQ0xnSkpqUEFSUkJpcVpxOEFwYw?oc=5",
+        "published_at": "2026-12-30T12:43:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "土瓜灣有住宅大廈火警 一小時後救熄無人受傷 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNVWtyM0FfdDN4WjMzbGVlUHB1aDIwdDFVLW4zVmVKTWlCSVRQUjJrRlNicUJoV0syOWNGSFZiNVRLMnZpczBLNFB4MXdGVWNkZENUbGYyUzQ1cVpZR3ZJTWFrS3hQV3Q3RHB4WEdlb3FDTDJQSFhYV1gyT0k4RnBBa0h2WGRmakhlcmVLWlhGblA2cmVVMERZa011R05jY3FYQWk0OUNySVhfODlob2N3aG5tdDVJRjR4TnpwT1p5SUNZclU3enhuNGZOZlpOaXBjMmFYc1c0WVFrVThpQjZidlBHek1qNURWaGlIM0xLQVhLaVlXWUtvUjVIU3FLQjFJUndIa2p3enpDOHlIVVVVY2RKTDNsQTI1QTRqNS1YV09tcndXQ0xnSkpqUEFSUkJpcVpxOEFwYw?oc=5",
+            "published_at": "2026-12-30T12:43:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "b0897a87c706029e",
@@ -1134,6 +1358,45 @@ window.WISER_NEWS_DATA = {
           "on.cc 東網",
           "HK01 香港01",
           "Now 新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.21283,
+          22.21701
+        ]
+      },
+      "properties": {
+        "id": "46f56fc5cc83704e",
+        "title": "飛鵝山工傷｜涉詐騙園區芙蓉泌村創辦人　告渣打還四億洗黑錢資金",
+        "summary": "飛鵝山芙蓉泌村工傷，一名黑工被活埋致死，警方拘捕地主「芙蓉泌村集團」董事兼股東王丁本（WANG Benson），並通緝股東王丁炎（WANG Dingyan）、王 在Google 追蹤《香港01》 港聞",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "赤柱",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 808706,
+        "hk80_easting": 839975,
+        "nearest_lamppost": "22722 (10m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/01偵查/60427475/飛鵝山工傷-涉詐騙園區芙蓉泌村創辦人-告渣打還四億洗黑錢資金",
+        "published_at": "2026-12-30T11:33:21+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷｜涉詐騙園區芙蓉泌村創辦人　告渣打還四億洗黑錢資金",
+            "url": "https://www.hk01.com/01偵查/60427475/飛鵝山工傷-涉詐騙園區芙蓉泌村創辦人-告渣打還四億洗黑錢資金",
+            "published_at": "2026-12-30T11:33:21+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -15344,6 +15607,45 @@ window.WISER_NEWS_DATA = {
             "title": "山泥傾瀉｜紅山僭建問題嚴重 30間洋房只1間「原則」保留 - 東周刊",
             "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNSmM4b0h4OFQ1VGlSWXVFVlk5TEZSRUM0VTYtanZxYndneTh4UHVGVndhSXZ4SFYwMWFTeXpnTHRCT1VPMEVJejRlc2tXWThoMlJXZmpXTzhGalZHTWRLSW95YmVkQU15ODdPYUhjdE5NcnBRMFJIUjI4R2NLUmRuRUlOUlNkMWZtR1hPRS1VYzBoZTFNZ09GZkJ6dFVtVFpTNlpsczZVUlZibmE5R2szZmJwWjJrM2U1OXpCZ3hOMFdTUG50UFRndUU5enM2RUd3aFRlZWo5ZDF1cG95aXBIaVZEd2ozUHduNUQ4cEgyd3hCRzVfOFppTFlOemRXUEgxaDVfc1dqcENJV0k4RzlhSW90YU5jYnBDelljVHFXdDRZZWJWcmNQNnNqWk5MZUdDVzlPVGg3a21ULXo4eGhYTU5zV1lGV1hQWkg2aV9jOWYwTzJDZTU0ZGdYSVVJdnM0NTQzOTJsLTN0VGNZZVJEcjVB?oc=5",
             "published_at": "2023-09-12T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1856,
+          22.3056
+        ]
+      },
+      "properties": {
+        "id": "5a5e8eae2caccff5",
+        "title": "警員紅磡查交通意外 檢拾雪糕筒時遭貨車撞斃 - TVB",
+        "summary": "警員紅磡查交通意外 檢拾雪糕筒時遭貨車撞斃 &nbsp;&nbsp; TVB",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "紅磡",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 818516,
+        "hk80_easting": 837167,
+        "nearest_lamppost": "AB3671 (39m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPb251aGlCOW5qSmt2VkxMbGcwLThSaGJDd3FPQ2ltSTc5WjRmcVdzSzRhb1M4WFZ3Z2lpWEFFeV9WVzBTc0c4NFJpOVhGZFFsSzJUODhQdEdaLXZDSTloRmJoVklWdDQzbkNtVjZ1bnVXaGxSS05kelhrRWNpQzFmY0FpWHlJTFZLcnFBRHRkc29RZUt3WGlqV1NQMGlLaHFOWVhzNkxSaU5Nc3Blb0g5Ukp2aGhOQnZ2d05ubk1xbll3alkzS0hjdVZmT0lSWHZDRVpQcmlieWJIQWdJUS1McXBONWQ5MjBDY1dMTDhjT29iTFFUeTVwWFd6UTdTMlhhWV9EclJBRC1MZ0dwU1IyS2pjd0thMGNnM2ZkNEpsNmhzTXJvY2dGUTdKeDdLZmd1b0M4REx3?oc=5",
+        "published_at": "2018-03-21T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "警員紅磡查交通意外 檢拾雪糕筒時遭貨車撞斃 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPb251aGlCOW5qSmt2VkxMbGcwLThSaGJDd3FPQ2ltSTc5WjRmcVdzSzRhb1M4WFZ3Z2lpWEFFeV9WVzBTc0c4NFJpOVhGZFFsSzJUODhQdEdaLXZDSTloRmJoVklWdDQzbkNtVjZ1bnVXaGxSS05kelhrRWNpQzFmY0FpWHlJTFZLcnFBRHRkc29RZUt3WGlqV1NQMGlLaHFOWVhzNkxSaU5Nc3Blb0g5Ukp2aGhOQnZ2d05ubk1xbll3alkzS0hjdVZmT0lSWHZDRVpQcmlieWJIQWdJUS1McXBONWQ5MjBDY1dMTDhjT29iTFFUeTVwWFd6UTdTMlhhWV9EclJBRC1MZ0dwU1IyS2pjd0thMGNnM2ZkNEpsNmhzTXJvY2dGUTdKeDdLZmd1b0M4REx3?oc=5",
+            "published_at": "2018-03-21T07:00:00+00:00",
             "tier": "media"
           }
         ]
