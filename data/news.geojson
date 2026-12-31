@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-31T16:41:49.187543+00:00",
-    "total_records": 407,
-    "mapped_records": 269,
+    "generated_at": "2026-12-31T18:38:37.311544+00:00",
+    "total_records": 409,
+    "mapped_records": 271,
     "unmapped_records": 138,
-    "new_events": 5,
-    "merged_reports": 26,
+    "new_events": 2,
+    "merged_reports": 33,
     "ai_enabled": true
   },
   "features": [
@@ -36,8 +36,8 @@
         "source_tier": "media",
         "has_social": false,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101001322155-0101_00822_001.html",
-        "published_at": "2026-12-31T16:40:53.570771+00:00",
-        "report_count": 3,
+        "published_at": "2026-12-31T18:25:24+00:00",
+        "report_count": 5,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -59,12 +59,67 @@
             "url": "https://www.hk01.com/突發/60427920/除夕夜觀塘船隻引擎過熱起火-14人獲救送上岸-途人擔憂-有片",
             "published_at": "2026-12-31T16:11:23+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "觀塘碼頭對外海面除夕晚有遊艇起火",
+            "url": "https://news.now.com/home/local/player?newsId=675244",
+            "published_at": "2026-12-31T18:25:24+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "觀塘海面船隻著火14人全獲救 消防仍在灌救",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883606-20270101.htm",
+            "published_at": "2026-12-31T17:00:30+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "on.cc 東網",
           "TVB 無綫新聞",
-          "HK01 香港01"
+          "HK01 香港01",
+          "Now 新聞",
+          "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.21656,
+          22.31574
+        ]
+      },
+      "properties": {
+        "id": "0b3d9176afd0db09",
+        "title": "除夕夜觀塘觀光船起火｜乘客過船順便欣賞煙花　憶述︰睇埋架船燒",
+        "summary": "昨晚（12月31日）11時許正值除夕夜，一艘觀光遊艇在觀塘渡輪碼頭對開、距離岸邊大約1公里的海面，懷疑引擎過熱，繼而冒煙起火，總共7男7女由警方租 在Google 追蹤《香港01》 港聞 突發 除夕夜",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "觀塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819639,
+        "hk80_easting": 840357,
+        "nearest_lamppost": "AB6195 (86m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60427923/除夕夜觀塘觀光船起火-乘客過船順便欣賞煙花-憶述-睇埋架船燒",
+        "published_at": "2026-12-31T17:46:25+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "除夕夜觀塘觀光船起火｜乘客過船順便欣賞煙花　憶述︰睇埋架船燒",
+            "url": "https://www.hk01.com/突發/60427923/除夕夜觀塘觀光船起火-乘客過船順便欣賞煙花-憶述-睇埋架船燒",
+            "published_at": "2026-12-31T17:46:25+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -107,6 +162,45 @@
         ],
         "sources_list": [
           "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.21656,
+          22.31574
+        ]
+      },
+      "properties": {
+        "id": "d4bc9354c9056a68",
+        "title": "觀塘對開海面有船起火 水警到場救出14人",
+        "summary": "觀塘對開海面晚上近11時半有船起火，網上片段所見，起火的船隻火光熊熊。 警方表示，收到報警人稱自己的船引擎過熱起火，水警趕往現場，救出船上全部14人，暫時未知有無人受傷。 消防派出救護車在觀塘碼頭戒備",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "觀塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819639,
+        "hk80_easting": 840357,
+        "nearest_lamppost": "AB6195 (86m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883596-20270101.htm",
+        "published_at": "2026-12-31T16:02:55+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "觀塘對開海面有船起火 水警到場救出14人",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883596-20270101.htm",
+            "published_at": "2026-12-31T16:02:55+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -185,6 +279,9 @@
             "published_at": "2026-12-31T14:51:21+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01"
         ]
       }
     },
@@ -532,6 +629,56 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "c18535a35d82b01c",
+        "title": "迎2027｜維港兩岸多區下午分階段封路",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "多區下午分階段封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=675193",
+        "published_at": "2026-12-31T10:36:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "迎2027｜維港兩岸多區下午分階段封路",
+            "url": "https://news.now.com/home/local/player?newsId=675193",
+            "published_at": "2026-12-31T09:14:24+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "除夕倒數2027．現場｜尖沙咀有民眾為看煙花提前「霸位」 西九等地封路 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPemR6bVltVGMxeENzU3M0RjJPd2RDdEsyOGthM1dmMU15NC15X0huYlFFQi1GdWtmWFJ2S1g4U3ZkLTRuS2pWVFRrZHhJSHlxV3RQZzBYVnFLdnpoTUdZZ000MTZnSHhzOGxYWGFVdE11d3Zsd3lvY09FMUdMWFBuYWtmYTdrMVRXSlVQRTJvaHlUY09Oc0ZOWXl6Vl81VWhUUU5LTjBNQVIybGF3QlJxek80YzdYZmZ6YXNVOXo5ZExVWGc4bHBUUVVOYzBFYjFKSFJCUWVxMGMyRFlEb1dqMFRXRVJDM09jVFFqV0FzWXJ1VXk1ZHpBX29FR1A3RlIxV2FFTHliR3BRX1ZrRWJHd0FQdGNiRXN6SjhUcU1EN0N0TzZJMnBhQnhjUzh5WlNXaVVHRGhicFQwdm9XQktiYVc5SFFIb3QyRlo4SGpqUGxvdWpEWXRya2F4UnB1VnRCQ3ZMN21ZT1c0ajU0cmR1Q1dvOEF3X3RGRENEMzRLa1J2RlZK?oc=5",
+            "published_at": "2026-12-31T10:36:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Now 新聞",
+          "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.15739,
           22.50995
         ]
@@ -554,7 +701,7 @@
         "has_social": true,
         "url": "https://news.now.com/home/local/player?newsId=675200",
         "published_at": "2026-12-31T10:33:24+00:00",
-        "report_count": 6,
+        "report_count": 7,
         "reports": [
           {
             "source": "Now 新聞",
@@ -597,6 +744,13 @@
             "url": "https://www.hk01.com/突發/60427623/有片-粉嶺軍地鐵皮屋起火傳爆炸聲-黑色濃煙席捲半空",
             "published_at": "2026-12-31T03:19:22+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "粉嶺軍地北村發生火警，現時約20人疏散。 事發上午約11時，警方接獲多宗報案。消防表示，現場有一個倉庫起火，火場面積約25米乘25米，正出動一條喉及一隊煙帽隊灌救。 消防處表示，如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MQk5kWm9MTlkzekk0TVBlQUpqZ0owNkpBTEdXRUV0LVNHd250M1hVTnBFUFM0WHlDbGkzZmZCUWt4aUhqZWdSWFBTRW9XR2o4aGJpLS1n?oc=5",
+            "published_at": "2026-12-31T05:09:45+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
@@ -605,7 +759,8 @@
           "Yahoo 香港新聞",
           "TVB 無綫新聞",
           "Facebook 公開貼文",
-          "HK01 香港01"
+          "HK01 香港01",
+          "Instagram 公開貼文"
         ]
       }
     },
@@ -693,45 +848,6 @@
             "title": "灣仔合和中心停車場　私家車客貨車相撞釀3傷　據悉涉「MIFA 7」",
             "url": "https://www.hk01.com/突發/60427858/灣仔合和中心停車場-私家車客貨車相撞釀3傷-據悉涉-mifa-7",
             "published_at": "2026-12-31T09:47:32+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1722,
-          22.29742
-        ]
-      },
-      "properties": {
-        "id": "c18535a35d82b01c",
-        "title": "迎2027｜維港兩岸多區下午分階段封路",
-        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
-        "category": "traffic",
-        "priority": "P2",
-        "department": "運輸署 (TD)",
-        "location_name": "多區下午分階段封路",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 817609,
-        "hk80_easting": 835786,
-        "nearest_lamppost": "DF2052 (39m)",
-        "source": "Now 新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.now.com/home/local/player?newsId=675193",
-        "published_at": "2026-12-31T09:14:24+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Now 新聞",
-            "title": "迎2027｜維港兩岸多區下午分階段封路",
-            "url": "https://news.now.com/home/local/player?newsId=675193",
-            "published_at": "2026-12-31T09:14:24+00:00",
             "tier": "media"
           }
         ]
