@@ -1,15 +1,48 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-31T12:44:46.952617+00:00",
-    "total_records": 401,
+    "generated_at": "2026-12-31T14:46:19.242804+00:00",
+    "total_records": 403,
     "mapped_records": 267,
-    "unmapped_records": 134,
-    "new_events": 8,
-    "merged_reports": 29,
+    "unmapped_records": 136,
+    "new_events": 2,
+    "merged_reports": 27,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "689185647b701df5",
+        "title": "李家超稱2026年成果豐碩 感謝習近平對香港關心與支持",
+        "summary": "行政長官李家超表示，2026年是成果豐碩的一年，特區政府公布《香港第一個五年規劃》，經濟穩步向好、增長勢頭強勁，國際影響力持續提升，順利承辦APEC財長會；交通基建再添突破，新皇崗口岸啟用、六號幹線全",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883582-20261231.htm",
+        "published_at": "2026-12-31T13:50:15+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "李家超稱2026年成果豐碩 感謝習近平對香港關心與支持",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883582-20261231.htm",
+            "published_at": "2026-12-31T13:50:15+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -360,8 +393,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.14039,
-          22.49601
+          114.15739,
+          22.50995
         ]
       },
       "properties": {
@@ -371,18 +404,18 @@
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "粉嶺",
+        "location_name": "粉嶺軍地北村",
         "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 839602,
-        "hk80_easting": 832514,
+        "loc_precision": "exact",
+        "hk80_northing": 841145,
+        "hk80_easting": 834263,
         "nearest_lamppost": "EA9363 (30m)",
         "source": "Now 新聞",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.now.com/home/local/player?newsId=675200",
         "published_at": "2026-12-31T10:33:24+00:00",
-        "report_count": 3,
+        "report_count": 6,
         "reports": [
           {
             "source": "Now 新聞",
@@ -404,12 +437,36 @@
             "url": "https://hk.news.yahoo.com/%E7%B2%89%E5%B6%BA%E5%80%89%E5%BA%AB%E8%B5%B7%E7%81%AB%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E5%A4%A7%E9%87%8F%E9%BB%91%E7%85%99%E5%B8%AD%E6%8D%B2%E5%8D%8A%E7%A9%BA-%E7%87%92%E9%80%BE%E4%B8%80%E5%B0%8F%E6%99%82%E7%B5%82%E8%A2%AB%E6%92%B2%E7%86%84-081427182.html",
             "published_at": "2026-12-30T19:33:30+00:00",
             "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "粉嶺軍地北村鐵皮貨倉起火一度傳爆炸聲 20人疏散無人受傷 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOMlpHVFlpd0pXNDRmTWUxRU9jQ1Jfek02VjZUUlV1S01nVzNkdkZ6MWFCbmFjWmxMWDhFT3ZHbGpaa1BVWG5iSDBEdmNteDNJWlFoMGhCalZYUy1rQTI5SHRoS29ZVlBhd1M3bldSMlFubGpqeENrR0xxRmpSYmQ3LVZqSzdJM2hsaWdRaFNPVGxnN2NYVUpNTkhwZDZXMWcxVEFNOGdjVkItZU5BNDlXSVR6TDVNQXA5QXJONDRvUGdGSHh4WFhMT0tWRlIwRklsS295c1Q1dnVmNTNJakpmYU02cHdxdU9XM1BBWHVBZjN4YmpVVTFDWUhfMDJvRk9IVU82MkQzQXhSVmNnQ1A1Ty1Vb3FsZ1h5eExKaERmeDkwSTdYVGhUYXNXWEdPbXZOVG0zbjBoa2lUalRid2xKYWtKa0JuaHROT1NxNm5DeFd1cklfbEpORW5RMHFFMjltRFVlTVg0UkJFRkV1TUVRYW9qdzBlZw?oc=5",
+            "published_at": "2026-12-31T08:03:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【粉嶺火警特別通知】 消防處今日（12月31日）上午10時58分接獲報告，指粉嶺軍地北村一個貨倉發生火警。消防人員正進行滅火行動。 如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定。 #粉嶺軍地北村 #火警 #香港消防處 #HKFSD - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMixAdBVV95cUxQOFRmUUNCOHdMaWNPUVkyeVphNEEzVW5WQUpDY1BZaFNVVjdLTFVzSEtVVFI2R0FKU1RCQW5xbVFRTFpaVmdVNldlak5wbG1xMEtjZEE3ZlRmanFkM3pwMkczSExiZE5Qa2E4aHEwUFJwZ1ZzVDZHYUNuaXFWbjlmblJXS2pQM0tETzRhOS1saTg2bnNwd0VOa3V2SzdiTHhqbVR3RlJQNDRoWXQwdGlIWU4yTkEzVVhzTnc2WnZ4V1BWWk1peXZaZ1ZPNGVjQ29ZM1Zqbk54b3djU2FtN2dkcC0yWnZJRnI2TF8xbGVpZmprNjVQOVAwMnJhUlo2TlRDemNSNjlKaU9NWjl1TUJNc0V4VXp3bjJWSzFINWI5c1N4bGV3QmpBVjRaLXZSQ2Q1SUtHUHJUaTc1N1JQc0FNMmZ5X01QakhIYlRMaFAtWENHNUdTOVRuOFRrUFFhemNsd0lkZkNTMFU2S0VJcDcwTzUzMkU2dVpUU3MxQXpLVkthZzA3a2VaazhENk9vSEVUQWtzTnZtOUNYRTBMQ0JQSDh2VVlOQms2akhYLXA4cHBuekRfY3pBWXZWandQZkljVlY1T2RtNTJLRmpoV1J0N0NfWFBtMURWbkdUaHBvZkdnTC11OEo2UXREMmNDNXRjU3NnVFUwcHdaVWlFMVY3RmNwX2ctNHo3YVRXQUdTSjFPX1hJUjlOdEdKR05tY19oaHlrZVE4S0V6M0ZJbi1zUlFlMjdlUGphUENrcmNYdlBOcmhpVkRBRjRidEsyd0oxRDd0T2ZKVWNEMkRsOGc4NHpqclI5OUNuM3RjdXBnanNSSFJCQXU4TzM1S1J4YlVTTHNTT2pjemdIYmpva1hVRlhLU3ExN3hJX1pPYUJaS2cyTWFYdHhmeFVNRnJqekU4OFV1a01xNlNDZ0FXQUpoZWx3NC1XTG5wdWxfdE1aR1lVaHRXSnlLX0xIY1MtYTBJTzN4cUhLS3dtVkphZ054SWtpOTQxTnJlYUIycy1hUk9Jck5ONjl4TTN0WEpmVHhWUFRTMVQ3Z2k4VTBJcTNCaGVkWmZnX0x1Y0J3ZG1hSEtVU0U0NDdZRXdHbmZmd3hWYjkzeURCQ21oLVVsNEdUd29xcE1ldzVTS09VRzdpY1ZUTEhOamFTdGxiZ3ZUcnR5NFhSTnV2MTNEbmFCR0c0aVlkaXhqdU9QNEFnMWtQRzhQaTU5Umc5Smt4RDAxNlVEa3pYR29ydkJDN0k4T181eHpQX2dELVZmQ01kSTktUXJlYzVH?oc=5",
+            "published_at": "2026-12-31T03:59:05+00:00",
+            "tier": "social"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜粉嶺軍地鐵皮屋起火傳爆炸聲　黑色濃煙席捲半空",
+            "url": "https://www.hk01.com/突發/60427623/有片-粉嶺軍地鐵皮屋起火傳爆炸聲-黑色濃煙席捲半空",
+            "published_at": "2026-12-31T03:19:22+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "Now 新聞",
           "on.cc 東網",
-          "Yahoo 香港新聞"
+          "Yahoo 香港新聞",
+          "TVB 無綫新聞",
+          "Facebook 公開貼文",
+          "HK01 香港01"
         ]
       }
     },
@@ -831,6 +888,39 @@
             "url": "https://news.google.com/rss/articles/CBMitAdBVV95cUxQdjVvZDlVZlRDRlJtR2FHQ29TaXkwU0lwaVVweVNDaWRMRnZ3a2NaUl92ZGExX1ZVMmVzYU9tdl9XZGd5WE91bE9ScXVNOGZSeVM3RG9mMldMNmJLVXpZY00tRFdtdER1MjhGVnhLRnFBMHU4UnFGcUx1OFAzcUlKTGd1aF9FYk9LNzl1UTZCaWhJR014R0NGVm5qM0sxVEd6WVJpNWNpVUhKbThvakg4ZmJ6WEdSakdRSDdRTUYwYXJLZEk2VlFEelR2aHRUVUpESHhmYk1uRjJpZWhuRHdSUTZZV3hKMy13LTZXS1ptQWRDU1N4cmFYUi15RXlZd2k1bW1EbVh5cHlTMzJ3MUNJS21Va1BBQkNFbzE4bGhhd3YyZjdjX2lBRFNXNTFmWGZ6TlpOYkFIQlhoT0VUV21QZW92OXZ5REJnQ3JYVU5LOHlTMUlNOFpRdmVLQVRlR1dRZjh2TWdkSEd0TzNIa05NMFdnamFCTS0xMHJ0X3JmQWtreFBaQVl4VGVkQXdyM2RKQ2tTT1RCR2hIT01nOEI3S1hMOEpVTkg2dktWR0Y4WnFrdDZRTl9HYkM5Z2ZJYjdGX3JrMXVkdkNWRkFQaWJKVHA2WmhBU1lVSjdqU3F0VURSZ21WVlVYZnVwVTRZZURTVkd3THA2NFVONWFJRW5Xc29WcWZ3MnY4cThYWTZhVlpBNHMtU1FDWWZ0ekEwRUZmNVRSd2N5cFNZQmpSOTc0aGx0U3pKN1BPR28wWlkzNGpyZmFGTUk1SGhLQVl0RlE0UGtSblg1ZG9NeUNGYjRzZFl5V0NESzBNaXc2WGxrakd5dVN2MnF0V09FbkdJMEdTZ0RlbUR6cXB3M0RXZUpIdk5sU3V5SFBYTTRmMkc0aUZ0VXlMSVRzTUxJc29LeDNiSjNsb0dteTc0SnRFclBTQ2tET21YMzY2UC1odkN0Um9KcUhjQUxiX1BtdmNrMHZ1MVpNTW1wbXlXYzNHR0JqSnp0azVTWlA0dUdubEtNSmpYbGtmaE54Vk8zTjFhN0Q0THhYNFh0M2FibWxlVC1iclFYWXB2WGJqNnJFTDhkM2VUcUxSdURlczlEWE4yZ1R2bE9WXzZYYmxDbGZhSjBXOHJtcFFzN1dHdThiVU82aVBrVXhqVk1VNjZVOU4tV1FMY3pCeXVnc2c2dzk5RThoem95ME1hSHlsdXJSYUZFcmFRY1lXY2ZsSGhLbTVVM2ZpRW1RNG5EWkQ2aG02aFkyd0xqcHI?oc=5",
             "published_at": "2026-12-31T07:30:03+00:00",
             "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "e361222d35887d9c",
+        "title": "內地爭發「算力券」：AI競爭從拼基建轉向拼消費｜北上飛鴻 - 香港01",
+        "summary": "內地爭發「算力券」：AI競爭從拼基建轉向拼消費｜北上飛鴻 &nbsp;&nbsp; 香港01",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOMHBjT1VwQldFeVBGZzY0ZmU3UEpGaHB3QkdIbHI4UE93S2hkU0dwclZBcnRKQWs0YUxyRE9JR3RsNWVobXBXT1pMeTByRUJkZjJjM09xNjB6RWlTNlhWWU44anJvU0ctVEJVYkpXR2syMmhuOXdWb3V6RlJKeHNNUEp3TkJ3di1pTlRCUFp4clEzSXg3Y1I1M0trdUNIeXV2SkUxM0RJN2xUSlE2dGNLZVFaOUJsQTFZS0ZkM0NzREhsZ3F6NDhzN0k5dk9pd2dSVFNIWjctWXRJYjJURm9WbGJSNHdoYzJNc3JFeF8tcU96dGJmbzBsNGZNU1RZbDhMd1RpS3dYUTQ0cEoxaGFFbUVxQ3FKWVJzNkpFQ1BnMEhZUTBjcDFfOFBJb0w2d2ZYQlZfV0JldjZiMXZoOVdOOEw2cG1mcVlJZFZ0NmFlclJqazExdmNDUmtnVS1NaWlMMEpYdllzVXZGYzU2RjQw?oc=5",
+        "published_at": "2026-12-31T07:00:51+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "內地爭發「算力券」：AI競爭從拼基建轉向拼消費｜北上飛鴻 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOMHBjT1VwQldFeVBGZzY0ZmU3UEpGaHB3QkdIbHI4UE93S2hkU0dwclZBcnRKQWs0YUxyRE9JR3RsNWVobXBXT1pMeTByRUJkZjJjM09xNjB6RWlTNlhWWU44anJvU0ctVEJVYkpXR2syMmhuOXdWb3V6RlJKeHNNUEp3TkJ3di1pTlRCUFp4clEzSXg3Y1I1M0trdUNIeXV2SkUxM0RJN2xUSlE2dGNLZVFaOUJsQTFZS0ZkM0NzREhsZ3F6NDhzN0k5dk9pd2dSVFNIWjctWXRJYjJURm9WbGJSNHdoYzJNc3JFeF8tcU96dGJmbzBsNGZNU1RZbDhMd1RpS3dYUTQ0cEoxaGFFbUVxQ3FKWVJzNkpFQ1BnMEhZUTBjcDFfOFBJb0w2d2ZYQlZfV0JldjZiMXZoOVdOOEw2cG1mcVlJZFZ0NmFlclJqazExdmNDUmtnVS1NaWlMMEpYdllzVXZGYzU2RjQw?oc=5",
+            "published_at": "2026-12-31T07:00:51+00:00",
+            "tier": "media"
           }
         ]
       }
