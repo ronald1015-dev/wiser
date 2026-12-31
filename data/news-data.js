@@ -1,15 +1,288 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-31T10:44:41.378105+00:00",
-    "total_records": 394,
-    "mapped_records": 261,
-    "unmapped_records": 133,
-    "new_events": 6,
-    "merged_reports": 34,
+    "generated_at": "2026-12-31T12:44:46.952617+00:00",
+    "total_records": 401,
+    "mapped_records": 267,
+    "unmapped_records": 134,
+    "new_events": 8,
+    "merged_reports": 29,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19554,
+          22.28866
+        ]
+      },
+      "properties": {
+        "id": "175f86cfb3d36cd0",
+        "title": "炮台山英皇道巴士的士相撞 城巴車長受傷送院",
+        "summary": "炮台山英皇道巴士的士相撞 城巴車長受傷送院",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "炮台山英皇道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 816640,
+        "hk80_easting": 838192,
+        "nearest_lamppost": "39248 (52m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231174226384-1231_00822_001.html",
+        "published_at": "2026-12-31T12:43:50.697820+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "炮台山英皇道巴士的士相撞 城巴車長受傷送院",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231174226384-1231_00822_001.html",
+            "published_at": "2026-12-31T10:43:30.266967+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.97482,
+          22.39848
+        ]
+      },
+      "properties": {
+        "id": "8280b11fbc37b98c",
+        "title": "屯門的士疑「袋口位」右轉與電單車相撞　鐵騎士受傷倒臥路中",
+        "summary": "屯門發生交通意外。今日（31日）傍晚6時12分，一輛新界的士與一輛電單車，據報在青山公路—青山灣段、近青榕街交界相撞。電單車司機受傷，清醒由救 在Google 追蹤《香港01》 港聞 突發 屯門的士疑",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "屯門",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 828815,
+        "hk80_easting": 815462,
+        "nearest_lamppost": "FB2734 (56m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60427889/屯門的士疑-袋口位-右轉與電單車相撞-鐵騎士受傷倒臥路中",
+        "published_at": "2026-12-31T12:38:54+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "屯門的士疑「袋口位」右轉與電單車相撞　鐵騎士受傷倒臥路中",
+            "url": "https://www.hk01.com/突發/60427889/屯門的士疑-袋口位-右轉與電單車相撞-鐵騎士受傷倒臥路中",
+            "published_at": "2026-12-31T12:38:54+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.23117,
+          22.30964
+        ]
+      },
+      "properties": {
+        "id": "b398df9c1f2c7dd3",
+        "title": "觀塘鯉魚門道私家車失控剷上巴士站　司機被困消防救護救出",
+        "summary": "除夕夜（31日）傍晚，觀塘發生交通意外。傍晚6時37分，警方接獲報案，指一輛私家車沿鯉魚門道在觀塘市中心方向行駛，駛至觀塘東九龍政府合署對開時 在Google 追蹤《香港01》 港聞 突發 觀塘鯉魚門",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "觀塘鯉魚門道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 818964,
+        "hk80_easting": 841862,
+        "nearest_lamppost": "AA8620 (42m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60427877/觀塘鯉魚門道私家車失控剷上巴士站-司機被困消防救護救出",
+        "published_at": "2026-12-31T11:18:46+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "觀塘鯉魚門道私家車失控剷上巴士站　司機被困消防救護救出",
+            "url": "https://www.hk01.com/突發/60427877/觀塘鯉魚門道私家車失控剷上巴士站-司機被困消防救護救出",
+            "published_at": "2026-12-31T11:18:46+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "4b856ab9c713bbab",
+        "title": "水電公司回顧年度難忘停電 鬼魂裝飾入列 - on.cc東網",
+        "summary": "水電公司回顧年度難忘停電 鬼魂裝飾入列 &nbsp;&nbsp; on.cc東網",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcW81cFprVUFrVDFMWVktVUIxTlBPNVNkV2JFdHVwWGgtSU41YjlpWEE1d0VGY1pHQi1zaHpVVDVyclhXRl9ibktHWlFTcl9tRDBBLUtBb0YyNHVhNWJyNGJ5WXc0MDlIS1ZLNmplSDN4T2FyRk03Ni00YW5uMGFXeGNMd0lFUXBDRTVFOXFQRQ?oc=5",
+        "published_at": "2026-12-31T11:18:15+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "水電公司回顧年度難忘停電 鬼魂裝飾入列 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcW81cFprVUFrVDFMWVktVUIxTlBPNVNkV2JFdHVwWGgtSU41YjlpWEE1d0VGY1pHQi1zaHpVVDVyclhXRl9ibktHWlFTcl9tRDBBLUtBb0YyNHVhNWJyNGJ5WXc0MDlIS1ZLNmplSDN4T2FyRk03Ni00YW5uMGFXeGNMd0lFUXBDRTVFOXFQRQ?oc=5",
+            "published_at": "2026-12-31T11:18:15+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.21656,
+          22.31574
+        ]
+      },
+      "properties": {
+        "id": "5d0afddb1a3a7e39",
+        "title": "芙蓉泌村斜坡倒塌5名被捕非法勞工提堂 案件押後",
+        "summary": "飛鵝山芙蓉泌村一幅私人斜坡周一倒塌，一名懷疑非法勞工死亡。警方暫拘捕17人，其中5名持雙程證男子涉嫌違反逗留條件，案件在觀塘裁判法院提堂。 5名福建籍被告，任職地盤工人，年齡介乎47至56歲，暫時毋須",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "觀塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819639,
+        "hk80_easting": 840357,
+        "nearest_lamppost": "AB6195 (86m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883498-20261231.htm",
+        "published_at": "2026-12-31T10:53:58+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "芙蓉泌村斜坡倒塌5名被捕非法勞工提堂 案件押後",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883498-20261231.htm",
+            "published_at": "2026-12-31T03:34:34+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18265,
+          22.33464
+        ]
+      },
+      "properties": {
+        "id": "29c3e44f3f5b9a46",
+        "title": "九龍塘站可疑行李｜警短片回應封站非小題大做　感謝市民見疑即報",
+        "summary": "昨日（30日）港鐵九龍塘站大堂發現一件可疑行李，警方接獲市民報案後迅速派員到場跟進，最終，經爆炸品處理課（EOD）檢查後，確認物品並無可疑，入 在Google 追蹤《香港01》 港聞 突發 九龍塘站可",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "九龍塘站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821732,
+        "hk80_easting": 836863,
+        "nearest_lamppost": "AA3112 (28m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60427874/九龍塘站可疑行李-警短片回應封站非小題大做-感謝市民見疑即報",
+        "published_at": "2026-12-31T10:52:47+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "九龍塘站可疑行李｜警短片回應封站非小題大做　感謝市民見疑即報",
+            "url": "https://www.hk01.com/突發/60427874/九龍塘站可疑行李-警短片回應封站非小題大做-感謝市民見疑即報",
+            "published_at": "2026-12-31T10:52:47+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "9fe2fd42e8aaa9ec",
+        "title": "除夕煙花交通最新消息｜港鐵：尖沙咀站及尖東站部份出入口暫關閉",
+        "summary": "「中銀香港2027香港跨年倒數」煙花匯演將於今日除夕夜（12月31日）在維港上演，中環海濱、蘭桂坊、尖沙咀及西九文化區等地方有封路安排。其中尖沙 在Google 追蹤《香港01》 港聞 社會新聞 除夕",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "尖沙咀站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/社會新聞/60427522/除夕煙花交通最新消息-港鐵-尖沙咀站及尖東站部份出入口暫關閉",
+        "published_at": "2026-12-31T10:44:44+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "除夕煙花交通最新消息｜港鐵：尖沙咀站及尖東站部份出入口暫關閉",
+            "url": "https://www.hk01.com/社會新聞/60427522/除夕煙花交通最新消息-港鐵-尖沙咀站及尖東站部份出入口暫關閉",
+            "published_at": "2026-12-31T10:44:44+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -38,45 +311,6 @@ window.WISER_NEWS_DATA = {
             "title": "飛鵝山塌山泥命案 3人涉僱用黑工等罪 還押明年2‧25再訊",
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231113118582-1231_00822_001.html",
             "published_at": "2026-12-31T10:43:30.266991+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.19554,
-          22.28866
-        ]
-      },
-      "properties": {
-        "id": "175f86cfb3d36cd0",
-        "title": "炮台山英皇道巴士的士相撞 城巴車長受傷送院",
-        "summary": "炮台山英皇道巴士的士相撞 城巴車長受傷送院",
-        "category": "traffic",
-        "priority": "P2",
-        "department": "運輸署 (TD)",
-        "location_name": "炮台山英皇道",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 816640,
-        "hk80_easting": 838192,
-        "nearest_lamppost": "39248 (52m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231174226384-1231_00822_001.html",
-        "published_at": "2026-12-31T10:43:30.266967+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "炮台山英皇道巴士的士相撞 城巴車長受傷送院",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231174226384-1231_00822_001.html",
-            "published_at": "2026-12-31T10:43:30.266967+00:00",
             "tier": "media"
           }
         ]
@@ -118,6 +352,64 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-31T10:43:30.266831+00:00",
             "tier": "media"
           }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.14039,
+          22.49601
+        ]
+      },
+      "properties": {
+        "id": "175677bf4ae6f60b",
+        "title": "粉嶺鐵皮屋起火傳出爆炸聲　無人受傷",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "粉嶺",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 839602,
+        "hk80_easting": 832514,
+        "nearest_lamppost": "EA9363 (30m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=675200",
+        "published_at": "2026-12-31T10:33:24+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "粉嶺鐵皮屋起火傳出爆炸聲　無人受傷",
+            "url": "https://news.now.com/home/local/player?newsId=675200",
+            "published_at": "2026-12-31T10:33:24+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空 - on.cc東網",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUndEeURiaEU4LVZjYXNyNTFjVzJNMFVoNmFMaG5QeVZhLWgwSmhDTFlUZXZNTjNPUnVxLVYxekZvbVpBaUFxZ2l6eW9SQWdrdElmdG9aTTlnSkR3TWRwT1A1TkFxT3BmcFNGUEd6MGtWbG0tWnE2S0U5bEsyTzk3OU9hNUo4ZDZpcERZ?oc=5",
+            "published_at": "2026-12-31T06:39:18+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空 燒逾一小時終被撲熄",
+            "url": "https://hk.news.yahoo.com/%E7%B2%89%E5%B6%BA%E5%80%89%E5%BA%AB%E8%B5%B7%E7%81%AB%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E5%A4%A7%E9%87%8F%E9%BB%91%E7%85%99%E5%B8%AD%E6%8D%B2%E5%8D%8A%E7%A9%BA-%E7%87%92%E9%80%BE%E4%B8%80%E5%B0%8F%E6%99%82%E7%B5%82%E8%A2%AB%E6%92%B2%E7%86%84-081427182.html",
+            "published_at": "2026-12-30T19:33:30+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Now 新聞",
+          "on.cc 東網",
+          "Yahoo 香港新聞"
         ]
       }
     },
@@ -407,7 +699,7 @@ window.WISER_NEWS_DATA = {
         "has_social": true,
         "url": "https://news.now.com/home/local/player?newsId=675188",
         "published_at": "2026-12-31T08:09:24+00:00",
-        "report_count": 5,
+        "report_count": 6,
         "reports": [
           {
             "source": "Now 新聞",
@@ -443,6 +735,13 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiwgdBVV95cUxNNWpUY1pRU2toZnhZeGo2TXY4RFByaGZUQTFOSnUzRHZfa2wzTmVyUlh2Mmx0OXZvTlRSMmZKakZSaGVhVFo0cXNxNWhjMk5iRVJkcUlmaXQ0elNqRWJHZzRLOHdxQjhNd091Q3FzU19QbXJXd3lvbTZ6ZGFpelV1c2FjaTNHODdrWFpXbDU2dV9uTE9iaWU2d3lySkNnd01BZ0pSQ21mWE5DTk9aNUhMUlVBNk1ULWo2QjdiWkRnSnRobm5fOHFvcjhqeFFPZ0RmWWh2alRXRGxBazZKSjVIQ2F0R0tnMERQWTJYbUhiWWozU292MUVaM29Remp6Tl9scUlORFp3X1VPektEYjhTSnpmVk5TampsTlZHU1dTemxIMVlGRTBRMl9nMVpQeDN1UHByNThHaTJrNnlIN0Nva3ZSbjZ6TGdhczE4aWh6UGFyejByTTNCcTdmY1JXQVd0TVlERHM0UDFub2JsNFM1NTFjbFRscDFxT3J2S3dxdnpOYXo4eVE2WGg3VVdwNk9Zc0xDai1DZVJDMks0M3dQRkQzVHJ5NFIwbVBhQ3FzNWtlU1pqS0d5MzctdXllc3J6bFl5YXIycko2dTVtcjhEVGpvU29xRU45YklWcDBTVU1Bb0RMZGQycUFZYlM4cVNZaWJKUlNJRXBIZy05S1FXOHh3ZnhQNUZNbkVxcGxnLVc5cVVsb0ExT29NRkFFX1YzMFFFb3pnWnpRTW1Obno4bHBZQUpPbktsREdJZWo3ZlhMSVVSaHlVX1ZSTWdIZTFMLVRlYTlzWDJYbGVnbFdCMGtSeUdmb0JaUUxfRlBXdThpWUdyWVppeFhja0tuUW9NVzNraVVSNk1FQ1NEVS0zVldvQldVLVRQbkhuOUVybV9NYm50Mm1yWnFzZnU3T191YkVncU94ZGNodndyRUhYWFMwZUh5Tk8xTXp2Z3F0RmZZeHdQc19HaVI0N2pIWVctWFBQM0ozUjB2UUNIWG1fMzBNdTlvcEpIR2xSTVdMWFJDeXVmd0RXa09VMXFxVTcyanp4bW9EUmt0ODQ1Yk5aNjJZcTBoUEt3VWVacnE3dWFEWWJ5T2hkeXRvTmtvbzE4ZTdMd29TWVg0dUlDQUlscDBxMzRZS1ZnY2g2OW1FaVRfT0FCcWM4TWE3M2tWYzk0VDBxRWloZTgwcFk5OVVEdEpWVEZBVWhsclEzLTdkeHlZMUhjdE8yNGc1Wk1RdkJ5V001VUR6ZzZ3LWl4ZXRSaEVsdThsLVBYSmNqMUxBdUoxUQ?oc=5",
             "published_at": "2026-12-31T05:07:34+00:00",
             "tier": "social"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231110408856-1231_00822_001.html",
+            "published_at": "2026-12-31T08:03:00+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
@@ -450,89 +749,8 @@ window.WISER_NEWS_DATA = {
           "TVB 無綫新聞",
           "HK01 香港01",
           "Instagram 公開貼文",
-          "Facebook 公開貼文"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.15739,
-          22.50995
-        ]
-      },
-      "properties": {
-        "id": "c4f7acadbf81de31",
-        "title": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
-        "summary": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "粉嶺軍地北村",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 841145,
-        "hk80_easting": 834263,
-        "nearest_lamppost": "EA9363 (30m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": true,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231110408856-1231_00822_001.html",
-        "published_at": "2026-12-31T08:03:00+00:00",
-        "report_count": 6,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231110408856-1231_00822_001.html",
-            "published_at": "2026-12-31T04:47:53.279637+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "有片｜粉嶺軍地鐵皮屋起火傳爆炸聲　黑色濃煙席捲半空",
-            "url": "https://www.hk01.com/突發/60427623/有片-粉嶺軍地鐵皮屋起火傳爆炸聲-黑色濃煙席捲半空",
-            "published_at": "2026-12-31T03:19:22+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Yahoo 香港新聞",
-            "title": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
-            "url": "https://hk.news.yahoo.com/%E7%B2%89%E5%B6%BA%E5%80%89%E5%BA%AB%E8%B5%B7%E7%81%AB%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E5%A4%A7%E9%87%8F%E9%BB%91%E7%85%99%E5%B8%AD%E6%8D%B2%E5%8D%8A%E7%A9%BA-033330549.html",
-            "published_at": "2026-12-30T19:33:30+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "TVB 無綫新聞",
-            "title": "粉嶺軍地北村鐵皮貨倉起火一度傳爆炸聲 約20人疏散暫無人受傷 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNakRFenlDRkdXekh1REFXYTJaX1I4QkpsUGVWbk1aNDhqdm9TR1RPVGpOc3gyQXEyRjNnMkFxdUFFQ1FKenFBRG1FZ1d0a1JyRE9nN2Y5ZVpicHlkM0lPWVNGNnRBRGt6ZGtMVE1pUFRNeklra2dtWVJrQTJXYnVWcF9IUk92cDFBT3NhQ3NuYUwxZkZFNy1XdHlpWmk4cjA5alhabGFMWTQzM1dZU0hCN3gxamNZV1NKd2pXZ1dsRER4eEVMNEpuMmVqVTJNUFhMMXA5QTFpTWdVclJyc2JIdXB6WUg1QTh1V3N2ZXRXMzhNcndYZUZLRzhSTVB0czM3RHgtU3VCRURjQ3UtMHBjVFBCZjJLQ2JLdDdMbXRTcVk1bmphRkQya1c0NWlUa2d5SHlkZlpmX1BhSXR3d1Z3aFhYWHQtRG1YTERJNi1hNWh6RjZwNUNJelI0ZzFKN3ZQVFBwNnJBVkMyem12bEl6LWMtTktpVFlaVjd1cGhJMEFNLVk4TmU3RzhGRkJwdw?oc=5",
-            "published_at": "2026-12-31T05:03:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Facebook 公開貼文",
-            "title": "【粉嶺火警特別通知】 消防處今日（12月31日）上午10時58分接獲報告，指粉嶺軍地北村一個貨倉發生火警。消防人員正進行滅火行動。 如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定。 #粉嶺軍地北村 #火警 #香港消防處 #HKFSD - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMixAdBVV95cUxQOFRmUUNCOHdMaWNPUVkyeVphNEEzVW5WQUpDY1BZaFNVVjdLTFVzSEtVVFI2R0FKU1RCQW5xbVFRTFpaVmdVNldlak5wbG1xMEtjZEE3ZlRmanFkM3pwMkczSExiZE5Qa2E4aHEwUFJwZ1ZzVDZHYUNuaXFWbjlmblJXS2pQM0tETzRhOS1saTg2bnNwd0VOa3V2SzdiTHhqbVR3RlJQNDRoWXQwdGlIWU4yTkEzVVhzTnc2WnZ4V1BWWk1peXZaZ1ZPNGVjQ29ZM1Zqbk54b3djU2FtN2dkcC0yWnZJRnI2TF8xbGVpZmprNjVQOVAwMnJhUlo2TlRDemNSNjlKaU9NWjl1TUJNc0V4VXp3bjJWSzFINWI5c1N4bGV3QmpBVjRaLXZSQ2Q1SUtHUHJUaTc1N1JQc0FNMmZ5X01QakhIYlRMaFAtWENHNUdTOVRuOFRrUFFhemNsd0lkZkNTMFU2S0VJcDcwTzUzMkU2dVpUU3MxQXpLVkthZzA3a2VaazhENk9vSEVUQWtzTnZtOUNYRTBMQ0JQSDh2VVlOQms2akhYLXA4cHBuekRfY3pBWXZWandQZkljVlY1T2RtNTJLRmpoV1J0N0NfWFBtMURWbkdUaHBvZkdnTC11OEo2UXREMmNDNXRjU3NnVFUwcHdaVWlFMVY3RmNwX2ctNHo3YVRXQUdTSjFPX1hJUjlOdEdKR05tY19oaHlrZVE4S0V6M0ZJbi1zUlFlMjdlUGphUENrcmNYdlBOcmhpVkRBRjRidEsyd0oxRDd0T2ZKVWNEMkRsOGc4NHpqclI5OUNuM3RjdXBnanNSSFJCQXU4TzM1S1J4YlVTTHNTT2pjemdIYmpva1hVRlhLU3ExN3hJX1pPYUJaS2cyTWFYdHhmeFVNRnJqekU4OFV1a01xNlNDZ0FXQUpoZWx3NC1XTG5wdWxfdE1aR1lVaHRXSnlLX0xIY1MtYTBJTzN4cUhLS3dtVkphZ054SWtpOTQxTnJlYUIycy1hUk9Jck5ONjl4TTN0WEpmVHhWUFRTMVQ3Z2k4VTBJcTNCaGVkWmZnX0x1Y0J3ZG1hSEtVU0U0NDdZRXdHbmZmd3hWYjkzeURCQ21oLVVsNEdUd29xcE1ldzVTS09VRzdpY1ZUTEhOamFTdGxiZ3ZUcnR5NFhSTnV2MTNEbmFCR0c0aVlkaXhqdU9QNEFnMWtQRzhQaTU5Umc5Smt4RDAxNlVEa3pYR29ydkJDN0k4T181eHpQX2dELVZmQ01kSTktUXJlYzVH?oc=5",
-            "published_at": "2026-12-31T03:59:05+00:00",
-            "tier": "social"
-          },
-          {
-            "source": "RTHK 本地新聞",
-            "title": "粉嶺軍地北村有倉庫起火 消防到場灌救",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883499-20261231.htm",
-            "published_at": "2026-12-31T05:23:38+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "HK01 香港01",
-          "Yahoo 香港新聞",
-          "TVB 無綫新聞",
           "Facebook 公開貼文",
-          "RTHK 本地新聞"
+          "on.cc 東網"
         ]
       }
     },
@@ -575,6 +793,84 @@ window.WISER_NEWS_DATA = {
         ],
         "sources_list": [
           "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13776,
+          22.36884
+        ]
+      },
+      "properties": {
+        "id": "a3aeab6e1b1cd834",
+        "title": "【李家超發表2027新年寄語：三大重點啟新程！】香港特別行政區行政長官李家超於《紫荊》雜誌發表題為《風正帆懸 三十而立 由治及興啟新程》的新年寄語。 文中，李家超系統回顧了2026年香港制定第一個五年規劃、推動經濟持續發展、全力建設「四中心、一高地」，並全速發展北部都會區，積極招攬世界各地人才、提升民生福祉、全力做好宏福苑大火的善後工作、統籌發展和安全等工作；並為2027年全面推進香港第一個五年規劃、更好對接國家「十五五」規劃提出了清晰的路線圖與三大工作重點。 2027年是香港回歸祖國30周年，亦是特區政府的換屆之年。李家超在文中提出三點寄望： 第一，全面準確貫徹「一國兩制」，堅持「愛國者治港」原則，更好統籌發展和安全，保持香港大局穩定。李家超指出，特區政府會攜手社會各界，籌辦系列慶祝香港回歸祖國30周年的活動，並加強愛國主義教育，讓市民在歡慶回歸的同時，加深對國家和香港歷史與發展的認識，增強民族自豪感，厚植愛國情懷。同時，政府亦會持續向國際社會說好國家故事及香港故事，展現「一國兩制」成功實踐的成就，以及香港在國家「十五五」規劃下的龐大發展機遇。 第二，落實好香港第一個五年規劃各項部署，鞏固提升傳統優勢，增強發展新動能，更好對接國家戰略，推動香港高質量發展。李家超強調，新一年，特區政府會將中長期發展藍圖轉化為具體工作行動，進一步鞏固提升香港國際金融、航運、貿易中心和國際航空樞紐地位。建設國際創新科技中心，打造國際高端人才集聚高地，全力提速北部都會區建設，更好融入和服務國家發展大局，積極參與粵港澳大灣區建設及高質量共建「一帶一路」，充分發揮香港背靠祖國、聯通世界的獨特優勢，以及內聯外通的戰略價值。 第三，團結社會各界，持續深化改革，讓市民共享發展紅利。李家超在文章中明確，改革只有進行時，沒有完成時。他多次強調，施政的最終目的是改善民生。唯有經濟多元發展、產業升級轉型，才能創造更多優質的就業與創業機會，讓市民共享發展紅利，安居樂業。（來源橙新聞） #新華社 #新華香港 #李家超 #新年寄語 - Facebook",
+        "summary": "【李家超發表2027新年寄語：三大重點啟新程！】香港特別行政區行政長官李家超於《紫荊》雜誌發表題為《風正帆懸 三十而立 由治及興啟新程》的新年寄語。 文中，李家超系統回顧了2026年香港制定第一個五年",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "建設國際創新科技中心",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 825519,
+        "hk80_easting": 832239,
+        "nearest_lamppost": "FB2934 (36m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMitAdBVV95cUxQdjVvZDlVZlRDRlJtR2FHQ29TaXkwU0lwaVVweVNDaWRMRnZ3a2NaUl92ZGExX1ZVMmVzYU9tdl9XZGd5WE91bE9ScXVNOGZSeVM3RG9mMldMNmJLVXpZY00tRFdtdER1MjhGVnhLRnFBMHU4UnFGcUx1OFAzcUlKTGd1aF9FYk9LNzl1UTZCaWhJR014R0NGVm5qM0sxVEd6WVJpNWNpVUhKbThvakg4ZmJ6WEdSakdRSDdRTUYwYXJLZEk2VlFEelR2aHRUVUpESHhmYk1uRjJpZWhuRHdSUTZZV3hKMy13LTZXS1ptQWRDU1N4cmFYUi15RXlZd2k1bW1EbVh5cHlTMzJ3MUNJS21Va1BBQkNFbzE4bGhhd3YyZjdjX2lBRFNXNTFmWGZ6TlpOYkFIQlhoT0VUV21QZW92OXZ5REJnQ3JYVU5LOHlTMUlNOFpRdmVLQVRlR1dRZjh2TWdkSEd0TzNIa05NMFdnamFCTS0xMHJ0X3JmQWtreFBaQVl4VGVkQXdyM2RKQ2tTT1RCR2hIT01nOEI3S1hMOEpVTkg2dktWR0Y4WnFrdDZRTl9HYkM5Z2ZJYjdGX3JrMXVkdkNWRkFQaWJKVHA2WmhBU1lVSjdqU3F0VURSZ21WVlVYZnVwVTRZZURTVkd3THA2NFVONWFJRW5Xc29WcWZ3MnY4cThYWTZhVlpBNHMtU1FDWWZ0ekEwRUZmNVRSd2N5cFNZQmpSOTc0aGx0U3pKN1BPR28wWlkzNGpyZmFGTUk1SGhLQVl0RlE0UGtSblg1ZG9NeUNGYjRzZFl5V0NESzBNaXc2WGxrakd5dVN2MnF0V09FbkdJMEdTZ0RlbUR6cXB3M0RXZUpIdk5sU3V5SFBYTTRmMkc0aUZ0VXlMSVRzTUxJc29LeDNiSjNsb0dteTc0SnRFclBTQ2tET21YMzY2UC1odkN0Um9KcUhjQUxiX1BtdmNrMHZ1MVpNTW1wbXlXYzNHR0JqSnp0azVTWlA0dUdubEtNSmpYbGtmaE54Vk8zTjFhN0Q0THhYNFh0M2FibWxlVC1iclFYWXB2WGJqNnJFTDhkM2VUcUxSdURlczlEWE4yZ1R2bE9WXzZYYmxDbGZhSjBXOHJtcFFzN1dHdThiVU82aVBrVXhqVk1VNjZVOU4tV1FMY3pCeXVnc2c2dzk5RThoem95ME1hSHlsdXJSYUZFcmFRY1lXY2ZsSGhLbTVVM2ZpRW1RNG5EWkQ2aG02aFkyd0xqcHI?oc=5",
+        "published_at": "2026-12-31T07:30:03+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【李家超發表2027新年寄語：三大重點啟新程！】香港特別行政區行政長官李家超於《紫荊》雜誌發表題為《風正帆懸 三十而立 由治及興啟新程》的新年寄語。 文中，李家超系統回顧了2026年香港制定第一個五年規劃、推動經濟持續發展、全力建設「四中心、一高地」，並全速發展北部都會區，積極招攬世界各地人才、提升民生福祉、全力做好宏福苑大火的善後工作、統籌發展和安全等工作；並為2027年全面推進香港第一個五年規劃、更好對接國家「十五五」規劃提出了清晰的路線圖與三大工作重點。 2027年是香港回歸祖國30周年，亦是特區政府的換屆之年。李家超在文中提出三點寄望： 第一，全面準確貫徹「一國兩制」，堅持「愛國者治港」原則，更好統籌發展和安全，保持香港大局穩定。李家超指出，特區政府會攜手社會各界，籌辦系列慶祝香港回歸祖國30周年的活動，並加強愛國主義教育，讓市民在歡慶回歸的同時，加深對國家和香港歷史與發展的認識，增強民族自豪感，厚植愛國情懷。同時，政府亦會持續向國際社會說好國家故事及香港故事，展現「一國兩制」成功實踐的成就，以及香港在國家「十五五」規劃下的龐大發展機遇。 第二，落實好香港第一個五年規劃各項部署，鞏固提升傳統優勢，增強發展新動能，更好對接國家戰略，推動香港高質量發展。李家超強調，新一年，特區政府會將中長期發展藍圖轉化為具體工作行動，進一步鞏固提升香港國際金融、航運、貿易中心和國際航空樞紐地位。建設國際創新科技中心，打造國際高端人才集聚高地，全力提速北部都會區建設，更好融入和服務國家發展大局，積極參與粵港澳大灣區建設及高質量共建「一帶一路」，充分發揮香港背靠祖國、聯通世界的獨特優勢，以及內聯外通的戰略價值。 第三，團結社會各界，持續深化改革，讓市民共享發展紅利。李家超在文章中明確，改革只有進行時，沒有完成時。他多次強調，施政的最終目的是改善民生。唯有經濟多元發展、產業升級轉型，才能創造更多優質的就業與創業機會，讓市民共享發展紅利，安居樂業。（來源橙新聞） #新華社 #新華香港 #李家超 #新年寄語 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMitAdBVV95cUxQdjVvZDlVZlRDRlJtR2FHQ29TaXkwU0lwaVVweVNDaWRMRnZ3a2NaUl92ZGExX1ZVMmVzYU9tdl9XZGd5WE91bE9ScXVNOGZSeVM3RG9mMldMNmJLVXpZY00tRFdtdER1MjhGVnhLRnFBMHU4UnFGcUx1OFAzcUlKTGd1aF9FYk9LNzl1UTZCaWhJR014R0NGVm5qM0sxVEd6WVJpNWNpVUhKbThvakg4ZmJ6WEdSakdRSDdRTUYwYXJLZEk2VlFEelR2aHRUVUpESHhmYk1uRjJpZWhuRHdSUTZZV3hKMy13LTZXS1ptQWRDU1N4cmFYUi15RXlZd2k1bW1EbVh5cHlTMzJ3MUNJS21Va1BBQkNFbzE4bGhhd3YyZjdjX2lBRFNXNTFmWGZ6TlpOYkFIQlhoT0VUV21QZW92OXZ5REJnQ3JYVU5LOHlTMUlNOFpRdmVLQVRlR1dRZjh2TWdkSEd0TzNIa05NMFdnamFCTS0xMHJ0X3JmQWtreFBaQVl4VGVkQXdyM2RKQ2tTT1RCR2hIT01nOEI3S1hMOEpVTkg2dktWR0Y4WnFrdDZRTl9HYkM5Z2ZJYjdGX3JrMXVkdkNWRkFQaWJKVHA2WmhBU1lVSjdqU3F0VURSZ21WVlVYZnVwVTRZZURTVkd3THA2NFVONWFJRW5Xc29WcWZ3MnY4cThYWTZhVlpBNHMtU1FDWWZ0ekEwRUZmNVRSd2N5cFNZQmpSOTc0aGx0U3pKN1BPR28wWlkzNGpyZmFGTUk1SGhLQVl0RlE0UGtSblg1ZG9NeUNGYjRzZFl5V0NESzBNaXc2WGxrakd5dVN2MnF0V09FbkdJMEdTZ0RlbUR6cXB3M0RXZUpIdk5sU3V5SFBYTTRmMkc0aUZ0VXlMSVRzTUxJc29LeDNiSjNsb0dteTc0SnRFclBTQ2tET21YMzY2UC1odkN0Um9KcUhjQUxiX1BtdmNrMHZ1MVpNTW1wbXlXYzNHR0JqSnp0azVTWlA0dUdubEtNSmpYbGtmaE54Vk8zTjFhN0Q0THhYNFh0M2FibWxlVC1iclFYWXB2WGJqNnJFTDhkM2VUcUxSdURlczlEWE4yZ1R2bE9WXzZYYmxDbGZhSjBXOHJtcFFzN1dHdThiVU82aVBrVXhqVk1VNjZVOU4tV1FMY3pCeXVnc2c2dzk5RThoem95ME1hSHlsdXJSYUZFcmFRY1lXY2ZsSGhLbTVVM2ZpRW1RNG5EWkQ2aG02aFkyd0xqcHI?oc=5",
+            "published_at": "2026-12-31T07:30:03+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0304,
+          22.44405
+        ]
+      },
+      "properties": {
+        "id": "1e6a5cda0e1135a0",
+        "title": "【世一基建，一直都喺身邊🏙️】 由城市嘅唔同角落，到每日經過嘅大街小巷，香港基建一直默默連繫住大家嘅生活。 早前《基建遊一萱》透過戶外廣告，走入香港唔同地區，希望令更多人發現，原來身邊就有咁多值得驕傲嘅世一基建！唔知大家之前又有冇留意到呢？👀 一直 - Instagram",
+        "summary": "【世一基建，一直都喺身邊🏙️】 由城市嘅唔同角落，到每日經過嘅大街小巷，香港基建一直默默連繫住大家嘅生活。 早前《基建遊一萱》透過戶外廣告，走入香港唔同地區，希望令更多人發現，原來身邊就有咁多值得驕傲",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "到每日經過嘅大街",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 833854,
+        "hk80_easting": 821190,
+        "nearest_lamppost": "DD1023 (38m)",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mQktNNFo3LW5PYzZkT3FVenU1U2x5QjQ5cU9fOVhzYU93em0yVXgyeGRqU1VHSkRLYjNhdndUV2RBZzg5YV9yWmVFUW4tUzA3QVFSUVF3?oc=5",
+        "published_at": "2026-12-31T05:49:35+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【世一基建，一直都喺身邊🏙️】 由城市嘅唔同角落，到每日經過嘅大街小巷，香港基建一直默默連繫住大家嘅生活。 早前《基建遊一萱》透過戶外廣告，走入香港唔同地區，希望令更多人發現，原來身邊就有咁多值得驕傲嘅世一基建！唔知大家之前又有冇留意到呢？👀 一直 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mQktNNFo3LW5PYzZkT3FVenU1U2x5QjQ5cU9fOVhzYU93em0yVXgyeGRqU1VHSkRLYjNhdndUV2RBZzg5YV9yWmVFUW4tUzA3QVFSUVF3?oc=5",
+            "published_at": "2026-12-31T05:49:35+00:00",
+            "tier": "social"
+          }
         ]
       }
     },
@@ -897,45 +1193,6 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.21656,
-          22.31574
-        ]
-      },
-      "properties": {
-        "id": "5d0afddb1a3a7e39",
-        "title": "芙蓉泌村斜坡倒塌5名被捕非法勞工提堂 案件押後",
-        "summary": "飛鵝山芙蓉泌村一幅私人斜坡周一倒塌，一名懷疑非法勞工死亡。警方暫拘捕17人，其中5名持雙程證男子涉嫌違反逗留條件，案件在觀塘裁判法院提堂。 5名福建籍被告，任職地盤工人，年齡介乎47至56歲，暫時毋須",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "觀塘",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 819639,
-        "hk80_easting": 840357,
-        "nearest_lamppost": "AB6195 (86m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883498-20261231.htm",
-        "published_at": "2026-12-31T03:34:34+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "芙蓉泌村斜坡倒塌5名被捕非法勞工提堂 案件押後",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883498-20261231.htm",
-            "published_at": "2026-12-31T03:34:34+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           114.1581,
           22.2819
         ]
@@ -986,7 +1243,7 @@ window.WISER_NEWS_DATA = {
         "category": "traffic",
         "priority": "P2",
         "department": "運輸署 (TD)",
-        "location_name": "尖沙咀封路",
+        "location_name": "尖沙咀一帶晚上6時起開始封路",
         "has_location": true,
         "loc_precision": "exact",
         "hk80_northing": 817609,
