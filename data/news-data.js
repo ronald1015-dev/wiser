@@ -1,15 +1,54 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-31T18:38:37.311544+00:00",
-    "total_records": 409,
-    "mapped_records": 271,
+    "generated_at": "2026-12-31T20:31:12.757308+00:00",
+    "total_records": 410,
+    "mapped_records": 272,
     "unmapped_records": 138,
-    "new_events": 2,
-    "merged_reports": 33,
+    "new_events": 1,
+    "merged_reports": 26,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15602,
+          22.24994
+        ]
+      },
+      "properties": {
+        "id": "0ebf03e14873928c",
+        "title": "香港仔女子留遺書墮樓 送院證實不治",
+        "summary": "香港仔女子留遺書墮樓 送院證實不治",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "香港仔",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 812353,
+        "hk80_easting": 834118,
+        "nearest_lamppost": "38428 (3m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101030934006-0101_00822_001.html",
+        "published_at": "2026-12-31T20:30:26.936904+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "香港仔女子留遺書墮樓 送院證實不治",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101030934006-0101_00822_001.html",
+            "published_at": "2026-12-31T20:30:26.936904+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
