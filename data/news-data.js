@@ -1,15 +1,104 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-31T00:39:46.710280+00:00",
-    "total_records": 370,
-    "mapped_records": 238,
+    "generated_at": "2026-12-31T02:44:36.030291+00:00",
+    "total_records": 374,
+    "mapped_records": 242,
     "unmapped_records": 132,
-    "new_events": 3,
+    "new_events": 4,
     "merged_reports": 33,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1581,
+          22.2819
+        ]
+      },
+      "properties": {
+        "id": "a06da9f4df964ba1",
+        "title": "除夕多項跨年活動 港鐵多條路線通宵行駛巴士加強服務",
+        "summary": "運輸署總運輸主任曾以揚表示，今日除夕有多項大型跨年活動，中環及西九等地區陸續有封路安排，預計晚上有關地點的交通及人流都會多，呼籲市民和旅客盡量使用公共交通工具。 曾以揚在本台節目《千禧年代》說，為配合",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "港鐵多條路",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "41520 (35m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883485-20261231.htm",
+        "published_at": "2026-12-31T01:55:15+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "除夕多項跨年活動 港鐵多條路線通宵行駛巴士加強服務",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883485-20261231.htm",
+            "published_at": "2026-12-31T01:55:15+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "751ce90f9f427fcc",
+        "title": "除夕倒數．除夕煙花｜8大觀賞位、尖沙咀封路及口岸安排一文看清 - 香港01",
+        "summary": "除夕倒數．除夕煙花｜8大觀賞位、尖沙咀封路及口岸安排一文看清 &nbsp;&nbsp; 香港01",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "尖沙咀封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPU0tUckxYSDFEX29yMWJnMU40NEM0SFUyVEZORGU5YUFvZm84UDVYbXItcWpRNXJzVzRkMU5KSVMxVEE2SDJvV0FESTRMaXA0dVJKeU0tdmExTFllTzk2cnVDano1MjAzUm4tVGEzbmNpb2FKMHBmQXctOVEyak1UeHV2Q1BiMDRROFVKd2l5V0pwMmxQQWhCR3pXTjVXWHFhUFJmUmo4QlJEMnJ3b3dMSUQwbXdNdXFBSnl6cWNKUzAtUUQxa3VZR2djZHo0ajFrWEpNenFvek9vaEZBVm9DRVF1eHdieGwwZXRkNlA2T2RZUUprMlMxQ24tWU9tbWFOY09XM21SeTVWVDA0VHVMaEk1RThkMzJPQXFPblMtbmNfMHhPaV9oaTlvNFVjU3lTMndmR05abnRWN2J5UEY1RHNVV1lBNU51UkNWcWdjcXpuWWl5dVl2QXlpSmVBSl81Ml9FQVVoaGR1TDNTRWthRWF5S21jZ0ZWQjBSZjctUE00Zmo3ZXQ5Yjh6NVVKaWVURExLa3FjRzhaLUhQRkJzN1NEbmtxdjE5SW9PSV9yNFo4Y1U?oc=5",
+        "published_at": "2026-12-31T01:15:23+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "除夕倒數．除夕煙花｜8大觀賞位、尖沙咀封路及口岸安排一文看清 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPU0tUckxYSDFEX29yMWJnMU40NEM0SFUyVEZORGU5YUFvZm84UDVYbXItcWpRNXJzVzRkMU5KSVMxVEE2SDJvV0FESTRMaXA0dVJKeU0tdmExTFllTzk2cnVDano1MjAzUm4tVGEzbmNpb2FKMHBmQXctOVEyak1UeHV2Q1BiMDRROFVKd2l5V0pwMmxQQWhCR3pXTjVXWHFhUFJmUmo4QlJEMnJ3b3dMSUQwbXdNdXFBSnl6cWNKUzAtUUQxa3VZR2djZHo0ajFrWEpNenFvek9vaEZBVm9DRVF1eHdieGwwZXRkNlA2T2RZUUprMlMxQ24tWU9tbWFOY09XM21SeTVWVDA0VHVMaEk1RThkMzJPQXFPblMtbmNfMHhPaV9oaTlvNFVjU3lTMndmR05abnRWN2J5UEY1RHNVV1lBNU51UkNWcWdjcXpuWWl5dVl2QXlpSmVBSl81Ml9FQVVoaGR1TDNTRWthRWF5S21jZ0ZWQjBSZjctUE00Zmo3ZXQ5Yjh6NVVKaWVURExLa3FjRzhaLUhQRkJzN1NEbmtxdjE5SW9PSV9yNFo4Y1U?oc=5",
+            "published_at": "2026-12-31T01:15:23+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "除夕倒數．除夕煙花｜8大觀賞位、尖沙咀封路及口岸安排一文看清",
+            "url": "https://www.hk01.com/社會新聞/60427565/除夕倒數-除夕煙花-8大觀賞位-尖沙咀封路及口岸安排一文看清",
+            "published_at": "2026-12-31T01:15:23+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Google News HK",
+          "HK01 香港01"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -44,6 +133,45 @@ window.WISER_NEWS_DATA = {
             "title": "學者稱外置充電器壽命約五年 環保署指無發脹充電器可回收",
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1883473-20261231.htm",
             "published_at": "2026-12-31T00:16:53+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19539,
+          22.43082
+        ]
+      },
+      "properties": {
+        "id": "64ca5af7d44c36f1",
+        "title": "星島獨家｜水務署擬更換、修復大埔區約12.3公里高齡水管 更換或加裝37個水管閥門 - 星島頭條",
+        "summary": "星島獨家｜水務署擬更換、修復大埔區約12.3公里高齡水管 更換或加裝37個水管閥門 &nbsp;&nbsp; 星島頭條",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "大埔",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 832382,
+        "hk80_easting": 838174,
+        "nearest_lamppost": "EB7872 (26m)",
+        "source": "星島頭條",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOUHJuUzNYeWxtbjR1YlRnSmJDZWloZWJKWWVJUlZ2QVpyal85ZGM0LWR0WTZDT3UwY0hGR1IyWGF6ZlAtTmFrM05aZHREMFF4SlJGLUxGU25LQnR3UXBzUWpyS1BuMVYtdkwwZXp5czNSaV90ejRsZmFWaklRSTRDdFY2bnhudDlFRVhldjNaMHRsSmptYXdCcUxXNllSRUR6bzRPQnRsMGpIcXVjX18wVzFVOGJxR1A0NUdXWE1DYk44azdHdTBKZ25IWkFsQURlR1R3eDZwSE05MzNHNDhtNDBWRHJxVHM0QzlfRGdTazF4OE9uS1p3NGtCZ1Jad3J2cy1wUXNaOUFsbDVJV2hmQjRHM1cwZHFQb0RuYmZfV05QSGMyX2JWNUR5MzRRcXRfOTVqM256R0ZLZFlyaFlrRG5pWkVpWDZHd2ZubzJqQmhZZ1dHMWNrT21nU3huRTVJRV9FOHFuUG53M3dpd2FNbVNMTlZtX1ZUZ1FSbDJ3N1VFdWxuWWZSX2wxV25GLXVMSzMxbm9zbk9CQ2FqZXlFUWVpQVRBaW56TDhrQ0UwYXhVUHBGSUFJX0VDRWMyZEw5SGtIc1lQVUxZN180eUhQWU5vd2FtVmNkQUZJc3JoS0xnTHZCQndoZk53?oc=5",
+        "published_at": "2026-12-30T23:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "星島頭條",
+            "title": "星島獨家｜水務署擬更換、修復大埔區約12.3公里高齡水管 更換或加裝37個水管閥門 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOUHJuUzNYeWxtbjR1YlRnSmJDZWloZWJKWWVJUlZ2QVpyal85ZGM0LWR0WTZDT3UwY0hGR1IyWGF6ZlAtTmFrM05aZHREMFF4SlJGLUxGU25LQnR3UXBzUWpyS1BuMVYtdkwwZXp5czNSaV90ejRsZmFWaklRSTRDdFY2bnhudDlFRVhldjNaMHRsSmptYXdCcUxXNllSRUR6bzRPQnRsMGpIcXVjX18wVzFVOGJxR1A0NUdXWE1DYk44azdHdTBKZ25IWkFsQURlR1R3eDZwSE05MzNHNDhtNDBWRHJxVHM0QzlfRGdTazF4OE9uS1p3NGtCZ1Jad3J2cy1wUXNaOUFsbDVJV2hmQjRHM1cwZHFQb0RuYmZfV05QSGMyX2JWNUR5MzRRcXRfOTVqM256R0ZLZFlyaFlrRG5pWkVpWDZHd2ZubzJqQmhZZ1dHMWNrT21nU3huRTVJRV9FOHFuUG53M3dpd2FNbVNMTlZtX1ZUZ1FSbDJ3N1VFdWxuWWZSX2wxV25GLXVMSzMxbm9zbk9CQ2FqZXlFUWVpQVRBaW56TDhrQ0UwYXhVUHBGSUFJX0VDRWMyZEw5SGtIc1lQVUxZN180eUhQWU5vd2FtVmNkQUZJc3JoS0xnTHZCQndoZk53?oc=5",
+            "published_at": "2026-12-30T23:00:00+00:00",
             "tier": "media"
           }
         ]
@@ -567,6 +695,56 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-30T13:02:38+00:00",
             "tier": "media"
           }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2598,
+          22.3075
+        ]
+      },
+      "properties": {
+        "id": "f781f7863939e07a",
+        "title": "全球首條！基建安全有它守護香港建成150公里量子網- 香港 - 香港文匯報",
+        "summary": "全球首條！基建安全有它守護香港建成150公里量子網- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "將軍澳兩個數據中心和屯門數據中心",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "DE3650 (35m)",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FclBUN2ZGRnlnUnppRTZKdlFQcDlWVW1aQ1p5ZWcxOEVUMGxnU0pDS0ZQamdQMVlvVUN5QTJZWmUtWGFXWWVURjlMSFRJaDNRMkE3T2pDbDJLcGRQSFI4Nmx1S0NnOWNNVmU2TExJdzRKVlU3Z1hn?oc=5",
+        "published_at": "2026-12-30T13:00:07+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "全球首條！基建安全有它守護香港建成150公里量子網- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FclBUN2ZGRnlnUnppRTZKdlFQcDlWVW1aQ1p5ZWcxOEVUMGxnU0pDS0ZQamdQMVlvVUN5QTJZWmUtWGFXWWVURjlMSFRJaDNRMkE3T2pDbDJLcGRQSFI4Nmx1S0NnOWNNVmU2TExJdzRKVlU3Z1hn?oc=5",
+            "published_at": "2026-12-30T00:09:21+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "全球首條：香港建成150公里量子網，基建安全有它守護 香港理工大學量子技術研究院昨日宣布，成功建成全球首條在真實網絡環境中長達150公里的高速量子芯片加密網絡。 以被譽為人類已知最安全、利用量子物理特性的量子密鑰分發（QKD）加密技術，實現「一鑰一密」且能每秒更換一次密碼，勢將改寫網絡安全格局。團隊透露，相關成果已獲國際學術會議接納，料可於緊急應用層面發揮功效，但仍需進行環境部署，以驗證穩定性與可靠性。 AI（人工智能）技術加速黑客攻擊，令香港及世界各地的加密安全體系面臨史無前例的網絡安全威脅。單是過去數月，香港累計已逾700萬人次的資料外洩，昨日明德醫院網站亦遭未經授權存取。為應對日益嚴峻的資訊安全危機、保障金融機構及醫療系統等關鍵基礎設施的數據安全，香港創科迎來重大突破。 面對攻擊升級，科學家積極部署，包括鑽研量子技術作為下一世代的防護手段。其中理大量子技術研究院院長、電機及電子工程學系講座教授劉愛群領導的團隊，為人類步入量子時代的網絡安全樹立全新標杆。團隊昨日發布最新研發的6.7GHz高速量子芯片網絡，並與中國移動香港及香港寬頻合作，在理大紅磡校園、將軍澳兩個數據中心和屯門數據中心等地設置5個接入端口，於去年測試的55公里基礎上，實現全球首條在真實網絡環境中實測距離達150公里、能抵禦AI威脅的芯片級QKD網絡，創下量子安全基建實際應用的新里程碑。 創量子安全基建應用里程碑 劉愛群指，該網絡結合了後量子密碼學（PQC）及傳統加密技術（RSA），讓三種技術在同一光纖網絡上並行及混合運作。面對AI及量子運算帶來的風險，該技術有助金融機構及關鍵基礎設施在維持現有系統運作的同時，逐步升級安全防護，提供靈活而可靠的多層次方案。 針對現時有黑客採用「先竊取、後解密」的手段，先攔截並儲存加密資料，等待未來量子電腦技術成熟後再行解密。劉愛群以「提款機輸入密碼」作為比喻，解釋傳統加密技術與QKD加密的分別，「在傳統加密模式下，市民輸入密碼後，中央電腦會在『鑰匙池』配對一把數學密鑰用於網絡傳輸。若黑客在傳輸過程中截獲密鑰，利用超級電腦大約花6個月時間便可破解。」 每秒可傳輸高達4.5萬次密鑰 因此，傳統密碼通常每6個月便被迫更換，即使加上人臉識別等表層驗證，底層加密若被攻破仍是徒勞。 相反，QKD技術改走物理與硬件路線，無須經中央電腦。在輸入密碼一刻，由提款機 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi3wdBVV95cUxNSUk5eERfbVpLb0NlMlc0QXd4Qjd0WWJ3UWdWU2tiQW15ZkJ5cTFKUTdHamFDSFVzaV91YXl4LXRyeDBtV0VNN2VkcWFXZE5kaHAxNGNwbUdXVGVhcjNWX2dlbjFwUm5YMXVMNVFrSDFiOTdnUF84bzdnRGdWeHBmVW1RVW1TNS1RYTc1ZHMwZUptdVNUTHRMbmlKc1FtZXlrNkxEWkxBVjFQcVN1V1dCeUZxS2licnVnMHBHYnRJSU9DSGE4clBXcXVTOEZFaklPcGk5VGp5UFZJdkZDVEFxQTdnY3dmeEk5WHE1V0NsMU9PcWg5SFFtX21oMHlBMFJmSkZvcS10Z0RRd3pwQ2Z4cjlXeF9BUk5BN1ItdllHMFBkWkpWTzBjTVVOSnZZbS1sV2FrNzFjamppcTk2RW5FNTdFT1FRYjdVLV9POGItdTNlb0d2blpteDdhb2xHMmJ2bGVWSWJ0UXBiQkFFNG9IQmJGUXptZkVRcDM0YkY3ZXlXMDdZR0tLdGtldWtZNUFZRi1qS1dwZlBCRWF6b3AzWmRWV1hmcjhOTVdHVUVFeGtSN2k0V3VUa0dPUGJ0WEVEcUM1WUJBUks0SUxUOTZUZTBVWkdRZzg1cHR2Y3ZvcHRqcDYxaVdybzFGV2EwLUdLQnd4bFFxUUJhYlVNSE9DS29XVTNtZTBTTklSWnotd296dXVFR1JpYTluVzF3bi1wQndITTBDT2JSRV9DU3JNODAwRzQ2TkxFVEcwc2RFWXN5V0NWMUhjMVVPQjFjRFI2WHN6b3ZxUEV6WUJHYllYTmYzMmJ3WDJtR2ttQjVPVTdWX3g1eWdybDF3MTgxSC1Cb0hjSTVUX2Y4ZldYcm1JbkxYV3A0LW1tbkl5VkplZzZuNmkyS3NUQ05sN2c4cnRDeFh5aGdoTGR0TzJTa3lHNDJ5aXBWYzd3VEh1RHgtR2dBVElQd21KNVpSWUFxSkRxWjR6N3pLS192MDZQeVUwRVFtd3QtWlFnUlRCY3JlSUQzNDFDNXd3eDR6Mzc2bWZSOEZnVGFkZjdLUEVtdU55OHN3dzk1akJTNEZsQmNCT21rcElnQjFMRUdQQkNra1pzdnBOazk4c1ltTGVQenBfWkFjamFCbWx4WDhlZTQ4Nlh5UWdSNFNCcUhsbDgyZDBtOXc4TVc5UzVoSlhSTzRnakZpYld5N3Z2NWdkWTFQWTY5dXNKQTJJZmprVUUydlRwUVNyZnFsSWZoVlpBc1R0djZOQ1R4T19jM2Y3UVpFUm1lT2dMay1rUDM2QkV6UU95cVk5XzVYdi1WdHB3akhB?oc=5",
+            "published_at": "2026-12-30T13:00:07+00:00",
+            "tier": "social"
+          }
+        ],
+        "sources_list": [
+          "香港基建工程新聞",
+          "Facebook 公開貼文"
         ]
       }
     },
@@ -1109,6 +1287,39 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "ae2a40027040fdb9",
+        "title": "【 📸 香港基建世一 🏆 】 香港攝影師再次揚威海外！屢獲殊榮嘅香港風景攝影師 Kelvin Yuen 憑橋樑攝影作品，在 Architectural Photography MasterPrize 及 Architecture Photography Awards 2026 中勇奪多個獎項，讓香港基建再次登上國際舞台。 其中一張獲獎相片， - Instagram",
+        "summary": "【 📸 香港基建世一 🏆 】 香港攝影師再次揚威海外！屢獲殊榮嘅香港風景攝影師 Kelvin Yuen 憑橋樑攝影作品，在 Architectural Photography MasterPrize ",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Instagram 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aUlB5OWdpRGRPNkdMakRVQW9YQ1BpNzJkd1pabE5zQjgtR28zcnljMGlLWkxxYTBqQkR2ZjJ1VEJIYl9VNXVON0JoUGthZ2ZEV0E?oc=5",
+        "published_at": "2026-12-30T07:07:20+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【 📸 香港基建世一 🏆 】 香港攝影師再次揚威海外！屢獲殊榮嘅香港風景攝影師 Kelvin Yuen 憑橋樑攝影作品，在 Architectural Photography MasterPrize 及 Architecture Photography Awards 2026 中勇奪多個獎項，讓香港基建再次登上國際舞台。 其中一張獲獎相片， - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aUlB5OWdpRGRPNkdMakRVQW9YQ1BpNzJkd1pabE5zQjgtR28zcnljMGlLWkxxYTBqQkR2ZjJ1VEJIYl9VNXVON0JoUGthZ2ZEV0E?oc=5",
+            "published_at": "2026-12-30T07:07:20+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1631,39 +1842,6 @@ window.WISER_NEWS_DATA = {
             "title": "今年截至上月84宗外置充電器火警較去年增42％ 事主猶有餘悸",
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1883339-20261230.htm",
             "published_at": "2026-12-30T00:09:51+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "f781f7863939e07a",
-        "title": "全球首條！基建安全有它守護香港建成150公里量子網- 香港 - 香港文匯報",
-        "summary": "全球首條！基建安全有它守護香港建成150公里量子網- 香港 &nbsp;&nbsp; 香港文匯報",
-        "category": "construction",
-        "priority": "P3",
-        "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "香港基建工程新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FclBUN2ZGRnlnUnppRTZKdlFQcDlWVW1aQ1p5ZWcxOEVUMGxnU0pDS0ZQamdQMVlvVUN5QTJZWmUtWGFXWWVURjlMSFRJaDNRMkE3T2pDbDJLcGRQSFI4Nmx1S0NnOWNNVmU2TExJdzRKVlU3Z1hn?oc=5",
-        "published_at": "2026-12-30T00:09:21+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "香港基建工程新聞",
-            "title": "全球首條！基建安全有它守護香港建成150公里量子網- 香港 - 香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FclBUN2ZGRnlnUnppRTZKdlFQcDlWVW1aQ1p5ZWcxOEVUMGxnU0pDS0ZQamdQMVlvVUN5QTJZWmUtWGFXWWVURjlMSFRJaDNRMkE3T2pDbDJLcGRQSFI4Nmx1S0NnOWNNVmU2TExJdzRKVlU3Z1hn?oc=5",
-            "published_at": "2026-12-30T00:09:21+00:00",
             "tier": "media"
           }
         ]
