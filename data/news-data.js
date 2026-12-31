@@ -1,15 +1,193 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-31T14:46:19.242804+00:00",
-    "total_records": 403,
-    "mapped_records": 267,
-    "unmapped_records": 136,
-    "new_events": 2,
-    "merged_reports": 27,
+    "generated_at": "2026-12-31T16:41:49.187543+00:00",
+    "total_records": 407,
+    "mapped_records": 269,
+    "unmapped_records": 138,
+    "new_events": 5,
+    "merged_reports": 26,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22156,
+          22.30904
+        ]
+      },
+      "properties": {
+        "id": "f4cb934987b48343",
+        "title": "觀塘碼頭對開船隻起火 14人獲救 暫未知有否人受傷",
+        "summary": "觀塘碼頭對開船隻起火 14人獲救 暫未知有否人受傷",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "觀塘碼頭",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 818898,
+        "hk80_easting": 840872,
+        "nearest_lamppost": "AA0337 (36m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101001322155-0101_00822_001.html",
+        "published_at": "2026-12-31T16:40:53.570771+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "觀塘碼頭對開船隻起火 14人獲救 暫未知有否人受傷",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101001322155-0101_00822_001.html",
+            "published_at": "2026-12-31T16:40:53.570771+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "觀塘碼頭對出海面有船懷疑引擎過熱起火 船上14人由水警輪接走 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNUXpPd3VKU0J6QnFxanpWMFNod3JqNmlpbXROaDl5TDhIblJiSmlCaDlhMzFlU3hXVzlma3VvX25kMzM5VlhYNjhqQjRaYTZHTU9ZSkR5SnBsZDN6QWRudXVKZVlaVjlzN2lqRFkxMzJpWWlESTZWTVFCd29tLU1oQWh5ZVcwQTFBYXh1NUc0OGdEYzJxVjJsZnN2bzY5cENaZS00YU9EV0NjcFktbzF6T01ud05HUmJHeGp0MDBnelhpVjBsbnFsdkZRLWliQVh3UmpVblN2MmNqaGViNlQ5ejNKUnFsNUFYaTJpSE9EQ05tNWs3UUI5Ymp5eVAyaDgzVGs0cHppLU44eDliTUVreXJQWUxFb2ZncWdBMG55MloxNmltcWdYTFdINkNTY1JPWVpPSTRtR2xMQml6V0NHcFMteXUyN1l4dHF0b0dqaW1hOFNaTk81U05mcjBDT0ptMnNTb1kyZHFRT2pnZWd5cE5CSnlmMjdMcTJPT0w2cC1MMGhNRkcyVTd1TU9xQQ?oc=5",
+            "published_at": "2026-12-31T16:17:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "除夕夜觀塘船隻引擎過熱起火　14人獲救送上岸　途人擔憂｜有片",
+            "url": "https://www.hk01.com/突發/60427920/除夕夜觀塘船隻引擎過熱起火-14人獲救送上岸-途人擔憂-有片",
+            "published_at": "2026-12-31T16:11:23+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "TVB 無綫新聞",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "9fe2fd42e8aaa9ec",
+        "title": "除夕煙花交通最新消息｜港鐵：尖沙咀站及尖東站部份出入口暫關閉",
+        "summary": "「中銀香港2027香港跨年倒數」煙花匯演將於今日除夕夜（12月31日）在維港上演，中環海濱、蘭桂坊、尖沙咀及西九文化區等地方有封路安排。其中尖沙 在Google 追蹤《香港01》 港聞 社會新聞 除夕",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "及柯士甸站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/社會新聞/60427522/除夕煙花交通最新消息-港鐵-尖沙咀站及尖東站部份出入口暫關閉",
+        "published_at": "2026-12-31T16:22:02+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "除夕煙花交通最新消息｜港鐵：尖沙咀站及尖東站部份出入口暫關閉",
+            "url": "https://www.hk01.com/社會新聞/60427522/除夕煙花交通最新消息-港鐵-尖沙咀站及尖東站部份出入口暫關閉",
+            "published_at": "2026-12-31T10:44:44+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15606,
+          22.28137
+        ]
+      },
+      "properties": {
+        "id": "301a018991261bf6",
+        "title": "除夕倒數2027．現場｜蘭桂坊大部分酒吧入座率達八成 德己立街實施封路 - TVB",
+        "summary": "除夕倒數2027．現場｜蘭桂坊大部分酒吧入座率達八成 德己立街實施封路 &nbsp;&nbsp; TVB",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "德己立街實施封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 815833,
+        "hk80_easting": 834123,
+        "nearest_lamppost": "36244 (120m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPd0xUWHIxR3ZTQkRYMGtHRlpoV0hLUHAwZ2pqZWhQLVdTbFJodlBhcWNOVDZ1TENKamZfdlFiZUZkMzI4M1NGWURwd2EybVFQVkw5cTdOc2FWNkN2SU50R2RQQU9kOGVvMWx5WnkyTjdFYjhWSnpPNzRUd1pHVVA4WTFTbk9GWEs2VnQ1RHVBZ3lQSlZTSVhLUjZuckFNVUd0MUZobFVXX29uWkdZc016Ykl1Ujh1eWp6NGRrTTlZZkN2NnJraVotdVVHdjdCRUdDb1ktQ0JXLVNhVTBjZ19RUHNHaHhNb2dlTjh6a2J4OW1kY3FCLWlUWkp0RVFjdVNnTTY5LXlkdmhmVy1TWXhZYWhmUkxDYU1BdGlWZXFsN283SG5Ga0ZFenUxN0ltU2x2OElSelBWYTFXUFN3VlpuQXhteUFOQjE4VkZudnlKTENOY0x4UHBVUkg4dW1SQ21IV2lDeUYtRXFiSmFSLWFkWHFoSmhUUy1ScHFWWWhESUhLNjVtbGNxaGV1V0t5aTBScVJQTnhTRjVjYTho?oc=5",
+        "published_at": "2026-12-31T15:34:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "除夕倒數2027．現場｜蘭桂坊大部分酒吧入座率達八成 德己立街實施封路 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPd0xUWHIxR3ZTQkRYMGtHRlpoV0hLUHAwZ2pqZWhQLVdTbFJodlBhcWNOVDZ1TENKamZfdlFiZUZkMzI4M1NGWURwd2EybVFQVkw5cTdOc2FWNkN2SU50R2RQQU9kOGVvMWx5WnkyTjdFYjhWSnpPNzRUd1pHVVA4WTFTbk9GWEs2VnQ1RHVBZ3lQSlZTSVhLUjZuckFNVUd0MUZobFVXX29uWkdZc016Ykl1Ujh1eWp6NGRrTTlZZkN2NnJraVotdVVHdjdCRUdDb1ktQ0JXLVNhVTBjZ19RUHNHaHhNb2dlTjh6a2J4OW1kY3FCLWlUWkp0RVFjdVNnTTY5LXlkdmhmVy1TWXhZYWhmUkxDYU1BdGlWZXFsN283SG5Ga0ZFenUxN0ltU2x2OElSelBWYTFXUFN3VlpuQXhteUFOQjE4VkZudnlKTENOY0x4UHBVUkg4dW1SQ21IV2lDeUYtRXFiSmFSLWFkWHFoSmhUUy1ScHFWWWhESUhLNjVtbGNxaGV1V0t5aTBScVJQTnhTRjVjYTho?oc=5",
+            "published_at": "2026-12-31T15:34:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.21575,
+          22.31635
+        ]
+      },
+      "properties": {
+        "id": "7bb7da33b18f9207",
+        "title": "觀塘私家車剷巴士站｜警犬到場搜車檢毒品　37歲男涉販毒藥駕被捕",
+        "summary": "除夕夜（31日）傍晚，觀塘發生交通意外。一輛私家車沿鯉魚門道在觀塘市中心方向行駛，駛至觀塘東九龍政府合署對開時，突然失控剷上行人路並撞向巴 在Google 追蹤《香港01》 港聞 突發 觀塘私家車剷巴",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "觀塘私家車剷巴士站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819707,
+        "hk80_easting": 840273,
+        "nearest_lamppost": "GF2491 (105m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60427907/觀塘私家車剷巴士站-警犬到場搜車檢毒品-37歲男涉販毒藥駕被捕",
+        "published_at": "2026-12-31T14:51:21+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "觀塘私家車剷巴士站｜警犬到場搜車檢毒品　37歲男涉販毒藥駕被捕",
+            "url": "https://www.hk01.com/突發/60427907/觀塘私家車剷巴士站-警犬到場搜車檢毒品-37歲男涉販毒藥駕被捕",
+            "published_at": "2026-12-31T14:51:21+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -272,45 +450,6 @@ window.WISER_NEWS_DATA = {
             "title": "九龍塘站可疑行李｜警短片回應封站非小題大做　感謝市民見疑即報",
             "url": "https://www.hk01.com/突發/60427874/九龍塘站可疑行李-警短片回應封站非小題大做-感謝市民見疑即報",
             "published_at": "2026-12-31T10:52:47+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.1722,
-          22.29742
-        ]
-      },
-      "properties": {
-        "id": "9fe2fd42e8aaa9ec",
-        "title": "除夕煙花交通最新消息｜港鐵：尖沙咀站及尖東站部份出入口暫關閉",
-        "summary": "「中銀香港2027香港跨年倒數」煙花匯演將於今日除夕夜（12月31日）在維港上演，中環海濱、蘭桂坊、尖沙咀及西九文化區等地方有封路安排。其中尖沙 在Google 追蹤《香港01》 港聞 社會新聞 除夕",
-        "category": "traffic",
-        "priority": "P2",
-        "department": "運輸署 (TD)",
-        "location_name": "尖沙咀站",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "DF2052 (39m)",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/社會新聞/60427522/除夕煙花交通最新消息-港鐵-尖沙咀站及尖東站部份出入口暫關閉",
-        "published_at": "2026-12-31T10:44:44+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "除夕煙花交通最新消息｜港鐵：尖沙咀站及尖東站部份出入口暫關閉",
-            "url": "https://www.hk01.com/社會新聞/60427522/除夕煙花交通最新消息-港鐵-尖沙咀站及尖東站部份出入口暫關閉",
-            "published_at": "2026-12-31T10:44:44+00:00",
             "tier": "media"
           }
         ]
@@ -731,83 +870,34 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.15739,
-          22.50995
-        ]
-      },
+      "geometry": null,
       "properties": {
-        "id": "3d930ea46b1d225e",
-        "title": "粉嶺貨倉起火約20人疏散　一個多小時後救熄",
-        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "粉嶺軍地北村",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 841145,
-        "hk80_easting": 834263,
-        "nearest_lamppost": "EA9363 (30m)",
-        "source": "Now 新聞",
+        "id": "28d1ace2ae061a1e",
+        "title": "德銀2027年展望：電力基建與黃金成雙主軸 金價看4500美元、銅價劍指1.45萬美元 - Yahoo 財經",
+        "summary": "德銀2027年展望：電力基建與黃金成雙主軸 金價看4500美元、銅價劍指1.45萬美元 &nbsp;&nbsp; Yahoo 財經",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
         "source_tier": "media",
-        "has_social": true,
-        "url": "https://news.now.com/home/local/player?newsId=675188",
-        "published_at": "2026-12-31T08:09:24+00:00",
-        "report_count": 6,
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOcEs4S2ZhTUpPN2p5Rzc4NzRQWHVzc3RuRmJkRXZqWjZRU3ZPdTVQWm03OVVtZ0kzekxUT0NWUEhKS1B1a0xVY3lEa2JLbzRvY0N3U1U1WlhrY0VNaUJFTmFoZ0h6WGpveDhXeS1rVGJza3d5a2VCYWtjN2VBSXJGSVcydldlcHctSUMyOGIwQzBuUldnMHI3anZPa01yaEpnZmZqSnFhZWozME9DMXBodVVaeUk1aktoV0lRRHZyX3ZNWjBCNXJQSm1jeHpjS0ZoQUhHWjYyZDRwRUFFWEt0MEJWQmN0dWJFWHZKU2xLcGlJanV3amJtRWlPMjBGVl8zY2E2SWM3OXI3aWM0ZzZOMU1fanJTd0dOVXRZUXE0cUsyU2pYU2pBUVNXb2RNYjNacGp3dFRSckZBeUp0eUxvTlNRZkJyZld1ZmMyMHdTWHlUOGV0d2dCeUZ6UzZUV3FyWllDQ3pMeHU2ZnlCMmdrUjIxc0R2U1BTakpjekpmTDFEQXV1QkNhY1JCZ3h5MWhYcU1mcEhEZkdWbUV5TW5lLUxFQVpmWDU1aGRkTUNjSGl0c3FKV3c2bDhYRmhOYldYbUE?oc=5",
+        "published_at": "2026-12-31T08:10:08+00:00",
+        "report_count": 1,
         "reports": [
           {
-            "source": "Now 新聞",
-            "title": "粉嶺貨倉起火約20人疏散　一個多小時後救熄",
-            "url": "https://news.now.com/home/local/player?newsId=675188",
-            "published_at": "2026-12-31T08:09:24+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "TVB 無綫新聞",
-            "title": "粉嶺軍地北村鐵皮貨倉起火一度傳爆炸聲 20人疏散無人受傷 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQSlhZUXFXbHFtX1pGTkgyLXlSZWRtU0JmQ2tHWGJXVWNBeDg2cFI1TXViVTlqek0tMGFPcWstTmIzMTFGamtTRFc2Rlh4WFFuTFZxNzJ6UlJ0UXlqbHFLZVVSRUtFTFI1aUV1SmVKTHd6c1ZXOHd4VmcyNkhib3R3UUVBRXhSQ08tTmktSkdQN29CUTFwWTBzRzljQ1ZBeHAwQ2Z2Z3hzWU9TX20yM2R6YnBSamJTUW5kRnVwYWxXZmtZM0dDRDBwbW5jYmZJNHB6NXNwTS1WaEczOWJVVDhfd19DWmRGUkZ1UjRjR2ZhRGplRElTclR5M08wa0huS1lVd2l2RjdKc0t5LUNSSDRmbE1sWUV0MW5HY1dNa05WT3htV2JmWGdFLVlIOWZQbmhzekxfVEM2WmhQRzJyWWtiUjJQZzdJNkZfWEdSTDlTamhsT2txMTdNbjI4eUFMNzRtU2owclRmRjdKMlZ2YjA4TEpqZXFadw?oc=5",
-            "published_at": "2026-12-31T08:03:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "粉嶺軍地北村火警｜膠袋製造工場焚毀　存放有機器　起火原因待查",
-            "url": "https://www.hk01.com/突發/60427581/粉嶺軍地北村火警-膠袋製造工場焚毀-存放有機器-起火原因待查",
-            "published_at": "2026-12-31T05:23:38+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Instagram 公開貼文",
-            "title": "粉嶺軍地北村發生火警，現時約20人疏散。 事發上午約11時，警方接獲多宗報案。消防表示，現場有一個倉庫起火，火場面積約25米乘25米，正出動一條喉及一隊煙帽隊灌救。 消防處表示，如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定 - Instagram",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MQk5kWm9MTlkzekk0TVBlQUpqZ0owNkpBTEdXRUV0LVNHd250M1hVTnBFUFM0WHlDbGkzZmZCUWt4aUhqZWdSWFBTRW9XR2o4aGJpLS1n?oc=5",
-            "published_at": "2026-12-31T05:09:45+00:00",
-            "tier": "social"
-          },
-          {
-            "source": "Facebook 公開貼文",
-            "title": "粉嶺軍地北村發生火警，現時約20人疏散。 事發上午約11時，警方接獲多宗報案。消防表示，現場有一個倉庫起火，火場面積約25米乘25米，正出動一條喉及一隊煙帽隊灌救。 消防處表示，如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定。 編輯：汪溟曦 #香港電台 #RTHK #火警 #軍地北村 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMiwgdBVV95cUxNNWpUY1pRU2toZnhZeGo2TXY4RFByaGZUQTFOSnUzRHZfa2wzTmVyUlh2Mmx0OXZvTlRSMmZKakZSaGVhVFo0cXNxNWhjMk5iRVJkcUlmaXQ0elNqRWJHZzRLOHdxQjhNd091Q3FzU19QbXJXd3lvbTZ6ZGFpelV1c2FjaTNHODdrWFpXbDU2dV9uTE9iaWU2d3lySkNnd01BZ0pSQ21mWE5DTk9aNUhMUlVBNk1ULWo2QjdiWkRnSnRobm5fOHFvcjhqeFFPZ0RmWWh2alRXRGxBazZKSjVIQ2F0R0tnMERQWTJYbUhiWWozU292MUVaM29Remp6Tl9scUlORFp3X1VPektEYjhTSnpmVk5TampsTlZHU1dTemxIMVlGRTBRMl9nMVpQeDN1UHByNThHaTJrNnlIN0Nva3ZSbjZ6TGdhczE4aWh6UGFyejByTTNCcTdmY1JXQVd0TVlERHM0UDFub2JsNFM1NTFjbFRscDFxT3J2S3dxdnpOYXo4eVE2WGg3VVdwNk9Zc0xDai1DZVJDMks0M3dQRkQzVHJ5NFIwbVBhQ3FzNWtlU1pqS0d5MzctdXllc3J6bFl5YXIycko2dTVtcjhEVGpvU29xRU45YklWcDBTVU1Bb0RMZGQycUFZYlM4cVNZaWJKUlNJRXBIZy05S1FXOHh3ZnhQNUZNbkVxcGxnLVc5cVVsb0ExT29NRkFFX1YzMFFFb3pnWnpRTW1Obno4bHBZQUpPbktsREdJZWo3ZlhMSVVSaHlVX1ZSTWdIZTFMLVRlYTlzWDJYbGVnbFdCMGtSeUdmb0JaUUxfRlBXdThpWUdyWVppeFhja0tuUW9NVzNraVVSNk1FQ1NEVS0zVldvQldVLVRQbkhuOUVybV9NYm50Mm1yWnFzZnU3T191YkVncU94ZGNodndyRUhYWFMwZUh5Tk8xTXp2Z3F0RmZZeHdQc19HaVI0N2pIWVctWFBQM0ozUjB2UUNIWG1fMzBNdTlvcEpIR2xSTVdMWFJDeXVmd0RXa09VMXFxVTcyanp4bW9EUmt0ODQ1Yk5aNjJZcTBoUEt3VWVacnE3dWFEWWJ5T2hkeXRvTmtvbzE4ZTdMd29TWVg0dUlDQUlscDBxMzRZS1ZnY2g2OW1FaVRfT0FCcWM4TWE3M2tWYzk0VDBxRWloZTgwcFk5OVVEdEpWVEZBVWhsclEzLTdkeHlZMUhjdE8yNGc1Wk1RdkJ5V001VUR6ZzZ3LWl4ZXRSaEVsdThsLVBYSmNqMUxBdUoxUQ?oc=5",
-            "published_at": "2026-12-31T05:07:34+00:00",
-            "tier": "social"
-          },
-          {
-            "source": "on.cc 東網",
-            "title": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231110408856-1231_00822_001.html",
-            "published_at": "2026-12-31T08:03:00+00:00",
+            "source": "香港基建工程新聞",
+            "title": "德銀2027年展望：電力基建與黃金成雙主軸 金價看4500美元、銅價劍指1.45萬美元 - Yahoo 財經",
+            "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOcEs4S2ZhTUpPN2p5Rzc4NzRQWHVzc3RuRmJkRXZqWjZRU3ZPdTVQWm03OVVtZ0kzekxUT0NWUEhKS1B1a0xVY3lEa2JLbzRvY0N3U1U1WlhrY0VNaUJFTmFoZ0h6WGpveDhXeS1rVGJza3d5a2VCYWtjN2VBSXJGSVcydldlcHctSUMyOGIwQzBuUldnMHI3anZPa01yaEpnZmZqSnFhZWozME9DMXBodVVaeUk1aktoV0lRRHZyX3ZNWjBCNXJQSm1jeHpjS0ZoQUhHWjYyZDRwRUFFWEt0MEJWQmN0dWJFWHZKU2xLcGlJanV3amJtRWlPMjBGVl8zY2E2SWM3OXI3aWM0ZzZOMU1fanJTd0dOVXRZUXE0cUsyU2pYU2pBUVNXb2RNYjNacGp3dFRSckZBeUp0eUxvTlNRZkJyZld1ZmMyMHdTWHlUOGV0d2dCeUZ6UzZUV3FyWllDQ3pMeHU2ZnlCMmdrUjIxc0R2U1BTakpjekpmTDFEQXV1QkNhY1JCZ3h5MWhYcU1mcEhEZkdWbUV5TW5lLUxFQVpmWDU1aGRkTUNjSGl0c3FKV3c2bDhYRmhOYldYbUE?oc=5",
+            "published_at": "2026-12-31T08:10:08+00:00",
             "tier": "media"
           }
-        ],
-        "sources_list": [
-          "Now 新聞",
-          "TVB 無綫新聞",
-          "HK01 香港01",
-          "Instagram 公開貼文",
-          "Facebook 公開貼文",
-          "on.cc 東網"
         ]
       }
     },
@@ -1589,6 +1679,39 @@ window.WISER_NEWS_DATA = {
         ],
         "sources_list": [
           "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "094009e4d66df2d9",
+        "title": "一文睇清交通安排！🚗💨 #除夕倒數 #跨年攻略 #香港交通 #港鐵尾班車 #跨境巴士 #特別巴士 #除夕封路 - Facebook",
+        "summary": "一文睇清交通安排！🚗💨 #除夕倒數 #跨年攻略 #香港交通 #港鐵尾班車 #跨境巴士 #特別巴士 #除夕封路 &nbsp;&nbsp; Facebook",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxQc08wdmNQYUdRaVNRQXgxclVpeUJBSGRBUzlPVDhUWV9odUhPeERXd21hYXJfb1hLMW5zOTYtQngzQzJLNmYyVlRqUXBua3lQSmdldFNmZXcxanJ6NUppNnRBNVJpcjUzNFJxQ2JjdVdYTUNPOVJJdVJpRDhoLWRONk5WVWpfaEZ2X2d6eFZXWnlxOWc3N1pHajQ4TUpjd2pRbjltdjU1cmdHa19meVV2ZElIc0pjMzQ3RjFIY1lxUWRDb0RUZTNmckc0emVyTnY3T00tWVdsaHhYYVdZUXlpUjdWd09wNUEzRUtWRDZQendPUkV3aHB4UkJLajdqaTdZT2RrM2NHd04wRWJvbEtTeDZLMkZjbnIyVUhPVDhlWEZoNkJTZzRxN2dUd2dOSzAtRFltcUZFYjFzNTJsQ0d2QVRhWERscEpIOXc5OUM4T0Fka2FkNF9iLWVMM2RFYkNibEdsbE5KZldBYkdoOVVaUFBFcnZFak13eVltZUpfTVcxM3RBVjcyeWhETUZnYVBLR3lsWG9WZTkzTlJDZVlVLUFKYk9yTUdhbUFOUHRYZUx2dFZTZWRBR0p2TGVHWWRoaEk3QlVrRlNINm9LOF9yLU1BYlZLMHd4ZnVwbHVOVW9CSFRHb1ZhRG5YLVlMSEFoYnRPeXFzcHpQOUJjUlVSRVVtQXU5SnJTMTRNekM4RHNXUEdxWUVDYzNnOXVvR0UyMTlSaXZjeDc3RUpRU0dLWA?oc=5",
+        "published_at": "2026-12-30T16:36:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "一文睇清交通安排！🚗💨 #除夕倒數 #跨年攻略 #香港交通 #港鐵尾班車 #跨境巴士 #特別巴士 #除夕封路 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxQc08wdmNQYUdRaVNRQXgxclVpeUJBSGRBUzlPVDhUWV9odUhPeERXd21hYXJfb1hLMW5zOTYtQngzQzJLNmYyVlRqUXBua3lQSmdldFNmZXcxanJ6NUppNnRBNVJpcjUzNFJxQ2JjdVdYTUNPOVJJdVJpRDhoLWRONk5WVWpfaEZ2X2d6eFZXWnlxOWc3N1pHajQ4TUpjd2pRbjltdjU1cmdHa19meVV2ZElIc0pjMzQ3RjFIY1lxUWRDb0RUZTNmckc0emVyTnY3T00tWVdsaHhYYVdZUXlpUjdWd09wNUEzRUtWRDZQendPUkV3aHB4UkJLajdqaTdZT2RrM2NHd04wRWJvbEtTeDZLMkZjbnIyVUhPVDhlWEZoNkJTZzRxN2dUd2dOSzAtRFltcUZFYjFzNTJsQ0d2QVRhWERscEpIOXc5OUM4T0Fka2FkNF9iLWVMM2RFYkNibEdsbE5KZldBYkdoOVVaUFBFcnZFak13eVltZUpfTVcxM3RBVjcyeWhETUZnYVBLR3lsWG9WZTkzTlJDZVlVLUFKYk9yTUdhbUFOUHRYZUx2dFZTZWRBR0p2TGVHWWRoaEk3QlVrRlNINm9LOF9yLU1BYlZLMHd4ZnVwbHVOVW9CSFRHb1ZhRG5YLVlMSEFoYnRPeXFzcHpQOUJjUlVSRVVtQXU5SnJTMTRNekM4RHNXUEdxWUVDYzNnOXVvR0UyMTlSaXZjeDc3RUpRU0dLWA?oc=5",
+            "published_at": "2026-12-30T16:36:00+00:00",
+            "tier": "social"
+          }
         ]
       }
     },
