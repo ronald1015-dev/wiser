@@ -1,15 +1,104 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-31T06:56:20.546045+00:00",
-    "total_records": 387,
-    "mapped_records": 254,
-    "unmapped_records": 133,
-    "new_events": 7,
-    "merged_reports": 30,
+    "generated_at": "2026-12-31T08:47:00.410868+00:00",
+    "total_records": 388,
+    "mapped_records": 256,
+    "unmapped_records": 132,
+    "new_events": 2,
+    "merged_reports": 32,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.21656,
+          22.31574
+        ]
+      },
+      "properties": {
+        "id": "7300c2111bbec1e3",
+        "title": "飛鵝山塌山泥活埋內地黑工 5被捕同鄉被控明觀塘法院提堂",
+        "summary": "飛鵝山塌山泥活埋內地黑工 5被捕同鄉被控明觀塘法院提堂",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "觀塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819639,
+        "hk80_easting": 840357,
+        "nearest_lamppost": "AB6195 (86m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230210332918-1230_00822_001.html",
+        "published_at": "2026-12-31T08:46:14.299505+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "飛鵝山塌山泥活埋內地黑工 5被捕同鄉被控明觀塘法院提堂",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230210332918-1230_00822_001.html",
+            "published_at": "2026-12-30T14:45:18.315714+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山黑工｜公司董事王丁本暫控僱用非法勞工等罪　觀塘法院提堂",
+            "url": "https://www.hk01.com/突發/60427659/飛鵝山黑工-公司董事王丁本暫控僱用非法勞工等罪-觀塘法院提堂",
+            "published_at": "2026-12-31T06:55:56+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.14039,
+          22.49601
+        ]
+      },
+      "properties": {
+        "id": "3d930ea46b1d225e",
+        "title": "粉嶺貨倉起火約20人疏散　一個多小時後救熄",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "粉嶺",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 839602,
+        "hk80_easting": 832514,
+        "nearest_lamppost": "EA9363 (30m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=675188",
+        "published_at": "2026-12-31T08:09:24+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "粉嶺貨倉起火約20人疏散　一個多小時後救熄",
+            "url": "https://news.now.com/home/local/player?newsId=675188",
+            "published_at": "2026-12-31T08:09:24+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -36,8 +125,8 @@ window.WISER_NEWS_DATA = {
         "source_tier": "media",
         "has_social": true,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231110408856-1231_00822_001.html",
-        "published_at": "2026-12-31T06:39:18+00:00",
-        "report_count": 5,
+        "published_at": "2026-12-31T08:03:00+00:00",
+        "report_count": 6,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -73,6 +162,13 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMixAdBVV95cUxQOFRmUUNCOHdMaWNPUVkyeVphNEEzVW5WQUpDY1BZaFNVVjdLTFVzSEtVVFI2R0FKU1RCQW5xbVFRTFpaVmdVNldlak5wbG1xMEtjZEE3ZlRmanFkM3pwMkczSExiZE5Qa2E4aHEwUFJwZ1ZzVDZHYUNuaXFWbjlmblJXS2pQM0tETzRhOS1saTg2bnNwd0VOa3V2SzdiTHhqbVR3RlJQNDRoWXQwdGlIWU4yTkEzVVhzTnc2WnZ4V1BWWk1peXZaZ1ZPNGVjQ29ZM1Zqbk54b3djU2FtN2dkcC0yWnZJRnI2TF8xbGVpZmprNjVQOVAwMnJhUlo2TlRDemNSNjlKaU9NWjl1TUJNc0V4VXp3bjJWSzFINWI5c1N4bGV3QmpBVjRaLXZSQ2Q1SUtHUHJUaTc1N1JQc0FNMmZ5X01QakhIYlRMaFAtWENHNUdTOVRuOFRrUFFhemNsd0lkZkNTMFU2S0VJcDcwTzUzMkU2dVpUU3MxQXpLVkthZzA3a2VaazhENk9vSEVUQWtzTnZtOUNYRTBMQ0JQSDh2VVlOQms2akhYLXA4cHBuekRfY3pBWXZWandQZkljVlY1T2RtNTJLRmpoV1J0N0NfWFBtMURWbkdUaHBvZkdnTC11OEo2UXREMmNDNXRjU3NnVFUwcHdaVWlFMVY3RmNwX2ctNHo3YVRXQUdTSjFPX1hJUjlOdEdKR05tY19oaHlrZVE4S0V6M0ZJbi1zUlFlMjdlUGphUENrcmNYdlBOcmhpVkRBRjRidEsyd0oxRDd0T2ZKVWNEMkRsOGc4NHpqclI5OUNuM3RjdXBnanNSSFJCQXU4TzM1S1J4YlVTTHNTT2pjemdIYmpva1hVRlhLU3ExN3hJX1pPYUJaS2cyTWFYdHhmeFVNRnJqekU4OFV1a01xNlNDZ0FXQUpoZWx3NC1XTG5wdWxfdE1aR1lVaHRXSnlLX0xIY1MtYTBJTzN4cUhLS3dtVkphZ054SWtpOTQxTnJlYUIycy1hUk9Jck5ONjl4TTN0WEpmVHhWUFRTMVQ3Z2k4VTBJcTNCaGVkWmZnX0x1Y0J3ZG1hSEtVU0U0NDdZRXdHbmZmd3hWYjkzeURCQ21oLVVsNEdUd29xcE1ldzVTS09VRzdpY1ZUTEhOamFTdGxiZ3ZUcnR5NFhSTnV2MTNEbmFCR0c0aVlkaXhqdU9QNEFnMWtQRzhQaTU5Umc5Smt4RDAxNlVEa3pYR29ydkJDN0k4T181eHpQX2dELVZmQ01kSTktUXJlYzVH?oc=5",
             "published_at": "2026-12-31T03:59:05+00:00",
             "tier": "social"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "粉嶺軍地北村有倉庫起火 消防到場灌救",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883499-20261231.htm",
+            "published_at": "2026-12-31T05:23:38+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
@@ -80,7 +176,89 @@ window.WISER_NEWS_DATA = {
           "HK01 香港01",
           "Yahoo 香港新聞",
           "TVB 無綫新聞",
-          "Facebook 公開貼文"
+          "Facebook 公開貼文",
+          "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.21656,
+          22.31574
+        ]
+      },
+      "properties": {
+        "id": "1510e398de9152d1",
+        "title": "飛鵝山工業意外｜五名被捕內地男工人被控違反逗留條件 在觀塘裁判法院提堂 - TVB",
+        "summary": "飛鵝山工業意外｜五名被捕內地男工人被控違反逗留條件 在觀塘裁判法院提堂 &nbsp;&nbsp; TVB",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "觀塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819639,
+        "hk80_easting": 840357,
+        "nearest_lamppost": "AB6195 (86m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQM0YxOW1jalpjX0tNcWJvdjN1Q256Z2cxdXdxZVIwa0M3YkhjQ2NaUWQtdjA3SFpZVHlQLXBKcDVxSUZZeVltRVdtSF9nb0VSZTlJVnk4dm5fcUFNa1JsNlB5Si14U3BTazBHVi1lcHh6T09IU2pYaENpYXZkUEJnMWxaRDRNV19hY19fNWR1U0dHdDB2c0JmQkVHeVpVTWNGVFZ6SDVQVXNiRkwzNkduWmZqdEJGTlVTazJaZ2I0dkxOa1BLbzk1YXVvWHI4N0VKa1lzV3pmeGYwdWdwc2JBSE5la25uYUE3LTBvcVhtWVdRR1FPWUdnSUZRMTBMWm1oamNxekxCMkVyMkN0TGVnZ0NFQ0pmX2ZLaXdaLXZpUXB6bzlKSXFMSk9mYm92ZHFBZDU0YW1mVXQtTUZVRjQ0NkR6VjFjYklIaGZjQ0E0bGNFUGhxQUpnMUIySnZ5TmFVek05UzNfWUhHV2cxLVVyblg2NXRuWUJyclA0SHlpWlpYRkh5SDlkUDlPc2hOR25kcFhET3RDU2hTNzcxLXlJNGFHVU5pWlpUN3hkbmFBbEU3M0NqWjNKVV9Wdm95X0pzeWpNMjFHSV9Dd0cxX0RHTXRXTQ?oc=5",
+        "published_at": "2026-12-31T07:42:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外｜五名被捕內地男工人被控違反逗留條件 在觀塘裁判法院提堂 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQM0YxOW1jalpjX0tNcWJvdjN1Q256Z2cxdXdxZVIwa0M3YkhjQ2NaUWQtdjA3SFpZVHlQLXBKcDVxSUZZeVltRVdtSF9nb0VSZTlJVnk4dm5fcUFNa1JsNlB5Si14U3BTazBHVi1lcHh6T09IU2pYaENpYXZkUEJnMWxaRDRNV19hY19fNWR1U0dHdDB2c0JmQkVHeVpVTWNGVFZ6SDVQVXNiRkwzNkduWmZqdEJGTlVTazJaZ2I0dkxOa1BLbzk1YXVvWHI4N0VKa1lzV3pmeGYwdWdwc2JBSE5la25uYUE3LTBvcVhtWVdRR1FPWUdnSUZRMTBMWm1oamNxekxCMkVyMkN0TGVnZ0NFQ0pmX2ZLaXdaLXZpUXB6bzlKSXFMSk9mYm92ZHFBZDU0YW1mVXQtTUZVRjQ0NkR6VjFjYklIaGZjQ0E0bGNFUGhxQUpnMUIySnZ5TmFVek05UzNfWUhHV2cxLVVyblg2NXRuWUJyclA0SHlpWlpYRkh5SDlkUDlPc2hOR25kcFhET3RDU2hTNzcxLXlJNGFHVU5pWlpUN3hkbmFBbEU3M0NqWjNKVV9Wdm95X0pzeWpNMjFHSV9Dd0cxX0RHTXRXTQ?oc=5",
+            "published_at": "2026-12-31T04:27:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12995,
+          22.26258
+        ]
+      },
+      "properties": {
+        "id": "c92f3ba98284ee0f",
+        "title": "除夕煙花匯演2027｜跨年匯演時間+倒數封路安排+8大睇煙花地點 - 香港01",
+        "summary": "除夕煙花匯演2027｜跨年匯演時間+倒數封路安排+8大睇煙花地點 &nbsp;&nbsp; 香港01",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "倒數封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 813753,
+        "hk80_easting": 831431,
+        "nearest_lamppost": "46802 (120m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxNNF9VQTJSYkFNYWVEcHhwTy1DUXBZNkZBM0FKb2txYUhMX0N5SmVkT3lGM1ZQOGs2ZGJyN3U4SzE4R2FuTlFLczlrRE9wZXpoUzViNXlrWjV0bUNJVFJROU9vNXNyQ0lxUlFZVzlON3FRbGcycFVMN1hyUl9JdEcwSnM0b0RiUUlja1NCTUFBYVAyajJ1VlRwY0Fsa2dRUExiek1xTHZhYk85RGJUaFpXSmF1NHpKTVpkLUFFRFhPc2I5UjJwcWJsMFhwVmc3OUh1OE9YZWYtekNCQ0FIZGh4R2RFRmZ2SjRya0lwMzROZ1YtQTY5Z0t2bDk4WkJNU2lKUUlSWl9mVDE5OUxBbDJ2VkZaM3djRzhkVnRRLWd0TEFXS1BnbjFoS3Nxc2UzWDFtRmR4Z2tjNWhSQ1IxcjZBeWx3YjJveXZySDhLSS1WMTZqMjk4MG5BbXVkV0pMbzdwZkNBZ1ZYblhDenU1WDhuU2l6VDJndkRFNHhLS182U0NUX2NQWlVOX19WOXJ6VGs0U2tDUA?oc=5",
+        "published_at": "2026-12-31T07:33:44+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "除夕煙花匯演2027｜跨年匯演時間+倒數封路安排+8大睇煙花地點 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxNNF9VQTJSYkFNYWVEcHhwTy1DUXBZNkZBM0FKb2txYUhMX0N5SmVkT3lGM1ZQOGs2ZGJyN3U4SzE4R2FuTlFLczlrRE9wZXpoUzViNXlrWjV0bUNJVFJROU9vNXNyQ0lxUlFZVzlON3FRbGcycFVMN1hyUl9JdEcwSnM0b0RiUUlja1NCTUFBYVAyajJ1VlRwY0Fsa2dRUExiek1xTHZhYk85RGJUaFpXSmF1NHpKTVpkLUFFRFhPc2I5UjJwcWJsMFhwVmc3OUh1OE9YZWYtekNCQ0FIZGh4R2RFRmZ2SjRya0lwMzROZ1YtQTY5Z0t2bDk4WkJNU2lKUUlSWl9mVDE5OUxBbDJ2VkZaM3djRzhkVnRRLWd0TEFXS1BnbjFoS3Nxc2UzWDFtRmR4Z2tjNWhSQ1IxcjZBeWx3YjJveXZySDhLSS1WMTZqMjk4MG5BbXVkV0pMbzdwZkNBZ1ZYblhDenU1WDhuU2l6VDJndkRFNHhLS182U0NUX2NQWlVOX19WOXJ6VGs0U2tDUA?oc=5",
+            "published_at": "2026-12-31T07:33:44+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
@@ -236,64 +414,6 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.15739,
-          22.50995
-        ]
-      },
-      "properties": {
-        "id": "e7c25ec36b1c55e9",
-        "title": "粉嶺軍地北村有倉庫起火 消防到場灌救",
-        "summary": "粉嶺軍地北村發生火警，現時約20人疏散。 事發上午約11時，警方接獲多宗報案。消防表示，現場有一個倉庫起火，火場面積約25米乘25米，正出動一條喉及一隊煙帽隊灌救。 消防處表示，如市民受到隨風飄散的煙",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "粉嶺軍地北村",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 841145,
-        "hk80_easting": 834263,
-        "nearest_lamppost": "EA8802 (34m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": true,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883499-20261231.htm",
-        "published_at": "2026-12-31T05:23:38+00:00",
-        "report_count": 3,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "粉嶺軍地北村有倉庫起火 消防到場灌救",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883499-20261231.htm",
-            "published_at": "2026-12-31T03:37:02+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "粉嶺軍地北村火警｜膠袋製造工場焚毀　存放有機器　起火原因待查",
-            "url": "https://www.hk01.com/突發/60427581/粉嶺軍地北村火警-膠袋製造工場焚毀-存放有機器-起火原因待查",
-            "published_at": "2026-12-31T05:23:38+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "Facebook 公開貼文",
-            "title": "粉嶺軍地北村發生火警，現時約20人疏散。 事發上午約11時，警方接獲多宗報案。消防表示，現場有一個倉庫起火，火場面積約25米乘25米，正出動一條喉及一隊煙帽隊灌救。 消防處表示，如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定。 編輯：汪溟曦 #香港電台 #RTHK #火警 #軍地北村 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMiwgdBVV95cUxNNWpUY1pRU2toZnhZeGo2TXY4RFByaGZUQTFOSnUzRHZfa2wzTmVyUlh2Mmx0OXZvTlRSMmZKakZSaGVhVFo0cXNxNWhjMk5iRVJkcUlmaXQ0elNqRWJHZzRLOHdxQjhNd091Q3FzU19QbXJXd3lvbTZ6ZGFpelV1c2FjaTNHODdrWFpXbDU2dV9uTE9iaWU2d3lySkNnd01BZ0pSQ21mWE5DTk9aNUhMUlVBNk1ULWo2QjdiWkRnSnRobm5fOHFvcjhqeFFPZ0RmWWh2alRXRGxBazZKSjVIQ2F0R0tnMERQWTJYbUhiWWozU292MUVaM29Remp6Tl9scUlORFp3X1VPektEYjhTSnpmVk5TampsTlZHU1dTemxIMVlGRTBRMl9nMVpQeDN1UHByNThHaTJrNnlIN0Nva3ZSbjZ6TGdhczE4aWh6UGFyejByTTNCcTdmY1JXQVd0TVlERHM0UDFub2JsNFM1NTFjbFRscDFxT3J2S3dxdnpOYXo4eVE2WGg3VVdwNk9Zc0xDai1DZVJDMks0M3dQRkQzVHJ5NFIwbVBhQ3FzNWtlU1pqS0d5MzctdXllc3J6bFl5YXIycko2dTVtcjhEVGpvU29xRU45YklWcDBTVU1Bb0RMZGQycUFZYlM4cVNZaWJKUlNJRXBIZy05S1FXOHh3ZnhQNUZNbkVxcGxnLVc5cVVsb0ExT29NRkFFX1YzMFFFb3pnWnpRTW1Obno4bHBZQUpPbktsREdJZWo3ZlhMSVVSaHlVX1ZSTWdIZTFMLVRlYTlzWDJYbGVnbFdCMGtSeUdmb0JaUUxfRlBXdThpWUdyWVppeFhja0tuUW9NVzNraVVSNk1FQ1NEVS0zVldvQldVLVRQbkhuOUVybV9NYm50Mm1yWnFzZnU3T191YkVncU94ZGNodndyRUhYWFMwZUh5Tk8xTXp2Z3F0RmZZeHdQc19HaVI0N2pIWVctWFBQM0ozUjB2UUNIWG1fMzBNdTlvcEpIR2xSTVdMWFJDeXVmd0RXa09VMXFxVTcyanp4bW9EUmt0ODQ1Yk5aNjJZcTBoUEt3VWVacnE3dWFEWWJ5T2hkeXRvTmtvbzE4ZTdMd29TWVg0dUlDQUlscDBxMzRZS1ZnY2g2OW1FaVRfT0FCcWM4TWE3M2tWYzk0VDBxRWloZTgwcFk5OVVEdEpWVEZBVWhsclEzLTdkeHlZMUhjdE8yNGc1Wk1RdkJ5V001VUR6ZzZ3LWl4ZXRSaEVsdThsLVBYSmNqMUxBdUoxUQ?oc=5",
-            "published_at": "2026-12-31T05:07:34+00:00",
-            "tier": "social"
-          }
-        ],
-        "sources_list": [
-          "RTHK 本地新聞",
-          "HK01 香港01",
-          "Facebook 公開貼文"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           113.93657,
           22.3005
         ]
@@ -372,85 +492,10 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.21656,
-          22.31574
+          114.16205,
+          22.33203
         ]
       },
-      "properties": {
-        "id": "7300c2111bbec1e3",
-        "title": "飛鵝山塌山泥活埋內地黑工 5被捕同鄉被控明觀塘法院提堂",
-        "summary": "飛鵝山塌山泥活埋內地黑工 5被捕同鄉被控明觀塘法院提堂",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "觀塘",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 819639,
-        "hk80_easting": 840357,
-        "nearest_lamppost": "AB6195 (86m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230210332918-1230_00822_001.html",
-        "published_at": "2026-12-31T04:47:53.279662+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "飛鵝山塌山泥活埋內地黑工 5被捕同鄉被控明觀塘法院提堂",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230210332918-1230_00822_001.html",
-            "published_at": "2026-12-30T14:45:18.315714+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.21656,
-          22.31574
-        ]
-      },
-      "properties": {
-        "id": "1510e398de9152d1",
-        "title": "飛鵝山工業意外｜五名被捕內地男工人被控違反逗留條件 在觀塘裁判法院提堂 - TVB",
-        "summary": "飛鵝山工業意外｜五名被捕內地男工人被控違反逗留條件 在觀塘裁判法院提堂 &nbsp;&nbsp; TVB",
-        "category": "industrial",
-        "priority": "P1",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "觀塘",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 819639,
-        "hk80_easting": 840357,
-        "nearest_lamppost": "AB6195 (86m)",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQM0YxOW1jalpjX0tNcWJvdjN1Q256Z2cxdXdxZVIwa0M3YkhjQ2NaUWQtdjA3SFpZVHlQLXBKcDVxSUZZeVltRVdtSF9nb0VSZTlJVnk4dm5fcUFNa1JsNlB5Si14U3BTazBHVi1lcHh6T09IU2pYaENpYXZkUEJnMWxaRDRNV19hY19fNWR1U0dHdDB2c0JmQkVHeVpVTWNGVFZ6SDVQVXNiRkwzNkduWmZqdEJGTlVTazJaZ2I0dkxOa1BLbzk1YXVvWHI4N0VKa1lzV3pmeGYwdWdwc2JBSE5la25uYUE3LTBvcVhtWVdRR1FPWUdnSUZRMTBMWm1oamNxekxCMkVyMkN0TGVnZ0NFQ0pmX2ZLaXdaLXZpUXB6bzlKSXFMSk9mYm92ZHFBZDU0YW1mVXQtTUZVRjQ0NkR6VjFjYklIaGZjQ0E0bGNFUGhxQUpnMUIySnZ5TmFVek05UzNfWUhHV2cxLVVyblg2NXRuWUJyclA0SHlpWlpYRkh5SDlkUDlPc2hOR25kcFhET3RDU2hTNzcxLXlJNGFHVU5pWlpUN3hkbmFBbEU3M0NqWjNKVV9Wdm95X0pzeWpNMjFHSV9Dd0cxX0RHTXRXTQ?oc=5",
-        "published_at": "2026-12-31T04:27:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "飛鵝山工業意外｜五名被捕內地男工人被控違反逗留條件 在觀塘裁判法院提堂 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQM0YxOW1jalpjX0tNcWJvdjN1Q256Z2cxdXdxZVIwa0M3YkhjQ2NaUWQtdjA3SFpZVHlQLXBKcDVxSUZZeVltRVdtSF9nb0VSZTlJVnk4dm5fcUFNa1JsNlB5Si14U3BTazBHVi1lcHh6T09IU2pYaENpYXZkUEJnMWxaRDRNV19hY19fNWR1U0dHdDB2c0JmQkVHeVpVTWNGVFZ6SDVQVXNiRkwzNkduWmZqdEJGTlVTazJaZ2I0dkxOa1BLbzk1YXVvWHI4N0VKa1lzV3pmeGYwdWdwc2JBSE5la25uYUE3LTBvcVhtWVdRR1FPWUdnSUZRMTBMWm1oamNxekxCMkVyMkN0TGVnZ0NFQ0pmX2ZLaXdaLXZpUXB6bzlKSXFMSk9mYm92ZHFBZDU0YW1mVXQtTUZVRjQ0NkR6VjFjYklIaGZjQ0E0bGNFUGhxQUpnMUIySnZ5TmFVek05UzNfWUhHV2cxLVVyblg2NXRuWUJyclA0SHlpWlpYRkh5SDlkUDlPc2hOR25kcFhET3RDU2hTNzcxLXlJNGFHVU5pWlpUN3hkbmFBbEU3M0NqWjNKVV9Wdm95X0pzeWpNMjFHSV9Dd0cxX0RHTXRXTQ?oc=5",
-            "published_at": "2026-12-31T04:27:00+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
       "properties": {
         "id": "e96973938ce1d1f2",
         "title": "短片《「AI+香港：數字賦能 智創香港」— AI工具：打造安全智慧基建》 - 紫荊網",
@@ -458,18 +503,18 @@ window.WISER_NEWS_DATA = {
         "category": "construction",
         "priority": "P3",
         "department": "發展局 / 路政署 / 運流局",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
+        "location_name": "高性能電腦工作站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821443,
+        "hk80_easting": 834741,
+        "nearest_lamppost": "AA6142 (93m)",
         "source": "香港基建工程新聞",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWDFiX2s1WmJlOUgxSEFaZlpaSE02QjdKS1IwMVE0UFVKR1lZSjVVWkxVV1A0NllweU9lNjRON05KYW9TdUxid3gtbXpoSjhnM3NOdWtBTWVPS3RscVpMNURKWmlkT3NaNFhEdVRrZzIyS3VCNWh4bmVySkJ5NE5EbU01N293THkta1BXdTZqR1o?oc=5",
         "published_at": "2026-12-31T04:17:45+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "香港基建工程新聞",
@@ -477,7 +522,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWDFiX2s1WmJlOUgxSEFaZlpaSE02QjdKS1IwMVE0UFVKR1lZSjVVWkxVV1A0NllweU9lNjRON05KYW9TdUxid3gtbXpoSjhnM3NOdWtBTWVPS3RscVpMNURKWmlkT3NaNFhEdVRrZzIyS3VCNWh4bmVySkJ5NE5EbU01N293THkta1BXdTZqR1o?oc=5",
             "published_at": "2026-12-31T04:17:45+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【「AI+香港：數字賦能 智創香港」第八集｜AI工具：打造安全智慧基建🏙️】 「香港國際創科展2026」嘅「智慧香港展館」於四月圓滿舉行後，數字政策辦公室（數字辦）陸續推出合共十集嘅「AI+香港：數字賦能 智創香港」短片系列🎬，分享政府部門同公營機構如何喺日常運作中善用人工智能💡。系列呼應「智慧香港展館」嘅主題，見證特區政府同社會各界攜手加快創科落地、建設智慧城市嘅進程同成果🚀。 第八集主題係《AI工具：打造安全智慧基建》，會集中介紹AI創新科技點樣幫助政府部門提升基建設施嘅安全同運作效能🛡️： 🔹 房屋委員會嘅「AI天秤系統及智能光學精準定位系統」🏗️，結合「智能吊運」同「組件精準對位」技術，等工友可以喺安全區域遙距操控天秤，並快速固定吊鈎；再配合AI鏡頭實時監察工地同預警風險👀，既可以紓緩人手壓力，又可以打造更安全嘅工作環境👷‍♂️。 🔹 機電工程署同民航處研發嘅「高性能電腦工作站兩相浸沒式冷卻系統」，用無毒環保冷媒幫元件散熱🌱，大幅節省電力⚡，同時確保核心設備穩定運行，現時已應用於民航處航空交通管制塔模擬器✈️。 呢啲技術由前線建造延伸至幕後系統支援，幫手打造更安全可靠嘅智慧基建，進一步提升公共服務質素✨！ 👀想知AI點樣協助打造安全可靠嘅智慧基建？即刻睇片啦！🎥 餘下兩集將會喺未來兩個月推出，繼續同大家分享AI喺唔同領域嘅應用成果，記得密切留意數字辦嘅Facebook專頁啦！🔔 #數字政策辦公室 #數字辦 #DPO #創新實驗室 #SmartLab #人工智能 #AI #數字賦能 #智創香港 #AI工具 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMikwdBVV95cUxNeGFoUThtVHlzc01DTkhScmxaeTZCeXJFWmMwaTZjX0hEMVc3SjNXTUo2aXRQUVd2ckh3dmgzUXFjb1g2RjliUE9CNGZTWndlbjRiQlBveXpnVE5PQjN6TlpHSm5ETXl1cXJRSG9QektVLTZxZUZVRlMwNDg0SWhVTm4wVnpra3FSLXMyNm5RUUstR0JqZk45V2dDVWVaTWJoTlc1U3R4cW1IWVB3VlNuSjhMUng5QTRSWExMa0kyRlZqN2JFR2d6Q21OUjFkSDFwRzJTTGxqaFNhZ0hlY1ZjbGhUc3ZqRXZoTkZuM1JGSThFMDk3d1ZNaUk2d0cyZEpzZ2VfUFJSUHowUEhFQlJOcXpxOHh4SEJDbkFkY1JpUWI3aGhJWDFLR2dkSDlVaWtuR2Q4TGljLVJmTVlQYjlqWFFmbEJIbGx1QlNLejB1bE9JYnh6MHI2QlBfRUJlalRPbnlQcnNPTHg5cFVmdjFub3pwRWVIMnJ6dEhhWXYwdDA4dTd1bWc4QWRFNGNxZk9JWDVEZkgxc01zX2xIdk1pZ2FDdlBKOWtIY2dyMXhGTS1tNVRjME5xclBHUkZYRXBXQkRGV0t2aDdMS3VOOGVMbDUxNjdIX3JUSjZsVDdXVFVRSXRnWWJIQk5sYXRoMVlPUjlkUHlzb2w2UVF4ZERtV3JpY1NscDNkYlFSdTJfT0w0ZGREc3IyM1lwM0NsUlRsUFh4Mmo5VTVoeENSZTRnTTJySjlpczloSVNWWldLV0FXZjg4N0dkNF9zM0xnT0xIM2pPLWZ2MDJYRjFRZG8tRXJWV2tlZXdHM2xOS1JFWDRHV2MxYzgyZVhHUGFuUjZ5NHRnTTY2UjgwWW1JaU9yRlZmLTdWWGQtbXVBbzlKN3hoM0JsN3VEajNSVnNQc05VbjA2YkZGVkJHUFN0SWV0dktpcVVWOHlZTFVkN0hNNGYtVWdRTTI1SkhnVnJTcTd1WW1yNlhLRThrZVczSlNTbFhYN0R1ZktNV3ZiQkF1Y1Z0UTlTTjh3cjcxTThiMUVHZ2VzRGtrLXJNWGhnc09VOS1oM01fX3ZNaEdFdFVaQlh6NElabS1SNjYwVmpHZHoyMjJPNUpOR1MtazJGWHFETDlKc3BEOGU3dG9uVEdldjVTc0hudnRwNTRaTWdxR3VhLUlhOERqTnpSWmxHakhEdHdfU1AxSGVxWk0yX3JHdjNHSE0?oc=5",
+            "published_at": "2026-12-31T03:01:03+00:00",
+            "tier": "social"
           }
+        ],
+        "sources_list": [
+          "香港基建工程新聞",
+          "Facebook 公開貼文"
         ]
       }
     },
