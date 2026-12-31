@@ -1,15 +1,335 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-31T08:47:00.410868+00:00",
-    "total_records": 388,
-    "mapped_records": 256,
-    "unmapped_records": 132,
-    "new_events": 2,
-    "merged_reports": 32,
+    "generated_at": "2026-12-31T10:44:41.378105+00:00",
+    "total_records": 394,
+    "mapped_records": 261,
+    "unmapped_records": 133,
+    "new_events": 6,
+    "merged_reports": 34,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "ebd63fa1ff6711fc",
+        "title": "飛鵝山塌山泥命案 3人涉僱用黑工等罪 還押明年2‧25再訊",
+        "summary": "飛鵝山塌山泥命案 3人涉僱用黑工等罪 還押明年2‧25再訊",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231113118582-1231_00822_001.html",
+        "published_at": "2026-12-31T10:43:30.266991+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "飛鵝山塌山泥命案 3人涉僱用黑工等罪 還押明年2‧25再訊",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231113118582-1231_00822_001.html",
+            "published_at": "2026-12-31T10:43:30.266991+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19554,
+          22.28866
+        ]
+      },
+      "properties": {
+        "id": "175f86cfb3d36cd0",
+        "title": "炮台山英皇道巴士的士相撞 城巴車長受傷送院",
+        "summary": "炮台山英皇道巴士的士相撞 城巴車長受傷送院",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "炮台山英皇道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 816640,
+        "hk80_easting": 838192,
+        "nearest_lamppost": "39248 (52m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231174226384-1231_00822_001.html",
+        "published_at": "2026-12-31T10:43:30.266967+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "炮台山英皇道巴士的士相撞 城巴車長受傷送院",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231174226384-1231_00822_001.html",
+            "published_at": "2026-12-31T10:43:30.266967+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18983,
+          22.27843
+        ]
+      },
+      "properties": {
+        "id": "ed65dcf47b8e8e7b",
+        "title": "港島大坑道37歲男子墮樓 當場傷重死亡",
+        "summary": "港島大坑道37歲男子墮樓 當場傷重死亡",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "港島大坑道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 815507,
+        "hk80_easting": 837603,
+        "nearest_lamppost": "46601 (74m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231183146352-1231_00822_001.html",
+        "published_at": "2026-12-31T10:43:30.266831+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "港島大坑道37歲男子墮樓 當場傷重死亡",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231183146352-1231_00822_001.html",
+            "published_at": "2026-12-31T10:43:30.266831+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.05881,
+          22.34725
+        ]
+      },
+      "properties": {
+        "id": "c92f3ba98284ee0f",
+        "title": "除夕煙花匯演2027｜跨年匯演時間+倒數封路安排+8大睇煙花地點 - 香港01",
+        "summary": "除夕煙花匯演2027｜跨年匯演時間+倒數封路安排+8大睇煙花地點 &nbsp;&nbsp; 香港01",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "區因應慶祝活動封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 823133,
+        "hk80_easting": 824106,
+        "nearest_lamppost": "46802 (120m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxNNF9VQTJSYkFNYWVEcHhwTy1DUXBZNkZBM0FKb2txYUhMX0N5SmVkT3lGM1ZQOGs2ZGJyN3U4SzE4R2FuTlFLczlrRE9wZXpoUzViNXlrWjV0bUNJVFJROU9vNXNyQ0lxUlFZVzlON3FRbGcycFVMN1hyUl9JdEcwSnM0b0RiUUlja1NCTUFBYVAyajJ1VlRwY0Fsa2dRUExiek1xTHZhYk85RGJUaFpXSmF1NHpKTVpkLUFFRFhPc2I5UjJwcWJsMFhwVmc3OUh1OE9YZWYtekNCQ0FIZGh4R2RFRmZ2SjRya0lwMzROZ1YtQTY5Z0t2bDk4WkJNU2lKUUlSWl9mVDE5OUxBbDJ2VkZaM3djRzhkVnRRLWd0TEFXS1BnbjFoS3Nxc2UzWDFtRmR4Z2tjNWhSQ1IxcjZBeWx3YjJveXZySDhLSS1WMTZqMjk4MG5BbXVkV0pMbzdwZkNBZ1ZYblhDenU1WDhuU2l6VDJndkRFNHhLS182U0NUX2NQWlVOX19WOXJ6VGs0U2tDUA?oc=5",
+        "published_at": "2026-12-31T10:01:00+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "除夕煙花匯演2027｜跨年匯演時間+倒數封路安排+8大睇煙花地點 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxNNF9VQTJSYkFNYWVEcHhwTy1DUXBZNkZBM0FKb2txYUhMX0N5SmVkT3lGM1ZQOGs2ZGJyN3U4SzE4R2FuTlFLczlrRE9wZXpoUzViNXlrWjV0bUNJVFJROU9vNXNyQ0lxUlFZVzlON3FRbGcycFVMN1hyUl9JdEcwSnM0b0RiUUlja1NCTUFBYVAyajJ1VlRwY0Fsa2dRUExiek1xTHZhYk85RGJUaFpXSmF1NHpKTVpkLUFFRFhPc2I5UjJwcWJsMFhwVmc3OUh1OE9YZWYtekNCQ0FIZGh4R2RFRmZ2SjRya0lwMzROZ1YtQTY5Z0t2bDk4WkJNU2lKUUlSWl9mVDE5OUxBbDJ2VkZaM3djRzhkVnRRLWd0TEFXS1BnbjFoS3Nxc2UzWDFtRmR4Z2tjNWhSQ1IxcjZBeWx3YjJveXZySDhLSS1WMTZqMjk4MG5BbXVkV0pMbzdwZkNBZ1ZYblhDenU1WDhuU2l6VDJndkRFNHhLS182U0NUX2NQWlVOX19WOXJ6VGs0U2tDUA?oc=5",
+            "published_at": "2026-12-31T07:33:44+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "除夕倒數2027｜跨年煙花匯演規模歷年最大 多區因應慶祝活動封路或改道 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPdVh4eTBHdllleE8tRGVMdzgxTEd2Uk54RF9qWFZSbERENEh3OGNaWWNveURQdk4zM3g0ZTFkc2QzODd2OXRYSmF0dUZGYVpoUnB2eEVLTHIzeC1VeENMcGRWaUF3cTRtV1ZTXzNQR0IxVDhXamstZl9Wa2VWMzJrRFA0T2IyaVV0Z1M5LWxpV1c4aUcxNTJRVkhueU9pY25HbGY4MUxORndIdXlhbkJtUDFUVXpjZTVuUWh2UHRNam9VQS0xMXl4Zkt3dDBQYTNoTms2QWViQS1xeWJaWkhTLXI3UmM0NTZNVWZsalF3LTZkRnF5RWVyVndFTmVsLXJTZGg0UjZBQzJZTlVrY2VsVWxYS1pFUUV5NGxoR245SmRtMDJBaWROaUZVaXhoblA1ZTd4aFhZLXdvbTl1R1drUWZ2UGNUOHhIVnlKdjBadl9pR2lLaUxLUlFyOTNzREpfSnM2WmtyVzlHS3YyYU0xQnVBVmsxaVdpenY3ZGJocjZuNmhDcVB4Mlk4MUp1RkhuZkZnQTRkQ3cwNlJjMFdRaUo0MWtuZ2s1?oc=5",
+            "published_at": "2026-12-31T10:01:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Google News HK",
+          "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1715,
+          22.2745
+        ]
+      },
+      "properties": {
+        "id": "f94913f4bb5e93db",
+        "title": "灣仔合和中心停車場　私家車客貨車相撞釀3傷　據悉涉「MIFA 7」",
+        "summary": "灣仔發生一宗涉及MIFA 7型號的車輛意外。今日（12月31日）下午3時41分，警方接獲報案指，一輛私家車與一輛客貨車，在合和中心停車場通道內相撞。事 在Google 追蹤《香港01》 港聞 突發 灣",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "灣仔合和中心",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 815072,
+        "hk80_easting": 835714,
+        "nearest_lamppost": "22452 (35m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60427858/灣仔合和中心停車場-私家車客貨車相撞釀3傷-據悉涉-mifa-7",
+        "published_at": "2026-12-31T09:47:32+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "灣仔合和中心停車場　私家車客貨車相撞釀3傷　據悉涉「MIFA 7」",
+            "url": "https://www.hk01.com/突發/60427858/灣仔合和中心停車場-私家車客貨車相撞釀3傷-據悉涉-mifa-7",
+            "published_at": "2026-12-31T09:47:32+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "c18535a35d82b01c",
+        "title": "迎2027｜維港兩岸多區下午分階段封路",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "多區下午分階段封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=675193",
+        "published_at": "2026-12-31T09:14:24+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "迎2027｜維港兩岸多區下午分階段封路",
+            "url": "https://news.now.com/home/local/player?newsId=675193",
+            "published_at": "2026-12-31T09:14:24+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.99559,
+          22.43294
+        ]
+      },
+      "properties": {
+        "id": "790b79a4814f342b",
+        "title": "洪水橋大學城用地截止申請 八間資助大學交申請亦有自資院校入標",
+        "summary": "北部都會區洪水橋大學城用地今日截止申請。八間資助大學均已向教育局提交申請，亦有自資院校已入標。 港大表示，計劃發展國際校園，聚焦人工智能驅動製造及未來半導體等，以配合洪水橋智能製造的定位，研究團隊將與",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "洪水橋",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 832628,
+        "hk80_easting": 817606,
+        "nearest_lamppost": "AD2834 (75m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883540-20261231.htm",
+        "published_at": "2026-12-31T09:03:55+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "洪水橋大學城用地截止申請 八間資助大學交申請亦有自資院校入標",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883540-20261231.htm",
+            "published_at": "2026-12-31T09:03:55+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18265,
+          22.33464
+        ]
+      },
+      "properties": {
+        "id": "254558aa0435585c",
+        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "九龍塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 821732,
+        "hk80_easting": 836863,
+        "nearest_lamppost": "AA3112 (28m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+        "published_at": "2026-12-31T09:01:27+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
+            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
+            "published_at": "2026-12-29T03:43:50+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -65,8 +385,8 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.14039,
-          22.49601
+          114.15739,
+          22.50995
         ]
       },
       "properties": {
@@ -76,18 +396,18 @@ window.WISER_NEWS_DATA = {
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "粉嶺",
+        "location_name": "粉嶺軍地北村",
         "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 839602,
-        "hk80_easting": 832514,
+        "loc_precision": "exact",
+        "hk80_northing": 841145,
+        "hk80_easting": 834263,
         "nearest_lamppost": "EA9363 (30m)",
         "source": "Now 新聞",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.now.com/home/local/player?newsId=675188",
         "published_at": "2026-12-31T08:09:24+00:00",
-        "report_count": 1,
+        "report_count": 5,
         "reports": [
           {
             "source": "Now 新聞",
@@ -95,7 +415,42 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.now.com/home/local/player?newsId=675188",
             "published_at": "2026-12-31T08:09:24+00:00",
             "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "粉嶺軍地北村鐵皮貨倉起火一度傳爆炸聲 20人疏散無人受傷 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQSlhZUXFXbHFtX1pGTkgyLXlSZWRtU0JmQ2tHWGJXVWNBeDg2cFI1TXViVTlqek0tMGFPcWstTmIzMTFGamtTRFc2Rlh4WFFuTFZxNzJ6UlJ0UXlqbHFLZVVSRUtFTFI1aUV1SmVKTHd6c1ZXOHd4VmcyNkhib3R3UUVBRXhSQ08tTmktSkdQN29CUTFwWTBzRzljQ1ZBeHAwQ2Z2Z3hzWU9TX20yM2R6YnBSamJTUW5kRnVwYWxXZmtZM0dDRDBwbW5jYmZJNHB6NXNwTS1WaEczOWJVVDhfd19DWmRGUkZ1UjRjR2ZhRGplRElTclR5M08wa0huS1lVd2l2RjdKc0t5LUNSSDRmbE1sWUV0MW5HY1dNa05WT3htV2JmWGdFLVlIOWZQbmhzekxfVEM2WmhQRzJyWWtiUjJQZzdJNkZfWEdSTDlTamhsT2txMTdNbjI4eUFMNzRtU2owclRmRjdKMlZ2YjA4TEpqZXFadw?oc=5",
+            "published_at": "2026-12-31T08:03:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "粉嶺軍地北村火警｜膠袋製造工場焚毀　存放有機器　起火原因待查",
+            "url": "https://www.hk01.com/突發/60427581/粉嶺軍地北村火警-膠袋製造工場焚毀-存放有機器-起火原因待查",
+            "published_at": "2026-12-31T05:23:38+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "粉嶺軍地北村發生火警，現時約20人疏散。 事發上午約11時，警方接獲多宗報案。消防表示，現場有一個倉庫起火，火場面積約25米乘25米，正出動一條喉及一隊煙帽隊灌救。 消防處表示，如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MQk5kWm9MTlkzekk0TVBlQUpqZ0owNkpBTEdXRUV0LVNHd250M1hVTnBFUFM0WHlDbGkzZmZCUWt4aUhqZWdSWFBTRW9XR2o4aGJpLS1n?oc=5",
+            "published_at": "2026-12-31T05:09:45+00:00",
+            "tier": "social"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "粉嶺軍地北村發生火警，現時約20人疏散。 事發上午約11時，警方接獲多宗報案。消防表示，現場有一個倉庫起火，火場面積約25米乘25米，正出動一條喉及一隊煙帽隊灌救。 消防處表示，如市民受到隨風飄散的煙霧和異味影響，請盡量留在室內及關閉門窗，並保持鎮定。 編輯：汪溟曦 #香港電台 #RTHK #火警 #軍地北村 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiwgdBVV95cUxNNWpUY1pRU2toZnhZeGo2TXY4RFByaGZUQTFOSnUzRHZfa2wzTmVyUlh2Mmx0OXZvTlRSMmZKakZSaGVhVFo0cXNxNWhjMk5iRVJkcUlmaXQ0elNqRWJHZzRLOHdxQjhNd091Q3FzU19QbXJXd3lvbTZ6ZGFpelV1c2FjaTNHODdrWFpXbDU2dV9uTE9iaWU2d3lySkNnd01BZ0pSQ21mWE5DTk9aNUhMUlVBNk1ULWo2QjdiWkRnSnRobm5fOHFvcjhqeFFPZ0RmWWh2alRXRGxBazZKSjVIQ2F0R0tnMERQWTJYbUhiWWozU292MUVaM29Remp6Tl9scUlORFp3X1VPektEYjhTSnpmVk5TampsTlZHU1dTemxIMVlGRTBRMl9nMVpQeDN1UHByNThHaTJrNnlIN0Nva3ZSbjZ6TGdhczE4aWh6UGFyejByTTNCcTdmY1JXQVd0TVlERHM0UDFub2JsNFM1NTFjbFRscDFxT3J2S3dxdnpOYXo4eVE2WGg3VVdwNk9Zc0xDai1DZVJDMks0M3dQRkQzVHJ5NFIwbVBhQ3FzNWtlU1pqS0d5MzctdXllc3J6bFl5YXIycko2dTVtcjhEVGpvU29xRU45YklWcDBTVU1Bb0RMZGQycUFZYlM4cVNZaWJKUlNJRXBIZy05S1FXOHh3ZnhQNUZNbkVxcGxnLVc5cVVsb0ExT29NRkFFX1YzMFFFb3pnWnpRTW1Obno4bHBZQUpPbktsREdJZWo3ZlhMSVVSaHlVX1ZSTWdIZTFMLVRlYTlzWDJYbGVnbFdCMGtSeUdmb0JaUUxfRlBXdThpWUdyWVppeFhja0tuUW9NVzNraVVSNk1FQ1NEVS0zVldvQldVLVRQbkhuOUVybV9NYm50Mm1yWnFzZnU3T191YkVncU94ZGNodndyRUhYWFMwZUh5Tk8xTXp2Z3F0RmZZeHdQc19HaVI0N2pIWVctWFBQM0ozUjB2UUNIWG1fMzBNdTlvcEpIR2xSTVdMWFJDeXVmd0RXa09VMXFxVTcyanp4bW9EUmt0ODQ1Yk5aNjJZcTBoUEt3VWVacnE3dWFEWWJ5T2hkeXRvTmtvbzE4ZTdMd29TWVg0dUlDQUlscDBxMzRZS1ZnY2g2OW1FaVRfT0FCcWM4TWE3M2tWYzk0VDBxRWloZTgwcFk5OVVEdEpWVEZBVWhsclEzLTdkeHlZMUhjdE8yNGc1Wk1RdkJ5V001VUR6ZzZ3LWl4ZXRSaEVsdThsLVBYSmNqMUxBdUoxUQ?oc=5",
+            "published_at": "2026-12-31T05:07:34+00:00",
+            "tier": "social"
           }
+        ],
+        "sources_list": [
+          "Now 新聞",
+          "TVB 無綫新聞",
+          "HK01 香港01",
+          "Instagram 公開貼文",
+          "Facebook 公開貼文"
         ]
       }
     },
@@ -228,87 +583,6 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.12995,
-          22.26258
-        ]
-      },
-      "properties": {
-        "id": "c92f3ba98284ee0f",
-        "title": "除夕煙花匯演2027｜跨年匯演時間+倒數封路安排+8大睇煙花地點 - 香港01",
-        "summary": "除夕煙花匯演2027｜跨年匯演時間+倒數封路安排+8大睇煙花地點 &nbsp;&nbsp; 香港01",
-        "category": "traffic",
-        "priority": "P2",
-        "department": "運輸署 (TD)",
-        "location_name": "倒數封路",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 813753,
-        "hk80_easting": 831431,
-        "nearest_lamppost": "46802 (120m)",
-        "source": "Google News HK",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxNNF9VQTJSYkFNYWVEcHhwTy1DUXBZNkZBM0FKb2txYUhMX0N5SmVkT3lGM1ZQOGs2ZGJyN3U4SzE4R2FuTlFLczlrRE9wZXpoUzViNXlrWjV0bUNJVFJROU9vNXNyQ0lxUlFZVzlON3FRbGcycFVMN1hyUl9JdEcwSnM0b0RiUUlja1NCTUFBYVAyajJ1VlRwY0Fsa2dRUExiek1xTHZhYk85RGJUaFpXSmF1NHpKTVpkLUFFRFhPc2I5UjJwcWJsMFhwVmc3OUh1OE9YZWYtekNCQ0FIZGh4R2RFRmZ2SjRya0lwMzROZ1YtQTY5Z0t2bDk4WkJNU2lKUUlSWl9mVDE5OUxBbDJ2VkZaM3djRzhkVnRRLWd0TEFXS1BnbjFoS3Nxc2UzWDFtRmR4Z2tjNWhSQ1IxcjZBeWx3YjJveXZySDhLSS1WMTZqMjk4MG5BbXVkV0pMbzdwZkNBZ1ZYblhDenU1WDhuU2l6VDJndkRFNHhLS182U0NUX2NQWlVOX19WOXJ6VGs0U2tDUA?oc=5",
-        "published_at": "2026-12-31T07:33:44+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Google News HK",
-            "title": "除夕煙花匯演2027｜跨年匯演時間+倒數封路安排+8大睇煙花地點 - 香港01",
-            "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxNNF9VQTJSYkFNYWVEcHhwTy1DUXBZNkZBM0FKb2txYUhMX0N5SmVkT3lGM1ZQOGs2ZGJyN3U4SzE4R2FuTlFLczlrRE9wZXpoUzViNXlrWjV0bUNJVFJROU9vNXNyQ0lxUlFZVzlON3FRbGcycFVMN1hyUl9JdEcwSnM0b0RiUUlja1NCTUFBYVAyajJ1VlRwY0Fsa2dRUExiek1xTHZhYk85RGJUaFpXSmF1NHpKTVpkLUFFRFhPc2I5UjJwcWJsMFhwVmc3OUh1OE9YZWYtekNCQ0FIZGh4R2RFRmZ2SjRya0lwMzROZ1YtQTY5Z0t2bDk4WkJNU2lKUUlSWl9mVDE5OUxBbDJ2VkZaM3djRzhkVnRRLWd0TEFXS1BnbjFoS3Nxc2UzWDFtRmR4Z2tjNWhSQ1IxcjZBeWx3YjJveXZySDhLSS1WMTZqMjk4MG5BbXVkV0pMbzdwZkNBZ1ZYblhDenU1WDhuU2l6VDJndkRFNHhLS182U0NUX2NQWlVOX19WOXJ6VGs0U2tDUA?oc=5",
-            "published_at": "2026-12-31T07:33:44+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.18265,
-          22.33464
-        ]
-      },
-      "properties": {
-        "id": "254558aa0435585c",
-        "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-        "summary": "飛鵝山芙蓉泌村昨日（28日）下午發生奪命工業意外，一個違例的斜坡工程，突然有沙泥塌下活埋一名「黑工」。事件揭發在場連同死者在內共6名黑工，涉 在Google 追蹤《香港01》 港聞 突發 飛鵝山工傷｜",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "九龍塘",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 821732,
-        "hk80_easting": 836863,
-        "nearest_lamppost": "AA3112 (28m)",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-        "published_at": "2026-12-31T06:33:36+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "飛鵝山工傷｜工會譴責失聯僱主　促政府檢視私人斜坡工程的審批",
-            "url": "https://www.hk01.com/突發/60426797/飛鵝山工傷-工會譴責失聯僱主-促政府檢視私人斜坡工程的審批",
-            "published_at": "2026-12-29T03:43:50+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "HK01 香港01"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           114.19058,
           22.31695
         ]
@@ -406,6 +680,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-31T05:45:12+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "星島頭條"
         ]
       }
     },
@@ -1048,6 +1325,48 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.18265,
+          22.33464
+        ]
+      },
+      "properties": {
+        "id": "46f56fc5cc83704e",
+        "title": "飛鵝山工傷｜涉詐騙園區芙蓉泌村創辦人　告渣打還四億洗黑錢資金",
+        "summary": "飛鵝山芙蓉泌村工傷，一名黑工被活埋致死，警方拘捕地主「芙蓉泌村集團」董事兼股東王丁本（WANG Benson），並通緝股東王丁炎（WANG Dingyan）、王 在Google 追蹤《香港01》 港聞",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "九龍塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 821732,
+        "hk80_easting": 836863,
+        "nearest_lamppost": "22722 (10m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/01偵查/60427475/飛鵝山工傷-涉詐騙園區芙蓉泌村創辦人-告渣打還四億洗黑錢資金",
+        "published_at": "2026-12-30T13:48:44+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷｜涉詐騙園區芙蓉泌村創辦人　告渣打還四億洗黑錢資金",
+            "url": "https://www.hk01.com/01偵查/60427475/飛鵝山工傷-涉詐騙園區芙蓉泌村創辦人-告渣打還四億洗黑錢資金",
+            "published_at": "2026-12-30T11:33:21+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.15578,
           22.28429
         ]
@@ -1414,45 +1733,6 @@ window.WISER_NEWS_DATA = {
           "on.cc 東網",
           "HK01 香港01",
           "Now 新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.21283,
-          22.21701
-        ]
-      },
-      "properties": {
-        "id": "46f56fc5cc83704e",
-        "title": "飛鵝山工傷｜涉詐騙園區芙蓉泌村創辦人　告渣打還四億洗黑錢資金",
-        "summary": "飛鵝山芙蓉泌村工傷，一名黑工被活埋致死，警方拘捕地主「芙蓉泌村集團」董事兼股東王丁本（WANG Benson），並通緝股東王丁炎（WANG Dingyan）、王 在Google 追蹤《香港01》 港聞",
-        "category": "industrial",
-        "priority": "P1",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "赤柱",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 808706,
-        "hk80_easting": 839975,
-        "nearest_lamppost": "22722 (10m)",
-        "source": "HK01 香港01",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.hk01.com/01偵查/60427475/飛鵝山工傷-涉詐騙園區芙蓉泌村創辦人-告渣打還四億洗黑錢資金",
-        "published_at": "2026-12-30T11:33:21+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "HK01 香港01",
-            "title": "飛鵝山工傷｜涉詐騙園區芙蓉泌村創辦人　告渣打還四億洗黑錢資金",
-            "url": "https://www.hk01.com/01偵查/60427475/飛鵝山工傷-涉詐騙園區芙蓉泌村創辦人-告渣打還四億洗黑錢資金",
-            "published_at": "2026-12-30T11:33:21+00:00",
-            "tier": "media"
-          }
         ]
       }
     },
