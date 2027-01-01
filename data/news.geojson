@@ -1,15 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-01T20:30:13.653107+00:00",
-    "total_records": 431,
-    "mapped_records": 287,
+    "generated_at": "2027-01-01T22:29:02.998628+00:00",
+    "total_records": 432,
+    "mapped_records": 288,
     "unmapped_records": 144,
     "new_events": 1,
-    "merged_reports": 23,
+    "merged_reports": 22,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22913,
+          22.327
+        ]
+      },
+      "properties": {
+        "id": "8ac4a176daf580c2",
+        "title": "珍惜生命｜安泰邨53歲男子墮樓　當場證不治",
+        "summary": "今日（2日）凌晨近2時，警方接獲安泰邨智泰樓有保安員報案，指發現一名男子倒臥在上址對開，懷疑他從高處墮下。救援人員接報到場，該名姓施（53歲 在Google 追蹤《香港01》 港聞 突發 珍惜生命｜安",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "安泰邨",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 820887,
+        "hk80_easting": 841652,
+        "nearest_lamppost": "GF2595 (68m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60428166/珍惜生命-安泰邨53歲男子墮樓-當場證不治",
+        "published_at": "2027-01-01T21:09:33+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "珍惜生命｜安泰邨53歲男子墮樓　當場證不治",
+            "url": "https://www.hk01.com/突發/60428166/珍惜生命-安泰邨53歲男子墮樓-當場證不治",
+            "published_at": "2027-01-01T21:09:33+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
