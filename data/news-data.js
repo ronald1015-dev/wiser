@@ -1,15 +1,81 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-01T04:53:09.110652+00:00",
-    "total_records": 414,
-    "mapped_records": 276,
-    "unmapped_records": 138,
-    "new_events": 1,
-    "merged_reports": 28,
+    "generated_at": "2027-01-01T06:58:03.345519+00:00",
+    "total_records": 418,
+    "mapped_records": 278,
+    "unmapped_records": 140,
+    "new_events": 4,
+    "merged_reports": 27,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "e510296ae574fbff",
+        "title": "飛鵝山塌山泥命案 9人被控違反逗留條件罪 明日東區法院提堂",
+        "summary": "飛鵝山塌山泥命案 9人被控違反逗留條件罪 明日東區法院提堂",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101135852701-0101_00822_001.html",
+        "published_at": "2027-01-01T06:57:04.667889+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "飛鵝山塌山泥命案 9人被控違反逗留條件罪 明日東區法院提堂",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101135852701-0101_00822_001.html",
+            "published_at": "2027-01-01T06:57:04.667889+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "96fc2ceaca4acdf7",
+        "title": "陳國基：密鑼緊鼓統籌回歸慶祝活動 陳茂波稱本港發展有目共睹",
+        "summary": "政務司司長陳國基表示，踏入回歸30周年的新起點，會在行政長官帶領下，繼續以務實、進取的態度推進各項工作，總結好回歸30周年的經驗，確保「一國兩制」實踐行穩致遠；全面對接國家「十五五」規劃，推進北部都會",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883670-20270101.htm",
+        "published_at": "2027-01-01T04:43:35+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "陳國基：密鑼緊鼓統籌回歸慶祝活動 陳茂波稱本港發展有目共睹",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883670-20270101.htm",
+            "published_at": "2027-01-01T04:43:35+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -967,6 +1033,48 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.21656,
+          22.31574
+        ]
+      },
+      "properties": {
+        "id": "1510e398de9152d1",
+        "title": "飛鵝山工業意外｜五名被捕內地男工人被控違反逗留條件 在觀塘裁判法院提堂 - TVB",
+        "summary": "飛鵝山工業意外｜五名被捕內地男工人被控違反逗留條件 在觀塘裁判法院提堂 &nbsp;&nbsp; TVB",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "觀塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819639,
+        "hk80_easting": 840357,
+        "nearest_lamppost": "AB6195 (86m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQM0YxOW1jalpjX0tNcWJvdjN1Q256Z2cxdXdxZVIwa0M3YkhjQ2NaUWQtdjA3SFpZVHlQLXBKcDVxSUZZeVltRVdtSF9nb0VSZTlJVnk4dm5fcUFNa1JsNlB5Si14U3BTazBHVi1lcHh6T09IU2pYaENpYXZkUEJnMWxaRDRNV19hY19fNWR1U0dHdDB2c0JmQkVHeVpVTWNGVFZ6SDVQVXNiRkwzNkduWmZqdEJGTlVTazJaZ2I0dkxOa1BLbzk1YXVvWHI4N0VKa1lzV3pmeGYwdWdwc2JBSE5la25uYUE3LTBvcVhtWVdRR1FPWUdnSUZRMTBMWm1oamNxekxCMkVyMkN0TGVnZ0NFQ0pmX2ZLaXdaLXZpUXB6bzlKSXFMSk9mYm92ZHFBZDU0YW1mVXQtTUZVRjQ0NkR6VjFjYklIaGZjQ0E0bGNFUGhxQUpnMUIySnZ5TmFVek05UzNfWUhHV2cxLVVyblg2NXRuWUJyclA0SHlpWlpYRkh5SDlkUDlPc2hOR25kcFhET3RDU2hTNzcxLXlJNGFHVU5pWlpUN3hkbmFBbEU3M0NqWjNKVV9Wdm95X0pzeWpNMjFHSV9Dd0cxX0RHTXRXTQ?oc=5",
+        "published_at": "2026-12-31T10:33:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外｜五名被捕內地男工人被控違反逗留條件 在觀塘裁判法院提堂 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQM0YxOW1jalpjX0tNcWJvdjN1Q256Z2cxdXdxZVIwa0M3YkhjQ2NaUWQtdjA3SFpZVHlQLXBKcDVxSUZZeVltRVdtSF9nb0VSZTlJVnk4dm5fcUFNa1JsNlB5Si14U3BTazBHVi1lcHh6T09IU2pYaENpYXZkUEJnMWxaRDRNV19hY19fNWR1U0dHdDB2c0JmQkVHeVpVTWNGVFZ6SDVQVXNiRkwzNkduWmZqdEJGTlVTazJaZ2I0dkxOa1BLbzk1YXVvWHI4N0VKa1lzV3pmeGYwdWdwc2JBSE5la25uYUE3LTBvcVhtWVdRR1FPWUdnSUZRMTBMWm1oamNxekxCMkVyMkN0TGVnZ0NFQ0pmX2ZLaXdaLXZpUXB6bzlKSXFMSk9mYm92ZHFBZDU0YW1mVXQtTUZVRjQ0NkR6VjFjYklIaGZjQ0E0bGNFUGhxQUpnMUIySnZ5TmFVek05UzNfWUhHV2cxLVVyblg2NXRuWUJyclA0SHlpWlpYRkh5SDlkUDlPc2hOR25kcFhET3RDU2hTNzcxLXlJNGFHVU5pWlpUN3hkbmFBbEU3M0NqWjNKVV9Wdm95X0pzeWpNMjFHSV9Dd0cxX0RHTXRXTQ?oc=5",
+            "published_at": "2026-12-31T04:27:00+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.05881,
           22.34725
         ]
@@ -1223,48 +1331,6 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-31T08:10:08+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.21656,
-          22.31574
-        ]
-      },
-      "properties": {
-        "id": "1510e398de9152d1",
-        "title": "飛鵝山工業意外｜五名被捕內地男工人被控違反逗留條件 在觀塘裁判法院提堂 - TVB",
-        "summary": "飛鵝山工業意外｜五名被捕內地男工人被控違反逗留條件 在觀塘裁判法院提堂 &nbsp;&nbsp; TVB",
-        "category": "industrial",
-        "priority": "P1",
-        "department": "勞工處 / 屋宇署 / 發展局",
-        "location_name": "觀塘",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 819639,
-        "hk80_easting": 840357,
-        "nearest_lamppost": "AB6195 (86m)",
-        "source": "TVB 無綫新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQM0YxOW1jalpjX0tNcWJvdjN1Q256Z2cxdXdxZVIwa0M3YkhjQ2NaUWQtdjA3SFpZVHlQLXBKcDVxSUZZeVltRVdtSF9nb0VSZTlJVnk4dm5fcUFNa1JsNlB5Si14U3BTazBHVi1lcHh6T09IU2pYaENpYXZkUEJnMWxaRDRNV19hY19fNWR1U0dHdDB2c0JmQkVHeVpVTWNGVFZ6SDVQVXNiRkwzNkduWmZqdEJGTlVTazJaZ2I0dkxOa1BLbzk1YXVvWHI4N0VKa1lzV3pmeGYwdWdwc2JBSE5la25uYUE3LTBvcVhtWVdRR1FPWUdnSUZRMTBMWm1oamNxekxCMkVyMkN0TGVnZ0NFQ0pmX2ZLaXdaLXZpUXB6bzlKSXFMSk9mYm92ZHFBZDU0YW1mVXQtTUZVRjQ0NkR6VjFjYklIaGZjQ0E0bGNFUGhxQUpnMUIySnZ5TmFVek05UzNfWUhHV2cxLVVyblg2NXRuWUJyclA0SHlpWlpYRkh5SDlkUDlPc2hOR25kcFhET3RDU2hTNzcxLXlJNGFHVU5pWlpUN3hkbmFBbEU3M0NqWjNKVV9Wdm95X0pzeWpNMjFHSV9Dd0cxX0RHTXRXTQ?oc=5",
-        "published_at": "2026-12-31T07:42:00+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "TVB 無綫新聞",
-            "title": "飛鵝山工業意外｜五名被捕內地男工人被控違反逗留條件 在觀塘裁判法院提堂 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQM0YxOW1jalpjX0tNcWJvdjN1Q256Z2cxdXdxZVIwa0M3YkhjQ2NaUWQtdjA3SFpZVHlQLXBKcDVxSUZZeVltRVdtSF9nb0VSZTlJVnk4dm5fcUFNa1JsNlB5Si14U3BTazBHVi1lcHh6T09IU2pYaENpYXZkUEJnMWxaRDRNV19hY19fNWR1U0dHdDB2c0JmQkVHeVpVTWNGVFZ6SDVQVXNiRkwzNkduWmZqdEJGTlVTazJaZ2I0dkxOa1BLbzk1YXVvWHI4N0VKa1lzV3pmeGYwdWdwc2JBSE5la25uYUE3LTBvcVhtWVdRR1FPWUdnSUZRMTBMWm1oamNxekxCMkVyMkN0TGVnZ0NFQ0pmX2ZLaXdaLXZpUXB6bzlKSXFMSk9mYm92ZHFBZDU0YW1mVXQtTUZVRjQ0NkR6VjFjYklIaGZjQ0E0bGNFUGhxQUpnMUIySnZ5TmFVek05UzNfWUhHV2cxLVVyblg2NXRuWUJyclA0SHlpWlpYRkh5SDlkUDlPc2hOR25kcFhET3RDU2hTNzcxLXlJNGFHVU5pWlpUN3hkbmFBbEU3M0NqWjNKVV9Wdm95X0pzeWpNMjFHSV9Dd0cxX0RHTXRXTQ?oc=5",
-            "published_at": "2026-12-31T04:27:00+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "TVB 無綫新聞"
         ]
       }
     },
@@ -5175,6 +5241,45 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.17494,
+          22.44727
+        ]
+      },
+      "properties": {
+        "id": "b6bd87692529b35b",
+        "title": "【時事熱話】2026年香港十大事件回顧！宏福苑火災善後與制度改革、北部都會區加快發展、簡樸房規管及網約車立法、港產太空人登場｜回顧香港一年重大變化 主持：Gloria 麥詩敏 2026年香港經歷了不少重要轉變，從政府施政方向、城市發展，到民生政策及國際事務，多項事件持續引起社會關注。今集帶大家回顧2026年香港十大重要事件，盤點這一年香港在不同範疇的發展與變化。 影片將回顧施政報告提出五年規劃、北部都會區加快發展，以及簡樸房規管和網約車立法進程；亦會探討公營醫療、控煙措施、交通法則調整及寵物友善食肆等民生議題。 此外，宏福苑火警善後及事故後的制度改革、香港推進「亞洲盛事之都」定位、黎智英涉及香港國安法案件的後續發展，同樣是年度焦點。而港產太空人黎家盈的出現，亦為香港科研及航天發展帶來新的想像。 回望2026年，香港在發展、民生、公共安全及國際形象等方面都迎來不同挑戰與機遇。究竟哪一件事最能代表2026年的香港？歡迎留言分享你的看法！ 傳送門 https://youtu.be/q-ueeLX-GHI -------------------------------------------- 支持《天機 HKWISDOM》尋找事實真相 👉🏻Facebook : https://bit.ly/48CLGVm 👉🏻Instagram : https://bit.ly/3HmAL5Z 👉🏻YouTube : https://bit.ly/48DBrAb 📌 報料、投稿： https://www.hkwisdom.net/10 https://wa.me/85256255117 #hkwisdom #天機 #2026香港十大事件 #2026香港大事回顧 #香港新聞 #香港時事 #年度回顧 #施政報告 #五年規劃 #北部都會區 #簡樸房 #網約車立法 #公營醫療 #控煙措施 #寵物友善食肆 #宏福苑火災 #亞洲盛事之都 #黎智英 #港產太空人 #黎家盈 #香港航天 - Facebook",
+        "summary": "【時事熱話】2026年香港十大事件回顧！宏福苑火災善後與制度改革、北部都會區加快發展、簡樸房規管及網約車立法、港產太空人登場｜回顧香港一年重大變化 主持：Gloria 麥詩敏 2026年香港經歷了不少",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "宏福苑",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 834204,
+        "hk80_easting": 836069,
+        "nearest_lamppost": "N4824 (33m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMipAdBVV95cUxPREFSaEhmb0hHQlczNldCS2FjUWd4TGI0TEh0MWl4V01CeHJjdFlSRFRZTlcyQ2EwRmZ4b2QzRVhjdUV0V0VrUWJVbVJGS2h3U0tTVEZGMVhaekl5NDU2NXlXQzBqeUlsZXlLbTcxVlM3R3dZc2s5U2dLUDhaUEoyYjhhdGtsMFdWWmtiNUtYdGRWN2prWXNoVDlGZkRnWkk0bG9HRlRsWmlMdERRcFVyYllVYjVDblVjNFNwaDZwNWRXOFlPZWN2S3NBaWQyTVFPZVJpbmZ4SGwxcm9JamJrYTB4YlRlSUdvZnBqa1RhOWFxbldleTNMYzNYVzJGVVJmWTNRWjhWRmRmb0JIc2lsQVZ6cl9OQlBKQi1Gd2g0UzhtUVd5X3RBZVQ4VUlRQ1NhSVltMElWbUhtLWM2YWI1UXQ1TVJ5emhtVjFoVEQ1UDVKd3V3RFpRNDBrc0t5eU5FOVV1Q1JieldycU55NEhMRy1zYW5Ha0w5T2JvZ2ZoNXVXQ2YwOHZqV19tcXVwSmwzZlA2MmJLRWJwai15bUdSU3JheV9JOHFocXlVaFNxV2pnbDYxVFF4U2xzTWxDT0tKUXV1M2RNVUdSMm1UbnJFWUNCN1dxVXRKMUVubEJJR1U1LVV5U1pKZ2FNRlViaS1acl91bU9lRVJPVlFhZjFVMFVkQ1J0d2c5VTlvcFRia19FMVhDSjIxM01HczE5S1c4d2ViT2hiMmFUbmZCejFzWmtHY0hqbzM0c1FSblZSQkkyLW5DSlY2cDU1dkdZS09tUDdBMGRURGVzbE5oOUN2YUlKSHlJWDdOVEVUN09CcHlwaE80NW96cklpdnoyZDdjMHRhQzZLNU96cjRQM1BUTVh0Z2FiemhISUZMcmd2S0VQNDdLYk9wbHBlRXJJZXlWaXJFM1VnWGZKeUFLbERpMzZKd0dqeFllTG41amFWay03YnF1LVV3M25zR0RmQjFuSklUZzVWRjJSanRZd01Nb09ONmwwSzIzQTg5LWtFQzRGRW5MdkhmbnlZSDVEVHBZNERENTNDcmJvUGppeHJpbmtHN2JnbzFPTk96ZGpmdmJnUEoxR1dJdjR5Zi1ER2JtUDlmOElPdEN6V1VldHZCNHdKZHc0UmNzZFZ0cGRNUWRPUjNYdzRpNWJEQ3lVanRNYkVlRmFZNl9lZTktWDgtMFdMLUVqSDRIOFNZTlFSZmdmeVBmTllaQ2k2VEgyaUFpekk5Sw?oc=5",
+        "published_at": "2026-12-29T02:30:02+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【時事熱話】2026年香港十大事件回顧！宏福苑火災善後與制度改革、北部都會區加快發展、簡樸房規管及網約車立法、港產太空人登場｜回顧香港一年重大變化 主持：Gloria 麥詩敏 2026年香港經歷了不少重要轉變，從政府施政方向、城市發展，到民生政策及國際事務，多項事件持續引起社會關注。今集帶大家回顧2026年香港十大重要事件，盤點這一年香港在不同範疇的發展與變化。 影片將回顧施政報告提出五年規劃、北部都會區加快發展，以及簡樸房規管和網約車立法進程；亦會探討公營醫療、控煙措施、交通法則調整及寵物友善食肆等民生議題。 此外，宏福苑火警善後及事故後的制度改革、香港推進「亞洲盛事之都」定位、黎智英涉及香港國安法案件的後續發展，同樣是年度焦點。而港產太空人黎家盈的出現，亦為香港科研及航天發展帶來新的想像。 回望2026年，香港在發展、民生、公共安全及國際形象等方面都迎來不同挑戰與機遇。究竟哪一件事最能代表2026年的香港？歡迎留言分享你的看法！ 傳送門 https://youtu.be/q-ueeLX-GHI -------------------------------------------- 支持《天機 HKWISDOM》尋找事實真相 👉🏻Facebook : https://bit.ly/48CLGVm 👉🏻Instagram : https://bit.ly/3HmAL5Z 👉🏻YouTube : https://bit.ly/48DBrAb 📌 報料、投稿： https://www.hkwisdom.net/10 https://wa.me/85256255117 #hkwisdom #天機 #2026香港十大事件 #2026香港大事回顧 #香港新聞 #香港時事 #年度回顧 #施政報告 #五年規劃 #北部都會區 #簡樸房 #網約車立法 #公營醫療 #控煙措施 #寵物友善食肆 #宏福苑火災 #亞洲盛事之都 #黎智英 #港產太空人 #黎家盈 #香港航天 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMipAdBVV95cUxPREFSaEhmb0hHQlczNldCS2FjUWd4TGI0TEh0MWl4V01CeHJjdFlSRFRZTlcyQ2EwRmZ4b2QzRVhjdUV0V0VrUWJVbVJGS2h3U0tTVEZGMVhaekl5NDU2NXlXQzBqeUlsZXlLbTcxVlM3R3dZc2s5U2dLUDhaUEoyYjhhdGtsMFdWWmtiNUtYdGRWN2prWXNoVDlGZkRnWkk0bG9HRlRsWmlMdERRcFVyYllVYjVDblVjNFNwaDZwNWRXOFlPZWN2S3NBaWQyTVFPZVJpbmZ4SGwxcm9JamJrYTB4YlRlSUdvZnBqa1RhOWFxbldleTNMYzNYVzJGVVJmWTNRWjhWRmRmb0JIc2lsQVZ6cl9OQlBKQi1Gd2g0UzhtUVd5X3RBZVQ4VUlRQ1NhSVltMElWbUhtLWM2YWI1UXQ1TVJ5emhtVjFoVEQ1UDVKd3V3RFpRNDBrc0t5eU5FOVV1Q1JieldycU55NEhMRy1zYW5Ha0w5T2JvZ2ZoNXVXQ2YwOHZqV19tcXVwSmwzZlA2MmJLRWJwai15bUdSU3JheV9JOHFocXlVaFNxV2pnbDYxVFF4U2xzTWxDT0tKUXV1M2RNVUdSMm1UbnJFWUNCN1dxVXRKMUVubEJJR1U1LVV5U1pKZ2FNRlViaS1acl91bU9lRVJPVlFhZjFVMFVkQ1J0d2c5VTlvcFRia19FMVhDSjIxM01HczE5S1c4d2ViT2hiMmFUbmZCejFzWmtHY0hqbzM0c1FSblZSQkkyLW5DSlY2cDU1dkdZS09tUDdBMGRURGVzbE5oOUN2YUlKSHlJWDdOVEVUN09CcHlwaE80NW96cklpdnoyZDdjMHRhQzZLNU96cjRQM1BUTVh0Z2FiemhISUZMcmd2S0VQNDdLYk9wbHBlRXJJZXlWaXJFM1VnWGZKeUFLbERpMzZKd0dqeFllTG41amFWay03YnF1LVV3M25zR0RmQjFuSklUZzVWRjJSanRZd01Nb09ONmwwSzIzQTg5LWtFQzRGRW5MdkhmbnlZSDVEVHBZNERENTNDcmJvUGppeHJpbmtHN2JnbzFPTk96ZGpmdmJnUEoxR1dJdjR5Zi1ER2JtUDlmOElPdEN6V1VldHZCNHdKZHc0UmNzZFZ0cGRNUWRPUjNYdzRpNWJEQ3lVanRNYkVlRmFZNl9lZTktWDgtMFdMLUVqSDRIOFNZTlFSZmdmeVBmTllaQ2k2VEgyaUFpekk5Sw?oc=5",
+            "published_at": "2026-12-29T02:30:02+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.1877,
           22.3821
         ]
@@ -7654,10 +7759,10 @@ window.WISER_NEWS_DATA = {
         "nearest_lamppost": "AD2834 (75m)",
         "source": "RTHK 本地新聞",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm",
         "published_at": "2026-12-27T19:00:00+00:00",
-        "report_count": 4,
+        "report_count": 5,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -7686,13 +7791,21 @@ window.WISER_NEWS_DATA = {
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227092806185-1227_00822_001.html",
             "published_at": "2026-12-27T16:01:09+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "洪水橋洪亮路一個車庫早上發生一級火，消防將火救熄後，在車庫內一個貨櫃，發現6個油缸及一批入油工具，懷疑現場是一個非法加油站；至於起火原因仍在調查。 消防處消防隊長徐銘生表示，消防在早上9時22分接報，5分鐘內到達洪亮路的火場，共調派8輛消防車輛和 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFX3llYzhaLUszTVNXaW1GRW9nYVRfQzcxZ3ZSSFhLWU9ESUN3c3h2SjN3a291NFNLMjVGajhueUNDUzFNWTBaSnZnTnpaN0tCTUlxdHlB?oc=5",
+            "published_at": "2026-12-27T12:15:25+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "RTHK 本地新聞",
           "Now 新聞",
           "星島頭條",
-          "on.cc 東網"
+          "on.cc 東網",
+          "Instagram 公開貼文"
         ]
       }
     },
@@ -16746,6 +16859,45 @@ window.WISER_NEWS_DATA = {
             "title": "山泥傾瀉｜紅山僭建問題嚴重 30間洋房只1間「原則」保留 - 東周刊",
             "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNSmM4b0h4OFQ1VGlSWXVFVlk5TEZSRUM0VTYtanZxYndneTh4UHVGVndhSXZ4SFYwMWFTeXpnTHRCT1VPMEVJejRlc2tXWThoMlJXZmpXTzhGalZHTWRLSW95YmVkQU15ODdPYUhjdE5NcnBRMFJIUjI4R2NLUmRuRUlOUlNkMWZtR1hPRS1VYzBoZTFNZ09GZkJ6dFVtVFpTNlpsczZVUlZibmE5R2szZmJwWjJrM2U1OXpCZ3hOMFdTUG50UFRndUU5enM2RUd3aFRlZWo5ZDF1cG95aXBIaVZEd2ozUHduNUQ4cEgyd3hCRzVfOFppTFlOemRXUEgxaDVfc1dqcENJV0k4RzlhSW90YU5jYnBDelljVHFXdDRZZWJWcmNQNnNqWk5MZUdDVzlPVGg3a21ULXo4eGhYTU5zV1lGV1hQWkg2aV9jOWYwTzJDZTU0ZGdYSVVJdnM0NTQzOTJsLTN0VGNZZVJEcjVB?oc=5",
             "published_at": "2023-09-12T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.22932,
+          22.27698
+        ]
+      },
+      "properties": {
+        "id": "7f7542e3aed64ff9",
+        "title": "筲箕灣約10米高大樹倒塌 壓毀工程車 - TVB",
+        "summary": "筲箕灣約10米高大樹倒塌 壓毀工程車 &nbsp;&nbsp; TVB",
+        "category": "tree",
+        "priority": "P2",
+        "department": "康文署 / 路政署",
+        "location_name": "筲箕灣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 815348,
+        "hk80_easting": 841673,
+        "nearest_lamppost": "23531 (92m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWWFHelJabGFiZFNOM2N1NTdvRXlzeEpKbDFud1NSQS02bE1sRm5ud1JROE8yMG1hLVB2cmZPYS1kZ3oyaTlZMXNmYWNTN2ZmSWZtajNsd2xKTUNKWVJlZC1TS01zWkFJQ3A0NWV6dTgwOFRLbUw2cm16R2JzYld3OHZ0NXF0bUJjMjltNlJkQW5USUVHMXN0Y1ZrUG5IeU5GRmRha1NBTm8weUdtWVNpMGNkSE00aW5kaFp3VEZBam12Z3l5SHNFdFpIemoxLUVtTkEta04xR192andwYjkzZEpjWXFwbFI2SUdRSzM1aW9fdW9EVnJobXh1NnU?oc=5",
+        "published_at": "2022-11-02T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "筲箕灣約10米高大樹倒塌 壓毀工程車 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWWFHelJabGFiZFNOM2N1NTdvRXlzeEpKbDFud1NSQS02bE1sRm5ud1JROE8yMG1hLVB2cmZPYS1kZ3oyaTlZMXNmYWNTN2ZmSWZtajNsd2xKTUNKWVJlZC1TS01zWkFJQ3A0NWV6dTgwOFRLbUw2cm16R2JzYld3OHZ0NXF0bUJjMjltNlJkQW5USUVHMXN0Y1ZrUG5IeU5GRmRha1NBTm8weUdtWVNpMGNkSE00aW5kaFp3VEZBam12Z3l5SHNFdFpIemoxLUVtTkEta04xR192andwYjkzZEpjWXFwbFI2SUdRSzM1aW9fdW9EVnJobXh1NnU?oc=5",
+            "published_at": "2022-11-02T07:00:00+00:00",
             "tier": "media"
           }
         ]
