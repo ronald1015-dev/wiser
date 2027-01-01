@@ -1,15 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-01T10:42:15.953729+00:00",
-    "total_records": 425,
-    "mapped_records": 282,
+    "generated_at": "2027-01-01T12:43:08.929432+00:00",
+    "total_records": 427,
+    "mapped_records": 284,
     "unmapped_records": 143,
     "new_events": 2,
-    "merged_reports": 27,
+    "merged_reports": 26,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.96536,
+          22.40828
+        ]
+      },
+      "properties": {
+        "id": "5500f849d9a8638d",
+        "title": "屯門鳴琴路輕鐵單車相撞　騎手輕傷送院",
+        "summary": "屯門今日（1日）發生涉及輕鐵交通意外。傍晚6時05分，一輛輕鐵在鳴琴路與田景路交界與一輛單車相撞。單車騎手輕傷，保持清醒，即場接受救護員包紥 在Google 追蹤《香港01》 港聞 突發 屯門鳴琴路輕",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "屯門鳴琴路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 829902,
+        "hk80_easting": 814490,
+        "nearest_lamppost": "FA2651 (34m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60428110/屯門鳴琴路輕鐵單車相撞-騎手輕傷送院",
+        "published_at": "2027-01-01T11:00:53+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "屯門鳴琴路輕鐵單車相撞　騎手輕傷送院",
+            "url": "https://www.hk01.com/突發/60428110/屯門鳴琴路輕鐵單車相撞-騎手輕傷送院",
+            "published_at": "2027-01-01T11:00:53+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -44,6 +83,45 @@
             "title": "愉景灣住宅煮燶食物冒煙 現場救出一隻狗",
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101172304511-0101_00822_001.html",
             "published_at": "2027-01-01T10:41:32.165799+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.23648,
+          22.29078
+        ]
+      },
+      "properties": {
+        "id": "b10d82958b86476d",
+        "title": "除夕觀賞煙花遊艇觀塘渡輪碼頭對出海面起火 工程師估計或涉引擎過熱 - TVB",
+        "summary": "除夕觀賞煙花遊艇觀塘渡輪碼頭對出海面起火 工程師估計或涉引擎過熱 &nbsp;&nbsp; TVB",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "觀塘渡輪碼頭",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 816876,
+        "hk80_easting": 842410,
+        "nearest_lamppost": "AF2951 (49m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNcHozeXJIakJpQ3dtMDVSdDFOeTk5WXIwb1VzNkVzZFVfZUNxTDhSbFNIS2VtcC1Ta0REWG1LSU1UaFBTVk1MdFk0amtLSjRqMjY2WEpIeGttc3UzWlBfZjFKekQ3MGpMbGZOSEVwclNqS1FnMExWU012TU9VYWsydVBNSEtDNnFTbFByLUZvUk8yUnRreFRuVUNyZzAzNzV0YUVHcGN6b2ZqTnJaZnRRc3Z1NTNOd24wU2t6WW5BSl9zMElGYjBUbWFERnVvVEFnNG43Q1F1S2txMkFPZ202WnlSbjZESlhPbHNSNGlsY2NHN01OZmdqUUU0SUh2MXFreVVhYTE3bzU3QWZORERuVWtQVUZKOE1Yal93cHFETnlOUUtSdFVGaUNOdW5fdUM4eUMxSUZNdDRMR01Ycy1wZTRuSEIwYUdHZHlHTGxBVzFabjBJTVFadkZPRTFfcFVPTzFDSGFaaGczLW92b2pDTGZBbzNmTkd5eFV6c1JzOVVwRFIwTS1pQmpGWVF4X0xVd0tQQ09wUk5pQXlyVF84NTloeGFfUDdnN1U0NFlZU19aUElsOWcxRGpDVQ?oc=5",
+        "published_at": "2027-01-01T10:11:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "除夕觀賞煙花遊艇觀塘渡輪碼頭對出海面起火 工程師估計或涉引擎過熱 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNcHozeXJIakJpQ3dtMDVSdDFOeTk5WXIwb1VzNkVzZFVfZUNxTDhSbFNIS2VtcC1Ta0REWG1LSU1UaFBTVk1MdFk0amtLSjRqMjY2WEpIeGttc3UzWlBfZjFKekQ3MGpMbGZOSEVwclNqS1FnMExWU012TU9VYWsydVBNSEtDNnFTbFByLUZvUk8yUnRreFRuVUNyZzAzNzV0YUVHcGN6b2ZqTnJaZnRRc3Z1NTNOd24wU2t6WW5BSl9zMElGYjBUbWFERnVvVEFnNG43Q1F1S2txMkFPZ202WnlSbjZESlhPbHNSNGlsY2NHN01OZmdqUUU0SUh2MXFreVVhYTE3bzU3QWZORERuVWtQVUZKOE1Yal93cHFETnlOUUtSdFVGaUNOdW5fdUM4eUMxSUZNdDRMR01Ycy1wZTRuSEIwYUdHZHlHTGxBVzFabjBJTVFadkZPRTFfcFVPTzFDSGFaaGczLW92b2pDTGZBbzNmTkd5eFV6c1JzOVVwRFIwTS1pQmpGWVF4X0xVd0tQQ09wUk5pQXlyVF84NTloeGFfUDdnN1U0NFlZU19aUElsOWcxRGpDVQ?oc=5",
+            "published_at": "2027-01-01T10:11:00+00:00",
             "tier": "media"
           }
         ]
@@ -478,10 +556,10 @@
         "nearest_lamppost": "AA0337 (36m)",
         "source": "on.cc 東網",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101001322155-0101_00822_001.html",
         "published_at": "2026-12-31T18:25:24+00:00",
-        "report_count": 5,
+        "report_count": 6,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -517,6 +595,13 @@
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1883606-20270101.htm",
             "published_at": "2026-12-31T17:00:30+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "除夕夜觀塘碼頭對出船隻起火 14人獲救上岸無人傷 除夕夜觀塘碼頭對開海面有船隻起火。船隻懷疑引擎過熱起火，警方及消防接報到場處理，船上14人獲救並送上岸，事件中無人受傷。 網民上載片段可見，船隻被橙紅色火焰完全吞噬，濃煙不斷升上夜空，火光映照海面 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tWVdfbHdMb3FuRDNRX3dIVXEzTUprVXdZaEhiVXdGNHZfcGRocXhsYjdpcXMzczVmeHhkdlg3VG95WDh5T1JXNFRzNHJ4UmxuaVQ0eFlB?oc=5",
+            "published_at": "2026-12-31T16:16:01+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
@@ -524,7 +609,8 @@
           "TVB 無綫新聞",
           "HK01 香港01",
           "Now 新聞",
-          "RTHK 本地新聞"
+          "RTHK 本地新聞",
+          "Instagram 公開貼文"
         ]
       }
     },
