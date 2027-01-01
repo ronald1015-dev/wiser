@@ -1,15 +1,48 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-01T06:58:03.345519+00:00",
-    "total_records": 418,
-    "mapped_records": 278,
-    "unmapped_records": 140,
-    "new_events": 4,
-    "merged_reports": 27,
+    "generated_at": "2027-01-01T08:46:14.958933+00:00",
+    "total_records": 423,
+    "mapped_records": 280,
+    "unmapped_records": 143,
+    "new_events": 5,
+    "merged_reports": 30,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "2911e204480b1ded",
+        "title": "批勞工處長資深廚師「轉行論」 前議員：等同傷口上灑鹽",
+        "summary": "批勞工處長資深廚師「轉行論」 前議員：等同傷口上灑鹽",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101153006570-0101_00822_001.html",
+        "published_at": "2027-01-01T08:45:14.527495+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "批勞工處長資深廚師「轉行論」 前議員：等同傷口上灑鹽",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101153006570-0101_00822_001.html",
+            "published_at": "2027-01-01T08:45:14.527495+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -38,6 +71,78 @@
             "title": "飛鵝山塌山泥命案 9人被控違反逗留條件罪 明日東區法院提堂",
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101135852701-0101_00822_001.html",
             "published_at": "2027-01-01T06:57:04.667889+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "9174edaecdd572c4",
+        "title": "芙蓉泌村斜坡倒塌事件再有多人被落案起訴 案件明日提堂",
+        "summary": "飛鵝山芙蓉泌村有私人斜坡在周一倒塌，造成一名懷疑非法勞工死亡。警方先後拘捕多人，並落案起訴。 被補人中，一名31歲內地男子、兩名28歲及30歲外籍女子被暫控一項「違反逗留條件」罪。 另外一名57歲內地",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883683-20270101.htm",
+        "published_at": "2027-01-01T06:57:01+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "芙蓉泌村斜坡倒塌事件再有多人被落案起訴 案件明日提堂",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883683-20270101.htm",
+            "published_at": "2027-01-01T06:57:01+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19718,
+          22.33663
+        ]
+      },
+      "properties": {
+        "id": "43f2dbaede452149",
+        "title": "新蒲崗大有街兩電單車相撞　一人受傷送院",
+        "summary": "今日（1日）下午2時15分，新蒲崗大有街36號華興工業大廈對開有兩部電單車相撞。人員到場時，其中一名鐵騎士擦傷手，經包紮後由救護車送到伊利沙伯 在Google 追蹤《香港01》 港聞 突發 新蒲崗大有",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "新蒲崗大有街",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821952,
+        "hk80_easting": 838360,
+        "nearest_lamppost": "AA2435 (95m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60428039/新蒲崗大有街兩電單車相撞-一人受傷送院",
+        "published_at": "2027-01-01T06:54:38+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "新蒲崗大有街兩電單車相撞　一人受傷送院",
+            "url": "https://www.hk01.com/突發/60428039/新蒲崗大有街兩電單車相撞-一人受傷送院",
+            "published_at": "2027-01-01T06:54:38+00:00",
             "tier": "media"
           }
         ]
@@ -1175,6 +1280,45 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.13817,
+          22.25312
+        ]
+      },
+      "properties": {
+        "id": "fa47dc436beb7e26",
+        "title": "【2026年十大香港新聞 齊回顧】 2026年，香港迎來多項重要發展，首個五年規劃公布、北部都會區發展立法、新皇崗口岸開通、APEC 財長會落戶香港，同時多項國際排名亮眼。宏福苑火災調查報告、重大國安案件判決同樣牽動社會關注。體育方面，港隊於名古屋亞運創下歷史最佳成績為全年添上亮麗一筆。2026年最後一日，一齊回顧香港十大新聞。 一、香港公布首個五年規劃 特區政府於9月16日公布香港首個五年規劃，涵蓋經濟、創新科技、民生改善等多個範疇，為香港未來發展訂立更清晰的目標和方向。其中，政府為北部都會區發展訂立專屬法例，《北部都會區發展條例》已於11月20日刊憲。北都將以大學城、創科、產業和宜居宜業宜遊為發展布局，是香港深度參與粵港澳大灣區建設，以及主動融入和服務國家發展大局的主平台，亦是推動香港經濟轉型和發展新質生產力的戰略引擎。 二、首位港產太空人黎家盈圓滿返回 香港航天發展迎來重要里程碑。首位港產太空人黎家盈於5月24日升空，並於11月30日圓滿返回地球，在軌駐留189天。期間，她完成出艙活動及多項太空科學實驗，並透過「天宮課堂」與港澳學生交流。她寄語港澳青年「抬頭追夢、埋頭努力」，一起為祖國和港澳拚搏。 三、宏福苑火災調查報告公布 特區政府於11月29日公布獨立委員會調查報告，行政長官李家超率領多名官員公開鞠躬道歉，房屋局局長何永賢辭職，承擔政治責任。政府提出全面系統改革，包括立法禁止樓宇維修工程圍標、成立樓宇維修支援及服務局、改革監管部門架構、建立中央數據系統並改革投訴機制等。 四、新皇崗口岸開通 新皇崗口岸於10月12日正式開通，採用全新的「合作查驗、一次放行」通關模式，並提供24小時通關服務。新口岸的啟用，進一步密切深港兩地人員交流及經貿往來，亦標誌着粵港澳大灣區互聯互通邁上新台階，是加快推進內地與香港基礎設施「硬聯通」、規則機制「軟聯通」和人民之間的「心聯通」的生動實踐。 五、 國安案件判決 2026年，多宗重大國安案件作出裁決，包括黎智英串謀勾結外國勢力等3罪判囚20年，黃之鋒勾結外國勢力判囚10年，李卓人、何俊仁及鄒幸彤煽動顛覆國家政權罪成，分別被判囚5至7年。法庭定罪判決彰顯法律正義，維護香港核心價值。 六、APEC財長會 亞太經合組織（APEC）財政部長會議於10月首次在香港舉行，來自各成員經濟體的財金官員及代表聚首香港。會 - Facebook",
+        "summary": "【2026年十大香港新聞 齊回顧】 2026年，香港迎來多項重要發展，首個五年規劃公布、北部都會區發展立法、新皇崗口岸開通、APEC 財長會落戶香港，同時多項國際排名亮眼。宏福苑火災調查報告、重大國安",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "多名官員公開鞠躬道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 812705,
+        "hk80_easting": 832278,
+        "nearest_lamppost": "40109 (32m)",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiiwdBVV95cUxPa0xodVlMd2VlM3FET0FTaWVDekUyMlJaY0EydGRlSXZDYkI4WXZURFdTWnc4UVhJUS14bTI0V3FJXzJfQ2Q1akMxaXpwaVNjeksxREdfZWNLT3BRY0V2bGdNaUZkS01TcVZaWGR6bE9uaFdRTWFYUVNEUmJsTVNXYjhXRURnLWN5ajlscHV4Ymw1bHM0WGFHa0pzU2NTdy1QUlVnTGNsN25UWWVRbEozSTJzUEV2eXduZGN2c21qUGNpN1JPWmh1S0RVV1RCYmtLUnBmSmdzMnJEWG1NV0h4elBLVjBDeHRkVU5QN0h0ZFJCc3A1R293UDhUMHBXdnE0eFBaeHFhR0RZcTl2TzJnNU5uZXZoVzE2Q3cwanphX080LWRfdGFEWVQzaFNYZU04cERSQ0dGS29OVEJEREVRSE53WlRPZXFyQUh3U0tPYmRGUjUyd0V3U1Rzd0ZGLVVTeFFrdTJ6WGhaLXh1ZFNZSHJwaVN5N0ZZdnR1SUJoVEJBOVlaQ29UVWRuN21xQmdwdHprTmlEQkpCMkZESHloZi14d3E5R1dIaTdyc3JFaUhoNVVlTThMcDBIVUEtMVU2bFJOTndRS0hteUxXRmR5M2xKVmNHM1FRS2FxVjlLNlQ3WjI1YXdaU3VXS2h0eU5MZnZ5NEJnMzctOGltQ3Nld1gwRGR5dWpVYnZNWm5PT09WY0VsRkpqMGRhMV9mcHhlcVllTk1ZeUZjTExLb1l5alNFZnd2RkJmY1pqMnM5N09OQ2Nnb2ZLVC1MMndZMjJzQzhZTDB1cUlZdjBmUXdZYnlsTWFPdDBZN3kwdWp6Si1DdFN6d0ZzUEttNFZBODI0QWlBLVFjR2hybWNiOEkyU1M4dmVpU0I4T21KR056V0RTR2l6akJ0SUR2YlFZa2NDM1lPYzBSSHExRC1GbjVrcXJ3NkpmalVzRy1QT0laRUJwbGtuZzBqd043YmRUZjAyYmZGekhqLThGSnM1UjdKNkt1NVY5eWhRbENsNktTS2xyMVNzMVdKYkQwUHF1dTM1UVIyV3hZTVhPWEVpYk51ZmJCZXlfeS1VSGd3WEN5YkdTMGJISE1Uei1RVXRMRktGaHZSU0xzanI2THRHaEhONFNkTGtnR0FJTkJFQXNKZWtuQzNmTkx4ZkZUS25OM2lhNFJUN09uUEJ1ZENyUzVfRkJLd3lvU2N0WGJN?oc=5",
+        "published_at": "2026-12-31T09:35:24+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【2026年十大香港新聞 齊回顧】 2026年，香港迎來多項重要發展，首個五年規劃公布、北部都會區發展立法、新皇崗口岸開通、APEC 財長會落戶香港，同時多項國際排名亮眼。宏福苑火災調查報告、重大國安案件判決同樣牽動社會關注。體育方面，港隊於名古屋亞運創下歷史最佳成績為全年添上亮麗一筆。2026年最後一日，一齊回顧香港十大新聞。 一、香港公布首個五年規劃 特區政府於9月16日公布香港首個五年規劃，涵蓋經濟、創新科技、民生改善等多個範疇，為香港未來發展訂立更清晰的目標和方向。其中，政府為北部都會區發展訂立專屬法例，《北部都會區發展條例》已於11月20日刊憲。北都將以大學城、創科、產業和宜居宜業宜遊為發展布局，是香港深度參與粵港澳大灣區建設，以及主動融入和服務國家發展大局的主平台，亦是推動香港經濟轉型和發展新質生產力的戰略引擎。 二、首位港產太空人黎家盈圓滿返回 香港航天發展迎來重要里程碑。首位港產太空人黎家盈於5月24日升空，並於11月30日圓滿返回地球，在軌駐留189天。期間，她完成出艙活動及多項太空科學實驗，並透過「天宮課堂」與港澳學生交流。她寄語港澳青年「抬頭追夢、埋頭努力」，一起為祖國和港澳拚搏。 三、宏福苑火災調查報告公布 特區政府於11月29日公布獨立委員會調查報告，行政長官李家超率領多名官員公開鞠躬道歉，房屋局局長何永賢辭職，承擔政治責任。政府提出全面系統改革，包括立法禁止樓宇維修工程圍標、成立樓宇維修支援及服務局、改革監管部門架構、建立中央數據系統並改革投訴機制等。 四、新皇崗口岸開通 新皇崗口岸於10月12日正式開通，採用全新的「合作查驗、一次放行」通關模式，並提供24小時通關服務。新口岸的啟用，進一步密切深港兩地人員交流及經貿往來，亦標誌着粵港澳大灣區互聯互通邁上新台階，是加快推進內地與香港基礎設施「硬聯通」、規則機制「軟聯通」和人民之間的「心聯通」的生動實踐。 五、 國安案件判決 2026年，多宗重大國安案件作出裁決，包括黎智英串謀勾結外國勢力等3罪判囚20年，黃之鋒勾結外國勢力判囚10年，李卓人、何俊仁及鄒幸彤煽動顛覆國家政權罪成，分別被判囚5至7年。法庭定罪判決彰顯法律正義，維護香港核心價值。 六、APEC財長會 亞太經合組織（APEC）財政部長會議於10月首次在香港舉行，來自各成員經濟體的財金官員及代表聚首香港。會 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiiwdBVV95cUxPa0xodVlMd2VlM3FET0FTaWVDekUyMlJaY0EydGRlSXZDYkI4WXZURFdTWnc4UVhJUS14bTI0V3FJXzJfQ2Q1akMxaXpwaVNjeksxREdfZWNLT3BRY0V2bGdNaUZkS01TcVZaWGR6bE9uaFdRTWFYUVNEUmJsTVNXYjhXRURnLWN5ajlscHV4Ymw1bHM0WGFHa0pzU2NTdy1QUlVnTGNsN25UWWVRbEozSTJzUEV2eXduZGN2c21qUGNpN1JPWmh1S0RVV1RCYmtLUnBmSmdzMnJEWG1NV0h4elBLVjBDeHRkVU5QN0h0ZFJCc3A1R293UDhUMHBXdnE0eFBaeHFhR0RZcTl2TzJnNU5uZXZoVzE2Q3cwanphX080LWRfdGFEWVQzaFNYZU04cERSQ0dGS29OVEJEREVRSE53WlRPZXFyQUh3U0tPYmRGUjUyd0V3U1Rzd0ZGLVVTeFFrdTJ6WGhaLXh1ZFNZSHJwaVN5N0ZZdnR1SUJoVEJBOVlaQ29UVWRuN21xQmdwdHprTmlEQkpCMkZESHloZi14d3E5R1dIaTdyc3JFaUhoNVVlTThMcDBIVUEtMVU2bFJOTndRS0hteUxXRmR5M2xKVmNHM1FRS2FxVjlLNlQ3WjI1YXdaU3VXS2h0eU5MZnZ5NEJnMzctOGltQ3Nld1gwRGR5dWpVYnZNWm5PT09WY0VsRkpqMGRhMV9mcHhlcVllTk1ZeUZjTExLb1l5alNFZnd2RkJmY1pqMnM5N09OQ2Nnb2ZLVC1MMndZMjJzQzhZTDB1cUlZdjBmUXdZYnlsTWFPdDBZN3kwdWp6Si1DdFN6d0ZzUEttNFZBODI0QWlBLVFjR2hybWNiOEkyU1M4dmVpU0I4T21KR056V0RTR2l6akJ0SUR2YlFZa2NDM1lPYzBSSHExRC1GbjVrcXJ3NkpmalVzRy1QT0laRUJwbGtuZzBqd043YmRUZjAyYmZGekhqLThGSnM1UjdKNkt1NVY5eWhRbENsNktTS2xyMVNzMVdKYkQwUHF1dTM1UVIyV3hZTVhPWEVpYk51ZmJCZXlfeS1VSGd3WEN5YkdTMGJISE1Uei1RVXRMRktGaHZSU0xzanI2THRHaEhONFNkTGtnR0FJTkJFQXNKZWtuQzNmTkx4ZkZUS25OM2lhNFJUN09uUEJ1ZENyUzVfRkJLd3lvU2N0WGJN?oc=5",
+            "published_at": "2026-12-31T09:35:24+00:00",
+            "tier": "social"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           113.99559,
           22.43294
         ]
@@ -2078,6 +2222,42 @@
         ],
         "sources_list": [
           "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "b1c23c2df4fe51d7",
+        "title": "（突發！！！）動漫節捽碟個女仔琴晚自殺 - LIHKG 討論區",
+        "summary": "（突發！！！）動漫節捽碟個女仔琴晚自殺 &nbsp;&nbsp; LIHKG 討論區",
+        "category": "other",
+        "priority": "P3",
+        "department": "警務處 / 救護",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "LIHKG 連登",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MQkFmTEF5QTdNM19LRDVSM2xMbDhEU0hDbU1XSWhRbWhYeEVnWXBVaTM2Z0FpUVNhRzZoQlVIU2RaYTBWUjUwSnVscEZycjBm?oc=5",
+        "published_at": "2026-12-30T16:57:38+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "LIHKG 連登",
+            "title": "（突發！！！）動漫節捽碟個女仔琴晚自殺 - LIHKG 討論區",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MQkFmTEF5QTdNM19LRDVSM2xMbDhEU0hDbU1XSWhRbWhYeEVnWXBVaTM2Z0FpUVNhRzZoQlVIU2RaYTBWUjUwSnVscEZycjBm?oc=5",
+            "published_at": "2026-12-30T01:20:28+00:00",
+            "tier": "social"
+          }
+        ],
+        "sources_list": [
+          "LIHKG 連登"
         ]
       }
     },
@@ -3440,39 +3620,6 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
-        "id": "b1c23c2df4fe51d7",
-        "title": "（突發！！！）動漫節捽碟個女仔琴晚自殺 - LIHKG 討論區",
-        "summary": "（突發！！！）動漫節捽碟個女仔琴晚自殺 &nbsp;&nbsp; LIHKG 討論區",
-        "category": "other",
-        "priority": "P3",
-        "department": "警務處 / 救護",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "LIHKG 連登",
-        "source_tier": "social",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MQkFmTEF5QTdNM19LRDVSM2xMbDhEU0hDbU1XSWhRbWhYeEVnWXBVaTM2Z0FpUVNhRzZoQlVIU2RaYTBWUjUwSnVscEZycjBm?oc=5",
-        "published_at": "2026-12-30T01:20:28+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "LIHKG 連登",
-            "title": "（突發！！！）動漫節捽碟個女仔琴晚自殺 - LIHKG 討論區",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MQkFmTEF5QTdNM19LRDVSM2xMbDhEU0hDbU1XSWhRbWhYeEVnWXBVaTM2Z0FpUVNhRzZoQlVIU2RaYTBWUjUwSnVscEZycjBm?oc=5",
-            "published_at": "2026-12-30T01:20:28+00:00",
-            "tier": "social"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
         "id": "a4e6438e50870ceb",
         "title": "立法會議員譚鎮國：北部都會區發展成果漸現 聚焦惠民實務 - Singtaousa",
         "summary": "立法會議員譚鎮國：北部都會區發展成果漸現 聚焦惠民實務 &nbsp;&nbsp; Singtaousa",
@@ -3966,6 +4113,39 @@
         ],
         "sources_list": [
           "TVB 無綫新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "2e754024d491dcc3",
+        "title": "飛鵝山工傷｜地主涉柬菲詐騙園區 香港公司與加密貨幣騙案有關聯 - LIHKG 討論區",
+        "summary": "飛鵝山工傷｜地主涉柬菲詐騙園區 香港公司與加密貨幣騙案有關聯 &nbsp;&nbsp; LIHKG 討論區",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "LIHKG 連登",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qYkRtd0FLNjhLSTkyRE9sMGhkXzVnVmRMNG9PMFY1NzcxV3R4Y3RMT0VPcjdsWU80aEotVUFmUTl4VEN3aEtPQ0d0ZERnUWlr?oc=5",
+        "published_at": "2026-12-29T13:05:04+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "LIHKG 連登",
+            "title": "飛鵝山工傷｜地主涉柬菲詐騙園區 香港公司與加密貨幣騙案有關聯 - LIHKG 討論區",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qYkRtd0FLNjhLSTkyRE9sMGhkXzVnVmRMNG9PMFY1NzcxV3R4Y3RMT0VPcjdsWU80aEotVUFmUTl4VEN3aEtPQ0d0ZERnUWlr?oc=5",
+            "published_at": "2026-12-29T13:05:04+00:00",
+            "tier": "social"
+          }
         ]
       }
     },
@@ -5745,10 +5925,10 @@
         "nearest_lamppost": "K9912 (33m)",
         "source": "on.cc 東網",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEI5ZlZtYU92LTAza3dxbUczNi1qdzdBdzktLTNZY29EX1pSN0F4UnJmTURVM2wzNkFmQzJkVU1vMzhfdW9xZDJEQVd5QzZkU1BiVGdvbm9qVkhVOXBsbzlsdG9VUHF6T29jamlFcUl4V3ZnTHhvOWhSVmx5ckFYNkw3OG1FeTRmcjJz?oc=5",
         "published_at": "2026-12-28T14:47:25.168982+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -5763,11 +5943,19 @@
             "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPWjN2bFlQLWdqVjM4ZjI3MTQwNU5xMGZNN2RKLUY1YXd4cUZRbHpSSFNnRFBERU1rd3BuZnIxT2dLSWxXLXRVRTF3dGFTYTMxaXJZMFpnQzNtMlk0UUhVY3BvMld6b1dRUkFDWlNWTmVIbFJwSUg0QW93U2puZVprLXFRUHZSVmJqT3hibzgzcU9Fb240RHNYdVUzQlVoU1lKUU91MGgxYlpCWWp3MUxaV1F6UndBQXJnalVoUzVILVk2cFJybFpmQ2NfQnpmMXAyWGJhenByaEdiMXdmMk9QRnJ4Ym5JdkxMY0lXS2tKMGc1NzJOSlZ3NUZENmJhVEFBTmFabjZ2aXNyZGJDakdsTFRHeTRqMzNOdFp2cHpoOWZlYXJzSENxV2J0Ti05Qlh6dnFodHR5SElDUQ?oc=5",
             "published_at": "2026-12-28T09:54:00+00:00",
             "tier": "media"
+          },
+          {
+            "source": "LIHKG 連登",
+            "title": "飛鵝山道護土牆倒塌工人被泥石壓倒死亡 勞工處正調查意外原因 - LIHKG 討論區",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sNTNGZGV2SnVwU0hMbV9yY1FwblNJcWtUc21KRzFFdVpQTE9sYnFVVTZQSlo3S0dmT0UweUFFTTRZWEdsQzNBcU1FNHE3S2k2?oc=5",
+            "published_at": "2026-12-28T11:55:23+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "on.cc 東網",
-          "TVB 無綫新聞"
+          "TVB 無綫新聞",
+          "LIHKG 連登"
         ]
       }
     },
