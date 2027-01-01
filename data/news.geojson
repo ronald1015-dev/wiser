@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-31T22:30:59.595678+00:00",
+    "generated_at": "2027-01-01T00:43:46.075083+00:00",
     "total_records": 410,
     "mapped_records": 272,
     "unmapped_records": 138,
@@ -159,6 +159,9 @@
             "published_at": "2026-12-31T17:46:25+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01"
         ]
       }
     },
