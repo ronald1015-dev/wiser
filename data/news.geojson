@@ -1,15 +1,132 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-01T00:43:46.075083+00:00",
-    "total_records": 410,
-    "mapped_records": 272,
+    "generated_at": "2027-01-01T02:46:44.756583+00:00",
+    "total_records": 413,
+    "mapped_records": 275,
     "unmapped_records": 138,
-    "new_events": 0,
-    "merged_reports": 26,
+    "new_events": 3,
+    "merged_reports": 29,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1742,
+          22.27583
+        ]
+      },
+      "properties": {
+        "id": "90e768834dd35f79",
+        "title": "灣仔區致命交通意外",
+        "summary": "警方正調查今日（一月一日）凌晨在灣仔區發生的致命交通意外，意外中一名女子死亡。 &nbsp; 凌晨約三時四十一分，一名男子駕駛一輛的士沿告士打道西行，當駛至菲林明道對開時，懷疑撞倒一名突然走出馬路的女",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "灣仔",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 815219,
+        "hk80_easting": 835992,
+        "nearest_lamppost": "33819 (21m)",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202701/01/P2027010100311.htm",
+        "published_at": "2027-01-01T02:33:19+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "灣仔區致命交通意外",
+            "url": "https://www.info.gov.hk/gia/general/202701/01/P2027010100311.htm",
+            "published_at": "2027-01-01T02:33:19+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18265,
+          22.33464
+        ]
+      },
+      "properties": {
+        "id": "66fa6abcbc406d2b",
+        "title": "從九龍塘站爆炸品事件　看香港日常的安全感｜張美雄",
+        "summary": "論壇作者：張美雄12月30日上午，九龍塘站有乘客向正在巡邏的警員指出，E出口附近有一件可疑行李。警方大為緊張，即時通知爆炸品處理課到場，出動拆 在Google 追蹤《香港01》 觀點 01論壇 從九龍",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "九龍塘站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821732,
+        "hk80_easting": 836863,
+        "nearest_lamppost": "AA3112 (28m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/01論壇/60427905/從九龍塘站爆炸品事件-看香港日常的安全感-張美雄",
+        "published_at": "2027-01-01T02:00:58+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "從九龍塘站爆炸品事件　看香港日常的安全感｜張美雄",
+            "url": "https://www.hk01.com/01論壇/60427905/從九龍塘站爆炸品事件-看香港日常的安全感-張美雄",
+            "published_at": "2027-01-01T02:00:58+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17279,
+          22.35636
+        ]
+      },
+      "properties": {
+        "id": "926ced662038b30d",
+        "title": "金澤培：網絡安全對港鐵是重要題目 安全相關決定不會全盤交AI",
+        "summary": "港鐵公司主席金澤培表示，網絡安全對港鐵是很重要題目，強調公司會利用業界最好的方案進行風險管理，防範外來干擾，又指有關方案會以動態方式進行，因外來干擾技術會不斷提升，風險只會一直存在，因此港鐵的保護和防",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "當列車行經隧道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 824137,
+        "hk80_easting": 835847,
+        "nearest_lamppost": "EB2700 (5m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883639-20270101.htm",
+        "published_at": "2027-01-01T00:20:47+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "金澤培：網絡安全對港鐵是重要題目 安全相關決定不會全盤交AI",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883639-20270101.htm",
+            "published_at": "2027-01-01T00:20:47+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -1217,8 +1334,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.19058,
-          22.31695
+          114.18973,
+          22.32093
         ]
       },
       "properties": {
@@ -1228,18 +1345,18 @@
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "土瓜灣有住宅大廈",
+        "location_name": "土瓜灣炮仗街立基大廈",
         "has_location": true,
         "loc_precision": "exact",
-        "hk80_northing": 819773,
-        "hk80_easting": 837680,
+        "hk80_northing": 820213,
+        "hk80_easting": 837593,
         "nearest_lamppost": "BF0640 (86m)",
         "source": "RTHK 本地新聞",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://news.rthk.hk/rthk/ch/component/k2/1883429-20261230.htm",
         "published_at": "2026-12-31T05:48:26+00:00",
-        "report_count": 4,
+        "report_count": 5,
         "reports": [
           {
             "source": "RTHK 本地新聞",
@@ -1268,13 +1385,21 @@
             "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOSkU2SWVRQUU0X0JyUU5maDJxbFlpbnJkZ3ZtanhoWTAxeFFhcThCdnVoX0ZjZWp6SW5MMTN4LXJ5YV9HV21sMndFNWM4ZVN6WUxZU2I5NDk1cWl1dmVJdWMyQW9USG5xVmFWZ1h6cWYxb3ZtS0wySzdtbUZyaENoZzJWS1RxcVlfM1hid0lYLXBGRHktRWgwOWJpOVRNd0xYRHZiTF9nWVNoU1JwZncyZGhncGJEQ1lKd3JueUM1ZEJjd0t5WHNSVXFmSTR6b1BYVVNPSmYwZmZ0NDdqbFZjaWs4cjhoT2ZManRPUXFaRHNFUTdZZDJ2RjlNVnFfRDZaWUR3a1BqbjhTN2tfZUJ6Wm0tWXd4ZW9LeHlGLU4tN19IeE5qWGV0eWw4cGRvc3BjZnlsUkNnNA?oc=5",
             "published_at": "2026-12-30T12:43:00+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【土瓜灣一單位發生火警 現場濃煙滾滾 約20名住客自行疏散】 有網民今晚（12月30日）19時10分許發帖表示，土瓜灣炮仗街立基大廈有單位發生火警。現場視頻可見，有大量濃煙從涉事單位中冒出，多輛消防車趕到現場，消防人員出動一條水帶，並派出一隊佩戴呼吸器的消防員噴水滅火，救護車也到場待命。據悉，事件中約有20名住客自行疏散到地面安全位置，暫無人受傷。火警起因仍有待消防進一步調查。（素材來源網絡） #火警 #土瓜灣 #香港商報 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMioAdBVV95cUxQNnFKdTZra1NPRXZJQmNFay16S2JVZlRoeWpVV2U0aFhvekVINDdwXzJlUkwtNkF1TWFqSTdHaXhldFdINGdVMWkzdjFFaU44WnR5SzN1aW1GZTA1VHRfUnI5dFU3eUhQYjVoeThmMkRtdUs2bE5fRlAtNnk5b09zY0oweXRvV2lkd3NPel8yLTFhVDdWVm93V2V1MVlxejM5S0lDR2R0UmZNT3NqV3Ffdmc5bW9NNV9fRnJtNU9pWE5EMkFnR2VHNE9JNHl4R1VPVWFfVWQyYWlreUdVSEFXMm1fUU9qRW1wUG9fZ3BVa0xJTUtFV2J1SzJPc3hPMXo2T3Awa051Y1B5VW9oRWVZVFdwcXNsWnl5eHl0OFR2ZURjYS1lZ1ZQaXBZVzNEcVBKSEE3UklRaUdmQzFabGJna0xvZEZJeFJNR2N4eW1ocXFFU3hRdnp0V1h0ZHdDZW5qUGM5NU1UNWhidFkwTGtXbmp6aVVMc0xYN2ZaZGhmaTBGcmtvV1dSS2JnZm01Qk9vc3VyNmNOanh5N2V3U2pSSGhBejlRejlKak9mekxsc0pFSEwwVlZraTZHd2Y2V2N6ME1WOG02VWhtOWMyVHlCcnJhMWoxRlBWTC12OWRZMGJ5RVctMDg0aDRhcEJvM2RwS1VuTlc1MTZCbXdHWXFPQjNpMzc4dW82NnE1UF9fVFhLUDZQNFVOX1BiVDRuajZCck9UalhqdmJJZlVKZzdwUVJNMnduc0pCWVU3WE03NElpb0tUT3ZjbldhcUViLWgzOUhENTl6WFJILTJ4eS1PVllKSmFva1FBZm9ETHFJQnZtRVJaM25JLXUyMWNQZXhtSHNXNk5SaEkwTnZjQWlPZ05RLWF0UGdHN2ttaVFya2tVYWo2Y1FmcW5xOFlIb19LeEtXUE9kcjdhS2pYYklZd2plQ3NLdTY2SVlYVXA4T3FkclprZjBZMU9nZGdVMTVnRm9udl9mSVV0Tkl3aUJhUmZzSVdtd2lLcnJVam1SV2pVOVBzaldjM3BKdElWTmdmQkZka2kyTHJoYTVhTmNxYVR6RjBFTjNLc2NCZUxNNGVVbGRZY210d3RBaGF1dDdXdGtYZUhOWlFYdUVMYnQ3TlNjYzhZV1Byb3ZObGhmQklsODdHSGZQc1M3N2FpLWk4Q2t1X2lWdHQyTWhILWFKak00TWp1MkRWR29XUzlybVBwaEdmcTFQV1pSczB3UXFR?oc=5",
+            "published_at": "2026-12-30T14:10:45+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "RTHK 本地新聞",
           "HK01 香港01",
           "Now 新聞",
-          "TVB 無綫新聞"
+          "TVB 無綫新聞",
+          "Facebook 公開貼文"
         ]
       }
     },
