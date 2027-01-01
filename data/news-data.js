@@ -1,15 +1,87 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-01T14:43:51.256147+00:00",
-    "total_records": 428,
-    "mapped_records": 285,
-    "unmapped_records": 143,
-    "new_events": 1,
-    "merged_reports": 24,
+    "generated_at": "2027-01-01T16:39:17.771776+00:00",
+    "total_records": 430,
+    "mapped_records": 286,
+    "unmapped_records": 144,
+    "new_events": 2,
+    "merged_reports": 23,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "73e91bf21ceaf37b",
+        "title": "飛鵝山工業意外｜據悉工程不涉建詐騙設施 被捕及通緝人士與本地騙案暫無關 - TVB",
+        "summary": "飛鵝山工業意外｜據悉工程不涉建詐騙設施 被捕及通緝人士與本地騙案暫無關 &nbsp;&nbsp; TVB",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPNUFYSnp2RkRkQjBLempKdHlDOW1Nc09KSlVueE1QNWs2Q2tiQ1ZvNzN6R2F0OGRzTi12TDZ4MEJSaXJ1R25fTmk2WTVNcXVobFp5VWVhdGNJSlNfVDUtZDNZZHpMMDlvbXJlU2R3eGRnRkdsa182MXlpQlF2MmwybnlnTTQtNHhHTDhVWWE3TFhFSVNuZGRtVDRqdkhwNlNaQTRvXzJXMU12VHFWczVDbjhQR09JcEJxb29ybTBhX3pPR095c1ZpSHM2ZU9TZXJmdVo0RkNkSlBybFpQUnNaWkxXd0tIYUM0SW9iWm92cmZQTlBjX1J4T2E3MzhmNlk5Q1FEcGJzcEREdUo5NEwyWVFXMUlsbjlrcWdLTU4yZDhGdzNnZVJzS21JOTkya3RlWTZzclRXamxPSjV4ZTlENmhnTzFOSjZZQXlxNmdTbGFHWWZhN3FpWWdTRWtITndzVEhTekFYelhDRTRJWVZKaU9kQ3hodHNGU0c2Nk05N3BEREdVT1dJYkMxQVk4SHYxQ25YbWtwV2xtUnh1LXZ6Q3ZFS0JLekdBaURacVBNZUhHTl94dVlGa3pKdWxIM3dfdlBEVWh2T3NZSVNhUFlPcXgxWQ?oc=5",
+        "published_at": "2027-01-01T15:21:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "飛鵝山工業意外｜據悉工程不涉建詐騙設施 被捕及通緝人士與本地騙案暫無關 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPNUFYSnp2RkRkQjBLempKdHlDOW1Nc09KSlVueE1QNWs2Q2tiQ1ZvNzN6R2F0OGRzTi12TDZ4MEJSaXJ1R25fTmk2WTVNcXVobFp5VWVhdGNJSlNfVDUtZDNZZHpMMDlvbXJlU2R3eGRnRkdsa182MXlpQlF2MmwybnlnTTQtNHhHTDhVWWE3TFhFSVNuZGRtVDRqdkhwNlNaQTRvXzJXMU12VHFWczVDbjhQR09JcEJxb29ybTBhX3pPR095c1ZpSHM2ZU9TZXJmdVo0RkNkSlBybFpQUnNaWkxXd0tIYUM0SW9iWm92cmZQTlBjX1J4T2E3MzhmNlk5Q1FEcGJzcEREdUo5NEwyWVFXMUlsbjlrcWdLTU4yZDhGdzNnZVJzS21JOTkya3RlWTZzclRXamxPSjV4ZTlENmhnTzFOSjZZQXlxNmdTbGFHWWZhN3FpWWdTRWtITndzVEhTekFYelhDRTRJWVZKaU9kQ3hodHNGU0c2Nk05N3BEREdVT1dJYkMxQVk4SHYxQ25YbWtwV2xtUnh1LXZ6Q3ZFS0JLekdBaURacVBNZUhHTl94dVlGa3pKdWxIM3dfdlBEVWh2T3NZSVNhUFlPcXgxWQ?oc=5",
+            "published_at": "2027-01-01T15:21:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19086,
+          22.34248
+        ]
+      },
+      "properties": {
+        "id": "ea397d35bb3174ac",
+        "title": "黃大仙的士Tesla迎頭互撼　的士右車頭嚴重損毀機件外露",
+        "summary": "黃大仙今晚（1日）發生交通意外。晚上約9時，64歲姓張男子駕駛一輛的士，沿馬仔坑道南行，42歲姓梁男子則駕駛Tesla私家車沿相反方向行駛，兩車駛至 在Google 追蹤《香港01》 港聞 突發 黃大",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "黃大仙",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822600,
+        "hk80_easting": 837709,
+        "nearest_lamppost": "AF1960 (119m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60428135/黃大仙的士tesla迎頭互撼-的士右車頭嚴重損毀機件外露",
+        "published_at": "2027-01-01T15:10:08+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "黃大仙的士Tesla迎頭互撼　的士右車頭嚴重損毀機件外露",
+            "url": "https://www.hk01.com/突發/60428135/黃大仙的士tesla迎頭互撼-的士右車頭嚴重損毀機件外露",
+            "published_at": "2027-01-01T15:10:08+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
