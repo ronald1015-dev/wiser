@@ -1,11 +1,11 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-01T18:35:56.223396+00:00",
-    "total_records": 430,
-    "mapped_records": 286,
+    "generated_at": "2027-01-01T20:30:13.653107+00:00",
+    "total_records": 431,
+    "mapped_records": 287,
     "unmapped_records": 144,
-    "new_events": 0,
+    "new_events": 1,
     "merged_reports": 23,
     "ai_enabled": true
   },
@@ -8707,6 +8707,45 @@ window.WISER_NEWS_DATA = {
         "sources_list": [
           "on.cc 東網",
           "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.00148,
+          22.45779
+        ]
+      },
+      "properties": {
+        "id": "73b6e88d4a177001",
+        "title": "(有片) 天水圍車場火警焚5車揭貨櫃闢「鬼油」站檢3500公升電油- 香港 - 香港文匯報",
+        "summary": "(有片) 天水圍車場火警焚5車揭貨櫃闢「鬼油」站檢3500公升電油- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "天水圍",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 835379,
+        "hk80_easting": 818215,
+        "nearest_lamppost": "BD4375 (44m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LbzN4LU10WV92TmQ1Mm03Y1JTWFI4U09Ib0JDQXBzUTNWRm9DTWNLS1phTVJfbWtMSVRWdnZDT01UMmRPS25Hd1lJakZLNlRVajBHTW4yd0hMa0NhMnp0eVJNSmMzc2tIVS1hMy04ak5OVThqdTJz?oc=5",
+        "published_at": "2026-12-27T09:21:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "(有片) 天水圍車場火警焚5車揭貨櫃闢「鬼油」站檢3500公升電油- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LbzN4LU10WV92TmQ1Mm03Y1JTWFI4U09Ib0JDQXBzUTNWRm9DTWNLS1phTVJfbWtMSVRWdnZDT01UMmRPS25Hd1lJakZLNlRVajBHTW4yd0hMa0NhMnp0eVJNSmMzc2tIVS1hMy04ak5OVThqdTJz?oc=5",
+            "published_at": "2026-12-27T09:21:00+00:00",
+            "tier": "media"
+          }
         ]
       }
     },
