@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-01T12:43:08.929432+00:00",
-    "total_records": 427,
-    "mapped_records": 284,
+    "generated_at": "2027-01-01T14:43:51.256147+00:00",
+    "total_records": 428,
+    "mapped_records": 285,
     "unmapped_records": 143,
-    "new_events": 2,
-    "merged_reports": 26,
+    "new_events": 1,
+    "merged_reports": 24,
     "ai_enabled": true
   },
   "features": [
@@ -124,6 +124,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2027-01-01T10:11:00+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞"
         ]
       }
     },
@@ -5149,6 +5152,50 @@ window.WISER_NEWS_DATA = {
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "65ba9c6828feddaa",
+        "title": "違例斜坡工程仲疑似請 #黑工 全文：https://www.hk01.com/sns/article/60426700?utm_medium=Social&utm_source=fbpost&utm_campaign=news #飛鵝山 #護土牆 #屋宇署 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
+        "summary": "違例斜坡工程仲疑似請 #黑工 全文：https://www.hk01.com/sns/article/60426700?utm_medium=Social&utm_source=fbpost&utm_",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "media",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxPU3RWMkY0VXZIQkJIbVpCMnZQekc5anAxT0x2WU1PdHE3ZDN6T2UyV0hadktfLXBMekQ0amtKanA3cTVwWnhUN1ZIU21qSGRZaUtVdm1acVNRaEZValhmQWV5UlF3Q0E3UEtYd3Y3ajVmVm9VWm5maFUyNzJMRXd1S0RWRHZkRk1mM2pvcER2X2IxU0dzdkcyWlhLY0hyc2N4XzRJUExoVDZrekJHWlVlaURxa1JGZGl6WU0tX2xnTFR1UHI4TFZ4eVZnTjFfUGpQRlk5T3FHLUdhVWswbGNRQW5SUUdjWUJHU0FUeTk5SU9pRGFMeHZVNUZtbDlVVmFwXzRRX2NZUUFnR2NMaFZuN2lYbUlPTlNiOGFNWXZNZWwzMWZfTWx5alUwaW1ycWJ1cU5IVjExYnRiY2U3RHo4YWF6cFVXdklpMWJNRkR5NHJoWVpWOUc1dGRSQnlLcmsyM0N2QU41ZmtCSnBpTE45T1VRLUdyN0taQTVILWZ6R2lIWkZyQnU0a1dzY3k4YjJyOHRqajZKS0liTzlkeUF4QllaallmWF9TNDlaeHpoc2xMTWJuWWlHdFZza0k2ckdRNmZzQUJfR2N3Rmhld245VXkwRjYxeGZ4eUIzc25MSmhYd2VYRlFEaktHdHVlRUVwVDlPbTktOVlES1psVzhUZUpDM1pTck0xbmdpOUFySkxLMTd6ZTZWRUFTeDExTlljbHRKaWR4d3ZQem1hRmRYeWpJN0xwMGNJZUs5dGdmWnVRa0dHcjAxbE0zOF9LLUJoUnZXM2YtV3FHaXVnVkhZMjV4NDlKME1hdU1iQld0WkhZd3AwbW9Vb1M5OEJEd25ScEVXUzkyOTVvTmlFX2daMHA5bEVOUkFPM0pJVDBwc2NCNFQwOVp1Q0RqRnlHT0EtSll2VG9KNGI5ek9fMVdna0MzbEpxaWxVLXJN?oc=5",
+        "published_at": "2026-12-29T07:45:01+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "違例斜坡工程仲疑似請 #黑工 全文：https://www.hk01.com/sns/article/60426700?utm_medium=Social&utm_source=fbpost&utm_campaign=news #飛鵝山 #護土牆 #屋宇署 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxPU3RWMkY0VXZIQkJIbVpCMnZQekc5anAxT0x2WU1PdHE3ZDN6T2UyV0hadktfLXBMekQ0amtKanA3cTVwWnhUN1ZIU21qSGRZaUtVdm1acVNRaEZValhmQWV5UlF3Q0E3UEtYd3Y3ajVmVm9VWm5maFUyNzJMRXd1S0RWRHZkRk1mM2pvcER2X2IxU0dzdkcyWlhLY0hyc2N4XzRJUExoVDZrekJHWlVlaURxa1JGZGl6WU0tX2xnTFR1UHI4TFZ4eVZnTjFfUGpQRlk5T3FHLUdhVWswbGNRQW5SUUdjWUJHU0FUeTk5SU9pRGFMeHZVNUZtbDlVVmFwXzRRX2NZUUFnR2NMaFZuN2lYbUlPTlNiOGFNWXZNZWwzMWZfTWx5alUwaW1ycWJ1cU5IVjExYnRiY2U3RHo4YWF6cFVXdklpMWJNRkR5NHJoWVpWOUc1dGRSQnlLcmsyM0N2QU41ZmtCSnBpTE45T1VRLUdyN0taQTVILWZ6R2lIWkZyQnU0a1dzY3k4YjJyOHRqajZKS0liTzlkeUF4QllaallmWF9TNDlaeHpoc2xMTWJuWWlHdFZza0k2ckdRNmZzQUJfR2N3Rmhld245VXkwRjYxeGZ4eUIzc25MSmhYd2VYRlFEaktHdHVlRUVwVDlPbTktOVlES1psVzhUZUpDM1pTck0xbmdpOUFySkxLMTd6ZTZWRUFTeDExTlljbHRKaWR4d3ZQem1hRmRYeWpJN0xwMGNJZUs5dGdmWnVRa0dHcjAxbE0zOF9LLUJoUnZXM2YtV3FHaXVnVkhZMjV4NDlKME1hdU1iQld0WkhZd3AwbW9Vb1M5OEJEd25ScEVXUzkyOTVvTmlFX2daMHA5bEVOUkFPM0pJVDBwc2NCNFQwOVp1Q0RqRnlHT0EtSll2VG9KNGI5ek9fMVdna0MzbEpxaWxVLXJN?oc=5",
+            "published_at": "2026-12-28T16:58:53+00:00",
+            "tier": "social"
+          },
+          {
+            "source": "Now 新聞",
+            "title": "飛鵝山護土牆山泥傾瀉疑黑工亡　屋宇署指工程違例",
+            "url": "https://news.now.com/home/local/player?newsId=674845",
+            "published_at": "2026-12-28T15:39:32+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Facebook 公開貼文",
+          "Now 新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -5821,50 +5868,6 @@ window.WISER_NEWS_DATA = {
         ],
         "sources_list": [
           "TVB 無綫新聞",
-          "Now 新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "65ba9c6828feddaa",
-        "title": "違例斜坡工程仲疑似請 #黑工 全文：https://www.hk01.com/sns/article/60426700?utm_medium=Social&utm_source=fbpost&utm_campaign=news #飛鵝山 #護土牆 #屋宇署 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-        "summary": "違例斜坡工程仲疑似請 #黑工 全文：https://www.hk01.com/sns/article/60426700?utm_medium=Social&utm_source=fbpost&utm_",
-        "category": "slope",
-        "priority": "P1",
-        "department": "土木工程拓展署 (CEDD)",
-        "location_name": "",
-        "has_location": false,
-        "loc_precision": "district",
-        "hk80_northing": null,
-        "hk80_easting": null,
-        "nearest_lamppost": "",
-        "source": "Facebook 公開貼文",
-        "source_tier": "media",
-        "has_social": true,
-        "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxPU3RWMkY0VXZIQkJIbVpCMnZQekc5anAxT0x2WU1PdHE3ZDN6T2UyV0hadktfLXBMekQ0amtKanA3cTVwWnhUN1ZIU21qSGRZaUtVdm1acVNRaEZValhmQWV5UlF3Q0E3UEtYd3Y3ajVmVm9VWm5maFUyNzJMRXd1S0RWRHZkRk1mM2pvcER2X2IxU0dzdkcyWlhLY0hyc2N4XzRJUExoVDZrekJHWlVlaURxa1JGZGl6WU0tX2xnTFR1UHI4TFZ4eVZnTjFfUGpQRlk5T3FHLUdhVWswbGNRQW5SUUdjWUJHU0FUeTk5SU9pRGFMeHZVNUZtbDlVVmFwXzRRX2NZUUFnR2NMaFZuN2lYbUlPTlNiOGFNWXZNZWwzMWZfTWx5alUwaW1ycWJ1cU5IVjExYnRiY2U3RHo4YWF6cFVXdklpMWJNRkR5NHJoWVpWOUc1dGRSQnlLcmsyM0N2QU41ZmtCSnBpTE45T1VRLUdyN0taQTVILWZ6R2lIWkZyQnU0a1dzY3k4YjJyOHRqajZKS0liTzlkeUF4QllaallmWF9TNDlaeHpoc2xMTWJuWWlHdFZza0k2ckdRNmZzQUJfR2N3Rmhld245VXkwRjYxeGZ4eUIzc25MSmhYd2VYRlFEaktHdHVlRUVwVDlPbTktOVlES1psVzhUZUpDM1pTck0xbmdpOUFySkxLMTd6ZTZWRUFTeDExTlljbHRKaWR4d3ZQem1hRmRYeWpJN0xwMGNJZUs5dGdmWnVRa0dHcjAxbE0zOF9LLUJoUnZXM2YtV3FHaXVnVkhZMjV4NDlKME1hdU1iQld0WkhZd3AwbW9Vb1M5OEJEd25ScEVXUzkyOTVvTmlFX2daMHA5bEVOUkFPM0pJVDBwc2NCNFQwOVp1Q0RqRnlHT0EtSll2VG9KNGI5ek9fMVdna0MzbEpxaWxVLXJN?oc=5",
-        "published_at": "2026-12-28T16:58:53+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "Facebook 公開貼文",
-            "title": "違例斜坡工程仲疑似請 #黑工 全文：https://www.hk01.com/sns/article/60426700?utm_medium=Social&utm_source=fbpost&utm_campaign=news #飛鵝山 #護土牆 #屋宇署 #01突發 #01新聞 #香港01 -------------------------------------------------- 睇高畫質、流暢直播，下載香港01 APP ➤https://hk01.app.link/AFu7F8I2MO 報料請致電／WhatsApp 「01線報」：(852) 6511 0101 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxPU3RWMkY0VXZIQkJIbVpCMnZQekc5anAxT0x2WU1PdHE3ZDN6T2UyV0hadktfLXBMekQ0amtKanA3cTVwWnhUN1ZIU21qSGRZaUtVdm1acVNRaEZValhmQWV5UlF3Q0E3UEtYd3Y3ajVmVm9VWm5maFUyNzJMRXd1S0RWRHZkRk1mM2pvcER2X2IxU0dzdkcyWlhLY0hyc2N4XzRJUExoVDZrekJHWlVlaURxa1JGZGl6WU0tX2xnTFR1UHI4TFZ4eVZnTjFfUGpQRlk5T3FHLUdhVWswbGNRQW5SUUdjWUJHU0FUeTk5SU9pRGFMeHZVNUZtbDlVVmFwXzRRX2NZUUFnR2NMaFZuN2lYbUlPTlNiOGFNWXZNZWwzMWZfTWx5alUwaW1ycWJ1cU5IVjExYnRiY2U3RHo4YWF6cFVXdklpMWJNRkR5NHJoWVpWOUc1dGRSQnlLcmsyM0N2QU41ZmtCSnBpTE45T1VRLUdyN0taQTVILWZ6R2lIWkZyQnU0a1dzY3k4YjJyOHRqajZKS0liTzlkeUF4QllaallmWF9TNDlaeHpoc2xMTWJuWWlHdFZza0k2ckdRNmZzQUJfR2N3Rmhld245VXkwRjYxeGZ4eUIzc25MSmhYd2VYRlFEaktHdHVlRUVwVDlPbTktOVlES1psVzhUZUpDM1pTck0xbmdpOUFySkxLMTd6ZTZWRUFTeDExTlljbHRKaWR4d3ZQem1hRmRYeWpJN0xwMGNJZUs5dGdmWnVRa0dHcjAxbE0zOF9LLUJoUnZXM2YtV3FHaXVnVkhZMjV4NDlKME1hdU1iQld0WkhZd3AwbW9Vb1M5OEJEd25ScEVXUzkyOTVvTmlFX2daMHA5bEVOUkFPM0pJVDBwc2NCNFQwOVp1Q0RqRnlHT0EtSll2VG9KNGI5ek9fMVdna0MzbEpxaWxVLXJN?oc=5",
-            "published_at": "2026-12-28T16:58:53+00:00",
-            "tier": "social"
-          },
-          {
-            "source": "Now 新聞",
-            "title": "飛鵝山護土牆山泥傾瀉疑黑工亡　屋宇署指工程違例",
-            "url": "https://news.now.com/home/local/player?newsId=674845",
-            "published_at": "2026-12-28T15:39:32+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "Facebook 公開貼文",
           "Now 新聞"
         ]
       }
@@ -17292,6 +17295,45 @@ window.WISER_NEWS_DATA = {
             "title": "警員紅磡查交通意外 檢拾雪糕筒時遭貨車撞斃 - TVB",
             "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPb251aGlCOW5qSmt2VkxMbGcwLThSaGJDd3FPQ2ltSTc5WjRmcVdzSzRhb1M4WFZ3Z2lpWEFFeV9WVzBTc0c4NFJpOVhGZFFsSzJUODhQdEdaLXZDSTloRmJoVklWdDQzbkNtVjZ1bnVXaGxSS05kelhrRWNpQzFmY0FpWHlJTFZLcnFBRHRkc29RZUt3WGlqV1NQMGlLaHFOWVhzNkxSaU5Nc3Blb0g5Ukp2aGhOQnZ2d05ubk1xbll3alkzS0hjdVZmT0lSWHZDRVpQcmlieWJIQWdJUS1McXBONWQ5MjBDY1dMTDhjT29iTFFUeTVwWFd6UTdTMlhhWV9EclJBRC1MZ0dwU1IyS2pjd0thMGNnM2ZkNEpsNmhzTXJvY2dGUTdKeDdLZmd1b0M4REx3?oc=5",
             "published_at": "2018-03-21T07:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18743,
+          22.31199
+        ]
+      },
+      "properties": {
+        "id": "59aab3a8f7e87b4b",
+        "title": "馬頭圍道3周爆2次水管水務署指水管老化 - TVB",
+        "summary": "馬頭圍道3周爆2次水管水務署指水管老化 &nbsp;&nbsp; TVB",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "馬頭圍道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 819223,
+        "hk80_easting": 837356,
+        "nearest_lamppost": "AB2613 (50m)",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOR21UQ3UxYjRYV1h4aFEyZGFyZENQVkFScTlwSDd5Z1hUaFVmOEJCZy1ZVUlhTm81cmJaU01PVmhweml0Q1R6N3VCU1NiVXluSEE4cHpLNkxFd1pSWmd0RXNUZE5qMjAzVlNWQjlDUGhiZHB5SDFIWlpyYkkzcERtOHVPOWw5OEtyR0N3S2RPM0o5cG9iZWRUdW9kRE5NSU16WUVpQTh1VXFzVW1HcHBxczluWFFTWUNfOWRmQjlDMlpZb0M1WEVaWnVmY2tzeWc4MnJNalhrTnduay1UMHJaQno3aVRsZ3dTczhmamNzVDZiam0tOUpsZGNFam1rdEFZNDVZZ1pfSUI1Vl9FUzVXRmJ2ZFNDQQ?oc=5",
+        "published_at": "2013-10-02T07:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "馬頭圍道3周爆2次水管水務署指水管老化 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOR21UQ3UxYjRYV1h4aFEyZGFyZENQVkFScTlwSDd5Z1hUaFVmOEJCZy1ZVUlhTm81cmJaU01PVmhweml0Q1R6N3VCU1NiVXluSEE4cHpLNkxFd1pSWmd0RXNUZE5qMjAzVlNWQjlDUGhiZHB5SDFIWlpyYkkzcERtOHVPOWw5OEtyR0N3S2RPM0o5cG9iZWRUdW9kRE5NSU16WUVpQTh1VXFzVW1HcHBxczluWFFTWUNfOWRmQjlDMlpZb0M1WEVaWnVmY2tzeWc4MnJNalhrTnduay1UMHJaQno3aVRsZ3dTczhmamNzVDZiam0tOUpsZGNFam1rdEFZNDVZZ1pfSUI1Vl9FUzVXRmJ2ZFNDQQ?oc=5",
+            "published_at": "2013-10-02T07:00:00+00:00",
             "tier": "media"
           }
         ]
