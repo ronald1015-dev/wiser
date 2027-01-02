@@ -1,15 +1,143 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-02T00:40:35.100650+00:00",
-    "total_records": 440,
-    "mapped_records": 294,
+    "generated_at": "2027-01-02T02:40:59.038844+00:00",
+    "total_records": 443,
+    "mapped_records": 297,
     "unmapped_records": 146,
-    "new_events": 8,
-    "merged_reports": 23,
+    "new_events": 3,
+    "merged_reports": 20,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16546,
+          22.27417
+        ]
+      },
+      "properties": {
+        "id": "78dd516c84986626",
+        "title": "中半山堅尼地道小巴翻側 來回行車線一度受阻",
+        "summary": "中半山堅尼地道小巴翻側 來回行車線一度受阻",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "半山堅尼地道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 815036,
+        "hk80_easting": 835092,
+        "nearest_lamppost": "40264 (81m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102085241353-0102_00822_001.html",
+        "published_at": "2027-01-02T02:40:25.464838+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "中半山堅尼地道小巴翻側 來回行車線一度受阻",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102085241353-0102_00822_001.html",
+            "published_at": "2027-01-02T02:40:25.464838+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "中環堅尼地道專線小巴撞壆翻側　來往行車線一度受阻",
+            "url": "https://www.hk01.com/突發/60428184/中環堅尼地道專線小巴撞壆翻側-來往行車線一度受阻",
+            "published_at": "2027-01-02T01:19:02+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.10589,
+          22.34243
+        ]
+      },
+      "properties": {
+        "id": "608b7a7c43254e04",
+        "title": "青衣金屬廠踩單車男工 被吊臂貨車撞倒輾過重創送院不治",
+        "summary": "青衣金屬廠踩單車男工 被吊臂貨車撞倒輾過重創送院不治",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "青衣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822596,
+        "hk80_easting": 828956,
+        "nearest_lamppost": "GC1268 (129m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102083503601-0102_00822_001.html",
+        "published_at": "2027-01-02T02:40:25.464748+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "青衣金屬廠踩單車男工 被吊臂貨車撞倒輾過重創送院不治",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102083503601-0102_00822_001.html",
+            "published_at": "2027-01-02T02:40:25.464748+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18771,
+          22.453
+        ]
+      },
+      "properties": {
+        "id": "ea68f56853d3c9cc",
+        "title": "陳國基：正籌辦慶回歸30周年活動 未來重點聚焦五個發展方向",
+        "summary": "政務司司長陳國基表示，踏入2027年，迎來香港特區成立30周年的重要歷史時刻。由他擔任主席的督導委員會正籌辦一系列活動，慶祝回歸祖國30周年，展示香港在 「一國兩制」 下的獨特優勢及璀璨前景。 陳國基",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "略定位升級為十大中心",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 834838,
+        "hk80_easting": 837383,
+        "nearest_lamppost": "EA7492 (62m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883743-20270102.htm",
+        "published_at": "2027-01-02T01:52:19+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "陳國基：正籌辦慶回歸30周年活動 未來重點聚焦五個發展方向",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883743-20270102.htm",
+            "published_at": "2027-01-02T01:52:19+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -37,7 +165,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102071021850-0102_00822_001.html",
         "published_at": "2027-01-02T00:39:37.444538+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -52,11 +180,19 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.hk01.com/突發/60428176/有片-青衣水泥廠冒濃煙傳巨響惹爆炸疑雲-警調查後列誤會",
             "published_at": "2027-01-01T23:25:45+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "青衣水泥廠驚傳爆炸聲濃煙沖天 惹火警驚魂 調查後列誤會",
+            "url": "https://hk.news.yahoo.com/%E9%9D%92%E8%A1%A3%E6%B0%B4%E6%B3%A5%E5%BB%A0%E9%A9%9A%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2%E6%BF%83%E7%85%99%E6%B2%96%E5%A4%A9-%E6%83%B9%E7%81%AB%E8%AD%A6%E9%A9%9A%E9%AD%82-%E8%AA%BF%E6%9F%A5%E5%BE%8C%E5%88%97%E8%AA%A4%E6%9C%83-010642301.html",
+            "published_at": "2027-01-01T17:06:42+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "on.cc 東網",
-          "HK01 香港01"
+          "HK01 香港01",
+          "Yahoo 香港新聞"
         ]
       }
     },
