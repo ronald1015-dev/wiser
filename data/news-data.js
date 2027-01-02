@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-02T14:29:10.689829+00:00",
+    "generated_at": "2027-01-02T16:29:42.478425+00:00",
     "total_records": 461,
     "mapped_records": 312,
     "unmapped_records": 149,
-    "new_events": 2,
-    "merged_reports": 34,
+    "new_events": 0,
+    "merged_reports": 35,
     "ai_enabled": true
   },
   "features": [
@@ -36,8 +36,8 @@ window.WISER_NEWS_DATA = {
         "source_tier": "media",
         "has_social": false,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102210116767-0102_00822_001.html",
-        "published_at": "2027-01-02T14:28:15.315276+00:00",
-        "report_count": 2,
+        "published_at": "2027-01-02T14:45:11+00:00",
+        "report_count": 4,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -52,11 +52,27 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.hk01.com/突發/60428315/尖沙咀諾士佛臺酒吧起火冒濃煙-消防拖喉救熄",
             "published_at": "2027-01-02T12:35:04+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Google News HK",
+            "title": "尖沙咀諾士佛臺一酒吧發生火警- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QZEdvVmR5OEFQTFNmVFRsbDM3VFkwenV5ZkZlOHhob0lWZHV2THBLc1dodFE2VEpVS2NzelQ2Z2NCbVlUV2J6dmh6el9sOUFPM0FkOTBtSEJ5MFpVU3c2SzlYT0ptUm9oOW9GV1YxVF91WG05LUJF?oc=5",
+            "published_at": "2027-01-02T14:45:11+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "尖沙咀諾士佛臺有酒吧起火無人傷",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883795-20270102.htm",
+            "published_at": "2027-01-02T13:41:38+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "on.cc 東網",
-          "HK01 香港01"
+          "HK01 香港01",
+          "Google News HK",
+          "RTHK 本地新聞"
         ]
       }
     },
