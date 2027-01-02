@@ -1,15 +1,170 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-02T12:36:04.296887+00:00",
-    "total_records": 459,
-    "mapped_records": 310,
+    "generated_at": "2027-01-02T14:29:10.689829+00:00",
+    "total_records": 461,
+    "mapped_records": 312,
     "unmapped_records": 149,
-    "new_events": 0,
+    "new_events": 2,
     "merged_reports": 34,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.29742
+        ]
+      },
+      "properties": {
+        "id": "86d7d5d4ee303f05",
+        "title": "尖沙咀酒吧炸爐起火 人員救熄無人受傷",
+        "summary": "尖沙咀酒吧炸爐起火 人員救熄無人受傷",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "尖沙咀",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817609,
+        "hk80_easting": 835786,
+        "nearest_lamppost": "DF2052 (39m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102210116767-0102_00822_001.html",
+        "published_at": "2027-01-02T14:28:15.315276+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "尖沙咀酒吧炸爐起火 人員救熄無人受傷",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102210116767-0102_00822_001.html",
+            "published_at": "2027-01-02T14:28:15.315276+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "尖沙咀諾士佛臺酒吧起火冒濃煙　消防拖喉救熄",
+            "url": "https://www.hk01.com/突發/60428315/尖沙咀諾士佛臺酒吧起火冒濃煙-消防拖喉救熄",
+            "published_at": "2027-01-02T12:35:04+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12831,
+          22.34573
+        ]
+      },
+      "properties": {
+        "id": "1fcae8f89445e3db",
+        "title": "祖堯邨單位起火無人傷",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌祖堯邨電毯疑短路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 822960,
+        "hk80_easting": 831265,
+        "nearest_lamppost": "FB7522 (24m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=675340",
+        "published_at": "2027-01-02T13:41:38+00:00",
+        "report_count": 4,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "祖堯邨單位起火無人傷",
+            "url": "https://news.now.com/home/local/player?newsId=675340",
+            "published_at": "2027-01-02T00:15:24+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "葵涌祖堯邨有單位起火無人受傷 初步相信因電熱毯導致 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQbE8yUEdhcURfeXJQeXRFWWxUdFpqWUd1eDd5OUF4TVhjSlB6b2xSakZVekMyT0xIRHV0Yjh1NlFiTjIwNkhybkFQaUIzSXJpVzYxN2x0a1RSMEN1YVZtcmwxdzBmMlpFa0dKZ2tORGhmVjFzWDJscmpQTzI1X0tHNTZDSW1nNHlBN0xFWTdPYWU5NVY3c2JJbGNPWkxEOTg5azdubFh1ejBfWkFONUhURjhCV0M0cnQyYUhtWDl2YlF2MzJvSU1tdG9xV3dnNFE5OTNvdTNOakNrN3JTNlJ0NkE2WGtSdjdpZjRoOWM5OXU0NVljQmhIRFFjeGVsbFgtRVI5VGxGSGFIWTBTWXA2Wl9ha2NoQ0VKbHFpVDgyaDA2TDBabmU1bzFwaTVFOG8xY0dMellYemF3b2FaWERHTjcweWhTbXNVSFFlVm1GVlRjTnJqd0xkck5fX3Vtby1KbmFIUWlvRQ?oc=5",
+            "published_at": "2027-01-01T23:31:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜葵涌祖堯邨電毯疑過熱起火　住戶帶同母親女兒等走火警",
+            "url": "https://www.hk01.com/突發/60428174/有片-葵涌祖堯邨電毯疑過熱起火-住戶帶同母親女兒等走火警",
+            "published_at": "2027-01-01T23:07:48+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "葵涌祖堯邨電暖氈疑過熱起火 70人一度疏散無人傷",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883754-20270102.htm",
+            "published_at": "2027-01-02T03:25:21+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Now 新聞",
+          "TVB 無綫新聞",
+          "HK01 香港01",
+          "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.14921,
+          22.28667
+        ]
+      },
+      "properties": {
+        "id": "0809447b62b59532",
+        "title": "文武廟辦文昌啟智禮派Offer God福物　人龍一度長達300米延至PMQ",
+        "summary": "正值年尾還神「旺季」，被譽為「仙界勞工處」、位於上環的文武廟連日出現排隊人龍，早已引來網上熱議，今午（2日）廟方舉行一年一度「文昌啟智禮」 在Google 追蹤《香港01》 港聞 社會新聞 文武廟辦文",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "上環",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 816420,
+        "hk80_easting": 833417,
+        "nearest_lamppost": "24643 (15m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/社會新聞/60428312/文武廟辦文昌啟智禮派offer-god福物-人龍一度長達300米延至pmq",
+        "published_at": "2027-01-02T12:39:39+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "文武廟辦文昌啟智禮派Offer God福物　人龍一度長達300米延至PMQ",
+            "url": "https://www.hk01.com/社會新聞/60428312/文武廟辦文昌啟智禮派offer-god福物-人龍一度長達300米延至pmq",
+            "published_at": "2027-01-02T12:39:39+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -34,10 +189,10 @@
         "nearest_lamppost": "GC1268 (129m)",
         "source": "政府新聞公報",
         "source_tier": "media",
-        "has_social": false,
+        "has_social": true,
         "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200365.htm",
         "published_at": "2027-01-02T08:59:44+00:00",
-        "report_count": 2,
+        "report_count": 3,
         "reports": [
           {
             "source": "政府新聞公報",
@@ -52,11 +207,19 @@
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1883765-20270102.htm",
             "published_at": "2027-01-02T07:16:22+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【 遇到交通意外一定要報警？🤔 】 遇到交通意外🚗第一時間都會諗住報警，但原來有啲情況係毋須報警㗎💡！你哋又知唔知有咩係例外呢？ 今集一於等Felix Sir去訪問吓🎤街坊，睇吓佢哋遇到交通意外會點處理啦💪🏻！ #交通意外 #報警 #香港警察 #HongKongPolice - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02SzlSTzRTakdYSjhSUlpBeWJVc2hkQzhnaHRnZU9YTHY1YWRmRXo5QkJWOTBidVF2WldsYWdzYXZvWVFzMGlRaEVMYURLSUhvYzNmSjBn?oc=5",
+            "published_at": "2027-01-02T03:55:04+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
           "政府新聞公報",
-          "RTHK 本地新聞"
+          "RTHK 本地新聞",
+          "Instagram 公開貼文"
         ]
       }
     },
@@ -573,72 +736,6 @@
         "sources_list": [
           "HK01 香港01",
           "香港基建工程新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.12831,
-          22.34573
-        ]
-      },
-      "properties": {
-        "id": "1fcae8f89445e3db",
-        "title": "祖堯邨單位起火無人傷",
-        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "葵涌祖堯邨電毯疑短路",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 822960,
-        "hk80_easting": 831265,
-        "nearest_lamppost": "FB7522 (24m)",
-        "source": "Now 新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.now.com/home/local/player?newsId=675340",
-        "published_at": "2027-01-02T03:25:21+00:00",
-        "report_count": 4,
-        "reports": [
-          {
-            "source": "Now 新聞",
-            "title": "祖堯邨單位起火無人傷",
-            "url": "https://news.now.com/home/local/player?newsId=675340",
-            "published_at": "2027-01-02T00:15:24+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "TVB 無綫新聞",
-            "title": "葵涌祖堯邨有單位起火無人受傷 初步相信因電熱毯導致 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQbE8yUEdhcURfeXJQeXRFWWxUdFpqWUd1eDd5OUF4TVhjSlB6b2xSakZVekMyT0xIRHV0Yjh1NlFiTjIwNkhybkFQaUIzSXJpVzYxN2x0a1RSMEN1YVZtcmwxdzBmMlpFa0dKZ2tORGhmVjFzWDJscmpQTzI1X0tHNTZDSW1nNHlBN0xFWTdPYWU5NVY3c2JJbGNPWkxEOTg5azdubFh1ejBfWkFONUhURjhCV0M0cnQyYUhtWDl2YlF2MzJvSU1tdG9xV3dnNFE5OTNvdTNOakNrN3JTNlJ0NkE2WGtSdjdpZjRoOWM5OXU0NVljQmhIRFFjeGVsbFgtRVI5VGxGSGFIWTBTWXA2Wl9ha2NoQ0VKbHFpVDgyaDA2TDBabmU1bzFwaTVFOG8xY0dMellYemF3b2FaWERHTjcweWhTbXNVSFFlVm1GVlRjTnJqd0xkck5fX3Vtby1KbmFIUWlvRQ?oc=5",
-            "published_at": "2027-01-01T23:31:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "有片｜葵涌祖堯邨電毯疑過熱起火　住戶帶同母親女兒等走火警",
-            "url": "https://www.hk01.com/突發/60428174/有片-葵涌祖堯邨電毯疑過熱起火-住戶帶同母親女兒等走火警",
-            "published_at": "2027-01-01T23:07:48+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "RTHK 本地新聞",
-            "title": "葵涌祖堯邨電暖氈疑過熱起火 70人一度疏散無人傷",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883754-20270102.htm",
-            "published_at": "2027-01-02T03:25:21+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "Now 新聞",
-          "TVB 無綫新聞",
-          "HK01 香港01",
-          "RTHK 本地新聞"
         ]
       }
     },
