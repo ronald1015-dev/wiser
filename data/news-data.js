@@ -1,15 +1,195 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-01T22:29:02.998628+00:00",
-    "total_records": 432,
-    "mapped_records": 288,
-    "unmapped_records": 144,
-    "new_events": 1,
-    "merged_reports": 22,
+    "generated_at": "2027-01-02T00:40:35.100650+00:00",
+    "total_records": 440,
+    "mapped_records": 294,
+    "unmapped_records": 146,
+    "new_events": 8,
+    "merged_reports": 23,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.10589,
+          22.34243
+        ]
+      },
+      "properties": {
+        "id": "888b2de975d72db9",
+        "title": "青衣水泥廠驚傳爆炸聲濃煙沖天 惹火警驚魂 調查後列誤會",
+        "summary": "青衣水泥廠驚傳爆炸聲濃煙沖天 惹火警驚魂 調查後列誤會",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "青衣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822596,
+        "hk80_easting": 828956,
+        "nearest_lamppost": "GC1268 (129m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102071021850-0102_00822_001.html",
+        "published_at": "2027-01-02T00:39:37.444538+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "青衣水泥廠驚傳爆炸聲濃煙沖天 惹火警驚魂 調查後列誤會",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102071021850-0102_00822_001.html",
+            "published_at": "2027-01-02T00:39:37.444538+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "有片︱青衣水泥廠冒濃煙傳巨響惹爆炸疑雲　警調查後列誤會",
+            "url": "https://www.hk01.com/突發/60428176/有片-青衣水泥廠冒濃煙傳巨響惹爆炸疑雲-警調查後列誤會",
+            "published_at": "2027-01-01T23:25:45+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.10589,
+          22.34243
+        ]
+      },
+      "properties": {
+        "id": "622e621b4ca9b660",
+        "title": "警方接報指青衣水泥廠起火 到場證實卸載水泥掀起塵埃",
+        "summary": "警方早上7時許接報，青衣担杆山路100號一間水泥廠懷疑發生火警，冒出大量濃煙並傳出爆炸聲，消防到場。 事後其後證實是誤會，警方表示，相信是現場卸載水泥掀起大量塵埃，事件中無人受傷。 編輯：汪溟曦",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "青衣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822596,
+        "hk80_easting": 828956,
+        "nearest_lamppost": "GC1268 (129m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883737-20270102.htm",
+        "published_at": "2027-01-02T00:22:34+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "警方接報指青衣水泥廠起火 到場證實卸載水泥掀起塵埃",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883737-20270102.htm",
+            "published_at": "2027-01-02T00:22:34+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12831,
+          22.34573
+        ]
+      },
+      "properties": {
+        "id": "1fcae8f89445e3db",
+        "title": "祖堯邨單位起火無人傷",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌祖堯邨",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 822960,
+        "hk80_easting": 831265,
+        "nearest_lamppost": "FB7522 (24m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=675340",
+        "published_at": "2027-01-02T00:15:24+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "祖堯邨單位起火無人傷",
+            "url": "https://news.now.com/home/local/player?newsId=675340",
+            "published_at": "2027-01-02T00:15:24+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "葵涌祖堯邨有單位起火無人受傷 初步相信因電熱毯導致 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQbE8yUEdhcURfeXJQeXRFWWxUdFpqWUd1eDd5OUF4TVhjSlB6b2xSakZVekMyT0xIRHV0Yjh1NlFiTjIwNkhybkFQaUIzSXJpVzYxN2x0a1RSMEN1YVZtcmwxdzBmMlpFa0dKZ2tORGhmVjFzWDJscmpQTzI1X0tHNTZDSW1nNHlBN0xFWTdPYWU5NVY3c2JJbGNPWkxEOTg5azdubFh1ejBfWkFONUhURjhCV0M0cnQyYUhtWDl2YlF2MzJvSU1tdG9xV3dnNFE5OTNvdTNOakNrN3JTNlJ0NkE2WGtSdjdpZjRoOWM5OXU0NVljQmhIRFFjeGVsbFgtRVI5VGxGSGFIWTBTWXA2Wl9ha2NoQ0VKbHFpVDgyaDA2TDBabmU1bzFwaTVFOG8xY0dMellYemF3b2FaWERHTjcweWhTbXNVSFFlVm1GVlRjTnJqd0xkck5fX3Vtby1KbmFIUWlvRQ?oc=5",
+            "published_at": "2027-01-01T23:31:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜葵涌祖堯邨電毯疑過熱起火　住戶帶同母親女兒等走火警",
+            "url": "https://www.hk01.com/突發/60428174/有片-葵涌祖堯邨電毯疑過熱起火-住戶帶同母親女兒等走火警",
+            "published_at": "2027-01-01T23:07:48+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Now 新聞",
+          "TVB 無綫新聞",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "a2de4bfe09932386",
+        "title": "美歐多地受風暴吹襲 加州多區有山泥傾瀉及嚴重水浸 - TVB",
+        "summary": "美歐多地受風暴吹襲 加州多區有山泥傾瀉及嚴重水浸 &nbsp;&nbsp; TVB",
+        "category": "flooding",
+        "priority": "P1",
+        "department": "渠務署 (DSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "TVB 無綫新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOX1RWbjhGZVlSZ1BPQUkzUkV2RE9xbktVQkk2YUJnSkV2ZGk0Y1FRTEh5T3R5X0VOa0RpVDJCUHk0azRmYWlIS1Itd2VfYkpxNmNLNlB5SG9sb0FvRkxXNVg3bDVsby1xbE5id3ZmRXppY25mTGd1SGZyYW1OajVqb3BTOF9NNEtkcnVvcG1rbDNLWUhBQjJydWt5b29MUjJTT2N6alJWaGwwbW5EVnRVNVlNMnQwaFAzUUhkRDBzazNoSml4NVFQeG43OVI4Mzh3Y0Y3QlYzWDdLMmo3MFJhZDRVUkZ0VzZQdFdHMWVYSzlaX1A0clBQYnRqQ200azNTX3hUbm14Z0NpSTU4QkR3TlNKb1pSX2tKWFZxUm5iRFZwaDdyMFl5aW1tdlNhdWFvUUJRREJxTUh6SVRoeUp2aWFpY3FUcENXckZyWk53dnN3Wm45WXo4VThZZw?oc=5",
+        "published_at": "2027-01-01T23:24:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "TVB 無綫新聞",
+            "title": "美歐多地受風暴吹襲 加州多區有山泥傾瀉及嚴重水浸 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOX1RWbjhGZVlSZ1BPQUkzUkV2RE9xbktVQkk2YUJnSkV2ZGk0Y1FRTEh5T3R5X0VOa0RpVDJCUHk0azRmYWlIS1Itd2VfYkpxNmNLNlB5SG9sb0FvRkxXNVg3bDVsby1xbE5id3ZmRXppY25mTGd1SGZyYW1OajVqb3BTOF9NNEtkcnVvcG1rbDNLWUhBQjJydWt5b29MUjJTT2N6alJWaGwwbW5EVnRVNVlNMnQwaFAzUUhkRDBzazNoSml4NVFQeG43OVI4Mzh3Y0Y3QlYzWDdLMmo3MFJhZDRVUkZ0VzZQdFdHMWVYSzlaX1A0clBQYnRqQ200azNTX3hUbm14Z0NpSTU4QkR3TlNKb1pSX2tKWFZxUm5iRFZwaDdyMFl5aW1tdlNhdWFvUUJRREJxTUh6SVRoeUp2aWFpY3FUcENXckZyWk53dnN3Wm45WXo4VThZZw?oc=5",
+            "published_at": "2027-01-01T23:24:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -116,6 +296,39 @@ window.WISER_NEWS_DATA = {
             "title": "黃大仙的士Tesla迎頭互撼　的士右車頭嚴重損毀機件外露",
             "url": "https://www.hk01.com/突發/60428135/黃大仙的士tesla迎頭互撼-的士右車頭嚴重損毀機件外露",
             "published_at": "2027-01-01T15:10:08+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "464918c127233a4b",
+        "title": "台中市新社區香菇寮發生火警 - hkcna.hk",
+        "summary": "台中市新社區香菇寮發生火警 &nbsp;&nbsp; hkcna.hk",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yUE9wRm53U2ZJVHZ6NUdCa0ZRR3FUY3FZaGwxa3NsaUJZVWxqbDA5NUowUEIwU1RkTXBpSlpzZkplM0g0RkV6Vlh3dGxqX0xkU09BOGNCTzFfbk4td3E1aVo0UERXUHo3UWVFUkV1SQ?oc=5",
+        "published_at": "2027-01-01T12:48:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "台中市新社區香菇寮發生火警 - hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yUE9wRm53U2ZJVHZ6NUdCa0ZRR3FUY3FZaGwxa3NsaUJZVWxqbDA5NUowUEIwU1RkTXBpSlpzZkplM0g0RkV6Vlh3dGxqX0xkU09BOGNCTzFfbk4td3E1aVo0UERXUHo3UWVFUkV1SQ?oc=5",
+            "published_at": "2027-01-01T12:48:00+00:00",
             "tier": "media"
           }
         ]
@@ -15157,6 +15370,45 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.11825,
+          22.40597
+        ]
+      },
+      "properties": {
+        "id": "4ff0e9c37ecc6bb7",
+        "title": "大帽山結霜封路小兒科？回顧香港寒冬「冷」知識：試過4次落雪！曾經最凍負6度 - 橙新聞",
+        "summary": "大帽山結霜封路小兒科？回顧香港寒冬「冷」知識：試過4次落雪！曾經最凍負6度 &nbsp;&nbsp; 橙新聞",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "大帽山結霜封路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 829632,
+        "hk80_easting": 830232,
+        "nearest_lamppost": "",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQN1NrSmRtVlFWZjdZcUNpaGpOYUxiUkluUHNWZ01OdVpMUTlmeWh6bUtFVE53bklmWDB2SEVCN2pXcW9VRUtPXzNBM1hVWWNrYzBLSTR1U1R2REhITE1XdlZuUmFvaXhkRW84RkdlYklQWHBaQXBRQWxjV3B2d21heHFxVjRLMkYzdENicjY2ZS1CblBTOWJoQUZMWWw3VnVrOXRodEZhSXdCTFpvdGtnQjhkaUFEa1FJSFdINmpHaExXckdIZ3ZhT3EyakNVeXZKUXduNDFJT3RkWlc1MGY1bmZTMUVvWDM5ajlkdURwRWxRQTBlMF9UU2RoLWE3eERuN0ZxamxiVnpsX0hfZThteWI0YW83SFc0MUd6Z3FEaURHeW9FZnFaUm9NLV8wWTl3SU5uNTlabXJGd0tuSWlSU2FZdm85MXV5ckpXSXhLTDd2N21pdnVmT2pEWU5fWFNXZTBtT2EyZ3FSOXNjbC1ySUstVEFud2Z2emRzanhCX3hFcm9LbE5iRnhYMGVXTlZFYjVyWTBrS2lDTlNfUWZmWXNjeVNxWVFIdnk1bW4xUUJvUDB0VnNobnNpVDI1MXF3SkVKSmVZT1VuNUFYSUdnRFJ0MA?oc=5",
+        "published_at": "2026-12-21T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "大帽山結霜封路小兒科？回顧香港寒冬「冷」知識：試過4次落雪！曾經最凍負6度 - 橙新聞",
+            "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQN1NrSmRtVlFWZjdZcUNpaGpOYUxiUkluUHNWZ01OdVpMUTlmeWh6bUtFVE53bklmWDB2SEVCN2pXcW9VRUtPXzNBM1hVWWNrYzBLSTR1U1R2REhITE1XdlZuUmFvaXhkRW84RkdlYklQWHBaQXBRQWxjV3B2d21heHFxVjRLMkYzdENicjY2ZS1CblBTOWJoQUZMWWw3VnVrOXRodEZhSXdCTFpvdGtnQjhkaUFEa1FJSFdINmpHaExXckdIZ3ZhT3EyakNVeXZKUXduNDFJT3RkWlc1MGY1bmZTMUVvWDM5ajlkdURwRWxRQTBlMF9UU2RoLWE3eERuN0ZxamxiVnpsX0hfZThteWI0YW83SFc0MUd6Z3FEaURHeW9FZnFaUm9NLV8wWTl3SU5uNTlabXJGd0tuSWlSU2FZdm85MXV5ckpXSXhLTDd2N21pdnVmT2pEWU5fWFNXZTBtT2EyZ3FSOXNjbC1ySUstVEFud2Z2emRzanhCX3hFcm9LbE5iRnhYMGVXTlZFYjVyWTBrS2lDTlNfUWZmWXNjeVNxWVFIdnk1bW4xUUJvUDB0VnNobnNpVDI1MXF3SkVKSmVZT1VuNUFYSUdnRFJ0MA?oc=5",
+            "published_at": "2026-12-21T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.23284,
           22.31948
         ]
@@ -15898,6 +16150,45 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.13879,
+          22.36179
+        ]
+      },
+      "properties": {
+        "id": "8c8d12bb20381de9",
+        "title": "（有片）葵涌怡峰苑單位廚房火警3人受傷送院- 香港 - 香港文匯報",
+        "summary": "（有片）葵涌怡峰苑單位廚房火警3人受傷送院- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌怡峰苑",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 824739,
+        "hk80_easting": 832345,
+        "nearest_lamppost": "FC2872 (34m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVzBhYkRubTFKY1B4ZUcwQ3d5dFd5cFhfMzdsSTNfY1NzRVRVZzQ4ZFl4Y1VfSFN4dTZuU0dfck41WHNaSlZfSFZPRGpYaUlxRnpvNkNJOU9rc2lLdjVGSzFhZzQ1elVJdU9tUk95dnBCTFNSQk5R?oc=5",
+        "published_at": "2026-12-14T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "（有片）葵涌怡峰苑單位廚房火警3人受傷送院- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVzBhYkRubTFKY1B4ZUcwQ3d5dFd5cFhfMzdsSTNfY1NzRVRVZzQ4ZFl4Y1VfSFN4dTZuU0dfck41WHNaSlZfSFZPRGpYaUlxRnpvNkNJOU9rc2lLdjVGSzFhZzQ1elVJdU9tUk95dnBCTFNSQk5R?oc=5",
+            "published_at": "2026-12-14T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.15662,
           22.33483
         ]
@@ -15959,6 +16250,45 @@ window.WISER_NEWS_DATA = {
             "source": "Google News HK",
             "title": "水務署10年內淘汰高風險水管涉547億 - 香港文匯報",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRV3FBVVdTdS15bXlVRnBfR2RkT21zRTBraFhvQ09RRFY3cnFiMC1MYjBKaGI4anNZUnpMWTM2Q0U0NTZZOE9JSUJ2WlpsTWVrSi05b1hJcG5YQktSdlp3RExTbmpsQnE0dnNueHdMa0NVZHJhbWM4?oc=5",
+            "published_at": "2026-12-12T08:00:00+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15614,
+          22.33453
+        ]
+      },
+      "properties": {
+        "id": "f704214c867c4e35",
+        "title": "(有片) 長沙灣東京街近保安道爆水管警員封路巴士改道- 香港 - 香港文匯報",
+        "summary": "(有片) 長沙灣東京街近保安道爆水管警員封路巴士改道- 香港 &nbsp;&nbsp; 香港文匯報",
+        "category": "water",
+        "priority": "P1",
+        "department": "水務署 (WSD)",
+        "location_name": "長沙灣東京街近保安道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 821720,
+        "hk80_easting": 834132,
+        "nearest_lamppost": "DF5044 (85m)",
+        "source": "Google News HK",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Mb2lLV0hfNlRjTjR2TGt6TS1LWW8tWmNOcTV5Q2JnNEYySzVxYk5GR08tWEdqVWhlYjBqRjBwN3lRVDdNNFNEQXhQbmFrZXhCaWxESzNDUWF0OFdOUHBLT0FRckhiSkVrLUQ4dUxrWWxlTGhQZ25z?oc=5",
+        "published_at": "2026-12-12T08:00:00+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Google News HK",
+            "title": "(有片) 長沙灣東京街近保安道爆水管警員封路巴士改道- 香港 - 香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Mb2lLV0hfNlRjTjR2TGt6TS1LWW8tWmNOcTV5Q2JnNEYySzVxYk5GR08tWEdqVWhlYjBqRjBwN3lRVDdNNFNEQXhQbmFrZXhCaWxESzNDUWF0OFdOUHBLT0FRckhiSkVrLUQ4dUxrWWxlTGhQZ25z?oc=5",
             "published_at": "2026-12-12T08:00:00+00:00",
             "tier": "media"
           }
