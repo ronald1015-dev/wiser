@@ -1,15 +1,65 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-02T08:37:52.173351+00:00",
+    "generated_at": "2027-01-02T10:27:57.017438+00:00",
     "total_records": 459,
     "mapped_records": 310,
     "unmapped_records": 149,
-    "new_events": 6,
-    "merged_reports": 30,
+    "new_events": 1,
+    "merged_reports": 26,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.10589,
+          22.34243
+        ]
+      },
+      "properties": {
+        "id": "c0cee437887c5a9e",
+        "title": "青衣致命交通意外",
+        "summary": "警方正調查今日（一月二日）在青衣發生的致命交通意外，意外中一名男子死亡。 上午八時十三分，一名男子駕駛一輛重型貨車在青衣西草灣道一露天倉庫內道路行駛期間，據報撞倒一名正在騎單車的男子。 該名五十七歲男",
+        "category": "traffic",
+        "priority": "P1",
+        "department": "運輸署 (TD)",
+        "location_name": "青衣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822596,
+        "hk80_easting": 828956,
+        "nearest_lamppost": "GC1268 (129m)",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200365.htm",
+        "published_at": "2027-01-02T08:59:44+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "青衣致命交通意外",
+            "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200365.htm",
+            "published_at": "2027-01-02T06:24:40+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "勞工處調查青衣致命意外 重型車司機涉危駕致死被捕",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883765-20270102.htm",
+            "published_at": "2027-01-02T07:16:22+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "政府新聞公報",
+          "RTHK 本地新聞"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -201,56 +251,6 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.10589,
-          22.34243
-        ]
-      },
-      "properties": {
-        "id": "c0cee437887c5a9e",
-        "title": "青衣致命交通意外",
-        "summary": "警方正調查今日（一月二日）在青衣發生的致命交通意外，意外中一名男子死亡。 上午八時十三分，一名男子駕駛一輛重型貨車在青衣西草灣道一露天倉庫內道路行駛期間，據報撞倒一名正在騎單車的男子。 該名五十七歲男",
-        "category": "traffic",
-        "priority": "P1",
-        "department": "運輸署 (TD)",
-        "location_name": "青衣",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 822596,
-        "hk80_easting": 828956,
-        "nearest_lamppost": "GC1268 (129m)",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200365.htm",
-        "published_at": "2027-01-02T07:16:22+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "青衣致命交通意外",
-            "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200365.htm",
-            "published_at": "2027-01-02T06:24:40+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "RTHK 本地新聞",
-            "title": "勞工處調查青衣致命意外 重型車司機涉危駕致死被捕",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883765-20270102.htm",
-            "published_at": "2027-01-02T07:16:22+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "政府新聞公報",
-          "RTHK 本地新聞"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           114.21656,
           22.31574
         ]
@@ -312,7 +312,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://news.now.com/home/local/player?newsId=675365",
         "published_at": "2027-01-02T06:40:45.215312+00:00",
-        "report_count": 3,
+        "report_count": 4,
         "reports": [
           {
             "source": "Now 新聞",
@@ -334,12 +334,20 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPY1RKOVN0S1E0Z1FITEllNVVZTG5vbFVET2txcW5qVDg5Z2Qya2hsOTFMeW05NjM2V0hyQ3BpT2JwbVdMNEFMckJveWN6aVViYkx2eGZNWHdQaGtNbmdDelFXZHpydm9sYWJxNmlZV2RkNW5tN1lONVBVYkdpU21zbXJQc252NFkxdTdUbVE4MHU1bXhnR0VmX2pWbGxfc3VGT09sOVJza3VFTHZiSE9ualB1bXNHamVydXQ0d3RmMkY0QUtqbHFmZzdKWTNrZW5PN29TRnBDcXhlZ3R3bG1CWUhUa1BfcF9zNW1VNGltUUhhV0VOMVB2YjVOZF9vSmt6VXFuaGFHWjRYOUJmVnFfOUNKSW1DakhYWUxHY2VydzRObE1pS0tEQ1hwWTh5YUc4eEkweVd0b0g5MVNmaUlUdjA0aElnZ2Vka1ROVW84T04xS3J6N0tuNDE3aVpicUpob0Ytc3ZSNk5LNjJpdWNXbzNVdEo0SHlHY0FCU19GZkRGZ1E?oc=5",
             "published_at": "2027-01-02T03:26:44+00:00",
             "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "葵涌有工人維修氣體供應期間發生爆炸 一人燒傷送院",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883757-20270102.htm",
+            "published_at": "2027-01-02T04:46:10+00:00",
+            "tier": "media"
           }
         ],
         "sources_list": [
           "Now 新聞",
           "on.cc 東網",
-          "星島頭條"
+          "星島頭條",
+          "RTHK 本地新聞"
         ]
       }
     },
@@ -426,48 +434,37 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.12952,
-          22.36112
+          114.13381,
+          22.34338
         ]
       },
       "properties": {
-        "id": "753d411f77d8520e",
-        "title": "葵涌有工人維修氣體供應期間發生爆炸 一人燒傷送院",
-        "summary": "葵涌有工人為氣體供應進行維修期間發生爆炸，警方表示，一名32歲男子燒傷送瑪嘉烈醫院救治。另一名工人懷疑受驚不適。 事發於早上近11時，現場是永基路嘉里貨運中心對開。 編輯：汪溟曦",
+        "id": "7109feaac05e01c8",
+        "title": "葵涌有工人維修氣體供應期間發生爆炸 三人送院",
+        "summary": "葵涌有工人為氣體供應進行維修期間發生爆炸，3人送院治理。 事發於早上近11時，現場是永基路嘉里貨運中心對開。 警方表示，兩名燒傷的男子送瑪嘉烈醫院救治，其中一人32歲。另一名工人懷疑受驚不適送仁濟醫院",
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "葵涌氣體喉管掘路",
+        "location_name": "葵涌",
         "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 824665,
-        "hk80_easting": 831391,
+        "loc_precision": "district",
+        "hk80_northing": 822700,
+        "hk80_easting": 831832,
         "nearest_lamppost": "VC0579 (135m)",
         "source": "RTHK 本地新聞",
         "source_tier": "media",
         "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883757-20270102.htm",
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883761-20270102.htm",
         "published_at": "2027-01-02T04:46:10+00:00",
-        "report_count": 2,
+        "report_count": 1,
         "reports": [
           {
             "source": "RTHK 本地新聞",
-            "title": "葵涌有工人維修氣體供應期間發生爆炸 一人燒傷送院",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883757-20270102.htm",
-            "published_at": "2027-01-02T03:57:19+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "星島頭條",
-            "title": "葵涌氣體喉管掘路工程 疑鑿穿電纜爆炸釀3傷 其中1人面燒傷送院 - 星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQU3BlR1dfbzRHeW1SMTNyU0QyNHpEUGhQbGF2eWJxX2FRUmlxN3YyRC13SkRZQ1dlR3BYNE52eFFXU1RMei1qV2dDenl1ZmRwZW9HQkxkSFBvREZ0NHhadGVXMmw3NXVjVGFYcFdsNUVvYzNjN3dxWnRnbnFidE9RbGxIeEpPTlN2ZkRnWFZQUjBQc0VVTUowejNvTXhxUDV6ZTd4YVQ3QUNhNUtZY1dUWXV0aTY2VjRKV3ZhdDl6ZlFNZFhpc3VRR1NuTnlFMUp5Q09iQnE2Q2ZxYV9hb3ZpdEg2UVNhT1RvQ3hkLWw4cHRicUJFOEpUYWlvd0gxSnR1dUhpU25MSDBnT2lQOG15QjdoMFRHWWpBMU1EYVBreXlHX2I3REZ0ZU5rWGVaTDBMQUhSNngwSE9mTl9VSi1ieEs1OC1SdnJhenRyS2FIUl9xVm9zVzVnT0ZIRVhuUGZUN28tVWFFaVFkd0ZjbjNES19EM3FQNHVrQlVZREJSS1pVU3ZJVm93czI2ZXFjdDV1Y0ZfOG1PTUh6NzhVQ0wxcWNVV0FMTkU?oc=5",
-            "published_at": "2027-01-02T03:26:44+00:00",
+            "title": "葵涌有工人維修氣體供應期間發生爆炸 三人送院",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883761-20270102.htm",
+            "published_at": "2027-01-02T04:46:10+00:00",
             "tier": "media"
           }
-        ],
-        "sources_list": [
-          "RTHK 本地新聞",
-          "星島頭條"
         ]
       }
     },
@@ -548,7 +545,7 @@ window.WISER_NEWS_DATA = {
         "has_social": false,
         "url": "https://www.hk01.com/01論壇/60427267/啟德智軌單靠車費怎麼回本-論壇",
         "published_at": "2027-01-02T04:00:22+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "HK01 香港01",
@@ -556,7 +553,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://www.hk01.com/01論壇/60427267/啟德智軌單靠車費怎麼回本-論壇",
             "published_at": "2027-01-02T04:00:22+00:00",
             "tier": "media"
+          },
+          {
+            "source": "香港基建工程新聞",
+            "title": "啟德智軌單靠車費怎麼回本？｜論壇 - 香港01",
+            "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcEpkZnZQUzF2ckJISnFYS1dEOXhsaEs2RS1FZmNzUDNJRzVnMkJRVTk2RWJMZWxUaHJhSlQzNEJxTU1xcDU5OU8tYTl6emEtYUhKcXZDZEM0dXA3dGxVN1NnT3h0RGVEUzF2ZzJCVjd3SENhWXVrSmhvQjNYb3E5S25uMVNVSXNhWFhqNFJLaHY3di04SDJuTGxULW1mVUZ0TkUxRjRVOW1aU3lkLUE2blVxbF9wbG9vX0FxV2htWWRjNW90bjlNNjFBdWlZbnNveUZYTjNVZHN0NlJLRDRtWDdnMmlVSFREYmRaVHJySl9PSUJmd3ZpeDRXZ2lZYy1Od3VZN0p2REJDQQ?oc=5",
+            "published_at": "2027-01-02T04:00:22+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "HK01 香港01",
+          "香港基建工程新聞"
         ]
       }
     },
@@ -6074,6 +6082,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2026-12-29T09:35:00+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞"
         ]
       }
     },
