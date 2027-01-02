@@ -1,22 +1,297 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-02T06:42:06.326084+00:00",
-    "total_records": 453,
-    "mapped_records": 306,
-    "unmapped_records": 147,
-    "new_events": 4,
+    "generated_at": "2027-01-02T08:37:52.173351+00:00",
+    "total_records": 459,
+    "mapped_records": 310,
+    "unmapped_records": 149,
+    "new_events": 6,
     "merged_reports": 30,
     "ai_enabled": true
   },
   "features": [
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "1e424054d129820e",
+        "title": "芙蓉泌村致命工業意外 9黑工續還押 2.12再提訊",
+        "summary": "芙蓉泌村致命工業意外 9黑工續還押 2.12再提訊",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102144517950-0102_00822_001.html",
+        "published_at": "2027-01-02T08:36:52.207609+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "芙蓉泌村致命工業意外 9黑工續還押 2.12再提訊",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102144517950-0102_00822_001.html",
+            "published_at": "2027-01-02T08:36:52.207609+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "cd66fe5cfcdf911e",
+        "title": "【大局觀｜拆解北都發展脈絡】 北部都會區發展已經進入全速起動階段，從「產學研」一體化嘅大學城規劃 、交通基建及片區開發，到河套創科合作與多元產業布局 ，每一步都與香港長遠發展息息相關。 呢啲重點項目正逐步重塑城市與經濟格局，當中嘅機遇及挑戰會點樣牽動香港未來？《大局觀》每星期邀請不同領域專家深入對談，從香港，觀大局！ 《大局觀》 逢星期三｜7:30pm｜港台電視32 #大局觀 #北部都會區 #北都發展 #港台電視32 #香港電台 - Facebook",
+        "summary": "【大局觀｜拆解北都發展脈絡】 北部都會區發展已經進入全速起動階段，從「產學研」一體化嘅大學城規劃 、交通基建及片區開發，到河套創科合作與多元產業布局 ，每一步都與香港長遠發展息息相關。 呢啲重點項目正",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "Facebook 公開貼文",
+        "source_tier": "social",
+        "has_social": true,
+        "url": "https://news.google.com/rss/articles/CBMigAhBVV95cUxONGZmV011blAyM2N5QVdkTXdKRTlQeE1PanZoMk1vcnloeVlaYnl5V0lreWFISGVsTEpjVWxRdl9GbFdyXzJBY0gxdVpBeHpRa1N6RGZJRWZzZGJqaFhJdnJ5NnFDMUlqRHN3ZlIwd29LcTRHYVMxZ1QzMDJiUWJSSFliclNUR1dBamowLVFQbHpvbXAzSWxFYW1JS3VBbWlBMHNWVW1maEVoNkl4ZVdabnlwamVFMUJZRW04czdKY3c3elBVenVuNGhXUHBHTFBraGJWcThOTWI0TGFZTmJKZzVERWpLUzhOOUZLcUNHVFhmd3lqaU5hYVpoT0NxaHNiWWNRTDQ4TXFtZ3pJbFd4ZTZpc0phQUowSXlPdUphdWtYa1R2cGRES1V4NmFjN3hqdVRjSngzb2tzSHZDNFozM3k0WjdRN3JENThiTkhqbTlReG9wZy1MaXZWWncxVDZCRWJWa2pRT2Z4UE9YcXBsQlFZcF81SlFud3pydmplRzRHcGx3Nlp3c3huakJHZkdkTzJmYXI3cTREWTVHS3hoWlViWU9DZHFzdkF3Y1ROaXVRZENZUVY4REJJSEVZczY3d2dLYlhSR0JvdU1KbGdMN1lrYVdpTEROQXVtV0Zkd1VMRXVjTG4yVVRDZmhpeF9OQWJPVUlOdzlTQkhvSUxsOTFTNjhEVFFXamRJMGpDZUdVeFZCM21XMW03QUJWWkxIa0VaV1lnWFc2S3IyY1hPdHYzOXdpaE5ZdS0wc1A5NTAtSXNlVEdSRUd3OU9KSjhRVHRZUFh6ZXlmTFI5VmtNdG40XzBWQlktZWV6WTFhM0Y5ZGlPOGo0bEpQMEpvY0lXUXRONXdOTUpodGdtQXJkdEIzTTUtekdPNEtUcWNfVFpaQ2tOc1JlSjlBZ0pCQnZkUTFDeHM3T0pnbDYzM01KNWxodUZEOXhSWTM1Z0dZN29ldDNTWk5kQzBJY2V5ZHVCdEppWFoyQW1naEk0OWtYY0puaGtQbnZid0E4aFJMZzNrTnE1a2VhSnVNZWVMVWFveDdkMUNzXzhTZlNyd3piSnh5RnVmMjRZVk9DQk52a0lnVWw2TkMtdWhpVUdiWldGd0ZMWC1nenZuTS1JQTE4YUE2dndOOUF2MmtvaG83RVRITERkY08wSFBwdkhjWDRrdGNxLUNGWm9CdTJNOFEwZU5JSXhfdmZuR3g3Nnhuc3VZZFpPdDdvLUd3aEJqaWZlcEhTdFBHSHlkQUpGYzhhNjc3SnU3YURCS3h3emFjUnFrZDNHS2t0NGpUT2tQbTFoVkJPOHhMVkM4aVM0NWtwWUdfUGV5RENoUG9HendwVGRwNndiSWtJT3hVNC1jQ1BO?oc=5",
+        "published_at": "2027-01-02T07:52:56+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Facebook 公開貼文",
+            "title": "【大局觀｜拆解北都發展脈絡】 北部都會區發展已經進入全速起動階段，從「產學研」一體化嘅大學城規劃 、交通基建及片區開發，到河套創科合作與多元產業布局 ，每一步都與香港長遠發展息息相關。 呢啲重點項目正逐步重塑城市與經濟格局，當中嘅機遇及挑戰會點樣牽動香港未來？《大局觀》每星期邀請不同領域專家深入對談，從香港，觀大局！ 《大局觀》 逢星期三｜7:30pm｜港台電視32 #大局觀 #北部都會區 #北都發展 #港台電視32 #香港電台 - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMigAhBVV95cUxONGZmV011blAyM2N5QVdkTXdKRTlQeE1PanZoMk1vcnloeVlaYnl5V0lreWFISGVsTEpjVWxRdl9GbFdyXzJBY0gxdVpBeHpRa1N6RGZJRWZzZGJqaFhJdnJ5NnFDMUlqRHN3ZlIwd29LcTRHYVMxZ1QzMDJiUWJSSFliclNUR1dBamowLVFQbHpvbXAzSWxFYW1JS3VBbWlBMHNWVW1maEVoNkl4ZVdabnlwamVFMUJZRW04czdKY3c3elBVenVuNGhXUHBHTFBraGJWcThOTWI0TGFZTmJKZzVERWpLUzhOOUZLcUNHVFhmd3lqaU5hYVpoT0NxaHNiWWNRTDQ4TXFtZ3pJbFd4ZTZpc0phQUowSXlPdUphdWtYa1R2cGRES1V4NmFjN3hqdVRjSngzb2tzSHZDNFozM3k0WjdRN3JENThiTkhqbTlReG9wZy1MaXZWWncxVDZCRWJWa2pRT2Z4UE9YcXBsQlFZcF81SlFud3pydmplRzRHcGx3Nlp3c3huakJHZkdkTzJmYXI3cTREWTVHS3hoWlViWU9DZHFzdkF3Y1ROaXVRZENZUVY4REJJSEVZczY3d2dLYlhSR0JvdU1KbGdMN1lrYVdpTEROQXVtV0Zkd1VMRXVjTG4yVVRDZmhpeF9OQWJPVUlOdzlTQkhvSUxsOTFTNjhEVFFXamRJMGpDZUdVeFZCM21XMW03QUJWWkxIa0VaV1lnWFc2S3IyY1hPdHYzOXdpaE5ZdS0wc1A5NTAtSXNlVEdSRUd3OU9KSjhRVHRZUFh6ZXlmTFI5VmtNdG40XzBWQlktZWV6WTFhM0Y5ZGlPOGo0bEpQMEpvY0lXUXRONXdOTUpodGdtQXJkdEIzTTUtekdPNEtUcWNfVFpaQ2tOc1JlSjlBZ0pCQnZkUTFDeHM3T0pnbDYzM01KNWxodUZEOXhSWTM1Z0dZN29ldDNTWk5kQzBJY2V5ZHVCdEppWFoyQW1naEk0OWtYY0puaGtQbnZid0E4aFJMZzNrTnE1a2VhSnVNZWVMVWFveDdkMUNzXzhTZlNyd3piSnh5RnVmMjRZVk9DQk52a0lnVWw2TkMtdWhpVUdiWldGd0ZMWC1nenZuTS1JQTE4YUE2dndOOUF2MmtvaG83RVRITERkY08wSFBwdkhjWDRrdGNxLUNGWm9CdTJNOFEwZU5JSXhfdmZuR3g3Nnhuc3VZZFpPdDdvLUd3aEJqaWZlcEhTdFBHSHlkQUpGYzhhNjc3SnU3YURCS3h3emFjUnFrZDNHS2t0NGpUT2tQbTFoVkJPOHhMVkM4aVM0NWtwWUdfUGV5RENoUG9HendwVGRwNndiSWtJT3hVNC1jQ1BO?oc=5",
+            "published_at": "2027-01-02T07:52:56+00:00",
+            "tier": "social"
+          }
+        ],
+        "sources_list": [
+          "Facebook 公開貼文"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.13398,
-          22.36588
+          114.18943,
+          22.45757
+        ]
+      },
+      "properties": {
+        "id": "0c81550134cc5925",
+        "title": "嘉道理農場聘農務員引熱議　養雞執蛋月薪1.5萬元　不設學歷要求",
+        "summary": "每年初是企業招聘的高峰期，嘉道理農場近日在勞工處網站發布的職位空缺，招聘家禽組農務員，今日（1月2日）便引起網民熱議。網站資料顯示，該職位 在Google 追蹤《香港01》 港聞 社會新聞 嘉道理農場",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "場近日在勞工處網站",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 835344,
+        "hk80_easting": 837560,
+        "nearest_lamppost": "EB3053 (115m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/社會新聞/60428258/嘉道理農場聘農務員引熱議-養雞執蛋月薪1-5萬元-不設學歷要求",
+        "published_at": "2027-01-02T07:39:56+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "嘉道理農場聘農務員引熱議　養雞執蛋月薪1.5萬元　不設學歷要求",
+            "url": "https://www.hk01.com/社會新聞/60428258/嘉道理農場聘農務員引熱議-養雞執蛋月薪1-5萬元-不設學歷要求",
+            "published_at": "2027-01-02T07:39:56+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13381,
+          22.34338
+        ]
+      },
+      "properties": {
+        "id": "c5b1102cfc1e80d7",
+        "title": "葵涌工業意外兩人燒傷 煤氣公司：疑掘地誤碰電纜短路",
+        "summary": "葵涌發生工業意外，兩名工人被燒傷，清醒被送往瑪嘉烈醫院治理。 警方早上近11時接報，指兩名工人在永基路55號工作期間被燒傷。其中一名32歲工人的臉、腳及手燒傷，至於55歲工人的臉及手燒傷。 煤氣公司回",
+        "category": "power",
+        "priority": "P2",
+        "department": "機電工程署 / 中電 / 港燈",
+        "location_name": "葵涌",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822700,
+        "hk80_easting": 831832,
+        "nearest_lamppost": "VC0579 (135m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883770-20270102.htm",
+        "published_at": "2027-01-02T07:38:11+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "葵涌工業意外兩人燒傷 煤氣公司：疑掘地誤碰電纜短路",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883770-20270102.htm",
+            "published_at": "2027-01-02T07:38:11+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2361,
+          22.2695
+        ]
+      },
+      "properties": {
+        "id": "ab6ee2f6cd052250",
+        "title": "石澳男子騎單車失事 送院死亡",
+        "summary": "港島石澳有人騎單車時失事，送院後不治。 警方中午約12時半接報，一名男子騎單車駛至石澳道爛泥灣時翻側，被送往東區醫院搶救後證實不治。 編輯：汪溟曦",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "東區醫院",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "35797 (83m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883768-20270102.htm",
+        "published_at": "2027-01-02T07:34:05+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "石澳男子騎單車失事 送院死亡",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883768-20270102.htm",
+            "published_at": "2027-01-02T07:34:05+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.10589,
+          22.34243
+        ]
+      },
+      "properties": {
+        "id": "c0cee437887c5a9e",
+        "title": "青衣致命交通意外",
+        "summary": "警方正調查今日（一月二日）在青衣發生的致命交通意外，意外中一名男子死亡。 上午八時十三分，一名男子駕駛一輛重型貨車在青衣西草灣道一露天倉庫內道路行駛期間，據報撞倒一名正在騎單車的男子。 該名五十七歲男",
+        "category": "traffic",
+        "priority": "P1",
+        "department": "運輸署 (TD)",
+        "location_name": "青衣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822596,
+        "hk80_easting": 828956,
+        "nearest_lamppost": "GC1268 (129m)",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200365.htm",
+        "published_at": "2027-01-02T07:16:22+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "青衣致命交通意外",
+            "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200365.htm",
+            "published_at": "2027-01-02T06:24:40+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "勞工處調查青衣致命意外 重型車司機涉危駕致死被捕",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883765-20270102.htm",
+            "published_at": "2027-01-02T07:16:22+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "政府新聞公報",
+          "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.21656,
+          22.31574
+        ]
+      },
+      "properties": {
+        "id": "177cdef229b000b3",
+        "title": "飛鵝山工傷｜再有2女7男涉違反逗留條件等罪提堂　2.12再提訊",
+        "summary": "飛鵝山道芙蓉泌村斜坡山泥傾瀉意外，導致一名內地男工死亡，並揭有僱主疑聘用多名內地及外籍非法勞工，其中7男2女被控違反逗留條件等罪(ESCC 18/20 在Google 追蹤《香港01》 港聞 社會新聞",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "觀塘",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 819639,
+        "hk80_easting": 840357,
+        "nearest_lamppost": "AB6195 (86m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/社會新聞/60428245/飛鵝山工傷-再有2女7男涉違反逗留條件等罪提堂-2-12再提訊",
+        "published_at": "2027-01-02T06:44:12+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "飛鵝山工傷｜再有2女7男涉違反逗留條件等罪提堂　2.12再提訊",
+            "url": "https://www.hk01.com/社會新聞/60428245/飛鵝山工傷-再有2女7男涉違反逗留條件等罪提堂-2-12再提訊",
+            "published_at": "2027-01-02T06:44:12+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12952,
+          22.36112
         ]
       },
       "properties": {
@@ -26,11 +301,11 @@ window.WISER_NEWS_DATA = {
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "葵涌2工人掘路",
+        "location_name": "葵涌氣體喉管掘路",
         "has_location": true,
         "loc_precision": "exact",
-        "hk80_northing": 825192,
-        "hk80_easting": 831850,
+        "hk80_northing": 824665,
+        "hk80_easting": 831391,
         "nearest_lamppost": "VC0579 (135m)",
         "source": "Now 新聞",
         "source_tier": "media",
@@ -65,48 +340,6 @@ window.WISER_NEWS_DATA = {
           "Now 新聞",
           "on.cc 東網",
           "星島頭條"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.10589,
-          22.34243
-        ]
-      },
-      "properties": {
-        "id": "c0cee437887c5a9e",
-        "title": "青衣致命交通意外",
-        "summary": "警方正調查今日（一月二日）在青衣發生的致命交通意外，意外中一名男子死亡。 上午八時十三分，一名男子駕駛一輛重型貨車在青衣西草灣道一露天倉庫內道路行駛期間，據報撞倒一名正在騎單車的男子。 該名五十七歲男",
-        "category": "traffic",
-        "priority": "P1",
-        "department": "運輸署 (TD)",
-        "location_name": "青衣",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 822596,
-        "hk80_easting": 828956,
-        "nearest_lamppost": "GC1268 (129m)",
-        "source": "政府新聞公報",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200365.htm",
-        "published_at": "2027-01-02T06:24:40+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "政府新聞公報",
-            "title": "青衣致命交通意外",
-            "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200365.htm",
-            "published_at": "2027-01-02T06:24:40+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "政府新聞公報"
         ]
       }
     },
