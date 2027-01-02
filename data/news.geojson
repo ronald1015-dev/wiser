@@ -1,15 +1,326 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-02T02:40:59.038844+00:00",
-    "total_records": 443,
-    "mapped_records": 297,
+    "generated_at": "2027-01-02T04:41:11.593625+00:00",
+    "total_records": 449,
+    "mapped_records": 303,
     "unmapped_records": 146,
-    "new_events": 3,
-    "merged_reports": 20,
+    "new_events": 6,
+    "merged_reports": 4,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.02039,
+          22.29566
+        ]
+      },
+      "properties": {
+        "id": "9c170414a3d96316",
+        "title": "愉景灣斜坡男子意外受傷 由救護車送院治理",
+        "summary": "愉景灣斜坡男子意外受傷 由救護車送院治理",
+        "category": "slope",
+        "priority": "P1",
+        "department": "土木工程拓展署 (CEDD)",
+        "location_name": "愉景灣海堤居對開斜坡",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 817423,
+        "hk80_easting": 820143,
+        "nearest_lamppost": "V4305 (210m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102110745190-0102_00822_001.html",
+        "published_at": "2027-01-02T04:39:59.743413+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "愉景灣斜坡男子意外受傷 由救護車送院治理",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102110745190-0102_00822_001.html",
+            "published_at": "2027-01-02T04:39:59.743413+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "愉景灣海堤居對開斜坡　男子頭部及身體多處受傷　送院治理",
+            "url": "https://www.hk01.com/突發/60428185/愉景灣海堤居對開斜坡-男子頭部及身體多處受傷-送院治理",
+            "published_at": "2027-01-02T03:53:46+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13381,
+          22.34338
+        ]
+      },
+      "properties": {
+        "id": "5df4606c8ca88ac4",
+        "title": "葵涌地盤煤氣管爆炸　2人受傷送院",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822700,
+        "hk80_easting": 831832,
+        "nearest_lamppost": "VC0579 (135m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=675365",
+        "published_at": "2027-01-02T04:28:43+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "葵涌地盤煤氣管爆炸　2人受傷送院",
+            "url": "https://news.now.com/home/local/player?newsId=675365",
+            "published_at": "2027-01-02T04:28:43+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.19674,
+          22.32536
+        ]
+      },
+      "properties": {
+        "id": "2efd981e5b896998",
+        "title": "啟德智軌單靠車費怎麼回本？｜論壇",
+        "summary": "論壇作者：丁海澄啟德智慧綠色集體運輸系統由「綠色智軌集團」中標，開創本港公共交通新時代。新營運者進場，普遍預期可為市民帶來新體驗，但現實是 在Google 追蹤《香港01》 觀點 01論壇 啟德智軌單",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "啟德",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 820704,
+        "hk80_easting": 838315,
+        "nearest_lamppost": "DF4206 (123m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/01論壇/60427267/啟德智軌單靠車費怎麼回本-論壇",
+        "published_at": "2027-01-02T04:00:22+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "啟德智軌單靠車費怎麼回本？｜論壇",
+            "url": "https://www.hk01.com/01論壇/60427267/啟德智軌單靠車費怎麼回本-論壇",
+            "published_at": "2027-01-02T04:00:22+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13381,
+          22.34338
+        ]
+      },
+      "properties": {
+        "id": "753d411f77d8520e",
+        "title": "葵涌有工人維修氣體供應期間發生爆炸 一人燒傷送院",
+        "summary": "葵涌有工人為氣體供應進行維修期間發生爆炸，警方表示，一名32歲男子燒傷送瑪嘉烈醫院救治。另一名工人懷疑受驚不適。 事發於早上近11時，現場是永基路嘉里貨運中心對開。 編輯：汪溟曦",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822700,
+        "hk80_easting": 831832,
+        "nearest_lamppost": "VC0579 (135m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883757-20270102.htm",
+        "published_at": "2027-01-02T03:57:19+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "葵涌有工人維修氣體供應期間發生爆炸 一人燒傷送院",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883757-20270102.htm",
+            "published_at": "2027-01-02T03:57:19+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12831,
+          22.34573
+        ]
+      },
+      "properties": {
+        "id": "1fcae8f89445e3db",
+        "title": "祖堯邨單位起火無人傷",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌祖堯邨",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 822960,
+        "hk80_easting": 831265,
+        "nearest_lamppost": "FB7522 (24m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=675340",
+        "published_at": "2027-01-02T03:25:21+00:00",
+        "report_count": 4,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "祖堯邨單位起火無人傷",
+            "url": "https://news.now.com/home/local/player?newsId=675340",
+            "published_at": "2027-01-02T00:15:24+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "TVB 無綫新聞",
+            "title": "葵涌祖堯邨有單位起火無人受傷 初步相信因電熱毯導致 - TVB",
+            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQbE8yUEdhcURfeXJQeXRFWWxUdFpqWUd1eDd5OUF4TVhjSlB6b2xSakZVekMyT0xIRHV0Yjh1NlFiTjIwNkhybkFQaUIzSXJpVzYxN2x0a1RSMEN1YVZtcmwxdzBmMlpFa0dKZ2tORGhmVjFzWDJscmpQTzI1X0tHNTZDSW1nNHlBN0xFWTdPYWU5NVY3c2JJbGNPWkxEOTg5azdubFh1ejBfWkFONUhURjhCV0M0cnQyYUhtWDl2YlF2MzJvSU1tdG9xV3dnNFE5OTNvdTNOakNrN3JTNlJ0NkE2WGtSdjdpZjRoOWM5OXU0NVljQmhIRFFjeGVsbFgtRVI5VGxGSGFIWTBTWXA2Wl9ha2NoQ0VKbHFpVDgyaDA2TDBabmU1bzFwaTVFOG8xY0dMellYemF3b2FaWERHTjcweWhTbXNVSFFlVm1GVlRjTnJqd0xkck5fX3Vtby1KbmFIUWlvRQ?oc=5",
+            "published_at": "2027-01-01T23:31:00+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "有片｜葵涌祖堯邨電毯疑過熱起火　住戶帶同母親女兒等走火警",
+            "url": "https://www.hk01.com/突發/60428174/有片-葵涌祖堯邨電毯疑過熱起火-住戶帶同母親女兒等走火警",
+            "published_at": "2027-01-01T23:07:48+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "RTHK 本地新聞",
+            "title": "葵涌祖堯邨電暖氈疑過熱起火 70人一度疏散無人傷",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883754-20270102.htm",
+            "published_at": "2027-01-02T03:25:21+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Now 新聞",
+          "TVB 無綫新聞",
+          "HK01 香港01",
+          "RTHK 本地新聞"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13381,
+          22.34338
+        ]
+      },
+      "properties": {
+        "id": "406c9615cc7af9d9",
+        "title": "葵涌煤氣工程　工人挖路疑觸及電纜釀爆炸三傷　其中2人燒傷",
+        "summary": "今日（2日）早上10時52分，葵涌葵福路嘉里貨運中心對開，有工人掘路時發生爆炸，釀成3人受傷。其中兩名男工面及手燒傷，由救護車送往瑪嘉烈醫院治 在Google 追蹤《香港01》 港聞 突發 葵涌煤氣工",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822700,
+        "hk80_easting": 831832,
+        "nearest_lamppost": "VC0579 (135m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60428199/葵涌煤氣工程-工人挖路疑觸及電纜釀爆炸三傷-其中2人燒傷",
+        "published_at": "2027-01-02T03:22:38+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "葵涌煤氣工程　工人挖路疑觸及電纜釀爆炸三傷　其中2人燒傷",
+            "url": "https://www.hk01.com/突發/60428199/葵涌煤氣工程-工人挖路疑觸及電纜釀爆炸三傷-其中2人燒傷",
+            "published_at": "2027-01-02T03:22:38+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2327,
+          22.42556
+        ]
+      },
+      "properties": {
+        "id": "054492e5bbb2c920",
+        "title": "專營巴士票價調整明日生效 陳美寶鼓勵營辦商推出更多優惠措施",
+        "summary": "新一輪專營巴士票價調整明日生效，運輸及物流局局長陳美寶表示，加價的決定從不容易，政府在審批專營巴士加價申請時，一直審慎平衡乘客負擔能力、營辦商的財務可持續性，以及維持和提升服務質素的需要。 陳美寶在網",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "古洞北及馬鞍山市中心",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 831801,
+        "hk80_easting": 842015,
+        "nearest_lamppost": "EA9849 (132m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883751-20270102.htm",
+        "published_at": "2027-01-02T02:50:49+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "專營巴士票價調整明日生效 陳美寶鼓勵營辦商推出更多優惠措施",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883751-20270102.htm",
+            "published_at": "2027-01-02T02:50:49+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -87,7 +398,7 @@
         "has_social": false,
         "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102083503601-0102_00822_001.html",
         "published_at": "2027-01-02T02:40:25.464748+00:00",
-        "report_count": 1,
+        "report_count": 2,
         "reports": [
           {
             "source": "on.cc 東網",
@@ -95,7 +406,18 @@
             "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102083503601-0102_00822_001.html",
             "published_at": "2027-01-02T02:40:25.464748+00:00",
             "tier": "media"
+          },
+          {
+            "source": "Yahoo 香港新聞",
+            "title": "青衣金屬廠踩單車男工 被吊臂貨車撞倒輾過重創送院不治",
+            "url": "https://hk.news.yahoo.com/%E9%9D%92%E8%A1%A3%E9%87%91%E5%B1%AC%E5%BB%A0%E8%B8%A9%E5%96%AE%E8%BB%8A%E7%94%B7%E5%B7%A5-%E8%A2%AB%E5%90%8A%E8%87%82%E8%B2%A8%E8%BB%8A%E6%92%9E%E5%80%92%E8%BC%BE%E9%81%8E%E9%87%8D%E5%89%B5%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB-024141412.html",
+            "published_at": "2027-01-01T18:41:41+00:00",
+            "tier": "media"
           }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "Yahoo 香港新聞"
         ]
       }
     },
@@ -232,64 +554,6 @@
             "published_at": "2027-01-02T00:22:34+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.12831,
-          22.34573
-        ]
-      },
-      "properties": {
-        "id": "1fcae8f89445e3db",
-        "title": "祖堯邨單位起火無人傷",
-        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "葵涌祖堯邨",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 822960,
-        "hk80_easting": 831265,
-        "nearest_lamppost": "FB7522 (24m)",
-        "source": "Now 新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.now.com/home/local/player?newsId=675340",
-        "published_at": "2027-01-02T00:15:24+00:00",
-        "report_count": 3,
-        "reports": [
-          {
-            "source": "Now 新聞",
-            "title": "祖堯邨單位起火無人傷",
-            "url": "https://news.now.com/home/local/player?newsId=675340",
-            "published_at": "2027-01-02T00:15:24+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "TVB 無綫新聞",
-            "title": "葵涌祖堯邨有單位起火無人受傷 初步相信因電熱毯導致 - TVB",
-            "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQbE8yUEdhcURfeXJQeXRFWWxUdFpqWUd1eDd5OUF4TVhjSlB6b2xSakZVekMyT0xIRHV0Yjh1NlFiTjIwNkhybkFQaUIzSXJpVzYxN2x0a1RSMEN1YVZtcmwxdzBmMlpFa0dKZ2tORGhmVjFzWDJscmpQTzI1X0tHNTZDSW1nNHlBN0xFWTdPYWU5NVY3c2JJbGNPWkxEOTg5azdubFh1ejBfWkFONUhURjhCV0M0cnQyYUhtWDl2YlF2MzJvSU1tdG9xV3dnNFE5OTNvdTNOakNrN3JTNlJ0NkE2WGtSdjdpZjRoOWM5OXU0NVljQmhIRFFjeGVsbFgtRVI5VGxGSGFIWTBTWXA2Wl9ha2NoQ0VKbHFpVDgyaDA2TDBabmU1bzFwaTVFOG8xY0dMellYemF3b2FaWERHTjcweWhTbXNVSFFlVm1GVlRjTnJqd0xkck5fX3Vtby1KbmFIUWlvRQ?oc=5",
-            "published_at": "2027-01-01T23:31:00+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "有片｜葵涌祖堯邨電毯疑過熱起火　住戶帶同母親女兒等走火警",
-            "url": "https://www.hk01.com/突發/60428174/有片-葵涌祖堯邨電毯疑過熱起火-住戶帶同母親女兒等走火警",
-            "published_at": "2027-01-01T23:07:48+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "Now 新聞",
-          "TVB 無綫新聞",
-          "HK01 香港01"
         ]
       }
     },
