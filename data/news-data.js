@@ -1,15 +1,243 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-02T04:41:11.593625+00:00",
-    "total_records": 449,
-    "mapped_records": 303,
-    "unmapped_records": 146,
-    "new_events": 6,
-    "merged_reports": 4,
+    "generated_at": "2027-01-02T06:42:06.326084+00:00",
+    "total_records": 453,
+    "mapped_records": 306,
+    "unmapped_records": 147,
+    "new_events": 4,
+    "merged_reports": 30,
     "ai_enabled": true
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13398,
+          22.36588
+        ]
+      },
+      "properties": {
+        "id": "5df4606c8ca88ac4",
+        "title": "葵涌地盤煤氣管爆炸　2人受傷送院",
+        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌2工人掘路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 825192,
+        "hk80_easting": 831850,
+        "nearest_lamppost": "VC0579 (135m)",
+        "source": "Now 新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.now.com/home/local/player?newsId=675365",
+        "published_at": "2027-01-02T06:40:45.215312+00:00",
+        "report_count": 3,
+        "reports": [
+          {
+            "source": "Now 新聞",
+            "title": "葵涌地盤煤氣管爆炸　2人受傷送院",
+            "url": "https://news.now.com/home/local/player?newsId=675365",
+            "published_at": "2027-01-02T04:28:43+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "on.cc 東網",
+            "title": "葵涌永基路工人掘地疑觸及電纜釀爆炸 2工人燒傷送院",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102111644979-0102_00822_001.html",
+            "published_at": "2027-01-02T06:40:45.215312+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "葵涌2工人掘路工程 疑鑿穿煤氣喉爆炸 其中1人面燒傷送院 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPY1RKOVN0S1E0Z1FITEllNVVZTG5vbFVET2txcW5qVDg5Z2Qya2hsOTFMeW05NjM2V0hyQ3BpT2JwbVdMNEFMckJveWN6aVViYkx2eGZNWHdQaGtNbmdDelFXZHpydm9sYWJxNmlZV2RkNW5tN1lONVBVYkdpU21zbXJQc252NFkxdTdUbVE4MHU1bXhnR0VmX2pWbGxfc3VGT09sOVJza3VFTHZiSE9ualB1bXNHamVydXQ0d3RmMkY0QUtqbHFmZzdKWTNrZW5PN29TRnBDcXhlZ3R3bG1CWUhUa1BfcF9zNW1VNGltUUhhV0VOMVB2YjVOZF9vSmt6VXFuaGFHWjRYOUJmVnFfOUNKSW1DakhYWUxHY2VydzRObE1pS0tEQ1hwWTh5YUc4eEkweVd0b0g5MVNmaUlUdjA0aElnZ2Vka1ROVW84T04xS3J6N0tuNDE3aVpicUpob0Ytc3ZSNk5LNjJpdWNXbzNVdEo0SHlHY0FCU19GZkRGZ1E?oc=5",
+            "published_at": "2027-01-02T03:26:44+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "Now 新聞",
+          "on.cc 東網",
+          "星島頭條"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.10589,
+          22.34243
+        ]
+      },
+      "properties": {
+        "id": "c0cee437887c5a9e",
+        "title": "青衣致命交通意外",
+        "summary": "警方正調查今日（一月二日）在青衣發生的致命交通意外，意外中一名男子死亡。 上午八時十三分，一名男子駕駛一輛重型貨車在青衣西草灣道一露天倉庫內道路行駛期間，據報撞倒一名正在騎單車的男子。 該名五十七歲男",
+        "category": "traffic",
+        "priority": "P1",
+        "department": "運輸署 (TD)",
+        "location_name": "青衣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822596,
+        "hk80_easting": 828956,
+        "nearest_lamppost": "GC1268 (129m)",
+        "source": "政府新聞公報",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200365.htm",
+        "published_at": "2027-01-02T06:24:40+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "政府新聞公報",
+            "title": "青衣致命交通意外",
+            "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200365.htm",
+            "published_at": "2027-01-02T06:24:40+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "政府新聞公報"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.10589,
+          22.34243
+        ]
+      },
+      "properties": {
+        "id": "53fb524472d1609c",
+        "title": "青衣車禍｜57歲倉務員踩單車捲吊臂車底輾斃　司機涉危駕被捕",
+        "summary": "今日（2日）早上青衣西草灣路一間鋼鐵廠發生車禍，57歲騎單車男子，被吊臂車撞倒輾斃。據了解，死者是現場鋼鐵廠的倉務員，他踏單車經過時撞落吊臂 在Google 追蹤《香港01》 港聞 突發 青衣車禍｜5",
+        "category": "industrial",
+        "priority": "P1",
+        "department": "勞工處 / 屋宇署 / 發展局",
+        "location_name": "青衣",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": 822596,
+        "hk80_easting": 828956,
+        "nearest_lamppost": "GC1268 (129m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60428222/青衣車禍-57歲倉務員踩單車捲吊臂車底輾斃-司機涉危駕被捕",
+        "published_at": "2027-01-02T05:15:56+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "青衣車禍｜57歲倉務員踩單車捲吊臂車底輾斃　司機涉危駕被捕",
+            "url": "https://www.hk01.com/突發/60428222/青衣車禍-57歲倉務員踩單車捲吊臂車底輾斃-司機涉危駕被捕",
+            "published_at": "2027-01-02T05:15:56+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2598,
+          22.3075
+        ]
+      },
+      "properties": {
+        "id": "ccd7d77d299154db",
+        "title": "將軍澳環保大道3部泥頭車「串燒」相撞　1人被困",
+        "summary": "今日（2日）中午12時17分，將軍澳環保大道321號對開有3部泥頭車「串燒」相撞，據報其中一人無法打開車門被困在內。救援人員將事主救出，隨後送往將 在Google 追蹤《香港01》 港聞 突發 將軍澳",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "將軍澳環保大道",
+        "has_location": true,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "DE3650 (35m)",
+        "source": "HK01 香港01",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://www.hk01.com/突發/60428220/將軍澳環保大道3部泥頭車-串燒-相撞-1人被困",
+        "published_at": "2027-01-02T04:48:53+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "HK01 香港01",
+            "title": "將軍澳環保大道3部泥頭車「串燒」相撞　1人被困",
+            "url": "https://www.hk01.com/突發/60428220/將軍澳環保大道3部泥頭車-串燒-相撞-1人被困",
+            "published_at": "2027-01-02T04:48:53+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12952,
+          22.36112
+        ]
+      },
+      "properties": {
+        "id": "753d411f77d8520e",
+        "title": "葵涌有工人維修氣體供應期間發生爆炸 一人燒傷送院",
+        "summary": "葵涌有工人為氣體供應進行維修期間發生爆炸，警方表示，一名32歲男子燒傷送瑪嘉烈醫院救治。另一名工人懷疑受驚不適。 事發於早上近11時，現場是永基路嘉里貨運中心對開。 編輯：汪溟曦",
+        "category": "fire",
+        "priority": "P1",
+        "department": "消防處 (FSD)",
+        "location_name": "葵涌氣體喉管掘路",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 824665,
+        "hk80_easting": 831391,
+        "nearest_lamppost": "VC0579 (135m)",
+        "source": "RTHK 本地新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883757-20270102.htm",
+        "published_at": "2027-01-02T04:46:10+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "RTHK 本地新聞",
+            "title": "葵涌有工人維修氣體供應期間發生爆炸 一人燒傷送院",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883757-20270102.htm",
+            "published_at": "2027-01-02T03:57:19+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "星島頭條",
+            "title": "葵涌氣體喉管掘路工程 疑鑿穿電纜爆炸釀3傷 其中1人面燒傷送院 - 星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQU3BlR1dfbzRHeW1SMTNyU0QyNHpEUGhQbGF2eWJxX2FRUmlxN3YyRC13SkRZQ1dlR3BYNE52eFFXU1RMei1qV2dDenl1ZmRwZW9HQkxkSFBvREZ0NHhadGVXMmw3NXVjVGFYcFdsNUVvYzNjN3dxWnRnbnFidE9RbGxIeEpPTlN2ZkRnWFZQUjBQc0VVTUowejNvTXhxUDV6ZTd4YVQ3QUNhNUtZY1dUWXV0aTY2VjRKV3ZhdDl6ZlFNZFhpc3VRR1NuTnlFMUp5Q09iQnE2Q2ZxYV9hb3ZpdEg2UVNhT1RvQ3hkLWw4cHRicUJFOEpUYWlvd0gxSnR1dUhpU25MSDBnT2lQOG15QjdoMFRHWWpBMU1EYVBreXlHX2I3REZ0ZU5rWGVaTDBMQUhSNngwSE9mTl9VSi1ieEs1OC1SdnJhenRyS2FIUl9xVm9zVzVnT0ZIRVhuUGZUN28tVWFFaVFkd0ZjbjNES19EM3FQNHVrQlVZREJSS1pVU3ZJVm93czI2ZXFjdDV1Y0ZfOG1PTUh6NzhVQ0wxcWNVV0FMTkU?oc=5",
+            "published_at": "2027-01-02T03:26:44+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "RTHK 本地新聞",
+          "星島頭條"
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -65,45 +293,6 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.13381,
-          22.34338
-        ]
-      },
-      "properties": {
-        "id": "5df4606c8ca88ac4",
-        "title": "葵涌地盤煤氣管爆炸　2人受傷送院",
-        "summary": "前往我的賬戶 登出 now 新聞 直播 新聞台直播 港聞 港聞 兩岸國際 兩岸國際 🔥熱話 🔥熱話 娛樂 娛樂 生活 生活 科技 科技 財經 財經 體育 體育 事件追蹤 事件追蹤 評論節目 評論節目 ",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "葵涌",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 822700,
-        "hk80_easting": 831832,
-        "nearest_lamppost": "VC0579 (135m)",
-        "source": "Now 新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.now.com/home/local/player?newsId=675365",
-        "published_at": "2027-01-02T04:28:43+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "Now 新聞",
-            "title": "葵涌地盤煤氣管爆炸　2人受傷送院",
-            "url": "https://news.now.com/home/local/player?newsId=675365",
-            "published_at": "2027-01-02T04:28:43+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           114.19674,
           22.32536
         ]
@@ -143,45 +332,6 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.13381,
-          22.34338
-        ]
-      },
-      "properties": {
-        "id": "753d411f77d8520e",
-        "title": "葵涌有工人維修氣體供應期間發生爆炸 一人燒傷送院",
-        "summary": "葵涌有工人為氣體供應進行維修期間發生爆炸，警方表示，一名32歲男子燒傷送瑪嘉烈醫院救治。另一名工人懷疑受驚不適。 事發於早上近11時，現場是永基路嘉里貨運中心對開。 編輯：汪溟曦",
-        "category": "fire",
-        "priority": "P1",
-        "department": "消防處 (FSD)",
-        "location_name": "葵涌",
-        "has_location": true,
-        "loc_precision": "district",
-        "hk80_northing": 822700,
-        "hk80_easting": 831832,
-        "nearest_lamppost": "VC0579 (135m)",
-        "source": "RTHK 本地新聞",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://news.rthk.hk/rthk/ch/component/k2/1883757-20270102.htm",
-        "published_at": "2027-01-02T03:57:19+00:00",
-        "report_count": 1,
-        "reports": [
-          {
-            "source": "RTHK 本地新聞",
-            "title": "葵涌有工人維修氣體供應期間發生爆炸 一人燒傷送院",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1883757-20270102.htm",
-            "published_at": "2027-01-02T03:57:19+00:00",
-            "tier": "media"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           114.12831,
           22.34573
         ]
@@ -193,7 +343,7 @@ window.WISER_NEWS_DATA = {
         "category": "fire",
         "priority": "P1",
         "department": "消防處 (FSD)",
-        "location_name": "葵涌祖堯邨",
+        "location_name": "葵涌祖堯邨電毯疑短路",
         "has_location": true,
         "loc_precision": "exact",
         "hk80_northing": 822960,
@@ -287,6 +437,56 @@ window.WISER_NEWS_DATA = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.16546,
+          22.27417
+        ]
+      },
+      "properties": {
+        "id": "78dd516c84986626",
+        "title": "中半山堅尼地道小巴翻側 來回行車線一度受阻",
+        "summary": "中半山堅尼地道小巴翻側 來回行車線一度受阻",
+        "category": "traffic",
+        "priority": "P2",
+        "department": "運輸署 (TD)",
+        "location_name": "半山堅尼地道",
+        "has_location": true,
+        "loc_precision": "exact",
+        "hk80_northing": 815036,
+        "hk80_easting": 835092,
+        "nearest_lamppost": "40264 (81m)",
+        "source": "on.cc 東網",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102085241353-0102_00822_001.html",
+        "published_at": "2027-01-02T03:17:19+00:00",
+        "report_count": 2,
+        "reports": [
+          {
+            "source": "on.cc 東網",
+            "title": "中半山堅尼地道小巴翻側 來回行車線一度受阻",
+            "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102085241353-0102_00822_001.html",
+            "published_at": "2027-01-02T02:40:25.464838+00:00",
+            "tier": "media"
+          },
+          {
+            "source": "HK01 香港01",
+            "title": "中環堅尼地道專線小巴撞壆翻側　來往行車線一度受阻",
+            "url": "https://www.hk01.com/突發/60428184/中環堅尼地道專線小巴撞壆翻側-來往行車線一度受阻",
+            "published_at": "2027-01-02T01:19:02+00:00",
+            "tier": "media"
+          }
+        ],
+        "sources_list": [
+          "on.cc 東網",
+          "HK01 香港01"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.2327,
           22.42556
         ]
@@ -318,56 +518,6 @@ window.WISER_NEWS_DATA = {
             "published_at": "2027-01-02T02:50:49+00:00",
             "tier": "media"
           }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.16546,
-          22.27417
-        ]
-      },
-      "properties": {
-        "id": "78dd516c84986626",
-        "title": "中半山堅尼地道小巴翻側 來回行車線一度受阻",
-        "summary": "中半山堅尼地道小巴翻側 來回行車線一度受阻",
-        "category": "traffic",
-        "priority": "P2",
-        "department": "運輸署 (TD)",
-        "location_name": "半山堅尼地道",
-        "has_location": true,
-        "loc_precision": "exact",
-        "hk80_northing": 815036,
-        "hk80_easting": 835092,
-        "nearest_lamppost": "40264 (81m)",
-        "source": "on.cc 東網",
-        "source_tier": "media",
-        "has_social": false,
-        "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102085241353-0102_00822_001.html",
-        "published_at": "2027-01-02T02:40:25.464838+00:00",
-        "report_count": 2,
-        "reports": [
-          {
-            "source": "on.cc 東網",
-            "title": "中半山堅尼地道小巴翻側 來回行車線一度受阻",
-            "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102085241353-0102_00822_001.html",
-            "published_at": "2027-01-02T02:40:25.464838+00:00",
-            "tier": "media"
-          },
-          {
-            "source": "HK01 香港01",
-            "title": "中環堅尼地道專線小巴撞壆翻側　來往行車線一度受阻",
-            "url": "https://www.hk01.com/突發/60428184/中環堅尼地道專線小巴撞壆翻側-來往行車線一度受阻",
-            "published_at": "2027-01-02T01:19:02+00:00",
-            "tier": "media"
-          }
-        ],
-        "sources_list": [
-          "on.cc 東網",
-          "HK01 香港01"
         ]
       }
     },
@@ -1726,6 +1876,39 @@ window.WISER_NEWS_DATA = {
             "title": "水電公司回顧年度難忘停電 鬼魂裝飾入列 - on.cc東網",
             "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcW81cFprVUFrVDFMWVktVUIxTlBPNVNkV2JFdHVwWGgtSU41YjlpWEE1d0VGY1pHQi1zaHpVVDVyclhXRl9ibktHWlFTcl9tRDBBLUtBb0YyNHVhNWJyNGJ5WXc0MDlIS1ZLNmplSDN4T2FyRk03Ni00YW5uMGFXeGNMd0lFUXBDRTVFOXFQRQ?oc=5",
             "published_at": "2026-12-31T11:18:15+00:00",
+            "tier": "media"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "788072e9887cc025",
+        "title": "越秀交通基建(01052.HK)附屬與國金公司訂立2027年租賃協議 - TradingView",
+        "summary": "越秀交通基建(01052.HK)附屬與國金公司訂立2027年租賃協議 &nbsp;&nbsp; TradingView",
+        "category": "construction",
+        "priority": "P3",
+        "department": "發展局 / 路政署 / 運流局",
+        "location_name": "",
+        "has_location": false,
+        "loc_precision": "district",
+        "hk80_northing": null,
+        "hk80_easting": null,
+        "nearest_lamppost": "",
+        "source": "香港基建工程新聞",
+        "source_tier": "media",
+        "has_social": false,
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81QkNfd3BraFZtVG94NFlXdHAxTi1FSzc2VlJNQlo5aFh5S21Gc1ZRdlJMNnpvU2JRcXhIUmt2NzRQa2hqTjZJc29fM0dzcDcxbXlSRnRFMkZwY2JDUzBnWVNvdkVacldZdjZZ?oc=5",
+        "published_at": "2026-12-31T11:08:56+00:00",
+        "report_count": 1,
+        "reports": [
+          {
+            "source": "香港基建工程新聞",
+            "title": "越秀交通基建(01052.HK)附屬與國金公司訂立2027年租賃協議 - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81QkNfd3BraFZtVG94NFlXdHAxTi1FSzc2VlJNQlo5aFh5S21Gc1ZRdlJMNnpvU2JRcXhIUmt2NzRQa2hqTjZJc29fM0dzcDcxbXlSRnRFMkZwY2JDUzBnWVNvdkVacldZdjZZ?oc=5",
+            "published_at": "2026-12-31T11:08:56+00:00",
             "tier": "media"
           }
         ]
