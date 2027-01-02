@@ -1,12 +1,12 @@
 window.WISER_NEWS_DATA = {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2027-01-02T10:27:57.017438+00:00",
+    "generated_at": "2027-01-02T12:36:04.296887+00:00",
     "total_records": 459,
     "mapped_records": 310,
     "unmapped_records": 149,
-    "new_events": 1,
-    "merged_reports": 26,
+    "new_events": 0,
+    "merged_reports": 34,
     "ai_enabled": true
   },
   "features": [
@@ -113,8 +113,8 @@ window.WISER_NEWS_DATA = {
         "source_tier": "social",
         "has_social": true,
         "url": "https://news.google.com/rss/articles/CBMigAhBVV95cUxONGZmV011blAyM2N5QVdkTXdKRTlQeE1PanZoMk1vcnloeVlaYnl5V0lreWFISGVsTEpjVWxRdl9GbFdyXzJBY0gxdVpBeHpRa1N6RGZJRWZzZGJqaFhJdnJ5NnFDMUlqRHN3ZlIwd29LcTRHYVMxZ1QzMDJiUWJSSFliclNUR1dBamowLVFQbHpvbXAzSWxFYW1JS3VBbWlBMHNWVW1maEVoNkl4ZVdabnlwamVFMUJZRW04czdKY3c3elBVenVuNGhXUHBHTFBraGJWcThOTWI0TGFZTmJKZzVERWpLUzhOOUZLcUNHVFhmd3lqaU5hYVpoT0NxaHNiWWNRTDQ4TXFtZ3pJbFd4ZTZpc0phQUowSXlPdUphdWtYa1R2cGRES1V4NmFjN3hqdVRjSngzb2tzSHZDNFozM3k0WjdRN3JENThiTkhqbTlReG9wZy1MaXZWWncxVDZCRWJWa2pRT2Z4UE9YcXBsQlFZcF81SlFud3pydmplRzRHcGx3Nlp3c3huakJHZkdkTzJmYXI3cTREWTVHS3hoWlViWU9DZHFzdkF3Y1ROaXVRZENZUVY4REJJSEVZczY3d2dLYlhSR0JvdU1KbGdMN1lrYVdpTEROQXVtV0Zkd1VMRXVjTG4yVVRDZmhpeF9OQWJPVUlOdzlTQkhvSUxsOTFTNjhEVFFXamRJMGpDZUdVeFZCM21XMW03QUJWWkxIa0VaV1lnWFc2S3IyY1hPdHYzOXdpaE5ZdS0wc1A5NTAtSXNlVEdSRUd3OU9KSjhRVHRZUFh6ZXlmTFI5VmtNdG40XzBWQlktZWV6WTFhM0Y5ZGlPOGo0bEpQMEpvY0lXUXRONXdOTUpodGdtQXJkdEIzTTUtekdPNEtUcWNfVFpaQ2tOc1JlSjlBZ0pCQnZkUTFDeHM3T0pnbDYzM01KNWxodUZEOXhSWTM1Z0dZN29ldDNTWk5kQzBJY2V5ZHVCdEppWFoyQW1naEk0OWtYY0puaGtQbnZid0E4aFJMZzNrTnE1a2VhSnVNZWVMVWFveDdkMUNzXzhTZlNyd3piSnh5RnVmMjRZVk9DQk52a0lnVWw2TkMtdWhpVUdiWldGd0ZMWC1nenZuTS1JQTE4YUE2dndOOUF2MmtvaG83RVRITERkY08wSFBwdkhjWDRrdGNxLUNGWm9CdTJNOFEwZU5JSXhfdmZuR3g3Nnhuc3VZZFpPdDdvLUd3aEJqaWZlcEhTdFBHSHlkQUpGYzhhNjc3SnU3YURCS3h3emFjUnFrZDNHS2t0NGpUT2tQbTFoVkJPOHhMVkM4aVM0NWtwWUdfUGV5RENoUG9HendwVGRwNndiSWtJT3hVNC1jQ1BO?oc=5",
-        "published_at": "2027-01-02T07:52:56+00:00",
-        "report_count": 1,
+        "published_at": "2027-01-02T08:31:25+00:00",
+        "report_count": 2,
         "reports": [
           {
             "source": "Facebook 公開貼文",
@@ -122,10 +122,18 @@ window.WISER_NEWS_DATA = {
             "url": "https://news.google.com/rss/articles/CBMigAhBVV95cUxONGZmV011blAyM2N5QVdkTXdKRTlQeE1PanZoMk1vcnloeVlaYnl5V0lreWFISGVsTEpjVWxRdl9GbFdyXzJBY0gxdVpBeHpRa1N6RGZJRWZzZGJqaFhJdnJ5NnFDMUlqRHN3ZlIwd29LcTRHYVMxZ1QzMDJiUWJSSFliclNUR1dBamowLVFQbHpvbXAzSWxFYW1JS3VBbWlBMHNWVW1maEVoNkl4ZVdabnlwamVFMUJZRW04czdKY3c3elBVenVuNGhXUHBHTFBraGJWcThOTWI0TGFZTmJKZzVERWpLUzhOOUZLcUNHVFhmd3lqaU5hYVpoT0NxaHNiWWNRTDQ4TXFtZ3pJbFd4ZTZpc0phQUowSXlPdUphdWtYa1R2cGRES1V4NmFjN3hqdVRjSngzb2tzSHZDNFozM3k0WjdRN3JENThiTkhqbTlReG9wZy1MaXZWWncxVDZCRWJWa2pRT2Z4UE9YcXBsQlFZcF81SlFud3pydmplRzRHcGx3Nlp3c3huakJHZkdkTzJmYXI3cTREWTVHS3hoWlViWU9DZHFzdkF3Y1ROaXVRZENZUVY4REJJSEVZczY3d2dLYlhSR0JvdU1KbGdMN1lrYVdpTEROQXVtV0Zkd1VMRXVjTG4yVVRDZmhpeF9OQWJPVUlOdzlTQkhvSUxsOTFTNjhEVFFXamRJMGpDZUdVeFZCM21XMW03QUJWWkxIa0VaV1lnWFc2S3IyY1hPdHYzOXdpaE5ZdS0wc1A5NTAtSXNlVEdSRUd3OU9KSjhRVHRZUFh6ZXlmTFI5VmtNdG40XzBWQlktZWV6WTFhM0Y5ZGlPOGo0bEpQMEpvY0lXUXRONXdOTUpodGdtQXJkdEIzTTUtekdPNEtUcWNfVFpaQ2tOc1JlSjlBZ0pCQnZkUTFDeHM3T0pnbDYzM01KNWxodUZEOXhSWTM1Z0dZN29ldDNTWk5kQzBJY2V5ZHVCdEppWFoyQW1naEk0OWtYY0puaGtQbnZid0E4aFJMZzNrTnE1a2VhSnVNZWVMVWFveDdkMUNzXzhTZlNyd3piSnh5RnVmMjRZVk9DQk52a0lnVWw2TkMtdWhpVUdiWldGd0ZMWC1nenZuTS1JQTE4YUE2dndOOUF2MmtvaG83RVRITERkY08wSFBwdkhjWDRrdGNxLUNGWm9CdTJNOFEwZU5JSXhfdmZuR3g3Nnhuc3VZZFpPdDdvLUd3aEJqaWZlcEhTdFBHSHlkQUpGYzhhNjc3SnU3YURCS3h3emFjUnFrZDNHS2t0NGpUT2tQbTFoVkJPOHhMVkM4aVM0NWtwWUdfUGV5RENoUG9HendwVGRwNndiSWtJT3hVNC1jQ1BO?oc=5",
             "published_at": "2027-01-02T07:52:56+00:00",
             "tier": "social"
+          },
+          {
+            "source": "Instagram 公開貼文",
+            "title": "【大局觀｜拆解北都發展脈絡】 北部都會區發展已經進入全速起動階段，從「產學研」一體化嘅大學城規劃 、交通基建及片區開發，到河套創科合作與多元產業布局 ，每一步都與香港長遠發展息息相關。 呢啲重點項目正逐步重塑城市與經濟格局，當中嘅機遇及挑戰會點樣 - Instagram",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53UWdmME1GRG0xd2tfZlc2SDZONXNoaDZNMzBtVDVHa0NlNmptakg1SWRWX2tuX3lNWFppLW9YTlp1SlUxelluX21UTTlmdXIxMFIzUUp3?oc=5",
+            "published_at": "2027-01-02T08:31:25+00:00",
+            "tier": "social"
           }
         ],
         "sources_list": [
-          "Facebook 公開貼文"
+          "Facebook 公開貼文",
+          "Instagram 公開貼文"
         ]
       }
     },
@@ -978,6 +986,9 @@ window.WISER_NEWS_DATA = {
             "published_at": "2027-01-01T23:24:00+00:00",
             "tier": "media"
           }
+        ],
+        "sources_list": [
+          "TVB 無綫新聞"
         ]
       }
     },
